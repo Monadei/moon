@@ -531,14 +531,16 @@
               Без «поставь Ubuntu и не парься». <b>С уважением к выбору каждого.</b>
             </p>
             <div class="hero-actions">
-              <a class="btn btn--primary btn--lg" href="#/forum">${icon("i-message")} Войти в сообщество</a>
+              ${stats.threads
+                ? `<a class="btn btn--primary btn--lg" href="#/forum">${icon("i-message")} Войти в сообщество</a>`
+                : `<button class="btn btn--primary btn--lg" type="button" data-action="open-composer">${icon("i-plus")} Создать первую тему</button>`}
               <a class="btn btn--ghost btn--lg" href="#/news">${icon("i-newspaper")} Смотреть новости</a>
             </div>
             <p class="hero-note">${icon("i-shield")} Регистрация за 20 секунд · без спама и слежки</p>
             <div class="hero-stats">
               <div class="hero-stat"><strong>${num(stats.members)}${stats.members ? "<span>+</span>" : ""}</strong><small>${plural(stats.members, ["участник", "участника", "участников"])}</small></div>
-              <div class="hero-stat"><strong>${num(stats.threads)}</strong><small>${plural(stats.threads, ["тема", "темы", "тем"])}</small></div>
-              <div class="hero-stat"><strong>${num(stats.replies)}</strong><small>${plural(stats.replies, ["ответ", "ответа", "ответов"])}</small></div>
+              <div class="hero-stat"><strong>${num(seed.distros.length)}</strong><small>${plural(seed.distros.length, ["дистрибутив", "дистрибутива", "дистрибутивов"])}</small></div>
+              <div class="hero-stat"><strong>${num(state.news.length)}</strong><small>${plural(state.news.length, ["новость", "новости", "новостей"])}</small></div>
             </div>
           </div>
 

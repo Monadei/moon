@@ -254,6 +254,7 @@
       thread.likedBy = threadLikesMap.get(row.id) || [];
       thread.replies = (replyMap.get(row.id) || []).map((reply) => ({
         ...reply,
+        solution: Boolean(thread.solvedReplyId && thread.solvedReplyId === reply.id),
         likedBy: replyLikesMap.get(reply.id) || []
       }));
       return thread;
