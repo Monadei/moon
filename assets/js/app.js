@@ -626,12 +626,12 @@
             </div>
             <aside class="forum-aside">
               <div class="panel aside-card">
-                <div class="aside-card__title">В клубе сейчас ${icon("i-users")}</div>
+                <div class="aside-card__title">В клубе ${icon("i-users")}</div>
                 ${online.length ? `
                   <div class="online-avatars">
                     ${online.map((profile) => avatar(profile, "avatar--sm")).join("")}
                     ${stats.members > online.length ? `<span class="avatar avatar--sm" style="--hue:80">+${num(stats.members - online.length)}</span>` : ""}
-                  </div>` : `<p class="aside-note" style="margin-bottom:13px">Пока никого нет в сети. Вы можете стать первым участником.</p>`}
+                  </div>` : `<p class="aside-note" style="margin-bottom:13px">Пока нет активности. Создайте первую тему — и здесь появятся лица.</p>`}
                 <div class="pulse-row"><span><i class="dot"></i> Участников</span><b>${num(stats.members)}</b></div>
                 <div class="pulse-row"><span><i class="dot"></i> Тем в клубе</span><b>${num(stats.threads)}</b></div>
                 <div class="pulse-row"><span><i class="dot"></i> Ответов</span><b>${num(stats.replies)}</b></div>

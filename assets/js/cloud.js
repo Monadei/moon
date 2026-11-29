@@ -319,7 +319,7 @@
       writeSession(data);
       authUser = data.user || await getAuthUser();
       const loaded = await fetchAll();
-      profile = loaded.profiles.find((item) => item.id === authUser?.id) || null;
+      profile = loaded.profiles.find((item) => item.id === authUser?.id) || await loadProfile(authUser?.id);
       return { needsConfirmation: false, user: currentUser(), data: loaded };
     }
 
@@ -334,7 +334,7 @@
     writeSession(data);
     authUser = data.user || await getAuthUser();
     const loaded = await fetchAll();
-    profile = loaded.profiles.find((item) => item.id === authUser?.id) || null;
+    profile = loaded.profiles.find((item) => item.id === authUser?.id) || await loadProfile(authUser?.id);
     return { user: currentUser(), data: loaded };
   }
 
