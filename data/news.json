@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-29T14:08:21.511Z",
+  "updatedAt": "2026-11-29T15:04:12.374Z",
   "generatedBy": "rss",
   "sources": [
     "Phoronix",
@@ -10,10 +10,27 @@
     "OMG! Ubuntu",
     "9to5Linux",
     "LWN.net",
-    "GamingOnLinux",
-    "It's FOSS"
+    "GamingOnLinux"
   ],
   "items": [
+    {
+      "id": "auto-6696327dfcb0",
+      "title": "AMD Releases GAIA 0.27 With gaiacpp Lightweight Alternative To Python Code",
+      "excerpt": "AMD released GAIA 0.27 this weekend as the newest version of their \"Generative AI is Awesome\" project for building AI agents on your PC whether it's Windows, Linux, or macOS...",
+      "lede": "AMD released GAIA 0.27 this weekend as the newest version of their \"Generative AI is Awesome\" project for building AI agents on your PC whether it's Windows, Linux, or macOS...",
+      "points": [],
+      "category": "hardware",
+      "source": "Phoronix",
+      "sourceUrl": "https://www.phoronix.com",
+      "url": "https://www.phoronix.com/news/AMD-GAIA-0.27",
+      "date": "2026-11-29T14:51:22.000Z",
+      "readTime": 3,
+      "tags": [
+        "Phoronix",
+        "железо"
+      ],
+      "curated": false
+    },
     {
       "id": "auto-095d342481a0",
       "title": "Snapdragon X2 Elite USB4 Router Firmware Upstreamed To linux-firmware.git",
@@ -74,6 +91,24 @@
         "релиз"
       ],
       "curated": true
+    },
+    {
+      "id": "auto-0645ad4dae48",
+      "title": "A Big Thank You to Our KDE Snap Testers: Core26 Progress and GLib Schema Fixes",
+      "excerpt": "Community testing helped uncover a GLib GSettings schema issue in KDE Core26 snaps, leading to a shared fix in the generate-snap-applications tooling.",
+      "lede": "Community testing helped uncover a GLib GSettings schema issue in KDE Core26 snaps, leading to a shared fix in the generate-snap-applications tooling.",
+      "points": [],
+      "category": "desktop",
+      "source": "Planet KDE",
+      "sourceUrl": "https://kde.org",
+      "url": "https://scarlettgatelymoore.dev/blog/kde-core26-thank-you-testers",
+      "date": "2026-11-29T00:00:00.000Z",
+      "readTime": 2,
+      "tags": [
+        "KDE",
+        "рабочий стол"
+      ],
+      "curated": false
     },
     {
       "id": "auto-b854edff5e66",
@@ -723,42 +758,6 @@
       "url": "https://www.gamingonlinux.com/2026/11/pick-up-some-lovely-city-builders-in-the-builders-blueprint-bundle",
       "date": "2026-11-27T08:47:31.000Z",
       "readTime": 2,
-      "tags": [
-        "GamingOnLinux",
-        "игры"
-      ],
-      "curated": false
-    },
-    {
-      "id": "auto-fbd7090101bf",
-      "title": "Sudoku meets dungeon crawling in the undead pixel-art adventure - Dungoku",
-      "excerpt": "MythicOwl (Truckful, Planetiles) have confirmed their next game is Dungoku, a blending of Sudoku meets dungeon crawling.<p><img src=\"https://www.gamingonlinux.com/uploads/articles/tagline_images/644889344id30286gol.webp\"…",
-      "lede": "MythicOwl (Truckful, Planetiles) have confirmed their next game is Dungoku, a blending of Sudoku meets dungeon crawling.<p><img src=\"https://www.gamingonlinux.com/uploads/articles/tagline_images/644889344id30286gol.webp\" alt /></p><p>Read the full article on <a…",
-      "points": [],
-      "category": "gaming",
-      "source": "GamingOnLinux",
-      "sourceUrl": "https://www.gamingonlinux.com",
-      "url": "https://www.gamingonlinux.com/2026/11/sudoku-meets-dungeon-crawling-in-the-undead-pixel-art-adventure-dungoku",
-      "date": "2026-11-27T08:37:55.000Z",
-      "readTime": 3,
-      "tags": [
-        "GamingOnLinux",
-        "игры"
-      ],
-      "curated": false
-    },
-    {
-      "id": "auto-cab0507c10a6",
-      "title": "DXVK 3.2 brings improvements for frame pacing, NVIDIA Reflex, VRAM eviction logic and more",
-      "excerpt": "DXVK, the Vulkan-based translation layer for Direct3D 8/9/10/11 for Proton / Wine has release version 3.2 out now with more Linux gaming advancements.<p><img…",
-      "lede": "DXVK, the Vulkan-based translation layer for Direct3D 8/9/10/11 for Proton / Wine has release version 3.2 out now with more Linux gaming advancements.<p><img src=\"https://www.gamingonlinux.com/uploads/tagline_gallery/dxvk_gol2.webp\" alt /></p><p>Read the full article on <a…",
-      "points": [],
-      "category": "gaming",
-      "source": "GamingOnLinux",
-      "sourceUrl": "https://www.gamingonlinux.com",
-      "url": "https://www.gamingonlinux.com/2026/11/dxvk-3-2-brings-improvements-for-frame-pacing-nvidia-reflex-vram-eviction-logic-and-more",
-      "date": "2026-11-27T08:26:32.000Z",
-      "readTime": 3,
       "tags": [
         "GamingOnLinux",
         "игры"
