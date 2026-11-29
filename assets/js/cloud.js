@@ -51,7 +51,16 @@
 
   function errorMessage(payload, fallback) {
     if (!payload) return fallback || "Ошибка Supabase";
-    return payload.msg || payload.message || payload.error_description || payload.error || payload.hint || fallback || "Ошибка Supabase";
+    const raw = payload.msg || payload.message || payload.error_description || payload.error || payload.hint || fallback || "Ошибка Supabase";
+    const text = String(raw);
+    if (/invalid login credentials/i.test(text)) return "Неверный email или пароль.";
+    if (/email not confirmed/i.test(text)) return "Подтвердите email по письму от Supabase, затем войдите.";
+    if (/user already registered/i.test(text)) return "Аккаунт с таким email уже существует. Войдите в него.";
+    if (/password should be at least/i.test(text)) return "Пароль слишком короткий.";
+    if (/for security purposes/i.test(text)) return "Слишком много попыток. Подождите минуту и попробуйте снова.";
+    if (/rate limit|too many requests/i.test(text)) return "Слишком много запросов. Попробуйте через минуту.";
+    if (/fetch failed|network/i.test(text)) return "Supabase недоступен. Проверьте интернет и обновите страницу.";
+    return text;
   }
 
   async function parseResponse(response) {

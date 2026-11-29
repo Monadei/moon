@@ -386,6 +386,13 @@
     const user = currentUser();
     if (!user) throw new Error("Сначала войдите в аккаунт.");
     if (cloudMode && cloud) {
+      if (patch.name) {
+        const name = String(patch.name).trim();
+        if (!nickRe.test(name)) throw new Error("Ник: 3–24 символа, без спецсимволов.");
+        if (db.profiles.some((p) => p.id !== user.id && normalize(p.name) === normalize(name))) {
+          throw new Error("Этот ник уже занят.");
+        }
+      }
       const updated = await cloud.updateProfile(patch);
       const profile = getProfile(updated.id);
       if (profile) Object.assign(profile, updated);
