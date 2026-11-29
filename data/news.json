@@ -1,0 +1,940 @@
+{
+  "updatedAt": "2026-11-29T14:08:21.511Z",
+  "generatedBy": "rss",
+  "sources": [
+    "Phoronix",
+    "Planet KDE",
+    "Fedora Magazine",
+    "Ubuntu Blog",
+    "Arch Linux News",
+    "OMG! Ubuntu",
+    "9to5Linux",
+    "LWN.net",
+    "GamingOnLinux",
+    "It's FOSS"
+  ],
+  "items": [
+    {
+      "id": "auto-095d342481a0",
+      "title": "Snapdragon X2 Elite USB4 Router Firmware Upstreamed To linux-firmware.git",
+      "excerpt": "Upstreamed today to linux-firmware.git is the initial USB4 router firmware for the Qualcomm Snapdragon X2 Elite \"Glymur\" USB4 router firmware...",
+      "lede": "Upstreamed today to linux-firmware.git is the initial USB4 router firmware for the Qualcomm Snapdragon X2 Elite \"Glymur\" USB4 router firmware...",
+      "points": [],
+      "category": "hardware",
+      "source": "Phoronix",
+      "sourceUrl": "https://www.phoronix.com",
+      "url": "https://www.phoronix.com/news/Snapdragon-X2E-USB4-Firmware",
+      "date": "2026-11-29T11:18:30.000Z",
+      "readTime": 2,
+      "tags": [
+        "Phoronix",
+        "железо"
+      ],
+      "curated": false
+    },
+    {
+      "id": "auto-377aee43a73b",
+      "title": "digiKam 9.2 Released With Natural Language Search",
+      "excerpt": "For those using the KDE/Qt-aligned digiKam photo manager/editor, digiKam 9.2 is out today as the project's latest feature release...",
+      "lede": "For those using the KDE/Qt-aligned digiKam photo manager/editor, digiKam 9.2 is out today as the project's latest feature release...",
+      "points": [],
+      "category": "desktop",
+      "source": "Phoronix",
+      "sourceUrl": "https://www.phoronix.com",
+      "url": "https://www.phoronix.com/news/digiKam-9.2-Released",
+      "date": "2026-11-29T11:08:58.000Z",
+      "readTime": 2,
+      "tags": [
+        "Phoronix",
+        "рабочий стол"
+      ],
+      "curated": false
+    },
+    {
+      "id": "nixos-2611",
+      "title": "NixOS 26.11: GNOME 51, Plasma 6.8 и обновлённый установщик",
+      "excerpt": "Свежий релиз NixOS приехал с двумя актуальными рабочими столами и обновлённым установщиком. Главное — без сюрпризов.",
+      "lede": "NixOS 26.11 — очередной полугодовой релиз декларативного дистрибутива. Внутри — GNOME 51, KDE Plasma 6.8, свежее ядро и обновлённые модули, которые потребуют внимания при переезде со старой ветки.",
+      "points": [
+        "GNOME 51 и KDE Plasma 6.8 доступны из коробки;",
+        "свежее ядро и обновлённые профили для новых установок;",
+        "обновлённый установщик и профили для ноутбуков;",
+        "несколько модулей `services.*` изменили поведение — читайте release notes."
+      ],
+      "category": "distro",
+      "source": "NixOS",
+      "sourceUrl": "https://nixos.org",
+      "url": "https://github.com/NixOS/nixpkgs/releases/tag/26.11",
+      "date": "2026-11-29T08:00:00+03:00",
+      "readTime": 5,
+      "tags": [
+        "NixOS",
+        "GNOME",
+        "Plasma",
+        "релиз"
+      ],
+      "curated": true
+    },
+    {
+      "id": "auto-b854edff5e66",
+      "title": "digiKam 9.2.0 is released",
+      "excerpt": "<p><img src=\"https://www.digikam.org/img/news/2026-11-29-9.2.0_release_announcement/front_date_view.webp\" alt=\"\"><em>digiKam 9.2.0 Date View</em></p> <p>Dear digiKam fans and users,</p> <p>After five months of active…",
+      "lede": "<p><img src=\"https://www.digikam.org/img/news/2026-11-29-9.2.0_release_announcement/front_date_view.webp\" alt=\"\"><em>digiKam 9.2.0 Date View</em></p> <p>Dear digiKam fans and users,</p> <p>After five months of active development, bug triage, and feature integration, the digiKam team is proud to announce the stable release of…",
+      "points": [],
+      "category": "distro",
+      "source": "Planet KDE",
+      "sourceUrl": "https://kde.org",
+      "url": "https://www.digikam.org/news/2026-11-29-9.2.0_release_announcement",
+      "date": "2026-11-29T00:00:00.000Z",
+      "readTime": 3,
+      "tags": [
+        "KDE",
+        "дистрибутивы"
+      ],
+      "curated": false
+    },
+    {
+      "id": "auto-bba385f36412",
+      "title": "SquashFS Seeing A Lot Of Patch Activity To Deal With AI Nuisances",
+      "excerpt": "No area of the Linux kernel is immune these days from seeing bug reports and patches driven by AI/LLMs. One of the latest areas seeing a lot of patches flowing out has been the SquashFS read-only file-system code...",
+      "lede": "No area of the Linux kernel is immune these days from seeing bug reports and patches driven by AI/LLMs. One of the latest areas seeing a lot of patches flowing out has been the SquashFS read-only file-system code...",
+      "points": [],
+      "category": "kernel",
+      "source": "Phoronix",
+      "sourceUrl": "https://www.phoronix.com",
+      "url": "https://www.phoronix.com/news/SquashFS-AI-Patches",
+      "date": "2026-11-28T21:35:02.000Z",
+      "readTime": 3,
+      "tags": [
+        "Phoronix",
+        "ядро"
+      ],
+      "curated": false
+    },
+    {
+      "id": "auto-cf0294d42ed9",
+      "title": "Nouveau Driver Seeing Video Acceleration Fixes For Old NVIDIA GPUs",
+      "excerpt": "The open-source Nouveau Linux driver has fixes pending for addressing video acceleration shortcomings that have existed on this open-source driver for graphics cards approaching two decades old...",
+      "lede": "The open-source Nouveau Linux driver has fixes pending for addressing video acceleration shortcomings that have existed on this open-source driver for graphics cards approaching two decades old...",
+      "points": [],
+      "category": "hardware",
+      "source": "Phoronix",
+      "sourceUrl": "https://www.phoronix.com",
+      "url": "https://www.phoronix.com/news/Nouveau-Fixes-For-Old-Video",
+      "date": "2026-11-28T19:11:01.000Z",
+      "readTime": 3,
+      "tags": [
+        "Phoronix",
+        "железо"
+      ],
+      "curated": false
+    },
+    {
+      "id": "auto-e928d33248f2",
+      "title": "Armbian Now Offering \"Agentic Desktop\" Version With Hyprland",
+      "excerpt": "Armbian, the Linux distribution based on Debian and known for working with a wide variety of ARM single board computers, is the latest distro joining the \"agentic desktop\" space. Armbian Hyprland was announced today as…",
+      "lede": "Armbian, the Linux distribution based on Debian and known for working with a wide variety of ARM single board computers, is the latest distro joining the \"agentic desktop\" space. Armbian Hyprland was announced today as its new agentic desktop variant...",
+      "points": [],
+      "category": "desktop",
+      "source": "Phoronix",
+      "sourceUrl": "https://www.phoronix.com",
+      "url": "https://www.phoronix.com/news/Armbian-Agentic-Desktop",
+      "date": "2026-11-28T15:44:06.000Z",
+      "readTime": 3,
+      "tags": [
+        "Phoronix",
+        "рабочий стол"
+      ],
+      "curated": false
+    },
+    {
+      "id": "auto-92c9fc286cdb",
+      "title": "Wine-Staging 11.23 Released With Fix For Steam",
+      "excerpt": "Building off yesterday's release of Wine 11.23 is now Wine-Staging 11.23 with a total of 272 patches over the upstream codebase...",
+      "lede": "Building off yesterday's release of Wine 11.23 is now Wine-Staging 11.23 with a total of 272 patches over the upstream codebase...",
+      "points": [],
+      "category": "gaming",
+      "source": "Phoronix",
+      "sourceUrl": "https://www.phoronix.com",
+      "url": "https://www.phoronix.com/news/Wine-Staging-11.23",
+      "date": "2026-11-28T13:20:58.000Z",
+      "readTime": 2,
+      "tags": [
+        "Phoronix",
+        "игры"
+      ],
+      "curated": false
+    },
+    {
+      "id": "auto-a1fdb353893c",
+      "title": "Swiss Developer Built This Open Source App to Help His Wife Schedule Staff With AI",
+      "excerpt": "After seeing his wife's home care service provider being overwhelmed by scheduling, this Swiss developer created a self hosted, open source staff scheduling software that you can interact with in natural language.",
+      "lede": "After seeing his wife's home care service provider being overwhelmed by scheduling, this Swiss developer created a self hosted, open source staff scheduling software that you can interact with in natural language.",
+      "points": [],
+      "category": "distro",
+      "source": "It's FOSS",
+      "sourceUrl": "https://itsfoss.com",
+      "url": "https://feed.itsfoss.com/link/24361/17542521/klacks-overview",
+      "date": "2026-11-28T12:43:00.000Z",
+      "readTime": 3,
+      "tags": [
+        "It's FOSS",
+        "дистрибутивы"
+      ],
+      "curated": false
+    },
+    {
+      "id": "auto-0abc067402ec",
+      "title": "Google Will Soon Start Showing App Dev's Phone Number and Address on the Play Store",
+      "excerpt": "Google now considers app developer as trader and requires them to share their address and phone number which will be listed on Play Store for public.",
+      "lede": "Google now considers app developer as trader and requires them to share their address and phone number which will be listed on Play Store for public.",
+      "points": [],
+      "category": "distro",
+      "source": "It's FOSS",
+      "sourceUrl": "https://itsfoss.com",
+      "url": "https://feed.itsfoss.com/link/24361/17542522/google-play-developer-address-public",
+      "date": "2026-11-28T12:19:00.000Z",
+      "readTime": 3,
+      "tags": [
+        "It's FOSS",
+        "дистрибутивы"
+      ],
+      "curated": false
+    },
+    {
+      "id": "auto-3617e010f296",
+      "title": "Introducing kde-workspace-mcp: control your Plasma desktop from any AI assistant",
+      "excerpt": "<p class=\"wp-block-paragraph\">AI assistants are good at answering questions, but most of them live in a bubble: they can tell you <em>how</em> to rename a virtual desktop or switch to a dark color scheme, they just…",
+      "lede": "<p class=\"wp-block-paragraph\">AI assistants are good at answering questions, but most of them live in a bubble: they can tell you <em>how</em> to rename a virtual desktop or switch to a dark color scheme, they just can&rsquo;t <em>do</em> it. <strong>kde-workspace-mcp</strong> is a first step towards closing that gap for KDE Plasma…",
+      "points": [],
+      "category": "gaming",
+      "source": "Planet KDE",
+      "sourceUrl": "https://kde.org",
+      "url": "https://famillemontel.org/introducing-kde-workspace-mcp-control-your-plasma-desktop-from-any-ai-assistant",
+      "date": "2026-11-28T12:16:00.000Z",
+      "readTime": 3,
+      "tags": [
+        "KDE",
+        "игры"
+      ],
+      "curated": false
+    },
+    {
+      "id": "auto-e6b60df71640",
+      "title": "Intel Contributes oneVPL AI Super Resolution Integration To FFmpeg",
+      "excerpt": "Intel contributed a new video filter to the upstream FFmpeg library for supporting oneVPL AI Super Resolution for video upscaling on modern Intel graphics hardware...",
+      "lede": "Intel contributed a new video filter to the upstream FFmpeg library for supporting oneVPL AI Super Resolution for video upscaling on modern Intel graphics hardware...",
+      "points": [],
+      "category": "hardware",
+      "source": "Phoronix",
+      "sourceUrl": "https://www.phoronix.com",
+      "url": "https://www.phoronix.com/news/FFmpeg-oneVPL-Super-Resolution",
+      "date": "2026-11-28T11:35:39.000Z",
+      "readTime": 3,
+      "tags": [
+        "Phoronix",
+        "железо"
+      ],
+      "curated": false
+    },
+    {
+      "id": "auto-97bbdecf778e",
+      "title": "AI & Reverse Engineering Lead To New Linux Driver For Microsoft's ReFS",
+      "excerpt": "While Microsoft's Resilient File System (ReFS) has been around since Windows Server 2012, more than a decade later there is no widespread support for this NTFS successor on Linux. There is though a new ReFS driver for…",
+      "lede": "While Microsoft's Resilient File System (ReFS) has been around since Windows Server 2012, more than a decade later there is no widespread support for this NTFS successor on Linux. There is though a new ReFS driver for Linux that's recently begun working in read-only capacity thanks to reverse engineering and the help of Anthropic's…",
+      "points": [],
+      "category": "hardware",
+      "source": "Phoronix",
+      "sourceUrl": "https://www.phoronix.com",
+      "url": "https://www.phoronix.com/news/New-ReFS-FUSE-Driver-2026",
+      "date": "2026-11-28T11:20:34.000Z",
+      "readTime": 3,
+      "tags": [
+        "Phoronix",
+        "железо"
+      ],
+      "curated": false
+    },
+    {
+      "id": "auto-a601082875d4",
+      "title": "KDE Plasma 6.9 Lands More Improvements Ahead Of The Holidays",
+      "excerpt": "Even with various end of year holidays approaching, development work on the KDE Plasma 6.9 desktop hasn't been slowing down. More features and other improvements continued to land this week for Plasma 6.9...",
+      "lede": "Even with various end of year holidays approaching, development work on the KDE Plasma 6.9 desktop hasn't been slowing down. More features and other improvements continued to land this week for Plasma 6.9...",
+      "points": [],
+      "category": "desktop",
+      "source": "Phoronix",
+      "sourceUrl": "https://www.phoronix.com",
+      "url": "https://www.phoronix.com/news/KDE-Plasma-6.9-End-November",
+      "date": "2026-11-28T10:54:07.000Z",
+      "readTime": 3,
+      "tags": [
+        "Phoronix",
+        "рабочий стол"
+      ],
+      "curated": false
+    },
+    {
+      "id": "auto-044e5570495e",
+      "title": "Debian 14 “Forky” Now Runs on the Steam Deck with Most Hardware Working",
+      "excerpt": "Debian 14 \"Forky\" is running on the Steam Deck handheld gaming PC after an effort led by YouTuber Jerko Cilas and Debian maintainer Aryan Karamtoth. The post Debian 14 “Forky” Now Runs on the Steam Deck with Most…",
+      "lede": "Debian 14 \"Forky\" is running on the Steam Deck handheld gaming PC after an effort led by YouTuber Jerko Cilas and Debian maintainer Aryan Karamtoth. The post Debian 14 “Forky” Now Runs on the Steam Deck with Most Hardware Working appeared first on 9to5Linux - do not reproduce this article without permission. This RSS feed is intended for…",
+      "points": [],
+      "category": "gaming",
+      "source": "9to5Linux",
+      "sourceUrl": "https://9to5linux.com",
+      "url": "https://9to5linux.com/debian-14-forky-now-runs-on-the-steam-deck-with-most-hardware-working",
+      "date": "2026-11-28T10:21:12.000Z",
+      "readTime": 3,
+      "tags": [
+        "9to5Linux",
+        "игры"
+      ],
+      "curated": false
+    },
+    {
+      "id": "auto-cc2431feb503",
+      "title": "Plasma Browser Integration 2.2.1",
+      "excerpt": "<p class=\"wp-block-paragraph\">I’m pleased to announce the immediate availability of Plasma Browser Integration version 2.2.1 on the <a target=\"_blank\"…",
+      "lede": "<p class=\"wp-block-paragraph\">I’m pleased to announce the immediate availability of Plasma Browser Integration version 2.2.1 on the <a target=\"_blank\" href=\"https://chrome.google.com/webstore/detail/plasma-integration/cimiefiiaegbelhefglklhhakcgmhkai\" data-type=\"link\"…",
+      "points": [],
+      "category": "security",
+      "source": "Planet KDE",
+      "sourceUrl": "https://kde.org",
+      "url": "https://blog.broulik.de/2026/11/plasma-browser-integration-2-2-1",
+      "date": "2026-11-28T10:05:07.000Z",
+      "readTime": 2,
+      "tags": [
+        "KDE",
+        "безопасность"
+      ],
+      "curated": false
+    },
+    {
+      "id": "auto-81ec820a8fb7",
+      "title": "Framework’s $99 Wireless Touchpad Keyboard is up for pre-order",
+      "excerpt": "Framework is better known for its repair-friendly laptops, but it’s branching out into peripherals too – the Wireless Touchpad Keyboard is now up for pre-order. The company announced a compact keyboard earlier this…",
+      "lede": "Framework is better known for its repair-friendly laptops, but it’s branching out into peripherals too – the Wireless Touchpad Keyboard is now up for pre-order. The company announced a compact keyboard earlier this year. Like its laptops, this is made with repairability in mind, CAD designs available and open-source ZMK firmware, so…",
+      "points": [],
+      "category": "hardware",
+      "source": "OMG! Ubuntu",
+      "sourceUrl": "https://www.omgubuntu.co.uk",
+      "url": "https://www.omgubuntu.co.uk/2026/11/frameworks-wireless-touchpad-keyboard-preorder",
+      "date": "2026-11-28T04:10:59.000Z",
+      "readTime": 3,
+      "tags": [
+        "OMG! Ubuntu",
+        "железо"
+      ],
+      "curated": false
+    },
+    {
+      "id": "auto-7641f78546a6",
+      "title": "This Week in Plasma: Emoji On-Screen Keyboard",
+      "excerpt": "<p>Welcome to a new issue of <em>This Week in Plasma!</em></p> <p>This week saw many new features and user interface improvements! Plasma 6.9 is coming together, and promises a lot of great stuff. Meanwhile, we didn’t…",
+      "lede": "<p>Welcome to a new issue of <em>This Week in Plasma!</em></p> <p>This week saw many new features and user interface improvements! Plasma 6.9 is coming together, and promises a lot of great stuff. Meanwhile, we didn’t let up on the bug fixes or performance improvements, either. Check it out:</p> <h2 id=\"notable-new-features\">Notable new…",
+      "points": [],
+      "category": "gaming",
+      "source": "Planet KDE",
+      "sourceUrl": "https://kde.org",
+      "url": "https://blogs.kde.org/2026/11/28/this-week-in-plasma-emoji-on-screen-keyboard",
+      "date": "2026-11-28T00:00:00.000Z",
+      "readTime": 3,
+      "tags": [
+        "KDE",
+        "игры"
+      ],
+      "curated": false
+    },
+    {
+      "id": "auto-dc4c6f520f9d",
+      "title": "How to: Make a useful bug report",
+      "excerpt": "<p>My initial motivation for writing this was a need to vent about LLM-generated bug reports… but that doesn’t really help anyone, so let’s see how we can do better instead!</p> <p>This is primarily about KDE bug…",
+      "lede": "<p>My initial motivation for writing this was a need to vent about LLM-generated bug reports… but that doesn’t really help anyone, so let’s see how we can do better instead!</p> <p>This is primarily about KDE bug reports, but it applies pretty universally outside of KDE, too.</p> <h1 id=\"where-does-the-bug-report-go\">Where does the bug…",
+      "points": [],
+      "category": "gaming",
+      "source": "Planet KDE",
+      "sourceUrl": "https://kde.org",
+      "url": "https://zamundaaa.github.io/kde/2026/11/27/how-to-bug-report.html",
+      "date": "2026-11-27T22:19:00.000Z",
+      "readTime": 3,
+      "tags": [
+        "KDE",
+        "игры"
+      ],
+      "curated": false
+    },
+    {
+      "id": "auto-6426dee6526a",
+      "title": "GMKtec EVO-X2 AMD Ryzen AI Max+ Strix Halo Mini PC",
+      "excerpt": "For those in the market for an AMD Ryzen AI Max+ mini PC but not able to procure the likes of the Ryzen AI Halo or Framework Desktop in your region or with elevated pricing, another Strix Halo option that's been…",
+      "lede": "For those in the market for an AMD Ryzen AI Max+ mini PC but not able to procure the likes of the Ryzen AI Halo or Framework Desktop in your region or with elevated pricing, another Strix Halo option that's been available is the GMKtec EVO-X2. I recently received a review sample of the GMKtec EVO-X2 and put it through a variety of…",
+      "points": [],
+      "category": "gaming",
+      "source": "Phoronix",
+      "sourceUrl": "https://www.phoronix.com",
+      "url": "https://www.phoronix.com/review/gmktec-evo-x2",
+      "date": "2026-11-27T21:33:54.000Z",
+      "readTime": 3,
+      "tags": [
+        "Phoronix",
+        "игры"
+      ],
+      "curated": false
+    },
+    {
+      "id": "auto-0ff29de3e794",
+      "title": "Mr Hyde has a timeline…",
+      "excerpt": "<p style=\"margin: 0 0 1.1em;\">Mr Hyde has been busy. I went into the laboratory to draw a few icons and came out with <strong>516 new and revised icon names</strong>, from Kdenlive keyframes to KStars constellations and…",
+      "lede": "<p style=\"margin: 0 0 1.1em;\">Mr Hyde has been busy. I went into the laboratory to draw a few icons and came out with <strong>516 new and revised icon names</strong>, from Kdenlive keyframes to KStars constellations and Step’s springs. The monster appears to be growing.</p> <p style=\"margin: 0 0 1.1em;\">I might have to let him out soon.…",
+      "points": [],
+      "category": "desktop",
+      "source": "Planet KDE",
+      "sourceUrl": "https://kde.org",
+      "url": "https://nuno-icons.com/2026/11/27/mr-hyde-has-a-timeline",
+      "date": "2026-11-27T20:34:55.000Z",
+      "readTime": 3,
+      "tags": [
+        "KDE",
+        "рабочий стол"
+      ],
+      "curated": false
+    },
+    {
+      "id": "auto-8f5e4e49a5b7",
+      "title": "New \"Earthqaic\" Gallium3D Driver Merged For Mesa 27.0",
+      "excerpt": "Merged today to Mesa Git is a brand new Gallium3D driver: Earthqaic...",
+      "lede": "Merged today to Mesa Git is a brand new Gallium3D driver: Earthqaic...",
+      "points": [],
+      "category": "hardware",
+      "source": "Phoronix",
+      "sourceUrl": "https://www.phoronix.com",
+      "url": "https://www.phoronix.com/news/Earthqaic-Gallium3D-Mesa-27.0",
+      "date": "2026-11-27T20:21:00.000Z",
+      "readTime": 2,
+      "tags": [
+        "Phoronix",
+        "железо"
+      ],
+      "curated": false
+    },
+    {
+      "id": "auto-140fd2501c2c",
+      "title": "Proton Experimental updated with fixes for Strange Brigade, FBC: Firebreak, Terminator: Dark Fate - Defiance and more",
+      "excerpt": "A small update for Proton Experimental to end the week, with Valve getting in a few extra fixes for running Windows games on Linux / SteamOS devices.<p><img…",
+      "lede": "A small update for Proton Experimental to end the week, with Valve getting in a few extra fixes for running Windows games on Linux / SteamOS devices.<p><img src=\"https://www.gamingonlinux.com/uploads/articles/tagline_images/680203221id30295gol.webp\" alt /></p><p>Read the full article on <a…",
+      "points": [],
+      "category": "gaming",
+      "source": "GamingOnLinux",
+      "sourceUrl": "https://www.gamingonlinux.com",
+      "url": "https://www.gamingonlinux.com/2026/11/proton-experimental-updated-with-fixes-for-strange-brigade-fbc-firebreak-terminator-dark-fate-defiance-and-more",
+      "date": "2026-11-27T17:23:20.000Z",
+      "readTime": 3,
+      "tags": [
+        "GamingOnLinux",
+        "игры"
+      ],
+      "curated": false
+    },
+    {
+      "id": "auto-731eb704f6e8",
+      "title": "Linux Dropping Last Of The 1980's VersaModular Eurocard \"VME\" vme_user Code Over AI/LLM Noise",
+      "excerpt": "The Linux kernel is removing more old driver code due to AI/LLMs generating more noise over this unused, obsolete code within the source tree. Following various old ISA and PCMCIA code removed, ham radio, ISDN, and…",
+      "lede": "The Linux kernel is removing more old driver code due to AI/LLMs generating more noise over this unused, obsolete code within the source tree. Following various old ISA and PCMCIA code removed, ham radio, ISDN, and other old network code, the latest vintage artifact set to be stripped out of the Linux kernel is around the VersaModular…",
+      "points": [],
+      "category": "kernel",
+      "source": "Phoronix",
+      "sourceUrl": "https://www.phoronix.com",
+      "url": "https://www.phoronix.com/news/Linux-Drops-VME-Bus-User",
+      "date": "2026-11-27T15:50:44.000Z",
+      "readTime": 3,
+      "tags": [
+        "Phoronix",
+        "ядро"
+      ],
+      "curated": false
+    },
+    {
+      "id": "auto-eb9b7c89c602",
+      "title": "Hollow Knight: Silksong - Sea of Sorrow arrives December 11",
+      "excerpt": "A free expansion is coming real soon as Hollow Knight: Silksong - Sea of Sorrow has been announced for a December 11th release date.<p><img…",
+      "lede": "A free expansion is coming real soon as Hollow Knight: Silksong - Sea of Sorrow has been announced for a December 11th release date.<p><img src=\"https://www.gamingonlinux.com/uploads/articles/tagline_images/1641494390id30294gol.webp\" alt /></p><p>Read the full article on <a…",
+      "points": [],
+      "category": "gaming",
+      "source": "GamingOnLinux",
+      "sourceUrl": "https://www.gamingonlinux.com",
+      "url": "https://www.gamingonlinux.com/2026/11/hollow-knight-silksong-sea-of-sorrow-arrives-december-11",
+      "date": "2026-11-27T15:28:01.000Z",
+      "readTime": 3,
+      "tags": [
+        "GamingOnLinux",
+        "игры"
+      ],
+      "curated": false
+    },
+    {
+      "id": "auto-9b5f75843640",
+      "title": "Linux Mint 27 Beta brings full Wayland support to Cinnamon",
+      "excerpt": "Linux Mint 27 \"Adrien\" is based on Ubuntu 26.04 LTS and ships with Linux kernel 7.0, with a Beta release now available to try out.<p><img…",
+      "lede": "Linux Mint 27 \"Adrien\" is based on Ubuntu 26.04 LTS and ships with Linux kernel 7.0, with a Beta release now available to try out.<p><img src=\"https://www.gamingonlinux.com/uploads/articles/tagline_images/1706584897id30293gol.webp\" alt /></p><p>Read the full article on <a…",
+      "points": [],
+      "category": "gaming",
+      "source": "GamingOnLinux",
+      "sourceUrl": "https://www.gamingonlinux.com",
+      "url": "https://www.gamingonlinux.com/2026/11/linux-mint-27-beta-brings-full-wayland-support-to-cinnamon",
+      "date": "2026-11-27T15:21:40.000Z",
+      "readTime": 3,
+      "tags": [
+        "GamingOnLinux",
+        "игры"
+      ],
+      "curated": false
+    },
+    {
+      "id": "auto-54b90f863383",
+      "title": "Immersive sim dino-horror FPS 'Athanasia' enters Early Access",
+      "excerpt": "From Momentum Games and Black Lantern Collective, Athanasia is an immersive first-person shooter, inspired by System Shock and Dino Crisis.<p><img…",
+      "lede": "From Momentum Games and Black Lantern Collective, Athanasia is an immersive first-person shooter, inspired by System Shock and Dino Crisis.<p><img src=\"https://www.gamingonlinux.com/uploads/articles/tagline_images/1180128539id30290gol.webp\" alt /></p><p>Read the full article on <a…",
+      "points": [],
+      "category": "gaming",
+      "source": "GamingOnLinux",
+      "sourceUrl": "https://www.gamingonlinux.com",
+      "url": "https://www.gamingonlinux.com/2026/11/immersive-sim-dino-horror-fps-athanasia-enters-early-access",
+      "date": "2026-11-27T14:56:17.000Z",
+      "readTime": 3,
+      "tags": [
+        "GamingOnLinux",
+        "игры"
+      ],
+      "curated": false
+    },
+    {
+      "id": "mint-27-beta",
+      "title": "Linux Mint 27 beta: полный Wayland и пять новых приложений",
+      "excerpt": "Cinnamon 6.9 полностью переехал на Wayland. Вместе с ним — новый терминал Velocity, календарь Clockenstein и менеджер архивов Unfold.",
+      "lede": "Linux Mint 27 beta уже доступна для тестирования. Это первый релиз, где Cinnamon официально работает на Wayland без оговорок: 3D-ускорение, HiDPI, дробное масштабирование и раскладки клавиатуры заявлены как рабочие.",
+      "points": [
+        "Cinnamon 6.9 и полноценная Wayland-сессия;",
+        "новые приложения: Velocity, Clockenstein, Superlight, Unfold и Xepub;",
+        "база — Ubuntu 26.04 LTS;",
+        "стабильный релиз ожидается ближе к Рождеству."
+      ],
+      "category": "distro",
+      "source": "Phoronix",
+      "sourceUrl": "https://www.phoronix.com",
+      "url": "https://www.phoronix.com/news/Linux-Mint-27-Beta",
+      "date": "2026-11-27T17:37:00+03:00",
+      "readTime": 4,
+      "tags": [
+        "Linux Mint",
+        "Cinnamon",
+        "Wayland"
+      ],
+      "curated": true
+    },
+    {
+      "id": "auto-c67db8797d97",
+      "title": "Security updates for Friday",
+      "excerpt": "Security updates have been issued by <b>AlmaLinux</b> (gdm, ghostscript, gnome-remote-desktop, grafana, kernel, kernel-rt, mariadb10.11, and virt:rhel and virt-devel:rhel), <b>Debian</b> (exim4, kernel, node-dompurify,…",
+      "lede": "Security updates have been issued by <b>AlmaLinux</b> (gdm, ghostscript, gnome-remote-desktop, grafana, kernel, kernel-rt, mariadb10.11, and virt:rhel and virt-devel:rhel), <b>Debian</b> (exim4, kernel, node-dompurify, and pam), <b>Fedora</b> (chromium, cockpit, forgejo, haveged, jupyterlab, kernel, mariadb10.11, mariadb11.8, mkvtoolnix,…",
+      "points": [],
+      "category": "security",
+      "source": "LWN.net",
+      "sourceUrl": "https://lwn.net",
+      "url": "https://lwn.net/Articles/1110189",
+      "date": "2026-11-27T14:22:47.000Z",
+      "readTime": 3,
+      "tags": [
+        "LWN",
+        "безопасность"
+      ],
+      "curated": false
+    },
+    {
+      "id": "auto-643aa4cc0997",
+      "title": "systemd 263-rc1 Ships Initial Rust Code, Experimental Pseudo TTY Broker & Manifest",
+      "excerpt": "Systemd 263-rc1 was just tagged in gearing up for this next major release. Systemd 263 brings initial support for using the Rust programming language for creating new Rust programs. Plus systemd 263 ships with a new…",
+      "lede": "Systemd 263-rc1 was just tagged in gearing up for this next major release. Systemd 263 brings initial support for using the Rust programming language for creating new Rust programs. Plus systemd 263 ships with a new pseudo TTY broker service, a manifest tool, a new keyring service and much more...",
+      "points": [],
+      "category": "kernel",
+      "source": "Phoronix",
+      "sourceUrl": "https://www.phoronix.com",
+      "url": "https://www.phoronix.com/news/systemd-263-rc1",
+      "date": "2026-11-27T11:42:12.000Z",
+      "readTime": 3,
+      "tags": [
+        "Phoronix",
+        "ядро"
+      ],
+      "curated": false
+    },
+    {
+      "id": "auto-8825bd742576",
+      "title": "Cult-classic tactical RPG Symphony of War is getting a sequel - Symphony of War II: Dominion",
+      "excerpt": "Symphony of War II: Dominion has been announced and it's being published by Hooded Horse, so they've picked another good one.<p><img src=\"https://www.gamingonlinux.com/uploads/articles/tagline_images/1138814080id30292gol…",
+      "lede": "Symphony of War II: Dominion has been announced and it's being published by Hooded Horse, so they've picked another good one.<p><img src=\"https://www.gamingonlinux.com/uploads/articles/tagline_images/1138814080id30292gol.webp\" alt /></p><p>Read the full article on <a…",
+      "points": [],
+      "category": "gaming",
+      "source": "GamingOnLinux",
+      "sourceUrl": "https://www.gamingonlinux.com",
+      "url": "https://www.gamingonlinux.com/2026/11/cult-classic-tactical-rpg-symphony-of-war-is-getting-a-sequel-symphony-of-war-ii-dominion",
+      "date": "2026-11-27T11:33:23.000Z",
+      "readTime": 3,
+      "tags": [
+        "GamingOnLinux",
+        "игры"
+      ],
+      "curated": false
+    },
+    {
+      "id": "auto-deb8ba188d36",
+      "title": "Web Review, Week 2026-48",
+      "excerpt": "<p>Let&rsquo;s go for my web review for the week 2026-48.</p> <hr> <h4 id=\"illiterate-programming\">Illiterate Programming</h4> <p><em>Tags: tech, reading, culture</em></p> <p>Sounds a bit elitist&hellip; but it&rsquo;s…",
+      "lede": "<p>Let&rsquo;s go for my web review for the week 2026-48.</p> <hr> <h4 id=\"illiterate-programming\">Illiterate Programming</h4> <p><em>Tags: tech, reading, culture</em></p> <p>Sounds a bit elitist&hellip; but it&rsquo;s true that there&rsquo;s a rampant culture issue in our trade. This is a problem for people churning applications which…",
+      "points": [],
+      "category": "security",
+      "source": "Planet KDE",
+      "sourceUrl": "https://kde.org",
+      "url": "https://ervin.ipsquad.net/blog/2026/11/27/web-review-week-2026-48",
+      "date": "2026-11-27T11:31:49.000Z",
+      "readTime": 3,
+      "tags": [
+        "KDE",
+        "безопасность"
+      ],
+      "curated": false
+    },
+    {
+      "id": "auto-9b9237dc1b17",
+      "title": "Intel's Vulkan Linux Driver Now Enables Efficient 64-bit Mode \"e64\" By Default",
+      "excerpt": "Debuting with the upcoming Intel Nova Lake P processors with their Xe3P integrated graphics is a new efficient 64-bit addressing mode \"e64\". This efficient 64-bit addressing mode for the future Intel GPUs provides…",
+      "lede": "Debuting with the upcoming Intel Nova Lake P processors with their Xe3P integrated graphics is a new efficient 64-bit addressing mode \"e64\". This efficient 64-bit addressing mode for the future Intel GPUs provides native 64-bit shader memory addressing as a replacement to the 32-bit offset mode used by Intel GPU shaders up to now. As of…",
+      "points": [],
+      "category": "kernel",
+      "source": "Phoronix",
+      "sourceUrl": "https://www.phoronix.com",
+      "url": "https://www.phoronix.com/news/Intel-Efficient-64-bit-e64-ANV",
+      "date": "2026-11-27T11:26:10.000Z",
+      "readTime": 3,
+      "tags": [
+        "Phoronix",
+        "ядро"
+      ],
+      "curated": false
+    },
+    {
+      "id": "auto-0ccf2364142c",
+      "title": "digiKam 9.2 Photo Manager Adds Support for New Sony and Canon Cameras",
+      "excerpt": "digiKam 9.2 open-source professional photo manager is now available for download with support for Sony ARW6 CRAW HQ, Sony ILCE-7M5, and Canon R50 V cameras. The post digiKam 9.2 Photo Manager Adds Support for New Sony…",
+      "lede": "digiKam 9.2 open-source professional photo manager is now available for download with support for Sony ARW6 CRAW HQ, Sony ILCE-7M5, and Canon R50 V cameras. The post digiKam 9.2 Photo Manager Adds Support for New Sony and Canon Cameras appeared first on 9to5Linux - do not reproduce this article without permission. This RSS feed is…",
+      "points": [],
+      "category": "distro",
+      "source": "9to5Linux",
+      "sourceUrl": "https://9to5linux.com",
+      "url": "https://9to5linux.com/digikam-9-2-photo-manager-adds-support-for-new-sony-and-canon-cameras",
+      "date": "2026-11-27T11:11:22.000Z",
+      "readTime": 3,
+      "tags": [
+        "9to5Linux",
+        "дистрибутивы"
+      ],
+      "curated": false
+    },
+    {
+      "id": "auto-5983bc8552f0",
+      "title": "ZenSMU Provides A Rust CLI/TUI & GUI For AMD Ryzen Monitoring/Tweaking",
+      "excerpt": "In the absence of any official AMD Ryzen Master utility for Linux to extensively monitor your Ryzen processor and overclocking/tweaking the CPU, there are a few unofficial, open-source utilities out there that aim for a…",
+      "lede": "In the absence of any official AMD Ryzen Master utility for Linux to extensively monitor your Ryzen processor and overclocking/tweaking the CPU, there are a few unofficial, open-source utilities out there that aim for a similar intent. One of the new ones is ZenSMU that provides both a CLI/TUI interface and a proper Linux desktop GUI...",
+      "points": [],
+      "category": "hardware",
+      "source": "Phoronix",
+      "sourceUrl": "https://www.phoronix.com",
+      "url": "https://www.phoronix.com/news/ZenSMU-Linux-TUI-GUI",
+      "date": "2026-11-27T11:05:00.000Z",
+      "readTime": 3,
+      "tags": [
+        "Phoronix",
+        "железо"
+      ],
+      "curated": false
+    },
+    {
+      "id": "auto-42abb9b046cb",
+      "title": "Intel Compute Runtime 26.44.40734.8 Had OpenCL 3.1 But Reverted, More Performance",
+      "excerpt": "Intel on Thursday released their Compute Runtime 26.44.40734.8 release as the latest feature update to this open-source GPU compute stack used on Linux and Windows...",
+      "lede": "Intel on Thursday released their Compute Runtime 26.44.40734.8 release as the latest feature update to this open-source GPU compute stack used on Linux and Windows...",
+      "points": [],
+      "category": "hardware",
+      "source": "Phoronix",
+      "sourceUrl": "https://www.phoronix.com",
+      "url": "https://www.phoronix.com/news/Intel-Compute-26.44.40734.8",
+      "date": "2026-11-27T10:52:29.000Z",
+      "readTime": 3,
+      "tags": [
+        "Phoronix",
+        "железо"
+      ],
+      "curated": false
+    },
+    {
+      "id": "auto-4f6e26c26dd3",
+      "title": "Turn-based tactical football with superpowers sounds awesome in Football Tactics: Dare to Dream",
+      "excerpt": "Football Tactics: Dare to Dream was recently revealed by Brightside Games, a turn-based football strategy game with superpowers.<p><img…",
+      "lede": "Football Tactics: Dare to Dream was recently revealed by Brightside Games, a turn-based football strategy game with superpowers.<p><img src=\"https://www.gamingonlinux.com/uploads/articles/tagline_images/1117117543id30289gol.webp\" alt /></p><p>Read the full article on <a…",
+      "points": [],
+      "category": "gaming",
+      "source": "GamingOnLinux",
+      "sourceUrl": "https://www.gamingonlinux.com",
+      "url": "https://www.gamingonlinux.com/2026/11/turn-based-tactical-football-with-superpowers-sounds-awesome-in-football-tactics-dare-to-dream",
+      "date": "2026-11-27T09:21:24.000Z",
+      "readTime": 3,
+      "tags": [
+        "GamingOnLinux",
+        "игры"
+      ],
+      "curated": false
+    },
+    {
+      "id": "auto-78f67eaa5ae5",
+      "title": "Mech roguelite shooter Tin Coffins arrives on December 7",
+      "excerpt": "The highly anticipated mech roguelite shooter Tin Coffins has announced its release date of December 7th with Linux support.<p><img src=\"https://www.gamingonlinux.com/uploads/articles/tagline_images/22247139id30288gol.we…",
+      "lede": "The highly anticipated mech roguelite shooter Tin Coffins has announced its release date of December 7th with Linux support.<p><img src=\"https://www.gamingonlinux.com/uploads/articles/tagline_images/22247139id30288gol.webp\" alt /></p><p>Read the full article on <a…",
+      "points": [],
+      "category": "gaming",
+      "source": "GamingOnLinux",
+      "sourceUrl": "https://www.gamingonlinux.com",
+      "url": "https://www.gamingonlinux.com/2026/11/mech-roguelite-shooter-tin-coffins-arrives-on-december-7",
+      "date": "2026-11-27T09:06:40.000Z",
+      "readTime": 3,
+      "tags": [
+        "GamingOnLinux",
+        "игры"
+      ],
+      "curated": false
+    },
+    {
+      "id": "auto-c297133e989a",
+      "title": "Pick up some lovely city builders in the Builders Blueprint Bundle",
+      "excerpt": "The Builders Blueprint Humble Bundle is live and with it another interesting looking deal!<p><img src=\"https://www.gamingonlinux.com/uploads/articles/tagline_images/1147737418id30287gol.webp\" alt /></p><p>Read the full…",
+      "lede": "The Builders Blueprint Humble Bundle is live and with it another interesting looking deal!<p><img src=\"https://www.gamingonlinux.com/uploads/articles/tagline_images/1147737418id30287gol.webp\" alt /></p><p>Read the full article on <a…",
+      "points": [],
+      "category": "gaming",
+      "source": "GamingOnLinux",
+      "sourceUrl": "https://www.gamingonlinux.com",
+      "url": "https://www.gamingonlinux.com/2026/11/pick-up-some-lovely-city-builders-in-the-builders-blueprint-bundle",
+      "date": "2026-11-27T08:47:31.000Z",
+      "readTime": 2,
+      "tags": [
+        "GamingOnLinux",
+        "игры"
+      ],
+      "curated": false
+    },
+    {
+      "id": "auto-fbd7090101bf",
+      "title": "Sudoku meets dungeon crawling in the undead pixel-art adventure - Dungoku",
+      "excerpt": "MythicOwl (Truckful, Planetiles) have confirmed their next game is Dungoku, a blending of Sudoku meets dungeon crawling.<p><img src=\"https://www.gamingonlinux.com/uploads/articles/tagline_images/644889344id30286gol.webp\"…",
+      "lede": "MythicOwl (Truckful, Planetiles) have confirmed their next game is Dungoku, a blending of Sudoku meets dungeon crawling.<p><img src=\"https://www.gamingonlinux.com/uploads/articles/tagline_images/644889344id30286gol.webp\" alt /></p><p>Read the full article on <a…",
+      "points": [],
+      "category": "gaming",
+      "source": "GamingOnLinux",
+      "sourceUrl": "https://www.gamingonlinux.com",
+      "url": "https://www.gamingonlinux.com/2026/11/sudoku-meets-dungeon-crawling-in-the-undead-pixel-art-adventure-dungoku",
+      "date": "2026-11-27T08:37:55.000Z",
+      "readTime": 3,
+      "tags": [
+        "GamingOnLinux",
+        "игры"
+      ],
+      "curated": false
+    },
+    {
+      "id": "auto-cab0507c10a6",
+      "title": "DXVK 3.2 brings improvements for frame pacing, NVIDIA Reflex, VRAM eviction logic and more",
+      "excerpt": "DXVK, the Vulkan-based translation layer for Direct3D 8/9/10/11 for Proton / Wine has release version 3.2 out now with more Linux gaming advancements.<p><img…",
+      "lede": "DXVK, the Vulkan-based translation layer for Direct3D 8/9/10/11 for Proton / Wine has release version 3.2 out now with more Linux gaming advancements.<p><img src=\"https://www.gamingonlinux.com/uploads/tagline_gallery/dxvk_gol2.webp\" alt /></p><p>Read the full article on <a…",
+      "points": [],
+      "category": "gaming",
+      "source": "GamingOnLinux",
+      "sourceUrl": "https://www.gamingonlinux.com",
+      "url": "https://www.gamingonlinux.com/2026/11/dxvk-3-2-brings-improvements-for-frame-pacing-nvidia-reflex-vram-eviction-logic-and-more",
+      "date": "2026-11-27T08:26:32.000Z",
+      "readTime": 3,
+      "tags": [
+        "GamingOnLinux",
+        "игры"
+      ],
+      "curated": false
+    },
+    {
+      "id": "linux-74-rc4",
+      "title": "Linux 7.4-rc4: «It's huge» — финальная прямая перед релизом",
+      "excerpt": "Четвёртый кандидат оказался неожиданно большим. Стабильный 7.4 ожидается в конце декабря.",
+      "lede": "Линус Торвальдс выпустил Linux 7.4-rc4 и назвал его огромным. Около половины изменений — драйверы, но есть и важные улучшения в NVMe, поддержке новых CPU и сетевом стеке. Релиз 7.4 должен состояться до конца года.",
+      "points": [
+        "параллельное удаление NVMe namespaces для производительности;",
+        "CPU family/model ID для Intel Razor Lake и Coral Rapids;",
+        "много правок в GPU, USB, звуке и сетевых драйверах;",
+        "стабильный релиз ожидается в конце декабря 2026."
+      ],
+      "category": "kernel",
+      "source": "Phoronix",
+      "sourceUrl": "https://www.phoronix.com",
+      "url": "https://www.phoronix.com/news/Linux-7.4-rc4-Released",
+      "date": "2026-11-22T23:13:00+03:00",
+      "readTime": 3,
+      "tags": [
+        "ядро",
+        "Linux 7.4",
+        "rc4"
+      ],
+      "curated": true
+    },
+    {
+      "id": "cachyos-november",
+      "title": "CachyOS November 2026: recovery-среда и поддержка EAC v2",
+      "excerpt": "Ноябрьский ISO принёс средство восстановления системы, поддержку Easy Anti-Cheat v2 и ядро 7.3.5.",
+      "lede": "CachyOS продолжает наращивать удобство для игроков и не только. В ноябрьском релизе появилась самодостаточная среда `cachyos-recovery`, которая помогает поднять систему после неудачного обновления, а также поддержка Easy Anti-Cheat Linux v2.",
+      "points": [
+        "новая recovery-среда для восстановления загрузки;",
+        "EAC v2 при включённых Secure Boot и IOMMU;",
+        "Package Installer 2.0 для pacman, AUR, Flatpak и AppImage;",
+        "ядро Linux 7.3.5 и обновлённые драйверы."
+      ],
+      "category": "distro",
+      "source": "Phoronix",
+      "sourceUrl": "https://www.phoronix.com",
+      "url": "https://www.phoronix.com/news/CachyOS-November-2026",
+      "date": "2026-11-22T16:15:00+03:00",
+      "readTime": 4,
+      "tags": [
+        "CachyOS",
+        "Arch",
+        "игры",
+        "EAC"
+      ],
+      "curated": true
+    },
+    {
+      "id": "debian-138",
+      "title": "Debian 13.8: 150+ security-обновлений и свежий Rust",
+      "excerpt": "Плановый ISO-релиз Trixie закрывает полторы сотни advisories — от Chromium до ядра и LibreOffice.",
+      "lede": "Debian 13.8 — это обновление стабильной ветки Trixie, а не новый мажорный релиз. Оно включает более 150 security-обновлений и множество исправлений ошибок, включая пересборку Rust-пакетов и исправление утечек памяти.",
+      "points": [
+        "150+ Debian Security Advisories закрыто;",
+        "пересобраны Rust-пакеты и зависимости OpenSSL/Glibc;",
+        "исправлено управление цветом Wayland в KWin;",
+        "обновлена совместимость с Thunderbird 153."
+      ],
+      "category": "security",
+      "source": "Phoronix",
+      "sourceUrl": "https://www.phoronix.com",
+      "url": "https://www.phoronix.com/news/Debian-13.8-Released",
+      "date": "2026-11-21T13:20:00+03:00",
+      "readTime": 3,
+      "tags": [
+        "Debian",
+        "безопасность",
+        "Trixie"
+      ],
+      "curated": true
+    },
+    {
+      "id": "arch-iso-2611",
+      "title": "Arch Linux 2026.11.01: свежий ISO и ядро 7.2",
+      "excerpt": "Ежемесячный образ Arch обновился до ноябрьского среза. Для существующих систем достаточно обычного pacman -Syu.",
+      "lede": "Arch Linux выпустил ноябрьский установочный образ. Он интересен прежде всего тем, кто ставит систему с нуля: внутри свежее ядро, обновлённые пакеты и актуальный установщик. Для уже установленных систем отдельное обновление ISO не требуется.",
+      "points": [
+        "ISO от 1 ноября 2026 года;",
+        "ядро 7.2.x в установочном образе;",
+        "обновлённые ключи и подписи пакетов;",
+        "для существующих систем — обычный `pacman -Syu`."
+      ],
+      "category": "distro",
+      "source": "Arch Linux",
+      "sourceUrl": "https://archlinux.org",
+      "url": "https://archlinux.org/download/",
+      "date": "2026-11-01T12:00:00+03:00",
+      "readTime": 2,
+      "tags": [
+        "Arch",
+        "ISO",
+        "rolling"
+      ],
+      "curated": true
+    },
+    {
+      "id": "plasma-68",
+      "title": "Plasma 6.8: 30 лет KDE, HDR и конец X11-сессий",
+      "excerpt": "Юбилейный релиз KDE сделал ставку на Wayland, улучшил HDR и принёс бету Union — единой темы для Qt.",
+      "lede": "Plasma 6.8 вышла 14 октября, в день 30-летия KDE. Это не просто косметическое обновление: проект официально сворачивает X11-сессии, улучшает HDR-рендеринг и делает удалённый рабочий стол пригодным для повседневной работы.",
+      "points": [
+        "полное прощание с X11-сессиями, XWayland остаётся;",
+        "тройная буферизация NVIDIA по умолчанию;",
+        "улучшенный HDR и поддержка HLG;",
+        "Union beta — единая тема для Qt Quick и Qt Widgets."
+      ],
+      "category": "desktop",
+      "source": "KDE",
+      "sourceUrl": "https://kde.org",
+      "url": "https://kde.org/announcements/plasma/6/6.8.0/",
+      "date": "2026-10-14T20:00:00+03:00",
+      "readTime": 6,
+      "tags": [
+        "KDE",
+        "Plasma",
+        "Wayland",
+        "HDR"
+      ],
+      "curated": true
+    },
+    {
+      "id": "ubuntu-2610",
+      "title": "Ubuntu 26.10: все coreutils на Rust и курс на Wayland",
+      "excerpt": "Первый крупный дистрибутив, где базовые утилиты полностью собраны на Rust. Что это меняет для пользователя?",
+      "lede": "Ubuntu 26.10 стала важной вехой: все coreutils в системе собраны на Rust. Для обычного пользователя изменения почти незаметны, но для индустрии это сигнал, что Rust в системном слое стал нормой. Релиз поддерживается до июля 2027 года.",
+      "points": [
+        "100% Rust coreutils в базовой системе;",
+        "поддержка до июля 2027 года;",
+        "обновлённый Wayland-стек и NVIDIA;",
+        "улучшения в установщике и Snap."
+      ],
+      "category": "distro",
+      "source": "Ubuntu",
+      "sourceUrl": "https://ubuntu.com",
+      "url": "https://ubuntu.com/blog",
+      "date": "2026-10-08T18:00:00+03:00",
+      "readTime": 5,
+      "tags": [
+        "Ubuntu",
+        "Rust",
+        "coreutils"
+      ],
+      "curated": true
+    },
+    {
+      "id": "fedora-44",
+      "title": "Fedora 44: GNOME 50, Plasma 6.6 и Wine NTSYNC",
+      "excerpt": "Весенний релиз Fedora принёс GNOME 50, обновлённый KDE и автоматическую настройку NTSYNC для Steam и Wine.",
+      "lede": "Fedora Linux 44 вышла 28 апреля 2026 года. Главные изменения — GNOME 50 в Workstation, Plasma 6.6 в KDE-редакции и включение NTSYNC для пакетов Wine и Steam, что заметно улучшает совместимость с Windows-играми.",
+      "points": [
+        "GNOME 50 с улучшениями доступности и цветопередачи;",
+        "Plasma 6.6 и новый Plasma Login Manager;",
+        "NTSYNC включается автоматически для Wine и Steam;",
+        "MariaDB 11.8 по умолчанию, Btrfs для /boot в Cloud."
+      ],
+      "category": "distro",
+      "source": "Fedora Magazine",
+      "sourceUrl": "https://fedoramagazine.org",
+      "url": "https://fedoramagazine.org/announcing-fedora-linux-44/",
+      "date": "2026-04-28T19:00:00+03:00",
+      "readTime": 5,
+      "tags": [
+        "Fedora",
+        "GNOME",
+        "KDE",
+        "NTSYNC"
+      ],
+      "curated": true
+    }
+  ]
+}

@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#030405">
+  <title>404 — moon</title>
+  <style>
+    *{box-sizing:border-box}
+    html,body{height:100%}
+    body{
+      margin:0;display:grid;place-items:center;background:#030405;color:#f5f7f4;
+      font-family:"Segoe UI",system-ui,sans-serif;text-align:center;padding:24px;
+      background-image:radial-gradient(ellipse at 50% 0%,#111711 0%,transparent 55%);
+    }
+    .card{
+      max-width:520px;padding:48px 34px;border:1px solid rgba(255,255,255,.12);border-radius:28px;
+      background:linear-gradient(145deg,rgba(255,255,255,.07),rgba(255,255,255,.015));
+      box-shadow:inset 0 1px 0 rgba(255,255,255,.15),0 30px 100px rgba(0,0,0,.6);
+      backdrop-filter:blur(24px);
+    }
+    .code{font-size:clamp(72px,18vw,130px);line-height:.9;font-weight:800;color:transparent;-webkit-text-stroke:1px rgba(255,255,255,.28);letter-spacing:-.08em}
+    h1{font-size:26px;margin:18px 0 8px;letter-spacing:-.04em}
+    p{color:#8a938f;font-size:14px;line-height:1.6;margin:0 0 24px}
+    a{display:inline-block;padding:13px 22px;border-radius:12px;background:#c2ff5e;color:#070a04;text-decoration:none;font-weight:800;font-size:14px}
+    a:hover{filter:brightness(1.08)}
+  </style>
+</head>
+<body>
+  <div class="card">
+    <div class="code">404</div>
+    <h1>Страница ушла в /dev/null</h1>
+    <p>Возможно, ссылка устарела. Вернитесь в клуб — там всё на месте.</p>
+    <a href="./">← На главную</a>
+  </div>
+  <script>
+    // GitHub Pages отдаёт 404.html на прямых URL. Возвращаем в hash-роутер.
+    if (location.pathname.indexOf('/404') === -1) {
+      location.replace('./' + location.hash);
+    }
+  </script>
+</body>
+</html>

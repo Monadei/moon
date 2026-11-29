@@ -1,0 +1,22 @@
+{
+  "name": "moon — сообщество Linux",
+  "short_name": "moon",
+  "description": "Форум о дистрибутивах Linux, новости ядра и обновлений, каталог систем и живое сообщество.",
+  "lang": "ru",
+  "dir": "ltr",
+  "start_url": "./#/home",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait-primary",
+  "background_color": "#030405",
+  "theme_color": "#030405",
+  "categories": ["news", "social", "productivity"],
+  "icons": [
+    {
+      "src": "assets/img/favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
