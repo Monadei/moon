@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-29T15:04:12.374Z",
+  "updatedAt": "2026-11-29T22:12:24.980Z",
   "generatedBy": "rss",
   "sources": [
     "Phoronix",
@@ -13,6 +13,96 @@
     "GamingOnLinux"
   ],
   "items": [
+    {
+      "id": "auto-a2d1bad90dd2",
+      "title": "Linux Overhauls Documentation For Reporting Kernel Security Bugs",
+      "excerpt": "Merged minutes ago ahead of the Linux 7.4-rc5 release due out later today is an overhaul to the documentation on reporting kernel security bugs...",
+      "lede": "Merged minutes ago ahead of the Linux 7.4-rc5 release due out later today is an overhaul to the documentation on reporting kernel security bugs...",
+      "points": [],
+      "category": "security",
+      "source": "Phoronix",
+      "sourceUrl": "https://www.phoronix.com",
+      "url": "https://www.phoronix.com/news/Linux-7.4-Security-Bugs-Doc",
+      "date": "2026-11-29T21:02:56.000Z",
+      "readTime": 3,
+      "tags": [
+        "Phoronix",
+        "безопасность"
+      ],
+      "curated": false
+    },
+    {
+      "id": "auto-b069e80465f7",
+      "title": "First Ubuntu 27.04 monthly snapshot released for testing",
+      "excerpt": "The first monthly development snapshot of Ubuntu 27.04 ‘Tenacious T-Rex‘ is now available for download, testing and prodding about in. There’ll be at least 4 more of these ‘throwaway artefacts’ until the stable version…",
+      "lede": "The first monthly development snapshot of Ubuntu 27.04 ‘Tenacious T-Rex‘ is now available for download, testing and prodding about in. There’ll be at least 4 more of these ‘throwaway artefacts’ until the stable version of Ubuntu 27.04 is released on 22 April 2027. Monthly snapshots are not alpha releases, and not any more stable,…",
+      "points": [],
+      "category": "distro",
+      "source": "OMG! Ubuntu",
+      "sourceUrl": "https://www.omgubuntu.co.uk",
+      "url": "https://www.omgubuntu.co.uk/2026/11/ubuntu-2704-monthly-snapshot-1-released",
+      "date": "2026-11-29T19:51:38.000Z",
+      "readTime": 3,
+      "tags": [
+        "OMG! Ubuntu",
+        "дистрибутивы"
+      ],
+      "curated": false
+    },
+    {
+      "id": "auto-b7bb4276734d",
+      "title": "AI Generated, Reverse Engineered NVDRIVER v0.1 Released With Lofty Goals",
+      "excerpt": "In addition to the official NVIDIA Linux graphics driver stack that is with modern open-source kernel modules and the rest of the stack proprietary, the upstream but featured limited Nouveau kernel driver, and the…",
+      "lede": "In addition to the official NVIDIA Linux graphics driver stack that is with modern open-source kernel modules and the rest of the stack proprietary, the upstream but featured limited Nouveau kernel driver, and the in-development but not yet complete Rust-written Nova driver, there is now yet another NVIDIA Linux driver option... NVDRIVER…",
+      "points": [],
+      "category": "kernel",
+      "source": "Phoronix",
+      "sourceUrl": "https://www.phoronix.com",
+      "url": "https://www.phoronix.com/news/NVDRIVER-0.1",
+      "date": "2026-11-29T17:58:10.000Z",
+      "readTime": 3,
+      "tags": [
+        "Phoronix",
+        "ядро"
+      ],
+      "curated": false
+    },
+    {
+      "id": "auto-3e3a0f53d92e",
+      "title": "Marknote 1.7 WYSIWYG Note-Taking App Brings a Revamped Rich Text Editor",
+      "excerpt": "Marknote 1.7 open-source WYSIWYG note-taking application is now available for download with a revamped rich text editor, improvements to tables and code blocks, and more. The post Marknote 1.7 WYSIWYG Note-Taking App…",
+      "lede": "Marknote 1.7 open-source WYSIWYG note-taking application is now available for download with a revamped rich text editor, improvements to tables and code blocks, and more. The post Marknote 1.7 WYSIWYG Note-Taking App Brings a Revamped Rich Text Editor appeared first on 9to5Linux - do not reproduce this article without permission. This…",
+      "points": [],
+      "category": "distro",
+      "source": "9to5Linux",
+      "sourceUrl": "https://9to5linux.com",
+      "url": "https://9to5linux.com/marknote-1-7-wysiwyg-note-taking-app-brings-a-revamped-rich-text-editor",
+      "date": "2026-11-29T17:14:07.000Z",
+      "readTime": 3,
+      "tags": [
+        "9to5Linux",
+        "дистрибутивы"
+      ],
+      "curated": false
+    },
+    {
+      "id": "auto-3433349f3964",
+      "title": "Linux 7.4's I/O Performance Gains Shown On The System76 Thelio Prime",
+      "excerpt": "With the recently redesigned System76 Thelio Prime AMD-powered SFF PC, I ran some benchmarks exploring the performance of the upcoming Linux 7.4 kernel on this Linux desktop computer...",
+      "lede": "With the recently redesigned System76 Thelio Prime AMD-powered SFF PC, I ran some benchmarks exploring the performance of the upcoming Linux 7.4 kernel on this Linux desktop computer...",
+      "points": [],
+      "category": "kernel",
+      "source": "Phoronix",
+      "sourceUrl": "https://www.phoronix.com",
+      "url": "https://www.phoronix.com/news/Linux-7.4-System76-Thelio-Prime",
+      "date": "2026-11-29T16:30:00.000Z",
+      "readTime": 3,
+      "tags": [
+        "Phoronix",
+        "ядро"
+      ],
+      "curated": false
+    },
     {
       "id": "auto-6696327dfcb0",
       "title": "AMD Releases GAIA 0.27 With gaiacpp Lightweight Alternative To Python Code",
@@ -671,96 +761,6 @@
       "tags": [
         "9to5Linux",
         "дистрибутивы"
-      ],
-      "curated": false
-    },
-    {
-      "id": "auto-5983bc8552f0",
-      "title": "ZenSMU Provides A Rust CLI/TUI & GUI For AMD Ryzen Monitoring/Tweaking",
-      "excerpt": "In the absence of any official AMD Ryzen Master utility for Linux to extensively monitor your Ryzen processor and overclocking/tweaking the CPU, there are a few unofficial, open-source utilities out there that aim for a…",
-      "lede": "In the absence of any official AMD Ryzen Master utility for Linux to extensively monitor your Ryzen processor and overclocking/tweaking the CPU, there are a few unofficial, open-source utilities out there that aim for a similar intent. One of the new ones is ZenSMU that provides both a CLI/TUI interface and a proper Linux desktop GUI...",
-      "points": [],
-      "category": "hardware",
-      "source": "Phoronix",
-      "sourceUrl": "https://www.phoronix.com",
-      "url": "https://www.phoronix.com/news/ZenSMU-Linux-TUI-GUI",
-      "date": "2026-11-27T11:05:00.000Z",
-      "readTime": 3,
-      "tags": [
-        "Phoronix",
-        "железо"
-      ],
-      "curated": false
-    },
-    {
-      "id": "auto-42abb9b046cb",
-      "title": "Intel Compute Runtime 26.44.40734.8 Had OpenCL 3.1 But Reverted, More Performance",
-      "excerpt": "Intel on Thursday released their Compute Runtime 26.44.40734.8 release as the latest feature update to this open-source GPU compute stack used on Linux and Windows...",
-      "lede": "Intel on Thursday released their Compute Runtime 26.44.40734.8 release as the latest feature update to this open-source GPU compute stack used on Linux and Windows...",
-      "points": [],
-      "category": "hardware",
-      "source": "Phoronix",
-      "sourceUrl": "https://www.phoronix.com",
-      "url": "https://www.phoronix.com/news/Intel-Compute-26.44.40734.8",
-      "date": "2026-11-27T10:52:29.000Z",
-      "readTime": 3,
-      "tags": [
-        "Phoronix",
-        "железо"
-      ],
-      "curated": false
-    },
-    {
-      "id": "auto-4f6e26c26dd3",
-      "title": "Turn-based tactical football with superpowers sounds awesome in Football Tactics: Dare to Dream",
-      "excerpt": "Football Tactics: Dare to Dream was recently revealed by Brightside Games, a turn-based football strategy game with superpowers.<p><img…",
-      "lede": "Football Tactics: Dare to Dream was recently revealed by Brightside Games, a turn-based football strategy game with superpowers.<p><img src=\"https://www.gamingonlinux.com/uploads/articles/tagline_images/1117117543id30289gol.webp\" alt /></p><p>Read the full article on <a…",
-      "points": [],
-      "category": "gaming",
-      "source": "GamingOnLinux",
-      "sourceUrl": "https://www.gamingonlinux.com",
-      "url": "https://www.gamingonlinux.com/2026/11/turn-based-tactical-football-with-superpowers-sounds-awesome-in-football-tactics-dare-to-dream",
-      "date": "2026-11-27T09:21:24.000Z",
-      "readTime": 3,
-      "tags": [
-        "GamingOnLinux",
-        "игры"
-      ],
-      "curated": false
-    },
-    {
-      "id": "auto-78f67eaa5ae5",
-      "title": "Mech roguelite shooter Tin Coffins arrives on December 7",
-      "excerpt": "The highly anticipated mech roguelite shooter Tin Coffins has announced its release date of December 7th with Linux support.<p><img src=\"https://www.gamingonlinux.com/uploads/articles/tagline_images/22247139id30288gol.we…",
-      "lede": "The highly anticipated mech roguelite shooter Tin Coffins has announced its release date of December 7th with Linux support.<p><img src=\"https://www.gamingonlinux.com/uploads/articles/tagline_images/22247139id30288gol.webp\" alt /></p><p>Read the full article on <a…",
-      "points": [],
-      "category": "gaming",
-      "source": "GamingOnLinux",
-      "sourceUrl": "https://www.gamingonlinux.com",
-      "url": "https://www.gamingonlinux.com/2026/11/mech-roguelite-shooter-tin-coffins-arrives-on-december-7",
-      "date": "2026-11-27T09:06:40.000Z",
-      "readTime": 3,
-      "tags": [
-        "GamingOnLinux",
-        "игры"
-      ],
-      "curated": false
-    },
-    {
-      "id": "auto-c297133e989a",
-      "title": "Pick up some lovely city builders in the Builders Blueprint Bundle",
-      "excerpt": "The Builders Blueprint Humble Bundle is live and with it another interesting looking deal!<p><img src=\"https://www.gamingonlinux.com/uploads/articles/tagline_images/1147737418id30287gol.webp\" alt /></p><p>Read the full…",
-      "lede": "The Builders Blueprint Humble Bundle is live and with it another interesting looking deal!<p><img src=\"https://www.gamingonlinux.com/uploads/articles/tagline_images/1147737418id30287gol.webp\" alt /></p><p>Read the full article on <a…",
-      "points": [],
-      "category": "gaming",
-      "source": "GamingOnLinux",
-      "sourceUrl": "https://www.gamingonlinux.com",
-      "url": "https://www.gamingonlinux.com/2026/11/pick-up-some-lovely-city-builders-in-the-builders-blueprint-bundle",
-      "date": "2026-11-27T08:47:31.000Z",
-      "readTime": 2,
-      "tags": [
-        "GamingOnLinux",
-        "игры"
       ],
       "curated": false
     },
