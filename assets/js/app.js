@@ -265,6 +265,7 @@
     } finally {
       state.newsLoading = false;
       if (opts.manual && btn) btn.classList.remove("is-loading");
+      if (state.route.name === "forum") refreshCommunitySidebar();
       if (state.route.name === "news") {
         renderNewsResults();
         updateNewsMeta();
@@ -314,6 +315,11 @@
     renderAuthArea();
     const active = state.route.name === "thread" ? "forum" : state.route.name;
     $$("[data-nav]").forEach((link) => link.classList.toggle("active", link.dataset.nav === active));
+    const pill = $("#memberPill");
+    if (pill && state.ready) {
+      const members = S.stats().members;
+      pill.textContent = `${num(members)} ${plural(members, ["участник", "участника", "участников"])}`;
+    }
   }
 
   function setTitle(title) {
@@ -390,49 +396,130 @@
     $$("[data-forum-cat]").forEach((chip) => chip.classList.toggle("active", chip.dataset.forumCat === state.forum.cat));
   }
 
+  function communitySidebar() {
+    const stats = S.stats();
+    const members = S.members().slice(0, 5);
+    const curated = state.news.filter((item) => item.curated).sort((a, b) => new Date(b.date) - new Date(a.date));
+    const news = (curated.length >= 3 ? curated : state.news).slice(0, 3);
+    const shareUrl = encodeURIComponent(`${location.origin}${location.pathname}#/forum`);
+    const shareText = encodeURIComponent("moon — форум о Linux");
+    return `
+      <aside class="side" aria-label="О сообществе">
+        <section class="side-card">
+          <h2>Сообщество</h2>
+          <div class="side-big">${num(stats.members)}<span>зарегистрировано</span></div>
+          <div class="side-stats">
+            <span><b>${num(stats.threads)}</b> ${plural(stats.threads, ["тема", "темы", "тем"])}</span>
+            <span><b>${num(stats.replies)}</b> ${plural(stats.replies, ["ответ", "ответа", "ответов"])}</span>
+            <span><b>${num(state.news.length)}</b> ${plural(state.news.length, ["новость", "новости", "новостей"])}</span>
+          </div>
+        </section>
+
+        <section class="side-card">
+          <h2>Участники</h2>
+          ${members.length ? members.map((member) => `
+            <div class="side-member">
+              ${avatar(member, "avatar--sm")}
+              <span><b>${esc(member.name)}</b><small>${esc(member.distro || "Linux")}</small></span>
+              ${member.role !== "member" ? `<em>${roleLabel(member.role)}</em>` : ""}
+            </div>`).join("") : `<p class="side-empty">Пока никого. Станьте первым.</p>`}
+        </section>
+
+        <section class="side-card">
+          <h2>Новости</h2>
+          ${news.map((item) => `
+            <button class="side-news" type="button" data-article="${esc(item.id)}">
+              <span>${esc(item.source)}</span>
+              <b>${esc(item.title)}</b>
+            </button>`).join("")}
+        </section>
+
+        <section class="side-card">
+          <h2>Сети</h2>
+          <div class="social-links">
+            <a class="social-link" href="https://t.me/share/url?url=${shareUrl}&text=${shareText}" target="_blank" rel="noopener">Telegram</a>
+            <a class="social-link" href="https://vk.com/share.php?url=${shareUrl}&title=${shareText}" target="_blank" rel="noopener">VK</a>
+            <a class="social-link" href="https://twitter.com/intent/tweet?url=${shareUrl}&text=${shareText}" target="_blank" rel="noopener">X</a>
+            <a class="social-link" href="https://wa.me/?text=${shareText}%20${shareUrl}" target="_blank" rel="noopener">WhatsApp</a>
+            <a class="social-link" href="${esc(cfg.githubUrl || "https://github.com/Monadei/moon")}" target="_blank" rel="noopener">GitHub</a>
+            <button class="social-link" type="button" data-action="copy-site-link">Скопировать</button>
+          </div>
+        </section>
+      </aside>`;
+  }
+
+  function refreshCommunitySidebar() {
+    const side = $(".side");
+    if (side) side.outerHTML = communitySidebar();
+  }
+
   function renderForumPage() {
     const counts = forumCounts();
     const list = S.listThreads(forumQuery());
-    const participants = S.stats().members;
+    const stats = S.stats();
     return pageWrap(`
       ${pageHead(
         "Форум",
         "Живое сообщество Linux. Без фейковых аккаунтов и накрученных рейтингов.",
         `<button class="btn btn--primary btn--sm" type="button" data-action="open-composer">${icon("i-plus")} Новая тема</button>`
       )}
-      <div class="forum-controls">
-        <div class="chip-row" role="group" aria-label="Разделы">
-          <button class="chip${state.forum.cat === "all" ? " active" : ""}" type="button" data-forum-cat="all">Все <span>${counts.all || 0}</span></button>
-          ${seed.categories.map((cat) => `
-            <button class="chip${state.forum.cat === cat.id ? " active" : ""}" type="button" data-forum-cat="${cat.id}">
-              ${esc(cat.name)} <span>${counts[cat.id] || 0}</span>
-            </button>`).join("")}
-        </div>
-        <div class="forum-tools">
-          <label class="search-field">
-            ${icon("i-search")}
-            <input id="forumSearch" type="search" placeholder="Найти тему" value="${esc(state.forum.q)}" autocomplete="off">
-          </label>
-          <span class="select-wrap">
-            <select id="forumSort" aria-label="Сортировка">
-              <option value="new"${state.forum.sort === "new" ? " selected" : ""}>Новые</option>
-              <option value="popular"${state.forum.sort === "popular" ? " selected" : ""}>Популярные</option>
-              <option value="discussed"${state.forum.sort === "discussed" ? " selected" : ""}>Обсуждаемые</option>
-            </select>
-            ${icon("i-chevron-down")}
-          </span>
-        </div>
+      <div class="community-line">
+        ${icon("i-users")}
+        Зарегистрировано <b>${num(stats.members)}</b> ${plural(stats.members, ["участник", "участника", "участников"])}
+        <span>·</span>
+        <b>${num(stats.threads)}</b> ${plural(stats.threads, ["тема", "темы", "тем"])}
+        <span>·</span>
+        <b>${num(stats.replies)}</b> ${plural(stats.replies, ["ответ", "ответа", "ответов"])}
       </div>
-      <div class="list-meta">
-        <span id="forumCount">${num(list.length)} ${plural(list.length, ["тема", "темы", "тем"])}</span>
-        <span>${num(participants)} ${plural(participants, ["участник", "участника", "участников"])}</span>
-      </div>
-      <div class="thread-list" id="forumResults">
-        ${list.length ? list.map(threadRow).join("") : emptyState(
-          "Пока нет тем",
-          "Форум только открылся. Создайте первую тему — вопрос, наблюдение или рассказ о своей системе.",
-          `<button class="btn btn--primary btn--sm" type="button" data-action="open-composer">${icon("i-plus")} Создать тему</button>`
-        )}
+      <div class="forum-layout">
+        <div class="forum-main">
+          <div class="forum-controls">
+            <div class="chip-row" role="group" aria-label="Разделы">
+              <button class="chip${state.forum.cat === "all" ? " active" : ""}" type="button" data-forum-cat="all">Все <span>${counts.all || 0}</span></button>
+              ${seed.categories.map((cat) => `
+                <button class="chip${state.forum.cat === cat.id ? " active" : ""}" type="button" data-forum-cat="${cat.id}">
+                  ${esc(cat.name)} <span>${counts[cat.id] || 0}</span>
+                </button>`).join("")}
+            </div>
+            <div class="forum-tools">
+              <label class="search-field">
+                ${icon("i-search")}
+                <input id="forumSearch" type="search" placeholder="Найти тему" value="${esc(state.forum.q)}" autocomplete="off">
+              </label>
+              <span class="select-wrap">
+                <select id="forumSort" aria-label="Сортировка">
+                  <option value="new"${state.forum.sort === "new" ? " selected" : ""}>Новые</option>
+                  <option value="popular"${state.forum.sort === "popular" ? " selected" : ""}>Популярные</option>
+                  <option value="discussed"${state.forum.sort === "discussed" ? " selected" : ""}>Обсуждаемые</option>
+                </select>
+                ${icon("i-chevron-down")}
+              </span>
+            </div>
+          </div>
+          <div class="list-meta">
+            <span id="forumCount">${num(list.length)} ${plural(list.length, ["тема", "темы", "тем"])}</span>
+            <span>${num(stats.members)} ${plural(stats.members, ["участник", "участника", "участников"])}</span>
+          </div>
+          <div class="thread-list" id="forumResults">
+            ${list.length ? list.map(threadRow).join("") : emptyState(
+              "Пока нет тем",
+              "Форум только открылся. Создайте первую тему — вопрос, наблюдение или рассказ о своей системе.",
+              `<button class="btn btn--primary btn--sm" type="button" data-action="open-composer">${icon("i-plus")} Создать тему</button>`
+            )}
+          </div>
+          ${stats.threads < 3 ? `
+            <div class="forum-start">
+              <div>
+                <h2>Форум только открывается</h2>
+                <p>Здесь пока ${num(stats.threads)} ${plural(stats.threads, ["тема", "темы", "тем"])}. Создайте свою или пригласите друга — так сообщество и начинается.</p>
+              </div>
+              <div class="forum-start__actions">
+                <button class="btn btn--primary btn--sm" type="button" data-action="open-composer">${icon("i-plus")} Новая тема</button>
+                <button class="btn btn--ghost btn--sm" type="button" data-action="copy-site-link">${icon("i-copy")} Пригласить</button>
+              </div>
+            </div>` : ""}
+        </div>
+        ${communitySidebar()}
       </div>
     `);
   }
@@ -1406,6 +1493,10 @@
         break;
       case "copy-link":
         try { await copyText(location.href); toast("Ссылка скопирована"); }
+        catch (error) { toast("Не удалось скопировать", "error"); }
+        break;
+      case "copy-site-link":
+        try { await copyText(`${location.origin}${location.pathname}#/forum`); toast("Ссылка на moon скопирована"); }
         catch (error) { toast("Не удалось скопировать", "error"); }
         break;
       case "pin-thread":
