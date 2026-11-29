@@ -1,16 +1,16 @@
 {
-  "name": "moon — сообщество Linux",
+  "name": "moon — форум о Linux",
   "short_name": "moon",
-  "description": "Форум о дистрибутивах Linux, новости ядра и обновлений, каталог систем и живое сообщество.",
+  "description": "Минималистичный форум о Linux: дистрибутивы, помощь, райсы и новости.",
   "lang": "ru",
   "dir": "ltr",
-  "start_url": "./#/home",
+  "start_url": "./#/forum",
   "scope": "./",
   "display": "standalone",
   "orientation": "portrait-primary",
-  "background_color": "#030405",
-  "theme_color": "#030405",
-  "categories": ["news", "social", "productivity"],
+  "background_color": "#050505",
+  "theme_color": "#050505",
+  "categories": ["social", "news", "productivity"],
   "icons": [
     {
       "src": "assets/img/favicon.svg",

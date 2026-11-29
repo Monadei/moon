@@ -3,13 +3,13 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-  <meta name="theme-color" content="#030405">
+  <meta name="theme-color" content="#050505">
   <meta name="color-scheme" content="dark">
-  <title>moon — сообщество Linux</title>
-  <meta name="description" content="Живое сообщество Linux: форум о дистрибутивах, новости ядра и обновлений, гайды, райсы и помощь. Тёмный интерфейс с жидким стеклом.">
+  <title>moon — форум о Linux</title>
+  <meta name="description" content="moon — минималистичный форум о Linux. Дистрибутивы, помощь, райсы, новости. Реальные люди, без фейков.">
   <meta property="og:type" content="website">
-  <meta property="og:title" content="moon — Linux-сообщество">
-  <meta property="og:description" content="Форум о дистрибутивах, новости Linux и люди, которые действительно живут в терминале.">
+  <meta property="og:title" content="moon — форум о Linux">
+  <meta property="og:description" content="Минималистичный форум о Linux. Реальные люди, реальные системы.">
   <meta property="og:image" content="https://monadei.github.io/moon/assets/img/og.png">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
@@ -18,173 +18,97 @@
   <meta name="twitter:image" content="https://monadei.github.io/moon/assets/img/og.png">
   <link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
   <link rel="manifest" href="manifest.webmanifest">
-  <script>
-    /* Тема применяется до первой отрисовки, чтобы не было вспышки. */
-    (function () {
-      try {
-        var theme = localStorage.getItem("moon.theme") || "noir";
-        document.documentElement.dataset.theme = theme;
-      } catch (e) {
-        document.documentElement.dataset.theme = "noir";
-      }
-    })();
-  </script>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Unbounded:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="preconnect" href="https://lxwykkpwurptqojipwgr.supabase.co" crossorigin>
+  <link rel="dns-prefetch" href="https://lxwykkpwurptqojipwgr.supabase.co">
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="assets/css/style.css">
 </head>
 <body>
   <a class="skip-link" href="#app">К содержимому</a>
 
-  <div class="boot" id="boot" aria-hidden="true">
-    <div class="boot__inner">
-      <div class="boot__logo"><span class="brand-orb brand-orb--lg"><span class="brand-moon"></span></span></div>
-      <div class="boot__word">moon<span>.</span></div>
-      <div class="boot__bar"><i></i></div>
-      <div class="boot__hint">монтируем /home…</div>
-    </div>
-  </div>
-
-  <div class="scene" aria-hidden="true">
-    <div class="scene__grid"></div>
-    <div class="aurora aurora--1"></div>
-    <div class="aurora aurora--2"></div>
-    <div class="aurora aurora--3"></div>
-    <div class="scene__noise"></div>
-    <div class="scene__vignette"></div>
-  </div>
-  <div class="cursor-glow" id="cursorGlow" aria-hidden="true"></div>
-  <div class="scroll-progress" aria-hidden="true"><i id="scrollProgress"></i></div>
-
-  <header class="site-header" id="siteHeader">
-    <div class="header-inner glass">
-      <a class="brand" href="#/home" aria-label="moon — на главную">
-        <span class="brand-orb"><span class="brand-moon"></span></span>
-        <span class="brand-word">moon<span>.</span></span>
+  <header class="topbar">
+    <div class="topbar-inner">
+      <a class="brand" href="#/forum" aria-label="moon — форум">
+        <span class="brand-mark" aria-hidden="true"></span>
+        <span>moon.</span>
       </a>
 
       <nav class="main-nav" aria-label="Основная навигация">
-        <a href="#/home" data-nav="home">Главная</a>
         <a href="#/forum" data-nav="forum">Форум</a>
-        <a href="#/news" data-nav="news">Новости <span class="nav-dot"></span></a>
+        <a href="#/news" data-nav="news">Новости</a>
         <a href="#/distros" data-nav="distros">Дистрибутивы</a>
       </nav>
 
-      <div class="header-actions">
-        <button class="icon-btn theme-trigger" type="button" data-action="open-theme" aria-label="Тема оформления" title="Тема оформления">
-          <svg class="icon"><use href="#i-moon"></use></svg>
-        </button>
-        <button class="icon-btn search-trigger" type="button" data-open-search aria-label="Поиск по сайту" title="Поиск — Ctrl K">
+      <div class="topbar-actions">
+        <button class="icon-btn" type="button" data-action="open-search" aria-label="Поиск" title="Поиск — Ctrl K">
           <svg class="icon"><use href="#i-search"></use></svg>
-          <span class="search-kbd">⌘K</span>
         </button>
-        <div class="auth-area" id="authArea">
-          <button class="btn btn--ghost btn--sm" type="button" data-open-auth="login">Войти</button>
-          <button class="btn btn--primary btn--sm" type="button" data-open-auth="register">Регистрация</button>
-        </div>
-        <button class="icon-btn menu-trigger" type="button" id="menuTrigger" aria-label="Открыть меню" aria-expanded="false">
-          <svg class="icon"><use href="#i-menu"></use></svg>
+        <button class="icon-btn header-new" type="button" data-action="open-composer" aria-label="Новая тема" title="Новая тема">
+          <svg class="icon"><use href="#i-plus"></use></svg>
         </button>
+        <div class="auth-area" id="authArea"><span class="auth-loading" aria-hidden="true">…</span></div>
       </div>
     </div>
   </header>
 
-  <div class="mobile-menu" id="mobileMenu" aria-hidden="true">
-    <div class="mobile-menu__panel glass">
-      <div class="mobile-menu__head">
-        <span class="eyebrow">Навигация</span>
-        <button class="icon-btn" type="button" id="menuClose" aria-label="Закрыть меню"><svg class="icon"><use href="#i-x"></use></svg></button>
-      </div>
-      <nav aria-label="Мобильная навигация">
-        <a href="#/home" data-close-menu><span>01</span> Главная <svg class="icon"><use href="#i-arrow-up-right"></use></svg></a>
-        <a href="#/forum" data-close-menu><span>02</span> Форум <svg class="icon"><use href="#i-arrow-up-right"></use></svg></a>
-        <a href="#/news" data-close-menu><span>03</span> Новости <svg class="icon"><use href="#i-arrow-up-right"></use></svg></a>
-        <a href="#/distros" data-close-menu><span>04</span> Дистрибутивы <svg class="icon"><use href="#i-arrow-up-right"></use></svg></a>
-        <a href="#/profile" data-close-menu><span>05</span> Профиль <svg class="icon"><use href="#i-arrow-up-right"></use></svg></a>
-      </nav>
-      <div class="mobile-menu__footer" id="mobileAuthArea"></div>
+  <main id="app" tabindex="-1">
+    <div class="page">
+      <header class="page-head">
+        <div><h1>Форум</h1><p>Загрузка сообщества…</p></div>
+      </header>
+      <div class="loading-page" aria-hidden="true"><i></i><i></i><i></i></div>
     </div>
-  </div>
+  </main>
 
-  <main id="app" tabindex="-1"></main>
-
-  <footer class="site-footer">
+  <footer class="footer">
     <div class="footer-inner">
-      <div class="footer-brand">
-        <a class="brand brand--footer" href="#/home">
-          <span class="brand-orb"><span class="brand-moon"></span></span>
-          <span class="brand-word">moon<span>.</span></span>
-        </a>
-        <p>Место для тех, кто собирает свой Linux по кусочкам — и не боится сломать пару раз.</p>
-        <div class="footer-socials">
-          <a class="icon-btn" href="https://github.com" target="_blank" rel="noopener" aria-label="GitHub"><svg class="icon"><use href="#i-github"></use></svg></a>
-          <a class="icon-btn" href="https://www.phoronix.com/rss.php" target="_blank" rel="noopener" aria-label="RSS-новости"><svg class="icon"><use href="#i-rss"></use></svg></a>
-          <button class="icon-btn" type="button" data-open-search aria-label="Поиск"><svg class="icon"><use href="#i-search"></use></svg></button>
-        </div>
-      </div>
-      <div class="footer-col">
-        <h4>Сообщество</h4>
+      <a class="brand brand--footer" href="#/forum">
+        <span class="brand-mark" aria-hidden="true"></span>
+        <span>moon.</span>
+      </a>
+      <nav class="footer-links" aria-label="Подвал">
         <a href="#/forum">Форум</a>
-        <a href="#/forum?cat=help">Помощь новичкам</a>
-        <a href="#/forum?cat=rice">Райсы и скриншоты</a>
-        <a href="#/forum?cat=distros">Выбор дистрибутива</a>
-      </div>
-      <div class="footer-col">
-        <h4>Полезное</h4>
-        <a href="#/news">Новости Linux</a>
-        <a href="#/distros">Каталог дистрибутивов</a>
-        <a href="#/profile?tab=saved">Сохранённое</a>
-        <button class="linklike" type="button" data-open-about>О проекте</button>
-      </div>
-      <div class="footer-col">
-        <h4>Правила</h4>
-        <button class="linklike" type="button" data-open-rules>Кодекс клуба</button>
-        <a href="#/forum?cat=news">Обновления</a>
-        <a href="https://github.com" target="_blank" rel="noopener">Исходники на GitHub</a>
-        <span class="footer-note">Сделано с любовью к &gt;_</span>
-      </div>
-    </div>
-    <div class="footer-bottom">
-      <span>© <span id="year">2026</span> moon · независимое сообщество</span>
-      <span class="footer-status"><i></i> all systems operational</span>
-      <span>Linux® — торговая марка Linus Torvalds</span>
+        <a href="#/news">Новости</a>
+        <a href="#/distros">Дистрибутивы</a>
+        <button type="button" data-open-rules>Правила</button>
+        <button type="button" data-open-about>О проекте</button>
+        <a href="https://github.com/Monadei/moon" target="_blank" rel="noopener">GitHub</a>
+      </nav>
+      <span class="footer-copy">© 2026 moon</span>
     </div>
   </footer>
 
-  <nav class="dock" id="mobileDock" aria-label="Мобильное меню">
-    <a href="#/home" data-nav="home"><svg class="icon"><use href="#i-home"></use></svg><span>Главная</span></a>
-    <a href="#/forum" data-nav="forum"><svg class="icon"><use href="#i-message"></use></svg><span>Форум</span></a>
-    <a class="dock__plus" href="#/forum/new" aria-label="Создать тему"><svg class="icon"><use href="#i-plus"></use></svg></a>
-    <a href="#/news" data-nav="news"><svg class="icon"><use href="#i-newspaper"></use></svg><span>Новости</span></a>
-    <a href="#/profile" data-nav="profile"><svg class="icon"><use href="#i-user"></use></svg><span>Профиль</span></a>
+  <nav class="mobile-tabs" aria-label="Мобильная навигация">
+    <a href="#/forum" data-nav="forum">
+      <svg class="icon"><use href="#i-message"></use></svg>
+      <span>Форум</span>
+    </a>
+    <a href="#/news" data-nav="news">
+      <svg class="icon"><use href="#i-newspaper"></use></svg>
+      <span>Новости</span>
+    </a>
+    <a href="#/distros" data-nav="distros">
+      <svg class="icon"><use href="#i-disc"></use></svg>
+      <span>Дистрибутивы</span>
+    </a>
+    <a href="#/profile" data-nav="profile">
+      <svg class="icon"><use href="#i-user"></use></svg>
+      <span>Профиль</span>
+    </a>
   </nav>
 
   <div class="modal-root" id="modalRoot" aria-hidden="true"></div>
   <div class="toasts" id="toasts" aria-live="polite" aria-atomic="false"></div>
 
-  <div class="palette" id="commandPalette" aria-hidden="true">
-    <div class="palette__backdrop" data-close-palette></div>
-    <div class="palette__box glass" role="dialog" aria-modal="true" aria-labelledby="paletteTitle">
-      <div class="palette__search">
-        <svg class="icon"><use href="#i-search"></use></svg>
-        <input id="paletteInput" type="text" placeholder="Темы, новости, дистрибутивы, страницы…" autocomplete="off" spellcheck="false" aria-labelledby="paletteTitle">
-        <kbd>esc</kbd>
-      </div>
-      <h2 class="sr-only" id="paletteTitle">Поиск по сайту</h2>
-      <div class="palette__results" id="paletteResults"></div>
-      <div class="palette__hint"><span><kbd>↑</kbd><kbd>↓</kbd> навигация</span><span><kbd>↵</kbd> открыть</span><span>поиск по всему клубу</span></div>
-    </div>
-  </div>
-
   <noscript>
-    <div style="position:fixed;inset:0;z-index:9999;background:#030405;color:#fff;display:grid;place-items:center;padding:32px;text-align:center;font-family:sans-serif">
-      <div><h1>Нужен JavaScript</h1><p>moon — интерактивное приложение. Включите JavaScript, чтобы войти.</p></div>
+    <div style="position:fixed;inset:0;z-index:9999;background:#050505;color:#fff;display:grid;place-items:center;padding:32px;text-align:center;font-family:sans-serif">
+      <div><h1>Нужен JavaScript</h1><p>moon — интерактивный форум. Включите JavaScript, чтобы войти.</p></div>
     </div>
   </noscript>
 
   <svg class="svg-sprite" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
-    <symbol id="i-terminal" viewBox="0 0 24 24"><path d="M4 7l5 5-5 5"/><path d="M12 17h8"/></symbol>
     <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M5 12h14"/><path d="M13 6l6 6-6 6"/></symbol>
     <symbol id="i-arrow-up-right" viewBox="0 0 24 24"><path d="M7 17L17 7"/><path d="M8 7h9v9"/></symbol>
     <symbol id="i-chevron-down" viewBox="0 0 24 24"><path d="M6 9l6 6 6-6"/></symbol>
@@ -196,7 +120,6 @@
     <symbol id="i-bookmark" viewBox="0 0 24 24"><path d="M19 21l-7-5-7 5V5a2 2 0 012-2h10a2 2 0 012 2z"/></symbol>
     <symbol id="i-heart" viewBox="0 0 24 24"><path d="M20.8 4.6a5.5 5.5 0 00-7.8 0L12 5.7l-1.1-1.1a5.5 5.5 0 00-7.8 7.8l1.1 1.1L12 21.3l7.8-7.8 1.1-1.1a5.5 5.5 0 000-7.8z"/></symbol>
     <symbol id="i-plus" viewBox="0 0 24 24"><path d="M12 5v14"/><path d="M5 12h14"/></symbol>
-    <symbol id="i-menu" viewBox="0 0 24 24"><path d="M4 7h16"/><path d="M4 12h16"/><path d="M4 17h10"/></symbol>
     <symbol id="i-x" viewBox="0 0 24 24"><path d="M6 6l12 12"/><path d="M18 6L6 18"/></symbol>
     <symbol id="i-check" viewBox="0 0 24 24"><path d="M4 12.5l5 5L20 6.5"/></symbol>
     <symbol id="i-check-circle" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M8 12.5l2.8 2.8L16.5 9"/></symbol>
@@ -204,40 +127,26 @@
     <symbol id="i-eye" viewBox="0 0 24 24"><path d="M2 12s3.5-7 10-7 10 7 10 7-3.5 7-10 7S2 12 2 12z"/><circle cx="12" cy="12" r="3"/></symbol>
     <symbol id="i-pin" viewBox="0 0 24 24"><path d="M9 3h6l1 7 3 3v2H5v-2l3-3z"/><path d="M12 15v6"/></symbol>
     <symbol id="i-lock" viewBox="0 0 24 24"><rect x="4" y="10" width="16" height="11" rx="2"/><path d="M8 10V7a4 4 0 018 0v3"/></symbol>
-    <symbol id="i-flame" viewBox="0 0 24 24"><path d="M12 22c4.4 0 7-2.8 7-6.5 0-4.7-4.5-6.6-5.2-11.5-2.7 1.7-4 4.2-4 6.5 0 1.4.4 2.4 1 3.2-1.8 0-3-1.3-3.3-3.2-.9 1.7-1.5 3.3-1.5 5C6 19.2 8.8 22 12 22z"/></symbol>
-    <symbol id="i-sparkles" viewBox="0 0 24 24"><path d="M12 3l1.7 4.8L18.5 9.5l-4.8 1.7L12 16l-1.7-4.8L5.5 9.5l4.8-1.7z"/><path d="M19 15l.8 2.2L22 18l-2.2.8L19 21l-.8-2.2L16 18l2.2-.8z"/><path d="M5 16l.6 1.4L7 18l-1.4.6L5 20l-.6-1.4L3 18l1.4-.6z"/></symbol>
-    <symbol id="i-cpu" viewBox="0 0 24 24"><rect x="6" y="6" width="12" height="12" rx="2"/><rect x="9" y="9" width="6" height="6" rx="1"/><path d="M9 2v4M15 2v4M9 18v4M15 18v4M2 9h4M2 15h4M18 9h4M18 15h4"/></symbol>
+    <symbol id="i-sparkles" viewBox="0 0 24 24"><path d="M12 3l1.7 4.8L18.5 9.5l-4.8 1.7L12 16l-1.7-4.8L5.5 9.5l4.8-1.7z"/><path d="M19 15l.8 2.2L22 18l-2.2.8L19 21l-.8-2.2L16 18l2.2-.8z"/></symbol>
     <symbol id="i-shield" viewBox="0 0 24 24"><path d="M12 22s8-3.5 8-10V5l-8-3-8 3v7c0 6.5 8 10 8 10z"/><path d="M9 12l2 2 4-4"/></symbol>
-    <symbol id="i-package" viewBox="0 0 24 24"><path d="M21 8l-9-5-9 5v8l9 5 9-5z"/><path d="M3 8l9 5 9-5"/><path d="M12 22V13"/></symbol>
-    <symbol id="i-monitor" viewBox="0 0 24 24"><rect x="2" y="3" width="20" height="14" rx="2"/><path d="M8 21h8M12 17v4"/></symbol>
-    <symbol id="i-git" viewBox="0 0 24 24"><circle cx="6" cy="5" r="2.5"/><circle cx="18" cy="6" r="2.5"/><circle cx="6" cy="19" r="2.5"/><path d="M6 7.5v9M8.5 5h4a5.5 5.5 0 015.5 5.5V16"/></symbol>
     <symbol id="i-calendar" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M3 10h18M8 3v4M16 3v4"/></symbol>
     <symbol id="i-refresh" viewBox="0 0 24 24"><path d="M20 11a8 8 0 10-2 6"/><path d="M20 4v7h-7"/></symbol>
     <symbol id="i-copy" viewBox="0 0 24 24"><rect x="9" y="9" width="12" height="12" rx="2"/><path d="M5 15H4a2 2 0 01-2-2V4a2 2 0 012-2h9a2 2 0 012 2v1"/></symbol>
     <symbol id="i-log-out" viewBox="0 0 24 24"><path d="M9 21H5a2 2 0 01-2-2V5a2 2 0 012-2h4"/><path d="M16 17l5-5-5-5"/><path d="M21 12H9"/></symbol>
-    <symbol id="i-settings" viewBox="0 0 24 24"><circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.7 1.7 0 00.3 1.9l.1.1-2.8 2.8-.1-.1a1.7 1.7 0 00-1.9-.3 1.7 1.7 0 00-1 1.6v.2h-4v-.2a1.7 1.7 0 00-1-1.6 1.7 1.7 0 00-1.9.3l-.1.1L4.2 17l.1-.1a1.7 1.7 0 00.3-1.9 1.7 1.7 0 00-1.6-1H3v-4h.2a1.7 1.7 0 001.6-1 1.7 1.7 0 00-.3-1.9L4.2 7 7 4.2l.1.1a1.7 1.7 0 001.9.3 1.7 1.7 0 001-1.6V3h4v.2a1.7 1.7 0 001 1.6 1.7 1.7 0 001.9-.3l.1-.1L19.8 7l-.1.1a1.7 1.7 0 00-.3 1.9 1.7 1.7 0 001.6 1h.2v4H21a1.7 1.7 0 00-1.6 1z"/></symbol>
-    <symbol id="i-home" viewBox="0 0 24 24"><path d="M3 10l9-7 9 7v10a1 1 0 01-1 1h-5v-7H9v7H4a1 1 0 01-1-1z"/></symbol>
     <symbol id="i-newspaper" viewBox="0 0 24 24"><path d="M4 4h13a2 2 0 012 2v13a2 2 0 01-2 2H5a2 2 0 01-2-2V6a2 2 0 011-2z"/><path d="M19 8h2a1 1 0 011 1v10a2 2 0 01-2 2"/><path d="M7 8h8M7 12h8M7 16h5"/></symbol>
     <symbol id="i-disc" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="2.5"/></symbol>
     <symbol id="i-send" viewBox="0 0 24 24"><path d="M22 2L11 13"/><path d="M22 2l-7 20-4-9-9-4z"/></symbol>
     <symbol id="i-external" viewBox="0 0 24 24"><path d="M14 4h6v6"/><path d="M20 4L10 14"/><path d="M18 14v5a1 1 0 01-1 1H5a1 1 0 01-1-1V7a1 1 0 011-1h5"/></symbol>
     <symbol id="i-github" viewBox="0 0 24 24"><path d="M12 .5C5.6.5.5 5.6.5 12c0 5.1 3.3 9.4 7.9 10.9.6.1.8-.3.8-.6v-2.2c-3.2.7-3.9-1.5-3.9-1.5-.5-1.3-1.3-1.7-1.3-1.7-1.1-.7.1-.7.1-.7 1.2.1 1.8 1.2 1.8 1.2 1 1.8 2.7 1.3 3.4 1 .1-.8.4-1.3.8-1.6-2.6-.3-5.3-1.3-5.3-5.7 0-1.3.5-2.3 1.2-3.1-.1-.3-.5-1.5.1-3.1 0 0 1-.3 3.2 1.2a11 11 0 015.8 0c2.2-1.5 3.2-1.2 3.2-1.2.6 1.6.2 2.8.1 3.1.8.8 1.2 1.8 1.2 3.1 0 4.4-2.7 5.4-5.3 5.7.4.4.8 1.1.8 2.2v3.3c0 .3.2.7.8.6a11.5 11.5 0 007.9-10.9C23.5 5.6 18.4.5 12 .5z"/></symbol>
     <symbol id="i-rss" viewBox="0 0 24 24"><path d="M4 11a9 9 0 019 9"/><path d="M4 4a16 16 0 0116 16"/><circle cx="5" cy="19" r="1.5"/></symbol>
-    <symbol id="i-globe" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M3 12h18"/><path d="M12 3a15 15 0 010 18M12 3a15 15 0 000 18"/></symbol>
     <symbol id="i-code" viewBox="0 0 24 24"><path d="M16 18l6-6-6-6"/><path d="M8 6l-6 6 6 6"/></symbol>
     <symbol id="i-alert" viewBox="0 0 24 24"><path d="M12 3L2 21h20z"/><path d="M12 9v5"/><path d="M12 17.5v.5"/></symbol>
     <symbol id="i-trash" viewBox="0 0 24 24"><path d="M3 6h18"/><path d="M8 6V4h8v2"/><path d="M6 6l1 15h10l1-15"/><path d="M10 11v6M14 11v6"/></symbol>
     <symbol id="i-edit" viewBox="0 0 24 24"><path d="M12 20h9"/><path d="M16.5 3.5a2.1 2.1 0 013 3L7 19l-4 1 1-4z"/></symbol>
-    <symbol id="i-filter" viewBox="0 0 24 24"><path d="M3 5h18l-7 8v6l-4 2v-8z"/></symbol>
-    <symbol id="i-command" viewBox="0 0 24 24"><path d="M9 6a3 3 0 10-3 3h12a3 3 0 10-3-3v12a3 3 0 103-3H6a3 3 0 103 3z"/></symbol>
-    <symbol id="i-download" viewBox="0 0 24 24"><path d="M12 3v12"/><path d="M7 10l5 5 5-5"/><path d="M5 21h14"/></symbol>
-    <symbol id="i-layers" viewBox="0 0 24 24"><path d="M12 2l10 5-10 5L2 7z"/><path d="M2 12l10 5 10-5"/><path d="M2 17l10 5 10-5"/></symbol>
-    <symbol id="i-zap" viewBox="0 0 24 24"><path d="M13 2L3 14h8l-1 8 10-12h-8z"/></symbol>
     <symbol id="i-award" viewBox="0 0 24 24"><circle cx="12" cy="9" r="6"/><path d="M8 14l-1 8 5-3 5 3-1-8"/></symbol>
     <symbol id="i-info" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 11v6"/><path d="M12 7.5v.5"/></symbol>
-    <symbol id="i-grid" viewBox="0 0 24 24"><rect x="3" y="3" width="7" height="7" rx="1"/><rect x="14" y="3" width="7" height="7" rx="1"/><rect x="3" y="14" width="7" height="7" rx="1"/><rect x="14" y="14" width="7" height="7" rx="1"/></symbol>
     <symbol id="i-at" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M16 8v5a3 3 0 006 0v-1a10 10 0 10-3 7"/></symbol>
-    <symbol id="i-moon" viewBox="0 0 24 24"><path d="M21 12.8A8.6 8.6 0 1111.2 3a6.7 6.7 0 009.8 9.8z"/></symbol>
+    <symbol id="i-folder" viewBox="0 0 24 24"><path d="M3 7a2 2 0 012-2h5l2 2h7a2 2 0 012 2v9a2 2 0 01-2 2H5a2 2 0 01-2-2z"/></symbol>
   </svg>
 
   <script src="assets/js/config.js"></script>
