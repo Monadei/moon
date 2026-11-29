@@ -15,11 +15,21 @@
 
 ## 2. Вход без подтверждения почты (30 секунд)
 
-1. **Authentication → Providers → Email**.
-2. Выключи **Confirm email**.
-3. Сохрани.
+1. Открой [Authentication → Sign In / Providers](https://supabase.com/dashboard/project/lxwykkpwurptqojipwgr/auth/providers).
+2. Найди блок **Email**.
+3. Выключи **Confirm email**.
+4. Нажми **Save**.
 
-Так пользователь сразу попадает в аккаунт после регистрации. Если хочешь подтверждение — оставь включённым и добавь URL `https://monadei.github.io/moon/` в **Authentication → URL Configuration → Redirect URLs**.
+Так пользователь сразу попадает в аккаунт после регистрации.
+
+Если хочешь оставить подтверждение почты:
+
+1. Открой [Authentication → URL Configuration](https://supabase.com/dashboard/project/lxwykkpwurptqojipwgr/auth/url-configuration).
+2. **Site URL**: `https://monadei.github.io/moon/`.
+3. **Redirect URLs** → Add URL: `https://monadei.github.io/moon/**`.
+4. Save.
+
+Иначе ссылка из письма может уйти на localhost.
 
 ## 3. Проверка
 
