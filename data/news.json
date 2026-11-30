@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-30T11:13:25.577Z",
+  "updatedAt": "2026-11-30T22:44:11.007Z",
   "generatedBy": "rss",
   "sources": [
     "Phoronix",
@@ -22,124 +22,16 @@
   ],
   "items": [
     {
-      "id": "auto-5b248945f68b",
-      "title": "Гипотеза Римана: доказательство в 17 млн строк от Anthropic",
-      "excerpt": "Исследователь Anthropic Левент Альпёге опубликовал доказательство гипотезы Римана, над которым около шести недель работал вместе с Claude. На следующий день специалисты по системе Lean подтвердили: код доказывает именно…",
-      "lede": "Исследователь Anthropic Левент Альпёге опубликовал доказательство гипотезы Римана, над которым около шести недель работал вместе с Claude. На следующий день специалисты по системе Lean подтвердили: код доказывает именно то утверждение, которое сформулировали математики, и проходит несколько независимых проверок. Но у доказательства…",
-      "points": [],
-      "category": "tech",
-      "source": "Habr",
-      "sourceUrl": "https://habr.com",
-      "url": "https://habr.com/ru/companies/speshu_ai/articles/1114022",
-      "date": "2026-11-30T11:10:43.000Z",
-      "readTime": 3,
-      "tags": [
-        "Habr",
-        "технологии"
-      ],
-      "curated": false
-    },
-    {
-      "id": "auto-9e25ef669bfe",
-      "title": "Book Nook is the perfect cozy game to play as the winter nights start to roll in",
-      "excerpt": "Just leave me with some warm lighting and crafts.",
-      "lede": "Just leave me with some warm lighting and crafts.",
-      "points": [],
-      "category": "gaming",
-      "source": "PC Gamer",
-      "sourceUrl": "https://www.pcgamer.com",
-      "url": "https://www.pcgamer.com/games/puzzle/book-nook-is-the-perfect-cozy-game-to-play-as-the-winter-nights-start-to-roll-in",
-      "date": "2026-11-30T11:09:12.000Z",
-      "readTime": 2,
-      "tags": [
-        "PC Gamer",
-        "игры"
-      ],
-      "curated": false
-    },
-    {
-      "id": "auto-180e773c5a2f",
-      "title": "Linux Patches Bring Up The Razer Edge Handheld Gaming Console",
-      "excerpt": "The Razer Edge is an Android-based handheld gaming console released by the gaming company backed in 2023. Razer Edge shipped with Android while now there are patches pending for the mainline Linux kernel to open it up…",
-      "lede": "The Razer Edge is an Android-based handheld gaming console released by the gaming company backed in 2023. Razer Edge shipped with Android while now there are patches pending for the mainline Linux kernel to open it up to new Linux uses...",
-      "points": [],
-      "category": "gaming",
-      "source": "Phoronix",
-      "sourceUrl": "https://www.phoronix.com",
-      "url": "https://www.phoronix.com/news/Razer-Edge-Linux-Patches",
-      "date": "2026-11-30T11:09:10.000Z",
-      "readTime": 3,
-      "tags": [
-        "Phoronix",
-        "игры"
-      ],
-      "curated": false
-    },
-    {
-      "id": "auto-8ed07500b523",
-      "title": "Большая сила — большая ответственность: чему нас научил Ray Serve. Часть 2",
-      "excerpt": "Привет, Хабр! На связи ТМ. ТЕХ — техническая команда компании «Платформа Третье Мнение». Здесь рассказываем о технической стороне разработки медицинского ИИ. В первой части — «Как мы масштабировали обработку медицинских…",
-      "lede": "Привет, Хабр! На связи ТМ. ТЕХ — техническая команда компании «Платформа Третье Мнение». Здесь рассказываем о технической стороне разработки медицинского ИИ. В первой части — «Как мы масштабировали обработку медицинских изображений с помощью Ray» — мы рассказали, зачем нашей ML-команде понадобился Ray и как собрать на нем распределенное…",
-      "points": [],
-      "category": "tech",
-      "source": "Habr",
-      "sourceUrl": "https://habr.com",
-      "url": "https://habr.com/ru/companies/3opinion/articles/1113900",
-      "date": "2026-11-30T11:07:55.000Z",
-      "readTime": 3,
-      "tags": [
-        "Habr",
-        "технологии"
-      ],
-      "curated": false
-    },
-    {
-      "id": "auto-0f5b9cc06a01",
-      "title": "Из‑за бага в драйвере Nvidia у пользователя записалось 27 ТБ на SSD за пять месяцев",
-      "excerpt": "Один из владельцев игрового ноутбука с драйверами Nvidia Game Ready выяснил , что процесс «NVContainer» записал около 27 ТБ данных на совершенно новый 2-терабайтный NVMe‑накопитель Micron всего за несколько месяцев…",
-      "lede": "Один из владельцев игрового ноутбука с драйверами Nvidia Game Ready выяснил , что процесс «NVContainer» записал около 27 ТБ данных на совершенно новый 2-терабайтный NVMe‑накопитель Micron всего за несколько месяцев использования. За это время ресурс накопителя сократился до 97%. Читать далее",
-      "points": [],
-      "category": "gaming",
-      "source": "Habr",
-      "sourceUrl": "https://habr.com",
-      "url": "https://habr.com/ru/articles/1114014",
-      "date": "2026-11-30T11:07:36.000Z",
-      "readTime": 3,
-      "tags": [
-        "Habr",
-        "игры"
-      ],
-      "curated": false
-    },
-    {
-      "id": "auto-9e6fd3ca1c38",
-      "title": "MeshHub: HTTP/JSON-координатор для межсервисной коммуникации",
-      "excerpt": "Когда микросервисов становится много, вокруг обычного HTTP быстро вырастает зоопарк из discovery, маршрутизации, ретраев и корреляции. Рассказываю, как я собираю на Go лёгкий HTTP/JSON-координатор MeshHub с логической…",
-      "lede": "Когда микросервисов становится много, вокруг обычного HTTP быстро вырастает зоопарк из discovery, маршрутизации, ретраев и корреляции. Рассказываю, как я собираю на Go лёгкий HTTP/JSON-координатор MeshHub с логической адресацией, Long Polling и честными границами at-most-once – без тяжёлого брокера и лишних иллюзий. Читать далее",
-      "points": [],
-      "category": "tech",
-      "source": "Habr",
-      "sourceUrl": "https://habr.com",
-      "url": "https://habr.com/ru/articles/1114020",
-      "date": "2026-11-30T11:06:28.000Z",
-      "readTime": 3,
-      "tags": [
-        "Habr",
-        "технологии"
-      ],
-      "curated": false
-    },
-    {
-      "id": "auto-d89ec290d22b",
-      "title": "Europa Cinemas Honors Valerio Carocci, Head of Rome’s Cinema America Collective, With Entrepreneur of the Year Award",
-      "excerpt": "Europa Cinemas, the pan-European network of film exhibitors dedicated to European films, has bestowed its Entrepreneur of the Year Award to Valerio Carocci, president of Rome’s Fondazione Piccolo America nonprofit…",
-      "lede": "Europa Cinemas, the pan-European network of film exhibitors dedicated to European films, has bestowed its Entrepreneur of the Year Award to Valerio Carocci, president of Rome’s Fondazione Piccolo America nonprofit association run by a feisty group of young film buffs. Carocci was honored during the Europa Cinemas Network Conference, held…",
+      "id": "auto-12c0db3777aa",
+      "title": "‘Demon Slayer,’ ‘Cyberpunk: Edgerunners 2’ Top Netflix’s New Monthly Anime Chart as ‘Home of Anime’ Hub Launches",
+      "excerpt": "Netflix is giving anime its own front-of-house destination. Starting Dec. 1, the streamer is rolling out “Home of Anime” worldwide, a dedicated hub placed prominently on members’ homepages across TV, web and mobile. The…",
+      "lede": "Netflix is giving anime its own front-of-house destination. Starting Dec. 1, the streamer is rolling out “Home of Anime” worldwide, a dedicated hub placed prominently on members’ homepages across TV, web and mobile. The move follows audience behavior on the platform. Close to half of Netflix members watched anime during the past year,…",
       "points": [],
       "category": "cinema",
       "source": "Variety",
       "sourceUrl": "https://variety.com",
-      "url": "https://variety.com/2026/film/global/europa-cinemas-valerio-carocci-rome-cinema-america-1236960731",
-      "date": "2026-11-30T11:02:12.000Z",
+      "url": "https://variety.com/2026/tv/news/demon-slayer-edgerunners-2-top-netflix-new-monthly-anime-chart-1236961370",
+      "date": "2026-11-30T22:40:24.000Z",
       "readTime": 3,
       "tags": [
         "Variety",
@@ -148,16 +40,70 @@
       "curated": false
     },
     {
-      "id": "auto-5f15cf3ed9c5",
-      "title": "Сначала Anthropic, теперь Google? Получил письмо об отмене подписки AI Pro",
-      "excerpt": "Обещанные 18 месяцев за 100 ₽ превратились в 6. На форумах Google появляются сообщения о других отменах, даже от тех, у кого были активны номер и тариф Jio. Читать далее",
-      "lede": "Обещанные 18 месяцев за 100 ₽ превратились в 6. На форумах Google появляются сообщения о других отменах, даже от тех, у кого были активны номер и тариф Jio. Читать далее",
+      "id": "auto-31e0a02384a9",
+      "title": "‘The Editor,’ a Spanish Newsroom Drama, Asks: ‘Who Watches the Watchers?’ Says Director Dani de la Orden",
+      "excerpt": "Sometimes it takes an outsider to shine a harsh spotlight on the truth. In fact-based “The Editor” (“El director”), veteran war correspondent David Jiménez is plucked from his post in Asia to take over a flagging El…",
+      "lede": "Sometimes it takes an outsider to shine a harsh spotlight on the truth. In fact-based “The Editor” (“El director”), veteran war correspondent David Jiménez is plucked from his post in Asia to take over a flagging El Mundo, Spain’s second-largest newspaper. There he faces an even tougher battle than on the front lines: corruption and […]",
+      "points": [],
+      "category": "cinema",
+      "source": "Variety",
+      "sourceUrl": "https://variety.com",
+      "url": "https://variety.com/2026/film/global/the-editor-newsroon-drama-dani-de-la-orden-carmen-machi-1236961289",
+      "date": "2026-11-30T22:37:25.000Z",
+      "readTime": 3,
+      "tags": [
+        "Variety",
+        "кино"
+      ],
+      "curated": false
+    },
+    {
+      "id": "auto-fd596f0e8c1a",
+      "title": "[Перевод] Теперь уже об этом можно рассказать",
+      "excerpt": "Некоторые из основных форм «постквантовой» криптографии, на которые люди переходили в соответствии с рекомендациями таких организаций, как NIST, на самом деле вовсе не являются «постквантовыми». В частности, если…",
+      "lede": "Некоторые из основных форм «постквантовой» криптографии, на которые люди переходили в соответствии с рекомендациями таких организаций, как NIST, на самом деле вовсе не являются «постквантовыми». В частности, если предположить, что заявленный результат верен, то задачи о структурированных решетках, называемые RingLWE и ModuleLWE, больше…",
+      "points": [],
+      "category": "music",
+      "source": "Habr",
+      "sourceUrl": "https://habr.com",
+      "url": "https://habr.com/ru/articles/1114308",
+      "date": "2026-11-30T22:24:37.000Z",
+      "readTime": 3,
+      "tags": [
+        "Habr",
+        "музыка"
+      ],
+      "curated": false
+    },
+    {
+      "id": "auto-bdd007353fea",
+      "title": "Thomas Noguchi, ‘Coroner to the Stars’ Including Marilyn Monroe and Sharon Tate, Dies at 99",
+      "excerpt": "Thomas Noguchi, the longtime chief medical examiner who determined the causes of death for stars including Marilyn Monroe, Natalie Wood and Sharon Tate, died on Sunday. He was 99. Noguchi died in his home in Los…",
+      "lede": "Thomas Noguchi, the longtime chief medical examiner who determined the causes of death for stars including Marilyn Monroe, Natalie Wood and Sharon Tate, died on Sunday. He was 99. Noguchi died in his home in Los Angeles, the New York Times confirmed. Known as the “coroner to the stars,” Noguchi conducted hundreds of autopsies on […]",
+      "points": [],
+      "category": "cinema",
+      "source": "Variety",
+      "sourceUrl": "https://variety.com",
+      "url": "https://variety.com/2026/film/people-news/thomas-noguchi-dead-coroner-to-stars-1236961286",
+      "date": "2026-11-30T22:20:49.000Z",
+      "readTime": 3,
+      "tags": [
+        "Variety",
+        "кино"
+      ],
+      "curated": false
+    },
+    {
+      "id": "auto-c3568369c543",
+      "title": "Превращаем бесполезный Bitcoin майнер в полезный настольный дисплей",
+      "excerpt": "Как всякий человек, увлекающийся DIY, я люблю заказывать разную ерунду с AliExpress. В этот раз мне попалось устройство под названием NM TV Miner - компактный гаджет с цветным дисплеем, корпусом и платой на базе ESP32.…",
+      "lede": "Как всякий человек, увлекающийся DIY, я люблю заказывать разную ерунду с AliExpress. В этот раз мне попалось устройство под названием NM TV Miner - компактный гаджет с цветным дисплеем, корпусом и платой на базе ESP32. Читать далее",
       "points": [],
       "category": "tech",
       "source": "Habr",
       "sourceUrl": "https://habr.com",
-      "url": "https://habr.com/ru/articles/1114016",
-      "date": "2026-11-30T10:58:24.000Z",
+      "url": "https://habr.com/ru/articles/1114306",
+      "date": "2026-11-30T22:19:08.000Z",
       "readTime": 3,
       "tags": [
         "Habr",
@@ -166,16 +112,16 @@
       "curated": false
     },
     {
-      "id": "auto-be7d9c2f4acf",
-      "title": "Ruby теперь в GigaIDE: ruby-lsp, отладка и тесты в одном окне",
-      "excerpt": "В Ruby многое можно сделать в несколько строк. Но вокруг большого проекта остаются Gemfile, Rake, RSpec, отладчик и управление версиями интерпретатора. Особенно если Ruby — лишь часть мультиязычной системы. Хочется,…",
-      "lede": "В Ruby многое можно сделать в несколько строк. Но вокруг большого проекта остаются Gemfile, Rake, RSpec, отладчик и управление версиями интерпретатора. Особенно если Ruby — лишь часть мультиязычной системы. Хочется, чтобы при переходе между Ruby-сервисом, Java-бэкендом и интерфейсом на TypeScript менялся файл, а не вся среда разработки.…",
+      "id": "auto-13f32ddcd7e7",
+      "title": "Один выход МТС обрывает связь с Hetzner и Apple, а больше 100 других сетей не трогает",
+      "excerpt": "Red Atlas, о котором мы писали раньше , это бесплатная карта хостингов , которая показывает, какие подсети хостеров открываются из России. Три дня назад мы описали в статье про обрыв после 16 КБ странность, которую…",
+      "lede": "Red Atlas, о котором мы писали раньше , это бесплатная карта хостингов , которая показывает, какие подсети хостеров открываются из России. Три дня назад мы описали в статье про обрыв после 16 КБ странность, которую Атлас увидел с одного мобильного выхода: рукопожатие TLS проходит, сервер начинает отвечать, а потом соединение молча…",
       "points": [],
       "category": "tech",
       "source": "Habr",
       "sourceUrl": "https://habr.com",
-      "url": "https://habr.com/ru/companies/sberbank/articles/1112574",
-      "date": "2026-11-30T10:54:37.000Z",
+      "url": "https://habr.com/ru/articles/1114304",
+      "date": "2026-11-30T22:18:22.000Z",
       "readTime": 3,
       "tags": [
         "Habr",
@@ -184,34 +130,16 @@
       "curated": false
     },
     {
-      "id": "auto-a5ca099f7e20",
-      "title": "LLVM/Clang Lands Missed Optimization For Old AMD Bulldozer CPUs",
-      "excerpt": "It's taken until now to uncover and fix a missed optimization within the LLVM/Clang compiler codebase for targeting the AMD Bulldozer processors that go back 15 years. With the latest Clang code will be improved…",
-      "lede": "It's taken until now to uncover and fix a missed optimization within the LLVM/Clang compiler codebase for targeting the AMD Bulldozer processors that go back 15 years. With the latest Clang code will be improved multi-threaded performance on AMD Bulldozer systems...",
-      "points": [],
-      "category": "hardware",
-      "source": "Phoronix",
-      "sourceUrl": "https://www.phoronix.com",
-      "url": "https://www.phoronix.com/news/LLVM-Clang-Missed-Bulldozer-Opt",
-      "date": "2026-11-30T10:54:03.000Z",
-      "readTime": 3,
-      "tags": [
-        "Phoronix",
-        "железо"
-      ],
-      "curated": false
-    },
-    {
-      "id": "auto-7a9b0427257c",
-      "title": "«Ингосстрах» на Highload++",
-      "excerpt": "Всем привет! 30 ноября и 1 декабря на крупнейшей IT-конференции Highload++ в кампусе «Сколково» (Московская область, ул. Новая, д. 100) «Ингосстрах» приглашает вас присоединиться к нашим активностям. 30 ноября в 16:15 в…",
-      "lede": "Всем привет! 30 ноября и 1 декабря на крупнейшей IT-конференции Highload++ в кампусе «Сколково» (Московская область, ул. Новая, д. 100) «Ингосстрах» приглашает вас присоединиться к нашим активностям. 30 ноября в 16:15 в зале \"Рио-де-Жанейро\" Евгений Денисов, лидер центра цифрового развития, проведет мастер-класс «ИИ-агент за 90 минут: от…",
+      "id": "auto-a3c873de13e8",
+      "title": "Как немножко обмануть физику",
+      "excerpt": "В 1994 году в X-COM можно было разрушить стену здания, поджечь его содержимое и дождаться, пока дым закроет обзор сидящим внутри инопланетянам, я наиграл в первый и второй икскомы много часов и каждый раз удивлялся…",
+      "lede": "В 1994 году в X-COM можно было разрушить стену здания, поджечь его содержимое и дождаться, пока дым закроет обзор сидящим внутри инопланетянам, я наиграл в первый и второй икскомы много часов и каждый раз удивлялся проработке поведения разных объектов, игра может удивить и сейчас. В 2006 году мне попалалсь на глаза только-только…",
       "points": [],
       "category": "gaming",
       "source": "Habr",
       "sourceUrl": "https://habr.com",
-      "url": "https://habr.com/ru/companies/ingos_it/articles/1114012",
-      "date": "2026-11-30T10:47:28.000Z",
+      "url": "https://habr.com/ru/articles/1113386",
+      "date": "2026-11-30T22:15:44.000Z",
       "readTime": 3,
       "tags": [
         "Habr",
@@ -220,20 +148,956 @@
       "curated": false
     },
     {
-      "id": "auto-c487aefad700",
-      "title": "Леонардо ДиКаприо должен был вернуться к роли Рика Далтона в «Новых похождениях Клиффа Бута» — в «пухлом» образе",
-      "excerpt": "Актёр решил «отсидеться». <img src=\"https://leonardo.osnova.io/0a4df8d4-874a-5bb5-aec3-d041bc01f53e/-/resize/1300/\" width=\"1200\" height=\"800\" alt />",
-      "lede": "Актёр решил «отсидеться». <img src=\"https://leonardo.osnova.io/0a4df8d4-874a-5bb5-aec3-d041bc01f53e/-/resize/1300/\" width=\"1200\" height=\"800\" alt />",
+      "id": "auto-b20c013fab54",
+      "title": "‘Bad Monkey’ Renewed for Season 3 at Apple TV Ahead of Season 2 Premiere",
+      "excerpt": "“Bad Monkey” has scored an early Season 3 renewal at Apple TV, Variety has learned. The renewal news comes just two days before Season 2 of the comedy series is set to debut. Episodes will air weekly on Wednesdays on…",
+      "lede": "“Bad Monkey” has scored an early Season 3 renewal at Apple TV, Variety has learned. The renewal news comes just two days before Season 2 of the comedy series is set to debut. Episodes will air weekly on Wednesdays on Apple TV through Feb. 3, 2027. The show, based on the Carl Hiaasen novel of […]",
+      "points": [],
+      "category": "distro",
+      "source": "Variety",
+      "sourceUrl": "https://variety.com",
+      "url": "https://variety.com/2026/tv/news/bad-monkey-renewed-season-3-apple-tv-season-2-premiere-1236961225",
+      "date": "2026-11-30T22:15:00.000Z",
+      "readTime": 3,
+      "tags": [
+        "Variety",
+        "дистрибутивы"
+      ],
+      "curated": false
+    },
+    {
+      "id": "auto-4a961799b1fb",
+      "title": "Конкурентность в 9 языках: шпаргалка разработчика",
+      "excerpt": "Спор «горутины или async» часто решают кто как привык, а мне захотелось цифр. Я написал одни и те же четыре задачи на Go, Rust, Java, Kotlin, C#, Node.js, Python и Elixir и измерил, сколько на деле стоит каждая модель…",
+      "lede": "Спор «горутины или async» часто решают кто как привык, а мне захотелось цифр. Я написал одни и те же четыре задачи на Go, Rust, Java, Kotlin, C#, Node.js, Python и Elixir и измерил, сколько на деле стоит каждая модель конкурентности. Задачи такие: 100 000 HTTP-запросов с лимитом и отменой, миллион ждущих задач, вычисления на 1…6 ядрах и…",
+      "points": [],
+      "category": "tech",
+      "source": "Habr",
+      "sourceUrl": "https://habr.com",
+      "url": "https://habr.com/ru/articles/1114300",
+      "date": "2026-11-30T22:10:03.000Z",
+      "readTime": 3,
+      "tags": [
+        "Habr",
+        "технологии"
+      ],
+      "curated": false
+    },
+    {
+      "id": "auto-78f9e933b944",
+      "title": "Valve отменила следующий фестиваль «Играм быть» в Steam — на фоне жалоб из-за «нейрослопа»",
+      "excerpt": "Компании нужно время, чтобы внести изменения в формат. <img src=\"https://leonardo.osnova.io/336852bb-81d3-59dd-9254-c22544f65885/-/resize/1300/\" width=\"1280\" height=\"900\" alt />",
+      "lede": "Компании нужно время, чтобы внести изменения в формат. <img src=\"https://leonardo.osnova.io/336852bb-81d3-59dd-9254-c22544f65885/-/resize/1300/\" width=\"1280\" height=\"900\" alt />",
+      "points": [],
+      "category": "gaming",
+      "source": "DTF",
+      "sourceUrl": "https://dtf.ru",
+      "url": "https://dtf.ru/gameindustry/5446363-valve-otmenila-festival-igram-byt-v-steam?from=rss",
+      "date": "2026-11-30T22:02:52.000Z",
+      "readTime": 2,
+      "tags": [
+        "DTF",
+        "игры"
+      ],
+      "curated": false
+    },
+    {
+      "id": "auto-76857a47bfd2",
+      "title": "Clint Eastwood’s Kids Are Telling Him to ‘Chill Out’ and Not Direct Another Movie at 96 Years Old, Says Daughter Alison: ‘You’ve Worked Your Whole Life’",
+      "excerpt": "Alison Eastwood, the daughter of four-time Oscar winner Clint Eastwood, recently told Fox News Digital that her father is finally enjoying his “downtime” after a famed career both in front of and behind the camera.…",
+      "lede": "Alison Eastwood, the daughter of four-time Oscar winner Clint Eastwood, recently told Fox News Digital that her father is finally enjoying his “downtime” after a famed career both in front of and behind the camera. Although he hasn’t announced his retirement, Alison Eastwood added that she and her siblings are always encouraging their…",
+      "points": [],
+      "category": "cinema",
+      "source": "Variety",
+      "sourceUrl": "https://variety.com",
+      "url": "https://variety.com/2026/film/news/clint-eastwood-kids-telling-him-stop-directing-movies-1236961274",
+      "date": "2026-11-30T21:56:48.000Z",
+      "readTime": 3,
+      "tags": [
+        "Variety",
+        "кино"
+      ],
+      "curated": false
+    },
+    {
+      "id": "auto-054825e81299",
+      "title": "Armbian x Eltay RM66 (Часть 2)",
+      "excerpt": "В статье рассказываю о своём проекте по портированию Armbian на российский компьютерный модуль Eltay RM66 на базе Rockchip RK3566. В первой части я уже рассказал базу знаний, настало время второй части, я чуть лучше…",
+      "lede": "В статье рассказываю о своём проекте по портированию Armbian на российский компьютерный модуль Eltay RM66 на базе Rockchip RK3566. В первой части я уже рассказал базу знаний, настало время второй части, я чуть лучше подготовился и готов принимать конструктивную критику. Читать далее",
+      "points": [],
+      "category": "tech",
+      "source": "Habr",
+      "sourceUrl": "https://habr.com",
+      "url": "https://habr.com/ru/articles/1112790",
+      "date": "2026-11-30T21:51:08.000Z",
+      "readTime": 3,
+      "tags": [
+        "Habr",
+        "технологии"
+      ],
+      "curated": false
+    },
+    {
+      "id": "auto-6863a62e6d73",
+      "title": "Miracle-WM 0.12 Introduces Official Support For Rust-Based Wobbly Windows",
+      "excerpt": "Miracle-WM as the Wayland window manager built atop Canonical's Mir library is out with a new feature release. Nearly two decades after \"wobbly windows\" took off during the Compiz/Beryl days, more Wayland compositors…",
+      "lede": "Miracle-WM as the Wayland window manager built atop Canonical's Mir library is out with a new feature release. Nearly two decades after \"wobbly windows\" took off during the Compiz/Beryl days, more Wayland compositors have begun re-implementing similar functionality. With Miracle-WM 0.12 their main new feature is now officially supporting…",
+      "points": [],
+      "category": "desktop",
+      "source": "Phoronix",
+      "sourceUrl": "https://www.phoronix.com",
+      "url": "https://www.phoronix.com/news/Miracle-WM-0.12",
+      "date": "2026-11-30T21:49:00.000Z",
+      "readTime": 3,
+      "tags": [
+        "Phoronix",
+        "рабочий стол"
+      ],
+      "curated": false
+    },
+    {
+      "id": "auto-651fab58ac30",
+      "title": "Kojima considered including diapers with OD's special edition, because it'll make us do 'not just number one, but number two as well'",
+      "excerpt": "That means pooping and peeing, for the kids at home.",
+      "lede": "That means pooping and peeing, for the kids at home.",
+      "points": [],
+      "category": "gaming",
+      "source": "PC Gamer",
+      "sourceUrl": "https://www.pcgamer.com",
+      "url": "https://www.pcgamer.com/games/horror/kojima-considered-including-diapers-with-ods-special-edition-because-itll-make-us-do-not-just-number-one-but-number-two-as-well",
+      "date": "2026-11-30T21:41:10.000Z",
+      "readTime": 2,
+      "tags": [
+        "PC Gamer",
+        "игры"
+      ],
+      "curated": false
+    },
+    {
+      "id": "auto-874a7e77f7fd",
+      "title": "Kora v1: как я обучил русскоязычную модель для детекции голосовых дипфейков в условиях плохой связи",
+      "excerpt": "как устроена архитектура Kora v1 на базе wavlm-base , на каких данных она обучалась, почему валидационная точность достигла 100%, и почему я честно считаю Zero-Shot метрику (75%) более важной, чем идеальный результат на…",
+      "lede": "как устроена архитектура Kora v1 на базе wavlm-base , на каких данных она обучалась, почему валидационная точность достигла 100%, и почему я честно считаю Zero-Shot метрику (75%) более важной, чем идеальный результат на тесте. Также покажу код для локального запуска. Читать далее",
+      "points": [],
+      "category": "music",
+      "source": "Habr",
+      "sourceUrl": "https://habr.com",
+      "url": "https://habr.com/ru/articles/1114292",
+      "date": "2026-11-30T21:32:42.000Z",
+      "readTime": 3,
+      "tags": [
+        "Habr",
+        "музыка"
+      ],
+      "curated": false
+    },
+    {
+      "id": "auto-de02bad551da",
+      "title": "Writing a paper is no longer a signal",
+      "excerpt": "Article URL: https://lemire.me/blog/2026/11/30/writing-a-paper-is-no-longer-a-signal/ Comments URL: https://news.ycombinator.com/item?id=50706635 Points: 45 # Comments: 27",
+      "lede": "Article URL: https://lemire.me/blog/2026/11/30/writing-a-paper-is-no-longer-a-signal/ Comments URL: https://news.ycombinator.com/item?id=50706635 Points: 45 # Comments: 27",
+      "points": [],
+      "category": "tech",
+      "source": "Hacker News",
+      "sourceUrl": "https://news.ycombinator.com",
+      "url": "https://lemire.me/blog/2026/11/30/writing-a-paper-is-no-longer-a-signal",
+      "date": "2026-11-30T21:27:13.000Z",
+      "readTime": 2,
+      "tags": [
+        "HN",
+        "технологии"
+      ],
+      "curated": false
+    },
+    {
+      "id": "auto-4ee521ffb06d",
+      "title": "Usb2shell: Root on Linux from a USB Plug-In",
+      "excerpt": "Article URL: https://usb2shell.com/ Comments URL: https://news.ycombinator.com/item?id=50706614 Points: 22 # Comments: 2",
+      "lede": "Article URL: https://usb2shell.com/ Comments URL: https://news.ycombinator.com/item?id=50706614 Points: 22 # Comments: 2",
+      "points": [],
+      "category": "tech",
+      "source": "Hacker News",
+      "sourceUrl": "https://news.ycombinator.com",
+      "url": "https://usb2shell.com",
+      "date": "2026-11-30T21:26:04.000Z",
+      "readTime": 2,
+      "tags": [
+        "HN",
+        "технологии"
+      ],
+      "curated": false
+    },
+    {
+      "id": "auto-d0e4c4e886e5",
+      "title": "Mike Love’s Cause of Death Revealed",
+      "excerpt": "A cause of death has been revealed for Beach Boys co-founder Mike Love, who died Saturday at 85. Love died of cardiac arrest at a home his family was renting, his rep told the New York Times. Love, who had looked…",
+      "lede": "A cause of death has been revealed for Beach Boys co-founder Mike Love, who died Saturday at 85. Love died of cardiac arrest at a home his family was renting, his rep told the New York Times. Love, who had looked increasingly frail during the past year of performances and often sang sitting down, had […]",
+      "points": [],
+      "category": "music",
+      "source": "Variety",
+      "sourceUrl": "https://variety.com",
+      "url": "https://variety.com/2026/music/news/mike-love-cause-of-death-revealed-1236961215",
+      "date": "2026-11-30T20:44:18.000Z",
+      "readTime": 3,
+      "tags": [
+        "Variety",
+        "музыка"
+      ],
+      "curated": false
+    },
+    {
+      "id": "auto-3456d8426af1",
+      "title": "Macy’s Thanksgiving Parade Hits 21.5 Million Viewers After NYC Weather Delay",
+      "excerpt": "Macy’s 100th Thanksgiving Day Parade — which took place not on Thanksgiving Day but on the Saturday after the holiday due to extreme weather in New York City — reached 21.5 million viewers across NBC, Peacock and…",
+      "lede": "Macy’s 100th Thanksgiving Day Parade — which took place not on Thanksgiving Day but on the Saturday after the holiday due to extreme weather in New York City — reached 21.5 million viewers across NBC, Peacock and Telemundo. Because of the postponement, which was announced the afternoon before, NBC re-aired the 2025 parade on Thanksgiving…",
+      "points": [],
+      "category": "gaming",
+      "source": "Variety",
+      "sourceUrl": "https://variety.com",
+      "url": "https://variety.com/2026/tv/news/macys-thanksgiving-parade-ratings-1236961138",
+      "date": "2026-11-30T20:37:40.000Z",
+      "readTime": 3,
+      "tags": [
+        "Variety",
+        "игры"
+      ],
+      "curated": false
+    },
+    {
+      "id": "auto-814309aca308",
+      "title": "Behringer shuts down its German development center after 37 Years",
+      "excerpt": "Article URL: https://synthanatomy.com/2026/11/behringer-shuts-down-its-german-development-center-after-37-years.html Comments URL: https://news.ycombinator.com/item?id=50705876 Points: 166 # Comments: 79",
+      "lede": "Article URL: https://synthanatomy.com/2026/11/behringer-shuts-down-its-german-development-center-after-37-years.html Comments URL: https://news.ycombinator.com/item?id=50705876 Points: 166 # Comments: 79",
+      "points": [],
+      "category": "tech",
+      "source": "Hacker News",
+      "sourceUrl": "https://news.ycombinator.com",
+      "url": "https://synthanatomy.com/2026/11/behringer-shuts-down-its-german-development-center-after-37-years.html",
+      "date": "2026-11-30T20:35:08.000Z",
+      "readTime": 2,
+      "tags": [
+        "HN",
+        "технологии"
+      ],
+      "curated": false
+    },
+    {
+      "id": "auto-abd4926eaff0",
+      "title": "The College Board says SAT test taker data was breached with help from AI",
+      "excerpt": "The College Board says it suffered a data breach that exposed the names and email addresses belonging to students and professionals connected to its SAT and Advanced Placement tests, as reported earlier by NPR. In a…",
+      "lede": "The College Board says it suffered a data breach that exposed the names and email addresses belonging to students and professionals connected to its SAT and Advanced Placement tests, as reported earlier by NPR. In a blog post, the College Board says the attacker may have used \"sophisticated AI tools\" to access systems used to […]",
+      "points": [],
+      "category": "gaming",
+      "source": "The Verge",
+      "sourceUrl": "https://www.theverge.com",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1047164/sat-ai-data-breach",
+      "date": "2026-11-30T20:32:52.000Z",
+      "readTime": 3,
+      "tags": [
+        "The Verge",
+        "игры"
+      ],
+      "curated": false
+    },
+    {
+      "id": "auto-fbddeb8d5172",
+      "title": "Molly Santana, Chuquimamani-Condori, and More: This Week’s Pitchfork Selects Playlist",
+      "excerpt": "Our weekly playlist highlights songs that our writers, editors, and contributors are listening to on repeat",
+      "lede": "Our weekly playlist highlights songs that our writers, editors, and contributors are listening to on repeat",
+      "points": [],
+      "category": "music",
+      "source": "Pitchfork",
+      "sourceUrl": "https://pitchfork.com",
+      "url": "https://pitchfork.com/story/molly-santana-chuquimamani-condori-and-more-this-weeks-pitchfork-selects-playlist",
+      "date": "2026-11-30T20:00:18.000Z",
+      "readTime": 2,
+      "tags": [
+        "Pitchfork",
+        "музыка"
+      ],
+      "curated": false
+    },
+    {
+      "id": "auto-d3b2799a27d5",
+      "title": "Квентин Тарантино задумался об отказе от правила снять всего десять фильмов",
+      "excerpt": "Однако режиссёр не уверен, когда сможет взяться за одиннадцатую ленту. <img src=\"https://leonardo.osnova.io/87698fb2-5bdc-5a18-8cb3-163b8bfc209e/-/resize/1300/\" width=\"1280\" height=\"720\" alt />",
+      "lede": "Однако режиссёр не уверен, когда сможет взяться за одиннадцатую ленту. <img src=\"https://leonardo.osnova.io/87698fb2-5bdc-5a18-8cb3-163b8bfc209e/-/resize/1300/\" width=\"1280\" height=\"720\" alt />",
       "points": [],
       "category": "cinema",
       "source": "DTF",
       "sourceUrl": "https://dtf.ru",
-      "url": "https://dtf.ru/cinema/5444921-leonardo-dikaprio-vozvrashchenie-rika-daltona?from=rss",
-      "date": "2026-11-30T10:36:07.000Z",
+      "url": "https://dtf.ru/cinema/5446157-kventin-tarantino-peresmatrivayet-pravilo-o-desyati-filmakh?from=rss",
+      "date": "2026-11-30T20:00:05.000Z",
       "readTime": 2,
       "tags": [
         "DTF",
         "кино"
+      ],
+      "curated": false
+    },
+    {
+      "id": "auto-a6717829b6be",
+      "title": "CrowdGPT – A Collaboratively Trained AI",
+      "excerpt": "Article URL: https://www.crowdgpt.net/ Comments URL: https://news.ycombinator.com/item?id=50705136 Points: 158 # Comments: 68",
+      "lede": "Article URL: https://www.crowdgpt.net/ Comments URL: https://news.ycombinator.com/item?id=50705136 Points: 158 # Comments: 68",
+      "points": [],
+      "category": "tech",
+      "source": "Hacker News",
+      "sourceUrl": "https://news.ycombinator.com",
+      "url": "https://www.crowdgpt.net",
+      "date": "2026-11-30T19:48:01.000Z",
+      "readTime": 2,
+      "tags": [
+        "HN",
+        "технологии"
+      ],
+      "curated": false
+    },
+    {
+      "id": "auto-9e4c0a3ae723",
+      "title": "Quantum Quasi-polynomial algorithms for lattice problems",
+      "excerpt": "Article URL: https://scottaaronson.blog/?p=10405 Comments URL: https://news.ycombinator.com/item?id=50704958 Points: 93 # Comments: 25",
+      "lede": "Article URL: https://scottaaronson.blog/?p=10405 Comments URL: https://news.ycombinator.com/item?id=50704958 Points: 93 # Comments: 25",
+      "points": [],
+      "category": "tech",
+      "source": "Hacker News",
+      "sourceUrl": "https://news.ycombinator.com",
+      "url": "https://scottaaronson.blog/?p=10405",
+      "date": "2026-11-30T19:38:04.000Z",
+      "readTime": 2,
+      "tags": [
+        "HN",
+        "технологии"
+      ],
+      "curated": false
+    },
+    {
+      "id": "auto-5ab01039c1ac",
+      "title": "Show HN: Device, a free open-source DAW for Mac, Windows and Linux",
+      "excerpt": "Article URL: https://devicedaw.github.io/ Comments URL: https://news.ycombinator.com/item?id=50704595 Points: 44 # Comments: 15",
+      "lede": "Article URL: https://devicedaw.github.io/ Comments URL: https://news.ycombinator.com/item?id=50704595 Points: 44 # Comments: 15",
+      "points": [],
+      "category": "tech",
+      "source": "Hacker News",
+      "sourceUrl": "https://news.ycombinator.com",
+      "url": "https://devicedaw.github.io",
+      "date": "2026-11-30T19:18:14.000Z",
+      "readTime": 2,
+      "tags": [
+        "HN",
+        "технологии"
+      ],
+      "curated": false
+    },
+    {
+      "id": "auto-ecb5002f20a6",
+      "title": "Philip Emanuel Weidmann, developer of Heretic, found dead",
+      "excerpt": "Article URL: https://www.reddit.com/r/LocalLLaMA/comments/1y9gsrf/philip_emanuel_weidmann_developer_of_heretic/ Comments URL: https://news.ycombinator.com/item?id=50704546 Points: 285 # Comments: 89",
+      "lede": "Article URL: https://www.reddit.com/r/LocalLLaMA/comments/1y9gsrf/philip_emanuel_weidmann_developer_of_heretic/ Comments URL: https://news.ycombinator.com/item?id=50704546 Points: 285 # Comments: 89",
+      "points": [],
+      "category": "tech",
+      "source": "Hacker News",
+      "sourceUrl": "https://news.ycombinator.com",
+      "url": "https://www.reddit.com/r/LocalLLaMA/comments/1y9gsrf/philip_emanuel_weidmann_developer_of_heretic",
+      "date": "2026-11-30T19:15:22.000Z",
+      "readTime": 2,
+      "tags": [
+        "HN",
+        "технологии"
+      ],
+      "curated": false
+    },
+    {
+      "id": "auto-06679fecffe9",
+      "title": "My favorite Govee lamps are more than 30 percent off today",
+      "excerpt": "If you’re looking for a holiday gift or discounted smart lighting, Govee’s Table Lamp 2 is one of my favorite options, having received it myself once as a gift. And right now, Amazon, Target, and Govee are all selling…",
+      "lede": "If you’re looking for a holiday gift or discounted smart lighting, Govee’s Table Lamp 2 is one of my favorite options, having received it myself once as a gift. And right now, Amazon, Target, and Govee are all selling it for $53.99 ($26 off) for Cyber Monday, which matches its best price to date. Govee’s […]",
+      "points": [],
+      "category": "tech",
+      "source": "The Verge",
+      "sourceUrl": "https://www.theverge.com",
+      "url": "https://www.theverge.com/gadgets/1046688/govee-table-lamp-2-cyber-monday-2026-deal-sale",
+      "date": "2026-11-30T19:15:00.000Z",
+      "readTime": 3,
+      "tags": [
+        "The Verge",
+        "технологии"
+      ],
+      "curated": false
+    },
+    {
+      "id": "auto-374dcb223cd1",
+      "title": "OpenAI countersues Apple for allegedly stealing trade secrets",
+      "excerpt": "Apple sued OpenAI for allegedly stealing trade secrets a few months ago, and now OpenAI has responded, claiming that Apple stole confidential information through a former OpenAI employee. In the countersuit filed in…",
+      "lede": "Apple sued OpenAI for allegedly stealing trade secrets a few months ago, and now OpenAI has responded, claiming that Apple stole confidential information through a former OpenAI employee. In the countersuit filed in California on Friday, the ChatGPT maker also accused Apple of hindering competition, undermining supplier relationships…",
+      "points": [],
+      "category": "tech",
+      "source": "The Verge",
+      "sourceUrl": "https://www.theverge.com",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1046922/openai-apple-trade-secrets-countersuit",
+      "date": "2026-11-30T19:14:07.000Z",
+      "readTime": 3,
+      "tags": [
+        "The Verge",
+        "технологии"
+      ],
+      "curated": false
+    },
+    {
+      "id": "auto-eef98189099a",
+      "title": "Для Phantom Blade Zero разрабатывают дополнительный «геймплейный контент»",
+      "excerpt": "Авторы также поделились статистикой экшена. <img src=\"https://leonardo.osnova.io/51852107-2d29-59cd-a904-76319d3aa10d/-/resize/1300/\" width=\"1280\" height=\"720\" alt />",
+      "lede": "Авторы также поделились статистикой экшена. <img src=\"https://leonardo.osnova.io/51852107-2d29-59cd-a904-76319d3aa10d/-/resize/1300/\" width=\"1280\" height=\"720\" alt />",
+      "points": [],
+      "category": "gaming",
+      "source": "DTF",
+      "sourceUrl": "https://dtf.ru",
+      "url": "https://dtf.ru/games/5446035-razrabotka-novogo-kontenta-dlya-phantom-blade-zero?from=rss",
+      "date": "2026-11-30T18:55:04.000Z",
+      "readTime": 2,
+      "tags": [
+        "DTF",
+        "игры"
+      ],
+      "curated": false
+    },
+    {
+      "id": "auto-899be2fa8b46",
+      "title": "Warhammer 40,000: Dawn of War IV стартовала с 83 баллов на Metacritic",
+      "excerpt": "Для купивших Commander Edition открыли предварительный доступ. <img src=\"https://leonardo.osnova.io/dcefa81a-9281-5284-a4ae-a8c685a3ba80/-/resize/1300/\" width=\"1280\" height=\"900\" alt />",
+      "lede": "Для купивших Commander Edition открыли предварительный доступ. <img src=\"https://leonardo.osnova.io/dcefa81a-9281-5284-a4ae-a8c685a3ba80/-/resize/1300/\" width=\"1280\" height=\"900\" alt />",
+      "points": [],
+      "category": "gaming",
+      "source": "DTF",
+      "sourceUrl": "https://dtf.ru",
+      "url": "https://dtf.ru/games/5445969-warhammer-40000-dawn-of-war-iv-otsenki?from=rss",
+      "date": "2026-11-30T18:28:37.000Z",
+      "readTime": 2,
+      "tags": [
+        "DTF",
+        "игры"
+      ],
+      "curated": false
+    },
+    {
+      "id": "auto-747328ee3cb0",
+      "title": "СМИ: студия авторов Spec Ops: The Line подала на банкротство",
+      "excerpt": "С 2021-го контрольным пакетом акций компании владеет Tencent. <img src=\"https://leonardo.osnova.io/fb7d7315-c23a-58f7-be28-67be3444093b/-/resize/1300/\" width=\"1280\" height=\"720\" alt />",
+      "lede": "С 2021-го контрольным пакетом акций компании владеет Tencent. <img src=\"https://leonardo.osnova.io/fb7d7315-c23a-58f7-be28-67be3444093b/-/resize/1300/\" width=\"1280\" height=\"720\" alt />",
+      "points": [],
+      "category": "general",
+      "source": "DTF",
+      "sourceUrl": "https://dtf.ru",
+      "url": "https://dtf.ru/gameindustry/5445865-yager-development-bankrotstvo?from=rss",
+      "date": "2026-11-30T18:04:17.000Z",
+      "readTime": 2,
+      "tags": [
+        "DTF",
+        "в мире"
+      ],
+      "curated": false
+    },
+    {
+      "id": "auto-66d9126770be",
+      "title": "EA turn BioWare's website into a corporate tombstone, leading fans to independently archive 18 years worth of Mass Effect and Dragon Age blogs and news",
+      "excerpt": "BioWare are gone , and not only that, but the storied RPG studio's website now redirects a statement on EA's site declaring that BioWare are gone. That means folks missing the Mass Effect and Dragon Age makers can't…",
+      "lede": "BioWare are gone , and not only that, but the storied RPG studio's website now redirects a statement on EA's site declaring that BioWare are gone. That means folks missing the Mass Effect and Dragon Age makers can't even reminisce by digging through years worth of announcements and blogs without the help of the Wayback Machine. Well,…",
+      "points": [],
+      "category": "gaming",
+      "source": "Rock Paper Shotgun",
+      "sourceUrl": "https://www.rockpapershotgun.com",
+      "url": "https://www.rockpapershotgun.com/ea-turn-biowares-website-into-a-corporate-tombstone-leading-fans-to-independently-archive-18-years-worth-of-mass-effect-and-dragon-age-blogs-and-news",
+      "date": "2026-11-30T18:00:00.000Z",
+      "readTime": 3,
+      "tags": [
+        "RPS",
+        "игры"
+      ],
+      "curated": false
+    },
+    {
+      "id": "auto-0ea4a72d048e",
+      "title": "Начался первый этап голосования The Game Awards 2026 в категории «Голос игроков»",
+      "excerpt": "Геймеры могут выбрать до десяти тайтлов. <img src=\"https://leonardo.osnova.io/dd129d08-41ce-5140-bbe1-d88ac2376c25/-/resize/1300/\" width=\"1280\" height=\"720\" alt />",
+      "lede": "Геймеры могут выбрать до десяти тайтлов. <img src=\"https://leonardo.osnova.io/dd129d08-41ce-5140-bbe1-d88ac2376c25/-/resize/1300/\" width=\"1280\" height=\"720\" alt />",
+      "points": [],
+      "category": "gaming",
+      "source": "DTF",
+      "sourceUrl": "https://dtf.ru",
+      "url": "https://dtf.ru/games/5445957-golosovanie-the-game-awards-golos-igrokov?from=rss",
+      "date": "2026-11-30T17:44:46.000Z",
+      "readTime": 2,
+      "tags": [
+        "DTF",
+        "игры"
+      ],
+      "curated": false
+    },
+    {
+      "id": "auto-0f2012c05eea",
+      "title": "Git 2.98-rc0 Released In Nearing The Long Anticipated Git 3.0",
+      "excerpt": "Following the Git 2.56 release is now a new development release... Git 2.98-rc0! The march toward Git 3.0 is on...",
+      "lede": "Following the Git 2.56 release is now a new development release... Git 2.98-rc0! The march toward Git 3.0 is on...",
+      "points": [],
+      "category": "kernel",
+      "source": "Phoronix",
+      "sourceUrl": "https://www.phoronix.com",
+      "url": "https://www.phoronix.com/news/Git-2.98-rc0",
+      "date": "2026-11-30T17:39:27.000Z",
+      "readTime": 2,
+      "tags": [
+        "Phoronix",
+        "ядро"
+      ],
+      "curated": false
+    },
+    {
+      "id": "auto-d371c89b0aac",
+      "title": "Warhammer 40,000: Dawn of War 4's campaign is a search for finesse in a strategy game of enveloping attrition",
+      "excerpt": "In his first impressions for Warhammer 40,000: Dawn of War 4 , our Julian fretted that the game is essentially about amassing a \"bolter-blob\". That is, a colossal combined-arms force that barges indiscriminately through…",
+      "lede": "In his first impressions for Warhammer 40,000: Dawn of War 4 , our Julian fretted that the game is essentially about amassing a \"bolter-blob\". That is, a colossal combined-arms force that barges indiscriminately through all opposition, known in 4X circles as the \"doomstack\" and in the eternally unfunny Evans-Thirlwell household as…",
+      "points": [],
+      "category": "gaming",
+      "source": "Rock Paper Shotgun",
+      "sourceUrl": "https://www.rockpapershotgun.com",
+      "url": "https://www.rockpapershotgun.com/warhammer-40000-dawn-of-war-4s-campaign-is-a-search-for-finesse-in-a-strategy-game-of-enveloping-attrition",
+      "date": "2026-11-30T17:30:00.000Z",
+      "readTime": 3,
+      "tags": [
+        "RPS",
+        "игры"
+      ],
+      "curated": false
+    },
+    {
+      "id": "auto-37cf7786565b",
+      "title": "PvE is finally coming back to Arc Raiders, but Embark still tries to manage expectations: 'We probably won't get everything right the first time'",
+      "excerpt": "You know what? I'll take it.",
+      "lede": "You know what? I'll take it.",
+      "points": [],
+      "category": "gaming",
+      "source": "PC Gamer",
+      "sourceUrl": "https://www.pcgamer.com",
+      "url": "https://www.pcgamer.com/games/third-person-shooter/pve-is-finally-coming-back-to-arc-raiders-but-embark-still-tries-to-manage-expectations-we-probably-wont-get-everything-right-the-first-time",
+      "date": "2026-11-30T17:14:20.000Z",
+      "readTime": 2,
+      "tags": [
+        "PC Gamer",
+        "игры"
+      ],
+      "curated": false
+    },
+    {
+      "id": "auto-7179583440b7",
+      "title": "«В Галактике полной людей, она выбрала тебя» — дебютный тизер-трейлер фильма «Звёздные войны: Звёздный истребитель» с Райаном Гослингом",
+      "excerpt": "Лента выйдет в зарубежный прокат 28 мая 2027 года. <img src=\"https://leonardo.osnova.io/23b06d97-90c4-5858-8103-c949af8b54ab/-/resize/1300/\" width=\"1280\" height=\"804\" alt />",
+      "lede": "Лента выйдет в зарубежный прокат 28 мая 2027 года. <img src=\"https://leonardo.osnova.io/23b06d97-90c4-5858-8103-c949af8b54ab/-/resize/1300/\" width=\"1280\" height=\"804\" alt />",
+      "points": [],
+      "category": "cinema",
+      "source": "DTF",
+      "sourceUrl": "https://dtf.ru",
+      "url": "https://dtf.ru/cinema/5445896-tizer-filma-zvezdnye-voyny-zvezdnyy-istrebitel-s-rayanom-goslingom?from=rss",
+      "date": "2026-11-30T17:11:33.000Z",
+      "readTime": 2,
+      "tags": [
+        "DTF",
+        "кино"
+      ],
+      "curated": false
+    },
+    {
+      "id": "auto-4bc109a85ea5",
+      "title": "Chuquimamani-Condori Shares New Song “Sartayaña Salay”",
+      "excerpt": "A fresh offering from the Los Thuthanaka and DJ E mastermind",
+      "lede": "A fresh offering from the Los Thuthanaka and DJ E mastermind",
+      "points": [],
+      "category": "music",
+      "source": "Pitchfork",
+      "sourceUrl": "https://pitchfork.com",
+      "url": "https://pitchfork.com/story/chuquimamani-condori-shares-new-song-sartayana-salay",
+      "date": "2026-11-30T17:10:50.000Z",
+      "readTime": 2,
+      "tags": [
+        "Pitchfork",
+        "музыка"
+      ],
+      "curated": false
+    },
+    {
+      "id": "auto-7db09a6b5594",
+      "title": "Deus Ex: Invisible War's Xbox-y levels almost kicked its best part out of the game",
+      "excerpt": "Don't talk to me till I've had my Queequeg's.",
+      "lede": "Don't talk to me till I've had my Queequeg's.",
+      "points": [],
+      "category": "gaming",
+      "source": "PC Gamer",
+      "sourceUrl": "https://www.pcgamer.com",
+      "url": "https://www.pcgamer.com/games/action/deus-ex-invisible-wars-xbox-y-levels-almost-kicked-its-best-part-out-of-the-game",
+      "date": "2026-11-30T17:06:49.000Z",
+      "readTime": 2,
+      "tags": [
+        "PC Gamer",
+        "игры"
+      ],
+      "curated": false
+    },
+    {
+      "id": "auto-d2cf4d33f606",
+      "title": "Ariana Grande Announces Eternal Sunshine Live Album",
+      "excerpt": "Plus, an accompanying concert film",
+      "lede": "Plus, an accompanying concert film",
+      "points": [],
+      "category": "cinema",
+      "source": "Pitchfork",
+      "sourceUrl": "https://pitchfork.com",
+      "url": "https://pitchfork.com/story/ariana-grande-announces-eternal-sunshine-tour-album",
+      "date": "2026-11-30T16:58:39.000Z",
+      "readTime": 2,
+      "tags": [
+        "Pitchfork",
+        "кино"
+      ],
+      "curated": false
+    },
+    {
+      "id": "auto-a135b4c59af5",
+      "title": "[$] DNF4 and modularity slated to go away in Fedora 46",
+      "excerpt": "<p>The Fedora Project <a href=\"https://lwn.net/Articles/969640/\">switched to DNF5</a>, a <span class=\"nobreak\">C++</span> rewrite of the <a href=\"https://docs.fedoraproject.org/en-US/quick-docs/dnf/\">DNF package…",
+      "lede": "<p>The Fedora Project <a href=\"https://lwn.net/Articles/969640/\">switched to DNF5</a>, a <span class=\"nobreak\">C++</span> rewrite of the <a href=\"https://docs.fedoraproject.org/en-US/quick-docs/dnf/\">DNF package manager</a>, with the <a href=\"https://fedoramagazine.org/announcing-fedora-linux-41/\">Fedora&#160;41</a> release in…",
+      "points": [],
+      "category": "distro",
+      "source": "LWN.net",
+      "sourceUrl": "https://lwn.net",
+      "url": "https://lwn.net/Articles/1108358",
+      "date": "2026-11-30T16:25:11.000Z",
+      "readTime": 3,
+      "tags": [
+        "LWN",
+        "дистрибутивы"
+      ],
+      "curated": false
+    },
+    {
+      "id": "auto-903adae4a4ed",
+      "title": "Warhammer 40,000: Dawn of War 4 review – The best RTS since StarCraft 2",
+      "excerpt": "King Art's four-way war is sublime.",
+      "lede": "King Art's four-way war is sublime.",
+      "points": [],
+      "category": "gaming",
+      "source": "PC Gamer",
+      "sourceUrl": "https://www.pcgamer.com",
+      "url": "https://www.pcgamer.com/games/rts/warhammer-40-000-dawn-of-war-4-review",
+      "date": "2026-11-30T16:00:00.000Z",
+      "readTime": 2,
+      "tags": [
+        "PC Gamer",
+        "игры"
+      ],
+      "curated": false
+    },
+    {
+      "id": "auto-47caf90d8665",
+      "title": "A new approach to Raspberry Pi OS releases",
+      "excerpt": "<p>Raspberry Pi has <a href=\"https://www.raspberrypi.com/news/a-new-approach-to-raspberry-pi-os-releases/\">announced</a> that it will be speeding up its release of installation images and making browser installation a…",
+      "lede": "<p>Raspberry Pi has <a href=\"https://www.raspberrypi.com/news/a-new-approach-to-raspberry-pi-os-releases/\">announced</a> that it will be speeding up its release of installation images and making browser installation a post-installation option due the influx of LLM-discovered security vulnerabilities:</p> <blockquote class=\"bq\"> <p>We…",
+      "points": [],
+      "category": "security",
+      "source": "LWN.net",
+      "sourceUrl": "https://lwn.net",
+      "url": "https://lwn.net/Articles/1110588",
+      "date": "2026-11-30T15:50:36.000Z",
+      "readTime": 3,
+      "tags": [
+        "LWN",
+        "безопасность"
+      ],
+      "curated": false
+    },
+    {
+      "id": "auto-ccfb66d8d8df",
+      "title": "Armbian 26.11 Released with Debian Trixie Build Base, Bootable UEFI Live ISOs",
+      "excerpt": "Armbian 26.11 Linux distribution based on Debian and designed for ARM devices is now available for download with support for new boards, Debian 13 base, and revamped installer. The post Armbian 26.11 Released with…",
+      "lede": "Armbian 26.11 Linux distribution based on Debian and designed for ARM devices is now available for download with support for new boards, Debian 13 base, and revamped installer. The post Armbian 26.11 Released with Debian Trixie Build Base, Bootable UEFI Live ISOs appeared first on 9to5Linux - do not reproduce this article without…",
+      "points": [],
+      "category": "distro",
+      "source": "9to5Linux",
+      "sourceUrl": "https://9to5linux.com",
+      "url": "https://9to5linux.com/armbian-26-11-released-with-debian-trixie-build-base-bootable-uefi-live-isos",
+      "date": "2026-11-30T15:45:52.000Z",
+      "readTime": 3,
+      "tags": [
+        "9to5Linux",
+        "дистрибутивы"
+      ],
+      "curated": false
+    },
+    {
+      "id": "auto-755341bd8f1a",
+      "title": "New Raspberry Pi OS Release Brings Quality-of-Life Improvements and Fixes",
+      "excerpt": "Raspberry Pi OS 2026-11-30 is now available for download with Control Centre improvements, a new browser-choice application, and Linux kernel 6.18.60 LTS. The post New Raspberry Pi OS Release Brings Quality-of-Life…",
+      "lede": "Raspberry Pi OS 2026-11-30 is now available for download with Control Centre improvements, a new browser-choice application, and Linux kernel 6.18.60 LTS. The post New Raspberry Pi OS Release Brings Quality-of-Life Improvements and Fixes appeared first on 9to5Linux - do not reproduce this article without permission. This RSS feed is…",
+      "points": [],
+      "category": "kernel",
+      "source": "9to5Linux",
+      "sourceUrl": "https://9to5linux.com",
+      "url": "https://9to5linux.com/new-raspberry-pi-os-release-brings-quality-of-life-improvements-and-fixes",
+      "date": "2026-11-30T15:02:38.000Z",
+      "readTime": 3,
+      "tags": [
+        "9to5Linux",
+        "ядро"
+      ],
+      "curated": false
+    },
+    {
+      "id": "auto-5d2d5a3c5da8",
+      "title": "code.opensuse.org shutting down",
+      "excerpt": "The <a href=\"https://lwn.net/ml/all/bc-6b0c7500-15-192bd740@71155287\">announcement</a> of the shutdown of the <a href=\"https://code.opensuse.org/\">code.opensuse.org</a> forge system has gone out, with an effective date…",
+      "lede": "The <a href=\"https://lwn.net/ml/all/bc-6b0c7500-15-192bd740@71155287\">announcement</a> of the shutdown of the <a href=\"https://code.opensuse.org/\">code.opensuse.org</a> forge system has gone out, with an effective date of December&#160;7. \"<q>It has long been in violation of our policy, and is likely already of limited usefulness to the…",
+      "points": [],
+      "category": "security",
+      "source": "LWN.net",
+      "sourceUrl": "https://lwn.net",
+      "url": "https://lwn.net/Articles/1110585",
+      "date": "2026-11-30T14:53:14.000Z",
+      "readTime": 3,
+      "tags": [
+        "LWN",
+        "безопасность"
+      ],
+      "curated": false
+    },
+    {
+      "id": "auto-3b656a1a0614",
+      "title": "AMD Server Performance Up 200x Geo Mean & 13,402x Peak In Under 20 Years: Opteron vs. 6th Gen EPYC Benchmarks",
+      "excerpt": "Last week I published benchmarks looking at how the new 6th Gen AMD EPYC \"Venice\" performance compares to the original 1st Gen EPYC \"Naples\". That was around 12x faster on a geo mean basis while in cases like AI was as…",
+      "lede": "Last week I published benchmarks looking at how the new 6th Gen AMD EPYC \"Venice\" performance compares to the original 1st Gen EPYC \"Naples\". That was around 12x faster on a geo mean basis while in cases like AI was as much as 133x faster. Curiosity got the best of me so I reassembled some old AMD Opteron server hardware that's nearly…",
+      "points": [],
+      "category": "hardware",
+      "source": "Phoronix",
+      "sourceUrl": "https://www.phoronix.com",
+      "url": "https://www.phoronix.com/review/amd-opteron-epyc-zen6",
+      "date": "2026-11-30T14:40:00.000Z",
+      "readTime": 3,
+      "tags": [
+        "Phoronix",
+        "железо"
+      ],
+      "curated": false
+    },
+    {
+      "id": "auto-146eb6dd749a",
+      "title": "Raspberry Pi OS Turns To Daily ISO Releases Due To All The AI-Generated Security Issues",
+      "excerpt": "Raspberry Pi used to issue new ISO release images every few months but due to the surge of security issues being reported across the open-source landscape due to AI/LLMs, the release images will now be updated on a…",
+      "lede": "Raspberry Pi used to issue new ISO release images every few months but due to the surge of security issues being reported across the open-source landscape due to AI/LLMs, the release images will now be updated on a daily basis. There will also be no web browser pre-seeded in the install images either to reduce the scope and footprint...",
+      "points": [],
+      "category": "security",
+      "source": "Phoronix",
+      "sourceUrl": "https://www.phoronix.com",
+      "url": "https://www.phoronix.com/news/Raspberry-Pi-OS-Daily-ISOs",
+      "date": "2026-11-30T14:25:01.000Z",
+      "readTime": 3,
+      "tags": [
+        "Phoronix",
+        "безопасность"
+      ],
+      "curated": false
+    },
+    {
+      "id": "auto-5028901f09e1",
+      "title": "Three stable kernels for Monday",
+      "excerpt": "<p>Greg Kroah-Hartman has released the <a href=\"https://lwn.net/Articles/1110573/\">7.3.7</a>, <a href=\"https://lwn.net/Articles/1110574/\">6.18.66</a>, and <a href=\"https://lwn.net/Articles/1110575/\">6.12.120</a> stable…",
+      "lede": "<p>Greg Kroah-Hartman has released the <a href=\"https://lwn.net/Articles/1110573/\">7.3.7</a>, <a href=\"https://lwn.net/Articles/1110574/\">6.18.66</a>, and <a href=\"https://lwn.net/Articles/1110575/\">6.12.120</a> stable kernels. Each has more than 800 patches throughout the tree; users are advised to upgrade.</p> <p></p>",
+      "points": [],
+      "category": "gaming",
+      "source": "LWN.net",
+      "sourceUrl": "https://lwn.net",
+      "url": "https://lwn.net/Articles/1109665",
+      "date": "2026-11-30T13:59:27.000Z",
+      "readTime": 3,
+      "tags": [
+        "LWN",
+        "игры"
+      ],
+      "curated": false
+    },
+    {
+      "id": "auto-1825be19a3af",
+      "title": "Should you help Mattia or not in GTA 6?",
+      "excerpt": "Forgive and forget or hold a grudge.",
+      "lede": "Forgive and forget or hold a grudge.",
+      "points": [],
+      "category": "gaming",
+      "source": "PC Gamer",
+      "sourceUrl": "https://www.pcgamer.com",
+      "url": "https://www.pcgamer.com/games/grand-theft-auto/gta-6-help-mattia-vc-baby",
+      "date": "2026-11-30T13:51:48.000Z",
+      "readTime": 2,
+      "tags": [
+        "PC Gamer",
+        "игры"
+      ],
+      "curated": false
+    },
+    {
+      "id": "auto-8dc83a3d5f25",
+      "title": "Linux 7.5 On Track For Landing Initial Tenstorrent Atlantis Platform Support",
+      "excerpt": "Tenstorrent Atlantis as the RISC-V platform with an eight-core Ascalon-X RVA23-compliant CPU cluster manufactured on a 12nm TSMC process with a 50 Watt TDP is on track to see mainline Linux kernel support with the…",
+      "lede": "Tenstorrent Atlantis as the RISC-V platform with an eight-core Ascalon-X RVA23-compliant CPU cluster manufactured on a 12nm TSMC process with a 50 Watt TDP is on track to see mainline Linux kernel support with the upcoming Linux 7.5 kernel. The appropriate Device Tree patches for the Tenstorrent Atlantis have worked their way into the…",
+      "points": [],
+      "category": "kernel",
+      "source": "Phoronix",
+      "sourceUrl": "https://www.phoronix.com",
+      "url": "https://www.phoronix.com/news/Tenstorrent-Atlantis-Linux-DT",
+      "date": "2026-11-30T13:46:30.000Z",
+      "readTime": 3,
+      "tags": [
+        "Phoronix",
+        "ядро"
+      ],
+      "curated": false
+    },
+    {
+      "id": "auto-7ee4dbc47862",
+      "title": "Security updates for Monday",
+      "excerpt": "Security updates have been issued by <b>Debian</b> (chromium, cifs-utils, cups, dnsdist, ironic, libdbi-perl, libde265, libzstd, patch, postfixadmin, rails, request-tracker5, roundcube, ruby-rmagick, symfony, and zlib),…",
+      "lede": "Security updates have been issued by <b>Debian</b> (chromium, cifs-utils, cups, dnsdist, ironic, libdbi-perl, libde265, libzstd, patch, postfixadmin, rails, request-tracker5, roundcube, ruby-rmagick, symfony, and zlib), <b>Fedora</b> (assimp, bcftools, caddy, clamav, cri-o1.37, criu, erlang-cowboy, flatpak, ghostscript, htslib,…",
+      "points": [],
+      "category": "security",
+      "source": "LWN.net",
+      "sourceUrl": "https://lwn.net",
+      "url": "https://lwn.net/Articles/1110572",
+      "date": "2026-11-30T13:45:03.000Z",
+      "readTime": 3,
+      "tags": [
+        "LWN",
+        "безопасность"
+      ],
+      "curated": false
+    },
+    {
+      "id": "auto-eaa4d5936db0",
+      "title": "Should you call Valentina or wait in GTA 6?",
+      "excerpt": "Push for the deal to be concluded or bide your time.",
+      "lede": "Push for the deal to be concluded or bide your time.",
+      "points": [],
+      "category": "gaming",
+      "source": "PC Gamer",
+      "sourceUrl": "https://www.pcgamer.com",
+      "url": "https://www.pcgamer.com/games/grand-theft-auto/gta-6-call-valentina-or-wait",
+      "date": "2026-11-30T13:42:55.000Z",
+      "readTime": 2,
+      "tags": [
+        "PC Gamer",
+        "игры"
+      ],
+      "curated": false
+    },
+    {
+      "id": "auto-7d2a37accdd1",
+      "title": "Here's the Dawn of War 4 release time for your region",
+      "excerpt": "Return to Kronos 20 years later.",
+      "lede": "Return to Kronos 20 years later.",
+      "points": [],
+      "category": "gaming",
+      "source": "PC Gamer",
+      "sourceUrl": "https://www.pcgamer.com",
+      "url": "https://www.pcgamer.com/games/strategy/dawn-of-war-4-release-date-launch-times",
+      "date": "2026-11-30T13:32:54.000Z",
+      "readTime": 2,
+      "tags": [
+        "PC Gamer",
+        "игры"
+      ],
+      "curated": false
+    },
+    {
+      "id": "auto-e34bbdad77a5",
+      "title": "openSUSE 2026 board election results",
+      "excerpt": "<p>The openSUSE Project has <a href=\"https://news.opensuse.org/2026/11/27/opensuse-board-election-2026-results/\">announced the results</a> of its recent board election. There were five candidates for three open seats;…",
+      "lede": "<p>The openSUSE Project has <a href=\"https://news.opensuse.org/2026/11/27/opensuse-board-election-2026-results/\">announced the results</a> of its recent board election. There were five candidates for three open seats; the winners are Ihno Krumreich, Jeff Mahoney, and Martin Pluskal. 548 members of the openSUSE Project were eligible to…",
+      "points": [],
+      "category": "distro",
+      "source": "LWN.net",
+      "sourceUrl": "https://lwn.net",
+      "url": "https://lwn.net/Articles/1110329",
+      "date": "2026-11-30T13:30:24.000Z",
+      "readTime": 3,
+      "tags": [
+        "LWN",
+        "дистрибутивы"
+      ],
+      "curated": false
+    },
+    {
+      "id": "auto-737005c69634",
+      "title": "\"Nobody's forcing anybody to build anything they don't want to\", Bethesda exec says in latest attempt to suggest everything's hunky dory amid Xbox's layoff-heavy overhaul",
+      "excerpt": "Everything's fine. It's all cool. You really should relax. \"Nobody's forcing anybody to build anything they don't want to\". Some of these are things you might feasibly say to a person if you were, for example pointing a…",
+      "lede": "Everything's fine. It's all cool. You really should relax. \"Nobody's forcing anybody to build anything they don't want to\". Some of these are things you might feasibly say to a person if you were, for example pointing a gun at them and gesturing towards some unassembled flat pack furniture. One of them is a thing Bethesda president Jill…",
+      "points": [],
+      "category": "gaming",
+      "source": "Rock Paper Shotgun",
+      "sourceUrl": "https://www.rockpapershotgun.com",
+      "url": "https://www.rockpapershotgun.com/nobodys-forcing-anybody-to-build-anything-they-dont-want-to-bethesda-exec-says-in-latest-attempt-to-suggest-everythings-hunky-dory-amid-xboxs-layoff-heavy-overhaul",
+      "date": "2026-11-30T13:30:00.000Z",
+      "readTime": 3,
+      "tags": [
+        "RPS",
+        "игры"
+      ],
+      "curated": false
+    },
+    {
+      "id": "auto-d2a301245946",
+      "title": "FreeRDP 3.34 Adds Experimental AV2 & HEVC Codec Support",
+      "excerpt": "FreeRDP 3.34 is out today as a major update to this open-source Remote Desktop Protocol (RDP) implementation that works across platforms with both client and server functionality...",
+      "lede": "FreeRDP 3.34 is out today as a major update to this open-source Remote Desktop Protocol (RDP) implementation that works across platforms with both client and server functionality...",
+      "points": [],
+      "category": "kernel",
+      "source": "Phoronix",
+      "sourceUrl": "https://www.phoronix.com",
+      "url": "https://www.phoronix.com/news/FreeRDP-3.34-Released",
+      "date": "2026-11-30T12:57:46.000Z",
+      "readTime": 3,
+      "tags": [
+        "Phoronix",
+        "ядро"
+      ],
+      "curated": false
+    },
+    {
+      "id": "auto-9eb3b3aa372b",
+      "title": "This week in PC games: Dawn of War 4, Nightdive's Thief remaster, Rayman Legends Retold and a potentially murderous birthday party",
+      "excerpt": "As we enter December, it has become apparent that no, tiny nubs of plasticky chocolate pinched out of a cardboard slab do not provide the Maw with adequate nourishment. Sorry, Mr. Cadbury, we tried but... well, in you…",
+      "lede": "As we enter December, it has become apparent that no, tiny nubs of plasticky chocolate pinched out of a cardboard slab do not provide the Maw with adequate nourishment. Sorry, Mr. Cadbury, we tried but... well, in you go. What’s that? Stop screaming, man. Games? In the stomach acid? Why, of course. It’s been an entire week so it’d…",
+      "points": [],
+      "category": "gaming",
+      "source": "Rock Paper Shotgun",
+      "sourceUrl": "https://www.rockpapershotgun.com",
+      "url": "https://www.rockpapershotgun.com/this-week-in-pc-games-dawn-of-war-4-nightdives-thief-remaster-rayman-legends-retold-and-a-potentially-murderous-birthday-party",
+      "date": "2026-11-30T12:43:00.000Z",
+      "readTime": 3,
+      "tags": [
+        "RPS",
+        "игры"
+      ],
+      "curated": false
+    },
+    {
+      "id": "auto-4189659b7782",
+      "title": "Linux 7.5 To Introduce \"slab_tiny\" Boot Option For Systems With Extremely Limited RAM",
+      "excerpt": "A few months back the \"slub_tiny\" boot option was proposed for systems with very limited amounts of RAM as an alternative to the existing CONFIG_SLUB_TINY Kconfig build option. That feature is now expected to be…",
+      "lede": "A few months back the \"slub_tiny\" boot option was proposed for systems with very limited amounts of RAM as an alternative to the existing CONFIG_SLUB_TINY Kconfig build option. That feature is now expected to be submitted for the upcoming Linux 7.5 kernel cycle...",
+      "points": [],
+      "category": "kernel",
+      "source": "Phoronix",
+      "sourceUrl": "https://www.phoronix.com",
+      "url": "https://www.phoronix.com/news/Linux-7.5-Slab-Tiny",
+      "date": "2026-11-30T11:23:42.000Z",
+      "readTime": 3,
+      "tags": [
+        "Phoronix",
+        "ядро"
       ],
       "curated": false
     },
@@ -256,38 +1120,20 @@
       "curated": false
     },
     {
-      "id": "auto-51df45b45ed0",
-      "title": "Cate Blanchett, Olivia Colman and Kate Winslet Among Actors Urging U.K. Government to Tackle ‘Malicious’ AI Deepfakes",
-      "excerpt": "A number of actors have joined a call urging the British government to introduce “personality rights” to prevent the malicious use of AI deepfakes, a growing concern from within the entertainment industry and beyond.…",
-      "lede": "A number of actors have joined a call urging the British government to introduce “personality rights” to prevent the malicious use of AI deepfakes, a growing concern from within the entertainment industry and beyond. According to the open letter to culture secretary Lisa Nandy from actors’ union Equity, AI companies have “engaged in the…",
+      "id": "auto-7fac571c4cd0",
+      "title": "4MLinux 53.0 Released with Mesa 26.1, 4MLinux Firewall Improvements, and More",
+      "excerpt": "4MLinux 53.0 distribution is now available for download with improved support for legacy Intel graphics cards, an improved 4MLinux Firewall, and updated components. The post 4MLinux 53.0 Released with Mesa 26.1, 4MLinux…",
+      "lede": "4MLinux 53.0 distribution is now available for download with improved support for legacy Intel graphics cards, an improved 4MLinux Firewall, and updated components. The post 4MLinux 53.0 Released with Mesa 26.1, 4MLinux Firewall Improvements, and More appeared first on 9to5Linux - do not reproduce this article without permission. This…",
       "points": [],
-      "category": "cinema",
-      "source": "Variety",
-      "sourceUrl": "https://variety.com",
-      "url": "https://variety.com/2026/film/news/cate-blanchett-olivia-colman-kate-winslet-uk-ai-deepfakes-1236960721",
-      "date": "2026-11-30T10:33:17.000Z",
+      "category": "kernel",
+      "source": "9to5Linux",
+      "sourceUrl": "https://9to5linux.com",
+      "url": "https://9to5linux.com/4mlinux-53-0-released-with-mesa-26-1-4mlinux-firewall-improvements-and-more",
+      "date": "2026-11-30T10:24:39.000Z",
       "readTime": 3,
       "tags": [
-        "Variety",
-        "кино"
-      ],
-      "curated": false
-    },
-    {
-      "id": "auto-e4bf578c2aa5",
-      "title": "Inside Indonesia’s Next Wave: The 2027 Films to Watch, From Joko Anwar’s ‘Satan’s Slaves 3’ to Kamila Andini’s ‘Moonflower’",
-      "excerpt": "Horror still drives Indonesia’s 2027 slate. A Chinese hopping corpse, a locust-summoning spirit, parasitic aliens and the roots of Joko Anwar’s Satan worshippers all show up in the year’s lineup. But the country’s…",
-      "lede": "Horror still drives Indonesia’s 2027 slate. A Chinese hopping corpse, a locust-summoning spirit, parasitic aliens and the roots of Joko Anwar’s Satan worshippers all show up in the year’s lineup. But the country’s filmmakers are also turning to grief dramas, teen ensembles, a fairy-tale family adventure and a third outing for its…",
-      "points": [],
-      "category": "cinema",
-      "source": "Variety",
-      "sourceUrl": "https://variety.com",
-      "url": "https://variety.com/2026/film/markets-festivals/inside-indonesia-next-wave-2027-films-joko-anwar-edwin-1236960656",
-      "date": "2026-11-30T10:30:00.000Z",
-      "readTime": 3,
-      "tags": [
-        "Variety",
-        "кино"
+        "9to5Linux",
+        "ядро"
       ],
       "curated": false
     },
@@ -306,762 +1152,6 @@
       "tags": [
         "RPS",
         "игры"
-      ],
-      "curated": false
-    },
-    {
-      "id": "auto-5bf0f81f2729",
-      "title": "The first itch.io Showcase featured lots of great indie games - here's the full rundown",
-      "excerpt": "Everyone is doing a showcase now, so even the indie store itch.io got in on the action to highlights some interesting looking games.<p><img…",
-      "lede": "Everyone is doing a showcase now, so even the indie store itch.io got in on the action to highlights some interesting looking games.<p><img src=\"https://www.gamingonlinux.com/uploads/articles/tagline_images/577407552id30304gol.webp\" alt /></p><p>Read the full article on <a…",
-      "points": [],
-      "category": "gaming",
-      "source": "GamingOnLinux",
-      "sourceUrl": "https://www.gamingonlinux.com",
-      "url": "https://www.gamingonlinux.com/2026/11/the-first-itch-io-showcase-featured-lots-of-great-indie-games-heres-the-full-rundown",
-      "date": "2026-11-30T10:16:38.000Z",
-      "readTime": 3,
-      "tags": [
-        "GamingOnLinux",
-        "игры"
-      ],
-      "curated": false
-    },
-    {
-      "id": "auto-6cd02a98ec7f",
-      "title": "Расширенная версия модификации «Хроники Миртаны: Архолос» для Gothic II выйдет 21 декабря — трейлер",
-      "excerpt": "Нововведений будет много, в том числе дополнительные квесты. <img src=\"https://leonardo.osnova.io/477f6a25-2ba8-5a64-aa9d-bf4ffe200987/-/resize/1300/\" width=\"1280\" height=\"720\" alt />",
-      "lede": "Нововведений будет много, в том числе дополнительные квесты. <img src=\"https://leonardo.osnova.io/477f6a25-2ba8-5a64-aa9d-bf4ffe200987/-/resize/1300/\" width=\"1280\" height=\"720\" alt />",
-      "points": [],
-      "category": "gaming",
-      "source": "DTF",
-      "sourceUrl": "https://dtf.ru",
-      "url": "https://dtf.ru/games/5444805-modifikatsiya-khroniki-mirtany-arholos-dlya-gothic-ii?from=rss",
-      "date": "2026-11-30T09:42:56.000Z",
-      "readTime": 2,
-      "tags": [
-        "DTF",
-        "игры"
-      ],
-      "curated": false
-    },
-    {
-      "id": "auto-088089933b71",
-      "title": "‘Outlander’ Star Sam Heughan Joins ‘Lord of the Rings: The Hunt for Gollum’",
-      "excerpt": "Now that “Outlander” is over, Sam Heughan is heading to Middle-Earth. Warner Bros. revealed via social media on Monday that the Scottish actor has joined the cast of Andy Serkis’ upcoming “The Lord of the Rings: The…",
-      "lede": "Now that “Outlander” is over, Sam Heughan is heading to Middle-Earth. Warner Bros. revealed via social media on Monday that the Scottish actor has joined the cast of Andy Serkis’ upcoming “The Lord of the Rings: The Hunt for Gollum,” which wrapped production four days ago. Heughan is playing Berric, one of the last woodmen […]",
-      "points": [],
-      "category": "cinema",
-      "source": "Variety",
-      "sourceUrl": "https://variety.com",
-      "url": "https://variety.com/2026/film/global/sam-heughan-lord-of-the-rings-the-hunt-for-gollum-cast-1236960719",
-      "date": "2026-11-30T09:39:53.000Z",
-      "readTime": 3,
-      "tags": [
-        "Variety",
-        "кино"
-      ],
-      "curated": false
-    },
-    {
-      "id": "auto-2dbd708d310e",
-      "title": "Ask HN: Apple suspended my dev account 69 days ago and no human will respond",
-      "excerpt": "I'm an independent iOS developer. On September 22, 2026, 44 minutes after an update of my app finished processing, Apple suspended my Apple Developer Program membership. The email said my business \"might involve dealing…",
-      "lede": "I'm an independent iOS developer. On September 22, 2026, 44 minutes after an update of my app finished processing, Apple suspended my Apple Developer Program membership. The email said my business \"might involve dealing with or transacting with digital assets\" because I'm \"located in the Russian Federation or the Republic of Belarus\".…",
-      "points": [],
-      "category": "tech",
-      "source": "Hacker News",
-      "sourceUrl": "https://news.ycombinator.com",
-      "url": "https://news.ycombinator.com/item?id=50697631",
-      "date": "2026-11-30T09:28:41.000Z",
-      "readTime": 3,
-      "tags": [
-        "HN",
-        "технологии"
-      ],
-      "curated": false
-    },
-    {
-      "id": "auto-7ba55dc17f9b",
-      "title": "Team Cherry (Hollow Knight) launches a publishing label with three new games coming to Linux",
-      "excerpt": "Team Cherry recently revealed the launch date for Hollow Knight: Silksong - Sea of Sorrow but they also showed off some amazing looking indie games.<p><img…",
-      "lede": "Team Cherry recently revealed the launch date for Hollow Knight: Silksong - Sea of Sorrow but they also showed off some amazing looking indie games.<p><img src=\"https://www.gamingonlinux.com/uploads/articles/tagline_images/1429291998id30303gol.webp\" alt /></p><p>Read the full article on <a…",
-      "points": [],
-      "category": "gaming",
-      "source": "GamingOnLinux",
-      "sourceUrl": "https://www.gamingonlinux.com",
-      "url": "https://www.gamingonlinux.com/2026/11/team-cherry-hollow-knight-launches-a-publishing-label-with-three-new-games-coming-to-linux",
-      "date": "2026-11-30T09:22:00.000Z",
-      "readTime": 3,
-      "tags": [
-        "GamingOnLinux",
-        "игры"
-      ],
-      "curated": false
-    },
-    {
-      "id": "auto-db4ea10a6981",
-      "title": "AWS Launches Quick Docs, Sheets and Slides",
-      "excerpt": "Article URL: https://www.aboutamazon.com/news/aws/aws-quick-ai-for-work Comments URL: https://news.ycombinator.com/item?id=50697450 Points: 23 # Comments: 11",
-      "lede": "Article URL: https://www.aboutamazon.com/news/aws/aws-quick-ai-for-work Comments URL: https://news.ycombinator.com/item?id=50697450 Points: 23 # Comments: 11",
-      "points": [],
-      "category": "tech",
-      "source": "Hacker News",
-      "sourceUrl": "https://news.ycombinator.com",
-      "url": "https://www.aboutamazon.com/news/aws/aws-quick-ai-for-work",
-      "date": "2026-11-30T09:02:38.000Z",
-      "readTime": 2,
-      "tags": [
-        "HN",
-        "технологии"
-      ],
-      "curated": false
-    },
-    {
-      "id": "auto-e420a9bc196b",
-      "title": "The awesome looking vehicle combat game FUMES just added a big \"kinda\" Rally update",
-      "excerpt": "With some fun retro visuals and plenty of vehicle combat action, FUMES already looked really fun and now it's quite a bit bigger.<p><img…",
-      "lede": "With some fun retro visuals and plenty of vehicle combat action, FUMES already looked really fun and now it's quite a bit bigger.<p><img src=\"https://www.gamingonlinux.com/uploads/articles/tagline_images/1890015499id30301gol.webp\" alt /></p><p>Read the full article on <a…",
-      "points": [],
-      "category": "gaming",
-      "source": "GamingOnLinux",
-      "sourceUrl": "https://www.gamingonlinux.com",
-      "url": "https://www.gamingonlinux.com/2026/11/the-awesome-looking-vehicle-combat-game-fumes-just-added-a-big-kinda-rally-update",
-      "date": "2026-11-30T08:57:51.000Z",
-      "readTime": 3,
-      "tags": [
-        "GamingOnLinux",
-        "игры"
-      ],
-      "curated": false
-    },
-    {
-      "id": "auto-37d6b19b2a2c",
-      "title": "Indonesian and Malaysian Animation Leaders Tackle IP Continuity, Copyright and AI at JAFF Market",
-      "excerpt": "Indonesian and Malaysian animation producers, distributors and intellectual property experts gathered at JAFF Market in Yogyakarta, Indonesia, to discuss the challenges facing the industry at a time when animation is…",
-      "lede": "Indonesian and Malaysian animation producers, distributors and intellectual property experts gathered at JAFF Market in Yogyakarta, Indonesia, to discuss the challenges facing the industry at a time when animation is booming at the market. The panel, “Building a Sustainable & Competitive Animation Industry in Asia,” opened with Daryl…",
-      "points": [],
-      "category": "cinema",
-      "source": "Variety",
-      "sourceUrl": "https://variety.com",
-      "url": "https://variety.com/2026/film/markets-festivals/indonesian-malaysian-animation-chiefs-tackle-ip-ai-jaff-market-1236960715",
-      "date": "2026-11-30T08:47:36.000Z",
-      "readTime": 3,
-      "tags": [
-        "Variety",
-        "кино"
-      ],
-      "curated": false
-    },
-    {
-      "id": "auto-85f9a7e55d8f",
-      "title": "Quiet Rehabilitation is a new Half-Life 2 free expansion mod for Nova Prospekt",
-      "excerpt": "Nova Prospekt gets expanded in the new free Steam mod Quiet Rehabilitation for Half-Life 2.<p><img src=\"https://www.gamingonlinux.com/uploads/articles/tagline_images/448326201id30300gol.webp\" alt /></p><p>Read the full…",
-      "lede": "Nova Prospekt gets expanded in the new free Steam mod Quiet Rehabilitation for Half-Life 2.<p><img src=\"https://www.gamingonlinux.com/uploads/articles/tagline_images/448326201id30300gol.webp\" alt /></p><p>Read the full article on <a…",
-      "points": [],
-      "category": "gaming",
-      "source": "GamingOnLinux",
-      "sourceUrl": "https://www.gamingonlinux.com",
-      "url": "https://www.gamingonlinux.com/2026/11/quiet-rehabilitation-is-a-new-half-life-2-free-expansion-mod-for-nova-prospekt",
-      "date": "2026-11-30T08:45:48.000Z",
-      "readTime": 3,
-      "tags": [
-        "GamingOnLinux",
-        "игры"
-      ],
-      "curated": false
-    },
-    {
-      "id": "auto-370d4cd26db7",
-      "title": "AI Microdramas Still Need Human Hands, MNC and CapCut Execs Say at JAFF Market",
-      "excerpt": "AI can speed up microdrama production, but people still have to stay in charge of it, executives from Indonesian media group MNC and ByteDance’s video-editing app CapCut said at JAFF Market in Yogyakarta. Thaleb…",
-      "lede": "AI can speed up microdrama production, but people still have to stay in charge of it, executives from Indonesian media group MNC and ByteDance’s video-editing app CapCut said at JAFF Market in Yogyakarta. Thaleb Wahyudi, head of AI production at MNC Digital Entertainment, the digital arm of Indonesian conglomerate MNC Group, spoke on the…",
-      "points": [],
-      "category": "cinema",
-      "source": "Variety",
-      "sourceUrl": "https://variety.com",
-      "url": "https://variety.com/2026/film/markets-festivals/ai-microdramas-need-human-hands-mnc-capcut-execs-1236960711",
-      "date": "2026-11-30T08:32:31.000Z",
-      "readTime": 3,
-      "tags": [
-        "Variety",
-        "кино"
-      ],
-      "curated": false
-    },
-    {
-      "id": "auto-878d16c99896",
-      "title": "Worth keeping an eye on - Mondrayn is a grim JRPG with survival elements",
-      "excerpt": "Mondrayn is a grim JRPG with survival elements where dying doesn't mean the end of your suffering.<p><img src=\"https://www.gamingonlinux.com/uploads/articles/tagline_images/389361935id30299gol.webp\" alt /></p><p>Read…",
-      "lede": "Mondrayn is a grim JRPG with survival elements where dying doesn't mean the end of your suffering.<p><img src=\"https://www.gamingonlinux.com/uploads/articles/tagline_images/389361935id30299gol.webp\" alt /></p><p>Read the full article on <a…",
-      "points": [],
-      "category": "gaming",
-      "source": "GamingOnLinux",
-      "sourceUrl": "https://www.gamingonlinux.com",
-      "url": "https://www.gamingonlinux.com/2026/11/worth-keeping-an-eye-on-mondrayn-is-a-grim-jrpg-with-survival-elements",
-      "date": "2026-11-30T08:29:40.000Z",
-      "readTime": 3,
-      "tags": [
-        "GamingOnLinux",
-        "игры"
-      ],
-      "curated": false
-    },
-    {
-      "id": "auto-678f1094c5b6",
-      "title": "Игроки не смогут убить ксеноморфа в Alien: Isolation 2 — как и в первой части",
-      "excerpt": "Разработчики также привели примеры того, как погодные условия скажутся на взаимодействии с окружением. <img src=\"https://leonardo.osnova.io/e01af47d-4014-5cda-b7c9-4f4faf06a9fa/-/resize/1300/\" width=\"1280\" height=\"900\"…",
-      "lede": "Разработчики также привели примеры того, как погодные условия скажутся на взаимодействии с окружением. <img src=\"https://leonardo.osnova.io/e01af47d-4014-5cda-b7c9-4f4faf06a9fa/-/resize/1300/\" width=\"1280\" height=\"900\" alt />",
-      "points": [],
-      "category": "gaming",
-      "source": "DTF",
-      "sourceUrl": "https://dtf.ru",
-      "url": "https://dtf.ru/games/5444637-ksenomorf-v-alien-isolation-2-nelzya-ubit?from=rss",
-      "date": "2026-11-30T08:28:52.000Z",
-      "readTime": 2,
-      "tags": [
-        "DTF",
-        "игры"
-      ],
-      "curated": false
-    },
-    {
-      "id": "auto-56358916fbc8",
-      "title": "Indonesian Women Filmmakers Share Their Industry Origin Stories at Jogja-Netpac Asian Film Festival",
-      "excerpt": "Three Indonesian women working in film told a mostly female, mostly student audience how they found their way into the industry at a panel held by the 21st Jogja-Netpac Asian Film Festival’s Education program in…",
-      "lede": "Three Indonesian women working in film told a mostly female, mostly student audience how they found their way into the industry at a panel held by the 21st Jogja-Netpac Asian Film Festival’s Education program in Yogyakarta. Titled “Facing Obstacles, Building Resilience,” the session was organized with Wahana Edukasi and Perempuan Dalam…",
-      "points": [],
-      "category": "cinema",
-      "source": "Variety",
-      "sourceUrl": "https://variety.com",
-      "url": "https://variety.com/2026/film/festivals/indonesian-women-filmmakers-origin-stories-jogja-netpac-1236960708",
-      "date": "2026-11-30T08:25:16.000Z",
-      "readTime": 3,
-      "tags": [
-        "Variety",
-        "кино"
-      ],
-      "curated": false
-    },
-    {
-      "id": "auto-431978ff2361",
-      "title": "Rebel Talos looks like a bullet heaven to watch for mecha fans",
-      "excerpt": "Build up a powerful mecha as you slice through the hordes in the upcoming Rebel Talos.<p><img src=\"https://www.gamingonlinux.com/uploads/articles/tagline_images/1920156469id30298gol.webp\" alt /></p><p>Read the full…",
-      "lede": "Build up a powerful mecha as you slice through the hordes in the upcoming Rebel Talos.<p><img src=\"https://www.gamingonlinux.com/uploads/articles/tagline_images/1920156469id30298gol.webp\" alt /></p><p>Read the full article on <a…",
-      "points": [],
-      "category": "gaming",
-      "source": "GamingOnLinux",
-      "sourceUrl": "https://www.gamingonlinux.com",
-      "url": "https://www.gamingonlinux.com/2026/11/rebel-talos-looks-like-a-bullet-heaven-to-watch-for-mecha-fans",
-      "date": "2026-11-30T08:20:52.000Z",
-      "readTime": 3,
-      "tags": [
-        "GamingOnLinux",
-        "игры"
-      ],
-      "curated": false
-    },
-    {
-      "id": "auto-cf221ed383a7",
-      "title": "Run your first local AI model on Fedora with Ollama",
-      "excerpt": "A beginner guide to running a local AI model on Fedora Linux: install Ollama, check whether it uses your CPU or GPU, fix nonsense output, and try the Pi agent.",
-      "lede": "A beginner guide to running a local AI model on Fedora Linux: install Ollama, check whether it uses your CPU or GPU, fix nonsense output, and try the Pi agent.",
-      "points": [],
-      "category": "hardware",
-      "source": "Fedora Magazine",
-      "sourceUrl": "https://fedoramagazine.org",
-      "url": "https://fedoramagazine.org/run-local-ai-model-fedora-ollama",
-      "date": "2026-11-30T08:00:00.000Z",
-      "readTime": 3,
-      "tags": [
-        "Fedora",
-        "железо"
-      ],
-      "curated": false
-    },
-    {
-      "id": "auto-9c8ab8daa454",
-      "title": "Хендерсон: Ubisoft отменила ремейк одной из частей Assassin's Creed",
-      "excerpt": "Прежде в компании упоминали, что в активном производстве нет новых переосмыслений игр франшизы. <img src=\"https://leonardo.osnova.io/a1330b94-3e41-53fa-9459-ee54a8d28c2a/-/resize/1300/\" width=\"1280\" height=\"720\" alt />",
-      "lede": "Прежде в компании упоминали, что в активном производстве нет новых переосмыслений игр франшизы. <img src=\"https://leonardo.osnova.io/a1330b94-3e41-53fa-9459-ee54a8d28c2a/-/resize/1300/\" width=\"1280\" height=\"720\" alt />",
-      "points": [],
-      "category": "gaming",
-      "source": "DTF",
-      "sourceUrl": "https://dtf.ru",
-      "url": "https://dtf.ru/games/5444635-henderson-ubisoft-otmenila-remeik-assassins-creed?from=rss",
-      "date": "2026-11-30T07:59:27.000Z",
-      "readTime": 2,
-      "tags": [
-        "DTF",
-        "игры"
-      ],
-      "curated": false
-    },
-    {
-      "id": "auto-b4604c226d08",
-      "title": "GE-Proton 11-15 out with DXVK v3.2 and numerous bug fixes for Windows games on SteamOS / Linux",
-      "excerpt": "GE-Proton 11-15 is the latest release now available for the popular community maintained compatibility layer to run more games on SteamOS / Linux.<p><img…",
-      "lede": "GE-Proton 11-15 is the latest release now available for the popular community maintained compatibility layer to run more games on SteamOS / Linux.<p><img src=\"https://www.gamingonlinux.com/uploads/tagline_gallery/ge-proton_gol2.webp\" alt /></p><p>Read the full article on <a…",
-      "points": [],
-      "category": "gaming",
-      "source": "GamingOnLinux",
-      "sourceUrl": "https://www.gamingonlinux.com",
-      "url": "https://www.gamingonlinux.com/2026/11/ge-proton-11-15-out-with-dxvk-v3-2-and-numerous-bug-fixes-for-windows-games-on-steamos-linux",
-      "date": "2026-11-30T07:58:44.000Z",
-      "readTime": 3,
-      "tags": [
-        "GamingOnLinux",
-        "игры"
-      ],
-      "curated": false
-    },
-    {
-      "id": "auto-3398ff5c48de",
-      "title": "Глава Bethesda Softworks заявил, что в компании «никого не заставляют заниматься тем, чем они не хотят»",
-      "excerpt": "Несмотря на то, что Obsidian поручили делать спин-офф Fallout вместо сиквела Avowed. <img src=\"https://leonardo.osnova.io/67e0f165-a382-5444-961c-ba60bc18c99f/-/resize/1300/\" width=\"1280\" height=\"720\" alt />",
-      "lede": "Несмотря на то, что Obsidian поручили делать спин-офф Fallout вместо сиквела Avowed. <img src=\"https://leonardo.osnova.io/67e0f165-a382-5444-961c-ba60bc18c99f/-/resize/1300/\" width=\"1280\" height=\"720\" alt />",
-      "points": [],
-      "category": "general",
-      "source": "DTF",
-      "sourceUrl": "https://dtf.ru",
-      "url": "https://dtf.ru/gameindustry/5444581-bethesda-softworks-o-svobode-vybora-sotrudnikov?from=rss",
-      "date": "2026-11-30T07:26:20.000Z",
-      "readTime": 2,
-      "tags": [
-        "DTF",
-        "в мире"
-      ],
-      "curated": false
-    },
-    {
-      "id": "auto-103c0f6074d1",
-      "title": "«Голодные игры: Рассвет жатвы» собрали 419 миллионов долларов за десять дней после выхода — больше, чем «Баллада о змеях и певчих птицах» за весь прокат",
-      "excerpt": "Предыдущая часть в 2023-м получила около 362 миллионов. <img src=\"https://leonardo.osnova.io/a7a5d16e-6870-5ef4-8985-e3b4e8ca5921/-/resize/1300/\" width=\"1280\" height=\"900\" alt />",
-      "lede": "Предыдущая часть в 2023-м получила около 362 миллионов. <img src=\"https://leonardo.osnova.io/a7a5d16e-6870-5ef4-8985-e3b4e8ca5921/-/resize/1300/\" width=\"1280\" height=\"900\" alt />",
-      "points": [],
-      "category": "cinema",
-      "source": "DTF",
-      "sourceUrl": "https://dtf.ru",
-      "url": "https://dtf.ru/cinema/5444490-golodnye-igry-rassvet-zhatvy-lidiruet-v-boks-ofise-ssha?from=rss",
-      "date": "2026-11-30T07:00:51.000Z",
-      "readTime": 2,
-      "tags": [
-        "DTF",
-        "кино"
-      ],
-      "curated": false
-    },
-    {
-      "id": "auto-89713df2945b",
-      "title": "В сети появились скриншоты окружения киберпанк-экшена Last Sentinel",
-      "excerpt": "Прежде Tencent оказалась недовольна проектом. <img src=\"https://leonardo.osnova.io/c8b266a6-091d-5e33-b93f-77f7167854cc/-/resize/1300/\" width=\"1280\" height=\"900\" alt />",
-      "lede": "Прежде Tencent оказалась недовольна проектом. <img src=\"https://leonardo.osnova.io/c8b266a6-091d-5e33-b93f-77f7167854cc/-/resize/1300/\" width=\"1280\" height=\"900\" alt />",
-      "points": [],
-      "category": "gaming",
-      "source": "DTF",
-      "sourceUrl": "https://dtf.ru",
-      "url": "https://dtf.ru/games/5444504-skrinshoty-kiberpank-ekshena-last-sentinel?from=rss",
-      "date": "2026-11-30T06:47:17.000Z",
-      "readTime": 2,
-      "tags": [
-        "DTF",
-        "игры"
-      ],
-      "curated": false
-    },
-    {
-      "id": "auto-2f4e1ddf1871",
-      "title": "Keeping Rainer's Legacy Alive",
-      "excerpt": "<p>As many of you know, Rainer Grimm passed away more than a year ago. Being at Meeting C++ and seeing Cippi there, his absence is felt particularly deeply this time of year.</p> <figure> <a…",
-      "lede": "<p>As many of you know, Rainer Grimm passed away more than a year ago. Being at Meeting C++ and seeing Cippi there, his absence is felt particularly deeply this time of year.</p> <figure> <a href='//cukic.co/content/images/2026-11-cippi.jpg'><img src='//cukic.co/content/images-small/2026-11-cippi.jpg' alt='Cippi' /></a>…",
-      "points": [],
-      "category": "desktop",
-      "source": "Planet KDE",
-      "sourceUrl": "https://kde.org",
-      "url": "https://cukic.co/2026/11/24/modernes-cpp-variant",
-      "date": "2026-11-30T06:35:00.000Z",
-      "readTime": 3,
-      "tags": [
-        "KDE",
-        "рабочий стол"
-      ],
-      "curated": false
-    },
-    {
-      "id": "auto-39397149c74c",
-      "title": "JetBrains IDEs now use GPU rendering by default on Wayland",
-      "excerpt": "JetBrains has enabled GPU-accelerated rendering by default for its IDEs, including IntelliJ IDEA and PyCharm, when running natively on Wayland. Version 2026.3 uses Vulkan to move more drawing work to your GPU, rather…",
-      "lede": "JetBrains has enabled GPU-accelerated rendering by default for its IDEs, including IntelliJ IDEA and PyCharm, when running natively on Wayland. Version 2026.3 uses Vulkan to move more drawing work to your GPU, rather than your CPU, which has handled it by default since JetBrains’ first Wayland preview builds in 2024. This doesn’t affect…",
-      "points": [],
-      "category": "desktop",
-      "source": "OMG! Ubuntu",
-      "sourceUrl": "https://www.omgubuntu.co.uk",
-      "url": "https://www.omgubuntu.co.uk/2026/11/jetbrains-gpu-rendering-on-wayland",
-      "date": "2026-11-30T04:28:00.000Z",
-      "readTime": 3,
-      "tags": [
-        "OMG! Ubuntu",
-        "рабочий стол"
-      ],
-      "curated": false
-    },
-    {
-      "id": "auto-1f92615d98c5",
-      "title": "Emulator for Symbolics XL-1200 Lisp machine",
-      "excerpt": "Article URL: https://unya.github.io/xl1200-emu/ Comments URL: https://news.ycombinator.com/item?id=50695689 Points: 49 # Comments: 5",
-      "lede": "Article URL: https://unya.github.io/xl1200-emu/ Comments URL: https://news.ycombinator.com/item?id=50695689 Points: 49 # Comments: 5",
-      "points": [],
-      "category": "tech",
-      "source": "Hacker News",
-      "sourceUrl": "https://news.ycombinator.com",
-      "url": "https://unya.github.io/xl1200-emu",
-      "date": "2026-11-30T04:17:15.000Z",
-      "readTime": 2,
-      "tags": [
-        "HN",
-        "технологии"
-      ],
-      "curated": false
-    },
-    {
-      "id": "auto-1755576524d8",
-      "title": "Sudoku's Hidden Rule",
-      "excerpt": "Article URL: https://cyrusjavan.com/posts/solving-with-uniqueness/ Comments URL: https://news.ycombinator.com/item?id=50695539 Points: 265 # Comments: 118",
-      "lede": "Article URL: https://cyrusjavan.com/posts/solving-with-uniqueness/ Comments URL: https://news.ycombinator.com/item?id=50695539 Points: 265 # Comments: 118",
-      "points": [],
-      "category": "tech",
-      "source": "Hacker News",
-      "sourceUrl": "https://news.ycombinator.com",
-      "url": "https://cyrusjavan.com/posts/solving-with-uniqueness",
-      "date": "2026-11-30T03:49:48.000Z",
-      "readTime": 2,
-      "tags": [
-        "HN",
-        "технологии"
-      ],
-      "curated": false
-    },
-    {
-      "id": "auto-f09dcbe3bb0a",
-      "title": "Lessons from Charlie Munger's Harvard School Commencement Speech",
-      "excerpt": "Article URL: https://www.umr.io/blog/charlie-munger-harvard-speech Comments URL: https://news.ycombinator.com/item?id=50694650 Points: 88 # Comments: 33",
-      "lede": "Article URL: https://www.umr.io/blog/charlie-munger-harvard-speech Comments URL: https://news.ycombinator.com/item?id=50694650 Points: 88 # Comments: 33",
-      "points": [],
-      "category": "tech",
-      "source": "Hacker News",
-      "sourceUrl": "https://news.ycombinator.com",
-      "url": "https://www.umr.io/blog/charlie-munger-harvard-speech",
-      "date": "2026-11-30T01:40:11.000Z",
-      "readTime": 2,
-      "tags": [
-        "HN",
-        "технологии"
-      ],
-      "curated": false
-    },
-    {
-      "id": "auto-d1d0df374ff5",
-      "title": "I wouldn't hold my breath for The Elder Scrolls 6: Sentinel, but Todd Howard says, 'We are creating a lot of it at a really good clip, playing the game every day'",
-      "excerpt": "\"Here's the experience we want, do we feel we're getting it?\"",
-      "lede": "\"Here's the experience we want, do we feel we're getting it?\"",
-      "points": [],
-      "category": "gaming",
-      "source": "PC Gamer",
-      "sourceUrl": "https://www.pcgamer.com",
-      "url": "https://www.pcgamer.com/games/the-elder-scrolls/i-wouldnt-hold-my-breath-for-the-elder-scrolls-6-sentinel-but-todd-howard-says-we-are-creating-a-lot-of-it-at-a-really-good-clip-playing-the-game-every-day",
-      "date": "2026-11-30T01:23:19.000Z",
-      "readTime": 2,
-      "tags": [
-        "PC Gamer",
-        "игры"
-      ],
-      "curated": false
-    },
-    {
-      "id": "auto-6542b3c9f059",
-      "title": "Looped Models are Fast Multi-Token Predictors",
-      "excerpt": "Article URL: https://arxiv.org/abs/2611.33896 Comments URL: https://news.ycombinator.com/item?id=50694426 Points: 104 # Comments: 15",
-      "lede": "Article URL: https://arxiv.org/abs/2611.33896 Comments URL: https://news.ycombinator.com/item?id=50694426 Points: 104 # Comments: 15",
-      "points": [],
-      "category": "tech",
-      "source": "Hacker News",
-      "sourceUrl": "https://news.ycombinator.com",
-      "url": "https://arxiv.org/abs/2611.33896",
-      "date": "2026-11-30T01:08:47.000Z",
-      "readTime": 2,
-      "tags": [
-        "HN",
-        "технологии"
-      ],
-      "curated": false
-    },
-    {
-      "id": "auto-bff1c51cc215",
-      "title": "Nvidia reportedly cuts gaming GPU supply by another 20-30% for Q4",
-      "excerpt": "Article URL: https://videocardz.com/newz/nvidia-reportedly-cuts-gaming-gpu-supply-by-another-20-30-for-q4 Comments URL: https://news.ycombinator.com/item?id=50694304 Points: 205 # Comments: 142",
-      "lede": "Article URL: https://videocardz.com/newz/nvidia-reportedly-cuts-gaming-gpu-supply-by-another-20-30-for-q4 Comments URL: https://news.ycombinator.com/item?id=50694304 Points: 205 # Comments: 142",
-      "points": [],
-      "category": "gaming",
-      "source": "Hacker News",
-      "sourceUrl": "https://news.ycombinator.com",
-      "url": "https://videocardz.com/newz/nvidia-reportedly-cuts-gaming-gpu-supply-by-another-20-30-for-q4",
-      "date": "2026-11-30T00:53:27.000Z",
-      "readTime": 2,
-      "tags": [
-        "HN",
-        "игры"
-      ],
-      "curated": false
-    },
-    {
-      "id": "auto-a716c7c6827b",
-      "title": "GTA VI Becomes First Video Game Soundtrack to Hit No. 1 on Billboard Chart",
-      "excerpt": "Grand Theft Auto VI: The Album earned the biggest week for a multi-artist soundtrack since A Star Is Born",
-      "lede": "Grand Theft Auto VI: The Album earned the biggest week for a multi-artist soundtrack since A Star Is Born",
-      "points": [],
-      "category": "gaming",
-      "source": "Pitchfork",
-      "sourceUrl": "https://pitchfork.com",
-      "url": "https://pitchfork.com/story/gta-vi-becomes-first-video-game-soundtrack-to-hit-no-1-on-billboard-chart",
-      "date": "2026-11-30T00:38:09.000Z",
-      "readTime": 2,
-      "tags": [
-        "Pitchfork",
-        "игры"
-      ],
-      "curated": false
-    },
-    {
-      "id": "auto-8c17ce7e5eb8",
-      "title": "As Obsidian is bounced from its planned Avowed sequel over to Fallout, Bethesda's president says, 'Nobody's forcing anybody to build anything they don't want to build'",
-      "excerpt": "But the internet told me Todd Howard said, \"Make New Vegas 2 or we shoot this dog.\"",
-      "lede": "But the internet told me Todd Howard said, \"Make New Vegas 2 or we shoot this dog.\"",
-      "points": [],
-      "category": "gaming",
-      "source": "PC Gamer",
-      "sourceUrl": "https://www.pcgamer.com",
-      "url": "https://www.pcgamer.com/games/fallout/as-obsidian-is-bounced-from-its-planned-avowed-sequel-over-to-fallout-bethesdas-president-says-nobodys-forcing-anybody-to-build-anything-they-dont-want-to-build",
-      "date": "2026-11-30T00:23:33.000Z",
-      "readTime": 2,
-      "tags": [
-        "PC Gamer",
-        "игры"
-      ],
-      "curated": false
-    },
-    {
-      "id": "auto-5d3045387fce",
-      "title": "Kernel prepatch 7.4-rc5",
-      "excerpt": "The <a href=\"https://lwn.net/Articles/1110301/\">7.4-rc5</a> kernel prepatch is out for testing. <p> <blockquote class=\"bq\"> A little bit of everything, in other words. Or, to put it more accurately, not so much \"little\"…",
-      "lede": "The <a href=\"https://lwn.net/Articles/1110301/\">7.4-rc5</a> kernel prepatch is out for testing. <p> <blockquote class=\"bq\"> A little bit of everything, in other words. Or, to put it more accurately, not so much \"little\" bit. Nothing looks particularly strange - there's a *lot* if small fixes for error paths etc. Things those LLM's are so…",
-      "points": [],
-      "category": "kernel",
-      "source": "LWN.net",
-      "sourceUrl": "https://lwn.net",
-      "url": "https://lwn.net/Articles/1110302",
-      "date": "2026-11-29T23:44:31.000Z",
-      "readTime": 3,
-      "tags": [
-        "LWN",
-        "ядро"
-      ],
-      "curated": false
-    },
-    {
-      "id": "auto-8a58b10684a1",
-      "title": "Linux 7.4-rc5 Released: \"Another Huge RC\" With All The AI Activity",
-      "excerpt": "Linux 7.4-rc5 is now available and the stable Linux 7.4 kernel release will hopefully be out in three weeks...",
-      "lede": "Linux 7.4-rc5 is now available and the stable Linux 7.4 kernel release will hopefully be out in three weeks...",
-      "points": [],
-      "category": "kernel",
-      "source": "Phoronix",
-      "sourceUrl": "https://www.phoronix.com",
-      "url": "https://www.phoronix.com/news/Linux-7.4-rc5-Released",
-      "date": "2026-11-29T22:38:25.000Z",
-      "readTime": 2,
-      "tags": [
-        "Phoronix",
-        "ядро"
-      ],
-      "curated": false
-    },
-    {
-      "id": "auto-5e8e56494bfe",
-      "title": "Jensen Huang scheduled to testify before Congress this week",
-      "excerpt": "Nvidia's on-again, off-again CEO is scheduled to testify before both houses of Congress this week. Nvidia General Counsel Tim Teter will also face questioning from members of select House committees in a closed-door…",
-      "lede": "Nvidia's on-again, off-again CEO is scheduled to testify before both houses of Congress this week. Nvidia General Counsel Tim Teter will also face questioning from members of select House committees in a closed-door session on Wednesday. On Tuesday, members of three different House committees, including the intelligence and foreign…",
-      "points": [],
-      "category": "hardware",
-      "source": "The Verge",
-      "sourceUrl": "https://www.theverge.com",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1046023/jensen-huang-scheduled-to-testify-before-congress-this-week",
-      "date": "2026-11-29T21:43:48.000Z",
-      "readTime": 3,
-      "tags": [
-        "The Verge",
-        "железо"
-      ],
-      "curated": false
-    },
-    {
-      "id": "auto-a2d1bad90dd2",
-      "title": "Linux Overhauls Documentation For Reporting Kernel Security Bugs",
-      "excerpt": "Merged minutes ago ahead of the Linux 7.4-rc5 release due out later today is an overhaul to the documentation on reporting kernel security bugs...",
-      "lede": "Merged minutes ago ahead of the Linux 7.4-rc5 release due out later today is an overhaul to the documentation on reporting kernel security bugs...",
-      "points": [],
-      "category": "security",
-      "source": "Phoronix",
-      "sourceUrl": "https://www.phoronix.com",
-      "url": "https://www.phoronix.com/news/Linux-7.4-Security-Bugs-Doc",
-      "date": "2026-11-29T21:02:56.000Z",
-      "readTime": 3,
-      "tags": [
-        "Phoronix",
-        "безопасность"
-      ],
-      "curated": false
-    },
-    {
-      "id": "auto-71f888891a2f",
-      "title": "Lip Critic’s Theft World is a thrilling blast of electro-punk",
-      "excerpt": "I won't lie, I do feel like this weekend's pick is cheating. I did recommend it when it dropped in May in a Bandcamp Friday thread. But for those who missed it - go listen to Theft World by Lip Critic. Their 2024 album,…",
-      "lede": "I won't lie, I do feel like this weekend's pick is cheating. I did recommend it when it dropped in May in a Bandcamp Friday thread. But for those who missed it - go listen to Theft World by Lip Critic. Their 2024 album, Hex Dealer, is a chaotic mashup of dance music, hardcore noise […]",
-      "points": [],
-      "category": "music",
-      "source": "The Verge",
-      "sourceUrl": "https://www.theverge.com",
-      "url": "https://www.theverge.com/entertainment/1045986/lip-critic-theft-world-review",
-      "date": "2026-11-29T21:01:01.000Z",
-      "readTime": 3,
-      "tags": [
-        "The Verge",
-        "музыка"
-      ],
-      "curated": false
-    },
-    {
-      "id": "auto-a77f363508fa",
-      "title": "RuneScape breached, dev says change your password ASAP",
-      "excerpt": "RuneScape and Old School RuneScape went offline Saturday after developer Jagex detected unauthorized access to its systems. It later confirmed a breach that exposed millions of player email addresses and potentially…",
-      "lede": "RuneScape and Old School RuneScape went offline Saturday after developer Jagex detected unauthorized access to its systems. It later confirmed a breach that exposed millions of player email addresses and potentially hashed passwords and authenticator information. Service has been restored, and Jagex is recommending that all players…",
-      "points": [],
-      "category": "tech",
-      "source": "The Verge",
-      "sourceUrl": "https://www.theverge.com",
-      "url": "https://www.theverge.com/tech/1045947/runescape-breach",
-      "date": "2026-11-29T20:02:26.000Z",
-      "readTime": 3,
-      "tags": [
-        "The Verge",
-        "технологии"
-      ],
-      "curated": false
-    },
-    {
-      "id": "auto-b069e80465f7",
-      "title": "First Ubuntu 27.04 monthly snapshot released for testing",
-      "excerpt": "The first monthly development snapshot of Ubuntu 27.04 ‘Tenacious T-Rex‘ is now available for download, testing and prodding about in. There’ll be at least 4 more of these ‘throwaway artefacts’ until the stable version…",
-      "lede": "The first monthly development snapshot of Ubuntu 27.04 ‘Tenacious T-Rex‘ is now available for download, testing and prodding about in. There’ll be at least 4 more of these ‘throwaway artefacts’ until the stable version of Ubuntu 27.04 is released on 22 April 2027. Monthly snapshots are not alpha releases, and not any more stable,…",
-      "points": [],
-      "category": "distro",
-      "source": "OMG! Ubuntu",
-      "sourceUrl": "https://www.omgubuntu.co.uk",
-      "url": "https://www.omgubuntu.co.uk/2026/11/ubuntu-2704-monthly-snapshot-1-released",
-      "date": "2026-11-29T19:51:38.000Z",
-      "readTime": 3,
-      "tags": [
-        "OMG! Ubuntu",
-        "дистрибутивы"
-      ],
-      "curated": false
-    },
-    {
-      "id": "auto-b7bb4276734d",
-      "title": "AI Generated, Reverse Engineered NVDRIVER v0.1 Released With Lofty Goals",
-      "excerpt": "In addition to the official NVIDIA Linux graphics driver stack that is with modern open-source kernel modules and the rest of the stack proprietary, the upstream but featured limited Nouveau kernel driver, and the…",
-      "lede": "In addition to the official NVIDIA Linux graphics driver stack that is with modern open-source kernel modules and the rest of the stack proprietary, the upstream but featured limited Nouveau kernel driver, and the in-development but not yet complete Rust-written Nova driver, there is now yet another NVIDIA Linux driver option... NVDRIVER…",
-      "points": [],
-      "category": "kernel",
-      "source": "Phoronix",
-      "sourceUrl": "https://www.phoronix.com",
-      "url": "https://www.phoronix.com/news/NVDRIVER-0.1",
-      "date": "2026-11-29T17:58:10.000Z",
-      "readTime": 3,
-      "tags": [
-        "Phoronix",
-        "ядро"
-      ],
-      "curated": false
-    },
-    {
-      "id": "auto-3433349f3964",
-      "title": "Linux 7.4's I/O Performance Gains Shown On The System76 Thelio Prime",
-      "excerpt": "With the recently redesigned System76 Thelio Prime AMD-powered SFF PC, I ran some benchmarks exploring the performance of the upcoming Linux 7.4 kernel on this Linux desktop computer...",
-      "lede": "With the recently redesigned System76 Thelio Prime AMD-powered SFF PC, I ran some benchmarks exploring the performance of the upcoming Linux 7.4 kernel on this Linux desktop computer...",
-      "points": [],
-      "category": "kernel",
-      "source": "Phoronix",
-      "sourceUrl": "https://www.phoronix.com",
-      "url": "https://www.phoronix.com/news/Linux-7.4-System76-Thelio-Prime",
-      "date": "2026-11-29T16:30:00.000Z",
-      "readTime": 3,
-      "tags": [
-        "Phoronix",
-        "ядро"
-      ],
-      "curated": false
-    },
-    {
-      "id": "auto-bbb62dcdb362",
-      "title": "Watch the University of Illinois Marching Band Cover Sufjan Stevens’ “Chicago”",
-      "excerpt": "A rescheduled Macy’s Thanksgiving Day Parade couldn’t stop the Marching Illini from feeling the Illinoise",
-      "lede": "A rescheduled Macy’s Thanksgiving Day Parade couldn’t stop the Marching Illini from feeling the Illinoise",
-      "points": [],
-      "category": "music",
-      "source": "Pitchfork",
-      "sourceUrl": "https://pitchfork.com",
-      "url": "https://pitchfork.com/story/watch-the-university-of-illinois-marching-band-cover-sufjan-stevens-chicago",
-      "date": "2026-11-29T15:41:01.000Z",
-      "readTime": 2,
-      "tags": [
-        "Pitchfork",
-        "музыка"
-      ],
-      "curated": false
-    },
-    {
-      "id": "auto-6696327dfcb0",
-      "title": "AMD Releases GAIA 0.27 With gaiacpp Lightweight Alternative To Python Code",
-      "excerpt": "AMD released GAIA 0.27 this weekend as the newest version of their \"Generative AI is Awesome\" project for building AI agents on your PC whether it's Windows, Linux, or macOS...",
-      "lede": "AMD released GAIA 0.27 this weekend as the newest version of their \"Generative AI is Awesome\" project for building AI agents on your PC whether it's Windows, Linux, or macOS...",
-      "points": [],
-      "category": "hardware",
-      "source": "Phoronix",
-      "sourceUrl": "https://www.phoronix.com",
-      "url": "https://www.phoronix.com/news/AMD-GAIA-0.27",
-      "date": "2026-11-29T14:51:22.000Z",
-      "readTime": 3,
-      "tags": [
-        "Phoronix",
-        "железо"
-      ],
-      "curated": false
-    },
-    {
-      "id": "auto-9bf13fd03c5d",
-      "title": "The Sunday Papers",
-      "excerpt": "Sundays are quiet days spent running a jewellery shop. You keep the glass cases dust-free. You exchange pleasant glances with the security guard and imagine what it might be like to snuggle up next to him at night. You…",
-      "lede": "Sundays are quiet days spent running a jewellery shop. You keep the glass cases dust-free. You exchange pleasant glances with the security guard and imagine what it might be like to snuggle up next to him at night. You help an old geezer who's renewing his vows pick out a ring that says 'yes, I'm suitably sorry for drunkenly leering at…",
-      "points": [],
-      "category": "music",
-      "source": "Rock Paper Shotgun",
-      "sourceUrl": "https://www.rockpapershotgun.com",
-      "url": "https://www.rockpapershotgun.com/the-sunday-papers-838",
-      "date": "2026-11-29T11:00:00.000Z",
-      "readTime": 3,
-      "tags": [
-        "RPS",
-        "музыка"
       ],
       "curated": false
     },
@@ -1089,96 +1179,6 @@
         "релиз"
       ],
       "curated": true
-    },
-    {
-      "id": "auto-0645ad4dae48",
-      "title": "A Big Thank You to Our KDE Snap Testers: Core26 Progress and GLib Schema Fixes",
-      "excerpt": "Community testing helped uncover a GLib GSettings schema issue in KDE Core26 snaps, leading to a shared fix in the generate-snap-applications tooling.",
-      "lede": "Community testing helped uncover a GLib GSettings schema issue in KDE Core26 snaps, leading to a shared fix in the generate-snap-applications tooling.",
-      "points": [],
-      "category": "desktop",
-      "source": "Planet KDE",
-      "sourceUrl": "https://kde.org",
-      "url": "https://scarlettgatelymoore.dev/blog/kde-core26-thank-you-testers",
-      "date": "2026-11-29T00:00:00.000Z",
-      "readTime": 2,
-      "tags": [
-        "KDE",
-        "рабочий стол"
-      ],
-      "curated": false
-    },
-    {
-      "id": "auto-b854edff5e66",
-      "title": "digiKam 9.2.0 is released",
-      "excerpt": "<p><img src=\"https://www.digikam.org/img/news/2026-11-29-9.2.0_release_announcement/front_date_view.webp\" alt=\"\"><em>digiKam 9.2.0 Date View</em></p> <p>Dear digiKam fans and users,</p> <p>After five months of active…",
-      "lede": "<p><img src=\"https://www.digikam.org/img/news/2026-11-29-9.2.0_release_announcement/front_date_view.webp\" alt=\"\"><em>digiKam 9.2.0 Date View</em></p> <p>Dear digiKam fans and users,</p> <p>After five months of active development, bug triage, and feature integration, the digiKam team is proud to announce the stable release of…",
-      "points": [],
-      "category": "distro",
-      "source": "Planet KDE",
-      "sourceUrl": "https://kde.org",
-      "url": "https://www.digikam.org/news/2026-11-29-9.2.0_release_announcement",
-      "date": "2026-11-29T00:00:00.000Z",
-      "readTime": 3,
-      "tags": [
-        "KDE",
-        "дистрибутивы"
-      ],
-      "curated": false
-    },
-    {
-      "id": "auto-cc2431feb503",
-      "title": "Plasma Browser Integration 2.2.1",
-      "excerpt": "<p class=\"wp-block-paragraph\">I’m pleased to announce the immediate availability of Plasma Browser Integration version 2.2.1 on the <a target=\"_blank\"…",
-      "lede": "<p class=\"wp-block-paragraph\">I’m pleased to announce the immediate availability of Plasma Browser Integration version 2.2.1 on the <a target=\"_blank\" href=\"https://chrome.google.com/webstore/detail/plasma-integration/cimiefiiaegbelhefglklhhakcgmhkai\" data-type=\"link\"…",
-      "points": [],
-      "category": "music",
-      "source": "Planet KDE",
-      "sourceUrl": "https://kde.org",
-      "url": "https://blog.broulik.de/2026/11/plasma-browser-integration-2-2-1",
-      "date": "2026-11-28T10:05:07.000Z",
-      "readTime": 2,
-      "tags": [
-        "KDE",
-        "музыка"
-      ],
-      "curated": false
-    },
-    {
-      "id": "auto-81ec820a8fb7",
-      "title": "Framework’s $99 Wireless Touchpad Keyboard is up for pre-order",
-      "excerpt": "Framework is better known for its repair-friendly laptops, but it’s branching out into peripherals too – the Wireless Touchpad Keyboard is now up for pre-order. The company announced a compact keyboard earlier this…",
-      "lede": "Framework is better known for its repair-friendly laptops, but it’s branching out into peripherals too – the Wireless Touchpad Keyboard is now up for pre-order. The company announced a compact keyboard earlier this year. Like its laptops, this is made with repairability in mind, CAD designs available and open-source ZMK firmware, so…",
-      "points": [],
-      "category": "hardware",
-      "source": "OMG! Ubuntu",
-      "sourceUrl": "https://www.omgubuntu.co.uk",
-      "url": "https://www.omgubuntu.co.uk/2026/11/frameworks-wireless-touchpad-keyboard-preorder",
-      "date": "2026-11-28T04:10:59.000Z",
-      "readTime": 3,
-      "tags": [
-        "OMG! Ubuntu",
-        "железо"
-      ],
-      "curated": false
-    },
-    {
-      "id": "auto-0ff29de3e794",
-      "title": "Mr Hyde has a timeline…",
-      "excerpt": "<p style=\"margin: 0 0 1.1em;\">Mr Hyde has been busy. I went into the laboratory to draw a few icons and came out with <strong>516 new and revised icon names</strong>, from Kdenlive keyframes to KStars constellations and…",
-      "lede": "<p style=\"margin: 0 0 1.1em;\">Mr Hyde has been busy. I went into the laboratory to draw a few icons and came out with <strong>516 new and revised icon names</strong>, from Kdenlive keyframes to KStars constellations and Step’s springs. The monster appears to be growing.</p> <p style=\"margin: 0 0 1.1em;\">I might have to let him out soon.…",
-      "points": [],
-      "category": "desktop",
-      "source": "Planet KDE",
-      "sourceUrl": "https://kde.org",
-      "url": "https://nuno-icons.com/2026/11/27/mr-hyde-has-a-timeline",
-      "date": "2026-11-27T20:34:55.000Z",
-      "readTime": 3,
-      "tags": [
-        "KDE",
-        "рабочий стол"
-      ],
-      "curated": false
     },
     {
       "id": "mint-27-beta",
