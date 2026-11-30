@@ -1,15 +1,15 @@
 {
-  "name": "moon — форум о Linux",
+  "name": "moon — форум обо всём",
   "short_name": "moon",
-  "description": "Минималистичный форум о Linux: дистрибутивы, помощь, райсы и новости.",
+  "description": "Живой форум обо всём: Linux, игры, кино, музыка и технологии.",
   "lang": "ru",
   "dir": "ltr",
   "start_url": "./#/forum",
   "scope": "./",
   "display": "standalone",
   "orientation": "portrait-primary",
-  "background_color": "#050505",
-  "theme_color": "#050505",
+  "background_color": "#272822",
+  "theme_color": "#272822",
   "categories": ["social", "news", "productivity"],
   "icons": [
     {

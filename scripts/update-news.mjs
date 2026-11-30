@@ -14,8 +14,10 @@ import { dirname, join } from "node:path";
 
 const ROOT = dirname(dirname(fileURLToPath(import.meta.url)));
 const NEWS_FILE = join(ROOT, "data", "news.json");
-const MAX_ITEMS = 48;
+const MAX_ITEMS = 72;
 const MAX_AGE_DAYS = 180;
+const MAX_PER_SOURCE = 7;
+const MAX_PER_CATEGORY = 20;
 
 const FEEDS = [
   {
@@ -80,6 +82,62 @@ const FEEDS = [
     url: "https://www.gamingonlinux.com/article_rss.php",
     home: "https://www.gamingonlinux.com",
     category: "gaming"
+  },
+  {
+    name: "DTF",
+    short: "DTF",
+    url: "https://dtf.ru/rss/all",
+    home: "https://dtf.ru",
+    category: "general"
+  },
+  {
+    name: "PC Gamer",
+    short: "PC Gamer",
+    url: "https://www.pcgamer.com/rss/",
+    home: "https://www.pcgamer.com",
+    category: "gaming"
+  },
+  {
+    name: "Rock Paper Shotgun",
+    short: "RPS",
+    url: "https://www.rockpapershotgun.com/feed",
+    home: "https://www.rockpapershotgun.com",
+    category: "gaming"
+  },
+  {
+    name: "The Verge",
+    short: "The Verge",
+    url: "https://www.theverge.com/rss/index.xml",
+    home: "https://www.theverge.com",
+    category: "tech"
+  },
+  {
+    name: "Hacker News",
+    short: "HN",
+    url: "https://hnrss.org/frontpage",
+    home: "https://news.ycombinator.com",
+    category: "tech"
+  },
+  {
+    name: "Habr",
+    short: "Habr",
+    url: "https://habr.com/ru/rss/news/?fl=ru",
+    home: "https://habr.com",
+    category: "tech"
+  },
+  {
+    name: "Pitchfork",
+    short: "Pitchfork",
+    url: "https://pitchfork.com/rss/news/",
+    home: "https://pitchfork.com",
+    category: "music"
+  },
+  {
+    name: "Variety",
+    short: "Variety",
+    url: "https://variety.com/feed/",
+    home: "https://variety.com",
+    category: "cinema"
   }
 ];
 
@@ -90,11 +148,16 @@ const CATEGORY_LABELS = {
   security: "безопасность",
   hardware: "железо",
   gaming: "игры",
+  tech: "технологии",
+  cinema: "кино",
+  music: "музыка",
+  life: "жизнь",
+  general: "в мире",
   dev: "разработка"
 };
 
-// Реклама, дайджесты и чужие ОС не должны попадать в Linux-ленту.
-const SKIP_TITLE = /(black friday|cyber monday|coupon|discount|sponsored|giveaway|podcast|newsletter|weekly roundup|best deals?|freebsd|openbsd|netbsd|haiku os|windows 11|macos|play store|app store|iphone|ipad|smartphone)/i;
+// Реклама, дайджесты и чужие ОС больше не отсекаются: форум — обо всём.
+const SKIP_TITLE = /(black friday|cyber monday|coupon|discount|sponsored|giveaway|podcast|newsletter|weekly roundup|best deals?)/i;
 
 const DISTRO_NAMES = [
   "nixos", "fedora", "ubuntu", "debian", "arch linux", "cachyos", "linux mint",
@@ -171,13 +234,27 @@ function itemDate(block) {
 
 function categoryFor(title, summary, fallback) {
   const text = `${title} ${summary}`.toLowerCase();
-  if (/(game|gaming|steam|proton|wine|easy anti-cheat|eac|mesa.*game)/.test(text)) return "gaming";
+  if (/(game|gaming|steam|proton|wine|easy anti-cheat|eac|mesa.*game|игр|гейм|консол|playstation|xbox|nintendo)/.test(text)) return "gaming";
+  if (/(film|movie|cinema|trailer|box office|director|actor|actress|tv series|netflix|hbo|disney|marvel|anime|фильм|кино|сериал|режисс|акт[её]р|трейлер|прокат|аниме)/.test(text)) return "cinema";
+  if (/(music|album|song|band|concert|tour|singer|rapper|музык|альбом|песн|групп|концерт|тур|пев)/.test(text)) return "music";
   if (/(cve-|vulnerab|security|exploit|advisory|backdoor|malware|ransomware|mitm)/.test(text)) return "security";
   if (/(kernel|linux \d+\.\d+|torvalds|rc\d|filesystem|btrfs|ext4|nvidia driver|amd gpu|intel gpu)/.test(text)) return "kernel";
   if (/(plasma|gnome|kde|cinnamon|cosmic|hyprland|sway|wayland|x11|desktop environment)/.test(text)) return "desktop";
   if (/(nvidia|amd|intel|gpu|cpu|ryzen|snapdragon|hardware|laptop|driver|usb4|thunderbolt)/.test(text)) return "hardware";
   if (/(release|released|iso|distro|fedora|ubuntu|debian|arch linux|nixos|opensuse|linux mint|alma|rocky|manjaro|pop!_os)/.test(text)) return "distro";
-  return fallback || "distro";
+  if (/(tech|apple|google|microsoft|openai|chatgpt|gadget|smartphone|iphone|android|windows|macos|нейросет|искусственн|техно|смартфон|гаджет)/.test(text)) return "tech";
+  return fallback || "general";
+}
+
+function categoryFromUrl(url) {
+  try {
+    const path = new URL(url).pathname.toLowerCase();
+    if (path.includes("/cinema/")) return "cinema";
+    if (path.includes("/games/")) return "gaming";
+    if (path.includes("/music/")) return "music";
+    if (path.includes("/tech/")) return "tech";
+  } catch { /* noop */ }
+  return "";
 }
 
 function slugId(url) {
@@ -215,6 +292,7 @@ function parseFeed(xml, feed) {
     const rawDescription = tagValue(block, "description") ||
       tagValue(block, "summary") ||
       tagValue(block, "content:encoded") ||
+      tagValue(block, "dc:content") ||
       tagValue(block, "content");
     const summary = stripHtml(rawDescription);
     const date = itemDate(block);
@@ -230,7 +308,7 @@ function parseFeed(xml, feed) {
     if (ageMs < -24 * 60 * 60 * 1000) continue;
     if (ageMs > MAX_AGE_DAYS * 24 * 60 * 60 * 1000) continue;
 
-    const category = categoryFor(title, summary, feed.category);
+    const category = categoryFromUrl(url) || categoryFor(title, summary, feed.category);
     const cleanSummary = trimText(summary || title, 340);
     const words = cleanSummary.split(/\s+/).filter(Boolean).length;
     const item = {
@@ -326,9 +404,29 @@ async function main() {
     const signature = releaseSignature(item.title);
     return !(signature && curatedSignatures.has(signature));
   });
-  const auto = dedupe([...freshFiltered, ...previousAuto])
-    .sort((a, b) => new Date(b.date) - new Date(a.date))
-    .slice(0, Math.max(0, MAX_ITEMS - curated.length));
+  const autoPool = dedupe([...freshFiltered, ...previousAuto])
+    .sort((a, b) => new Date(b.date) - new Date(a.date));
+  const auto = [];
+  const bySource = new Map();
+  const byCategory = new Map();
+  for (const item of autoPool) {
+    if (auto.length >= Math.max(0, MAX_ITEMS - curated.length)) break;
+    const sourceCount = bySource.get(item.source) || 0;
+    const categoryCount = byCategory.get(item.category) || 0;
+    if (sourceCount >= MAX_PER_SOURCE || categoryCount >= MAX_PER_CATEGORY) continue;
+    auto.push(item);
+    bySource.set(item.source, sourceCount + 1);
+    byCategory.set(item.category, categoryCount + 1);
+  }
+  // Добираем остаток, если разнообразие не заполнило лимит.
+  if (auto.length < Math.max(0, MAX_ITEMS - curated.length)) {
+    const selected = new Set(auto.map((item) => item.url));
+    for (const item of autoPool) {
+      if (auto.length >= Math.max(0, MAX_ITEMS - curated.length)) break;
+      if (selected.has(item.url)) continue;
+      auto.push(item);
+    }
+  }
 
   const items = [...curated, ...auto].sort((a, b) => new Date(b.date) - new Date(a.date));
   const before = JSON.stringify(existingItems);

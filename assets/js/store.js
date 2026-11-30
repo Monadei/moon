@@ -483,6 +483,10 @@
       );
     }
     if (opts.authorId) list = list.filter((t) => t.authorId === opts.authorId);
+    if (opts.tag) {
+      const tag = normalize(opts.tag);
+      list = list.filter((t) => t.tags.some((item) => normalize(item) === tag));
+    }
     if (opts.savedIds) {
       const set = new Set(opts.savedIds);
       list = list.filter((t) => set.has(t.id));

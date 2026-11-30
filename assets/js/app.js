@@ -1,5 +1,5 @@
 /* ============================================================
-   moon — живой форум о Linux.
+   moon — живой форум обо всём.
    Форум обо всём: разделы, темы, ответы и сообщество.
    ============================================================ */
 (function () {
@@ -28,7 +28,7 @@
     newsUpdatedAt: null,
     newsLive: false,
     newsLoading: false,
-    forum: { cat: "all", q: "", sort: "new" },
+    forum: { cat: "all", q: "", sort: "new", tag: "" },
     newsFilter: { cat: "all", q: "", sort: "new" },
     distroFilter: "all",
     profileTab: "threads",
@@ -117,7 +117,7 @@
   };
 
   const categoryName = (id) => catMap.get(id)?.name || id;
-  const newsCatName = (id) => newsCatMap.get(id)?.name || "Linux";
+  const newsCatName = (id) => newsCatMap.get(id)?.name || "Новости";
 
   const safeUrl = (url) => {
     try {
@@ -267,6 +267,7 @@
       if (opts.manual && btn) btn.classList.remove("is-loading");
       if (state.route.name === "forum") {
         refreshCommunitySidebar();
+        refreshWorldStrip();
         const newsStat = $('[data-stat="news"]');
         if (newsStat) newsStat.textContent = num(state.news.length);
       }
@@ -360,7 +361,7 @@
   }
 
   function setTitle(title) {
-    document.title = title ? `${title} — moon` : "moon — форум о Linux";
+    document.title = title ? `${title} — moon` : "moon — форум обо всём";
   }
 
   function pageWrap(inner) {
@@ -382,7 +383,7 @@
      Forum
      ============================================================ */
 
-  const forumQuery = () => ({ category: state.forum.cat, search: state.forum.q, sort: state.forum.sort });
+  const forumQuery = () => ({ category: state.forum.cat, search: state.forum.q, tag: state.forum.tag, sort: state.forum.sort });
 
   function forumCounts() {
     const counts = { all: S.threads().length };
@@ -397,7 +398,7 @@
     const last = thread.replies[thread.replies.length - 1];
     const lastAuthor = last ? profileOf(last.authorId) : null;
     return `
-      <a class="thread-row" href="#/thread/${encodeURIComponent(thread.id)}">
+      <a class="thread-row" style="--cat-hue:${Number(cat.hue) || 90}" href="#/thread/${encodeURIComponent(thread.id)}">
         <span class="thread-row__avatar">${avatar(author, "avatar--sm")}</span>
         <span class="thread-row__main">
           <span class="thread-row__title">
@@ -432,22 +433,27 @@
     container.innerHTML = list.length
       ? list.map(threadRow).join("")
       : emptyState(
-        "Пока нет тем",
-        "Форум только открылся. Создайте первую тему — вопрос, наблюдение или рассказ о своей системе.",
+        state.forum.tag ? `Нет тем с #${state.forum.tag}` : "Пока нет тем",
+        state.forum.tag
+          ? "Создайте тему с этим тегом — или выберите другой интерес."
+          : "Форум только открылся. Создайте первую тему — вопрос, наблюдение или рассказ о своей системе.",
         `<button class="btn btn--primary btn--sm" type="button" data-action="open-composer">${icon("i-plus")} Создать тему</button>`
       );
     const count = $("#forumCount");
     if (count) count.textContent = `${num(list.length)} ${plural(list.length, ["тема", "темы", "тем"])}`;
-    $$("[data-forum-cat]").forEach((chip) => chip.classList.toggle("active", chip.dataset.forumCat === state.forum.cat));
+    const mode = $("#forumMode");
+    if (mode) mode.textContent = state.forum.tag ? `#${state.forum.tag}` : state.forum.q ? "поиск" : "лента";
+    $$("[data-forum-cat]").forEach((chip) => chip.classList.toggle("active", !state.forum.tag && chip.dataset.forumCat === state.forum.cat));
+    $$("[data-forum-tag]").forEach((chip) => chip.classList.toggle("active", chip.dataset.forumTag === state.forum.tag));
   }
 
   function communitySidebar() {
     const stats = S.stats();
     const members = S.members().slice(0, 5);
-    const curated = state.news.filter((item) => item.curated).sort((a, b) => new Date(b.date) - new Date(a.date));
-    const news = (curated.length >= 3 ? curated : state.news).slice(0, 3);
+    const broad = state.news.filter((item) => ["gaming", "cinema", "music", "tech", "general"].includes(item.category));
+    const news = (broad.length >= 3 ? broad : state.news).slice(0, 3);
     const shareUrl = encodeURIComponent(`${location.origin}${location.pathname}#/forum`);
-    const shareText = encodeURIComponent("moon — форум о Linux");
+    const shareText = encodeURIComponent("moon — форум обо всём");
     return `
       <aside class="side" aria-label="О сообществе">
         <section class="side-card">
@@ -499,20 +505,60 @@
   }
 
   function forumRail(counts) {
+    const tagCounts = {};
+    S.threads().forEach((thread) => thread.tags.forEach((tag) => {
+      const key = String(tag).toLowerCase();
+      tagCounts[key] = (tagCounts[key] || 0) + 1;
+    }));
+    const interests = ["Игры", "Кино", "Музыка", "Технологии", "Жизнь", "Железо"];
     return `
       <aside class="forum-rail" aria-label="Разделы форума">
         <h2>Разделы</h2>
-        <button class="rail-item${state.forum.cat === "all" ? " active" : ""}" type="button" data-forum-cat="all">
+        <button class="rail-item${!state.forum.tag && state.forum.cat === "all" ? " active" : ""}" type="button" data-forum-cat="all">
           ${icon("i-grid")} <span>Все темы</span> <b>${counts.all || 0}</b>
         </button>
         ${seed.categories.map((cat) => `
-          <button class="rail-item${state.forum.cat === cat.id ? " active" : ""}" type="button" data-forum-cat="${cat.id}" title="${esc(cat.desc)}">
+          <button class="rail-item${!state.forum.tag && state.forum.cat === cat.id ? " active" : ""}" type="button" data-forum-cat="${cat.id}" title="${esc(cat.desc)}" style="--cat-hue:${Number(cat.hue) || 90}">
             ${icon(cat.icon)} <span>${esc(cat.name)}</span> <b>${counts[cat.id] || 0}</b>
+          </button>`).join("")}
+        <div class="rail-sep"></div>
+        <h2>Интересы</h2>
+        ${interests.map((tag) => `
+          <button class="rail-item${state.forum.tag === tag ? " active" : ""}" type="button" data-forum-tag="${esc(tag)}">
+            ${icon("i-tag")} <span>${esc(tag)}</span> ${tagCounts[tag.toLowerCase()] ? `<b>${tagCounts[tag.toLowerCase()]}</b>` : ""}
           </button>`).join("")}
         <div class="rail-sep"></div>
         <a class="rail-item" href="#/members">${icon("i-users")} <span>Участники</span> <b>${num(S.stats().members)}</b></a>
         <button class="rail-item" type="button" data-open-rules>${icon("i-shield")} <span>Правила</span></button>
       </aside>`;
+  }
+
+  function worldNews() {
+    const broad = state.news.filter((item) => ["gaming", "cinema", "music", "tech", "general"].includes(item.category));
+    return (broad.length ? broad : state.news).slice(0, 3);
+  }
+
+  function worldStrip() {
+    return `
+      <section class="world-strip">
+        <div class="world-strip__head">
+          <h2>Свежее обо всём</h2>
+          <a href="#/news">Все новости ${icon("i-chevron-right")}</a>
+        </div>
+        <div class="world-grid">
+          ${worldNews().map((item) => `
+            <button class="world-card" type="button" data-article="${esc(item.id)}">
+              <span class="world-card__cat" data-cat="${esc(item.category)}">${esc(newsCatName(item.category))}</span>
+              <b>${esc(item.title)}</b>
+              <span class="world-card__meta">${esc(item.source)} · ${shortDate(item.date)}</span>
+            </button>`).join("")}
+        </div>
+      </section>`;
+  }
+
+  function refreshWorldStrip() {
+    const strip = $(".world-strip");
+    if (strip) strip.outerHTML = worldStrip();
   }
 
   function renderForumPage() {
@@ -524,7 +570,7 @@
         <div class="forum-hero__copy">
           <span class="eyebrow">moon / community</span>
           <h1>Форум</h1>
-          <p>Живое сообщество Linux. Без фейковых аккаунтов и накрученных рейтингов.</p>
+          <p>Живое сообщество обо всём: Linux, игры, кино, техника и жизнь. Без фейковых аккаунтов.</p>
           <p class="forum-hero__note">${state.user ? `Вы вошли как ${esc(state.user.name)} — пишите в любой раздел.` : "Регистрация бесплатная: после неё можно писать в любой раздел."}</p>
           <div class="forum-hero__stats">
             <div><b>${num(stats.members)}</b><span>${plural(stats.members, ["участник", "участника", "участников"])}</span></div>
@@ -550,6 +596,10 @@
                   ${esc(cat.name)} <span>${counts[cat.id] || 0}</span>
                 </button>`).join("")}
             </div>
+            <div class="chip-row forum-tag-row" role="group" aria-label="Интересы">
+              ${["Игры", "Кино", "Музыка", "Технологии", "Жизнь", "Железо"].map((tag) => `
+                <button class="chip chip--tag${state.forum.tag === tag ? " active" : ""}" type="button" data-forum-tag="${esc(tag)}">#${esc(tag)}</button>`).join("")}
+            </div>
             <div class="forum-tools">
               <label class="search-field">
                 ${icon("i-search")}
@@ -567,7 +617,7 @@
           </div>
           <div class="list-meta">
             <span id="forumCount">${num(list.length)} ${plural(list.length, ["тема", "темы", "тем"])}</span>
-            <span>${state.forum.q ? "поиск" : "лента"}</span>
+            <span id="forumMode">${state.forum.tag ? `#${esc(state.forum.tag)}` : state.forum.q ? "поиск" : "лента"}</span>
           </div>
           <div class="thread-list" id="forumResults">
             ${list.length ? list.map(threadRow).join("") : emptyState(
@@ -590,6 +640,7 @@
         </div>
         ${communitySidebar()}
       </div>
+      ${worldStrip()}
     `);
   }
 
@@ -661,7 +712,7 @@
 
           <article class="thread-view">
             <div class="thread-kicker">
-              <span class="badge">${esc(cat.name)}</span>
+              <span class="badge" style="--cat-hue:${Number(cat.hue) || 90}">${esc(cat.name)}</span>
               ${thread.pinned ? `<span class="badge">${icon("i-pin")} закреплено</span>` : ""}
               ${thread.locked ? `<span class="badge">${icon("i-lock")} закрыто</span>` : ""}
               ${thread.solved ? `<span class="badge badge--solved">${icon("i-check-circle")} решено</span>` : ""}
@@ -782,7 +833,7 @@
       <article class="news-row" data-article="${esc(item.id)}" tabindex="0" role="link" aria-label="${esc(item.title)}">
         <time class="news-row__date">${esc(shortDate(item.date))}</time>
         <div class="news-row__main">
-          <div class="news-row__meta">${esc(item.source)} · ${esc(newsCatName(item.category))}</div>
+          <div class="news-row__meta" data-cat="${esc(item.category)}">${esc(item.source)} · ${esc(newsCatName(item.category))}</div>
           <h3>${esc(item.title)}</h3>
           ${item.excerpt ? `<p>${esc(item.excerpt)}</p>` : ""}
         </div>
@@ -823,7 +874,7 @@
     return pageWrap(`
       ${pageHead(
         "Новости",
-        "Релизы, ядро, рабочие столы и железо. Кураторская подборка и автоматическая RSS-лента.",
+        "Linux, игры, кино, музыка, техника и всё остальное. Кураторская подборка и автоматическая RSS-лента.",
         `<button class="btn btn--ghost btn--sm" type="button" data-action="refresh-news">${icon("i-refresh")} Обновить</button>`
       )}
       <div class="forum-controls">
@@ -1325,7 +1376,10 @@
             <span>Теги</span>
             <div class="tag-input">
               <div id="composerTags"></div>
-              <input id="tagInput" type="text" placeholder="Arch, ядро" maxlength="24" autocomplete="off">
+              <input id="tagInput" type="text" placeholder="Arch, игры, кино" maxlength="24" autocomplete="off">
+            </div>
+            <div class="tag-suggest">
+              ${["Игры", "Кино", "Музыка", "Технологии", "Жизнь", "Железо"].map((tag) => `<button type="button" data-suggest-tag="${esc(tag)}">#${esc(tag.toLowerCase())}</button>`).join("")}
             </div>
           </div>
         </div>
@@ -1369,7 +1423,10 @@
         <div class="form-row">
           <div class="field">
             <span>Теги</span>
-            <div class="tag-input"><div id="composerTags"></div><input id="tagInput" type="text" placeholder="Arch, ядро" maxlength="24"></div>
+            <div class="tag-input"><div id="composerTags"></div><input id="tagInput" type="text" placeholder="Arch, игры, кино" maxlength="24"></div>
+            <div class="tag-suggest">
+              ${["Игры", "Кино", "Музыка", "Технологии", "Жизнь", "Железо"].map((tag) => `<button type="button" data-suggest-tag="${esc(tag)}">#${esc(tag.toLowerCase())}</button>`).join("")}
+            </div>
           </div>
         </div>
         <div class="form-error" id="editTopicError">${icon("i-alert")}<span></span></div>
@@ -1501,7 +1558,7 @@
       category: "news",
       title: `Обсуждение: ${item.title}`.slice(0, 160),
       body: `Обсуждаем новость «${item.title}».\n\n${item.lede || item.excerpt}\n\nИсточник: ${item.url}`,
-      tags: [item.source, "новости"]
+      tags: [item.source, newsCatName(item.category)]
     });
   }
 
@@ -1591,7 +1648,7 @@
 
   function openAbout() {
     openModal(`
-      <div class="modal-head"><h2>moon</h2><p>Живой форум о Linux и обо всём.</p></div>
+      <div class="modal-head"><h2>moon</h2><p>Живой форум обо всём.</p></div>
       <div class="prose">
         <p>Без рекламы и фейковых пользователей. Форум обо всём: темы, ответы, новости и дистрибутивы.</p>
         <p>Аккаунты и сообщения хранятся в Supabase, сайт — статика на GitHub Pages.</p>
@@ -1964,6 +2021,9 @@
         renderComposerTags();
         break;
       }
+      case "suggest-tag":
+        addComposerTag(el.dataset.suggestTag);
+        break;
       case "composer-view": {
         const view = el.dataset.composerView;
         $$("[data-composer-view]").forEach((tab) => tab.classList.toggle("active", tab.dataset.composerView === view));
@@ -2053,6 +2113,21 @@
     const forumCat = event.target.closest("[data-forum-cat]");
     if (forumCat) {
       state.forum.cat = forumCat.dataset.forumCat;
+      state.forum.tag = "";
+      state.forum.q = "";
+      const search = $("#forumSearch");
+      if (search) search.value = "";
+      renderForumResults();
+      return;
+    }
+
+    const forumTag = event.target.closest("[data-forum-tag]");
+    if (forumTag) {
+      state.forum.tag = forumTag.dataset.forumTag;
+      state.forum.cat = "all";
+      state.forum.q = "";
+      const search = $("#forumSearch");
+      if (search) search.value = "";
       renderForumResults();
       return;
     }
@@ -2311,6 +2386,7 @@
   document.addEventListener("input", (event) => {
     if (event.target.id === "forumSearch") {
       state.forum.q = event.target.value;
+      if (state.forum.q) state.forum.tag = "";
       renderForumResults();
     }
     if (event.target.id === "newsSearch") {

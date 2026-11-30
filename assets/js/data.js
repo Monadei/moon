@@ -17,12 +17,16 @@
 
   const NEWS_CATEGORIES = [
     { id: "all", name: "Всё" },
+    { id: "gaming", name: "Игры" },
+    { id: "cinema", name: "Кино" },
+    { id: "music", name: "Музыка" },
+    { id: "tech", name: "Технологии" },
+    { id: "general", name: "В мире" },
     { id: "kernel", name: "Ядро" },
     { id: "distro", name: "Дистрибутивы" },
     { id: "desktop", name: "Рабочий стол" },
     { id: "security", name: "Безопасность" },
-    { id: "hardware", name: "Железо" },
-    { id: "gaming", name: "Игры" }
+    { id: "hardware", name: "Железо" }
   ];
 
   const PROFILES = [];
