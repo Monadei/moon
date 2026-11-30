@@ -6,10 +6,10 @@
   <meta name="theme-color" content="#050505">
   <meta name="color-scheme" content="dark">
   <title>moon — форум о Linux</title>
-  <meta name="description" content="moon — минималистичный форум о Linux. Дистрибутивы, помощь, райсы, новости. Реальные люди, без фейков.">
+  <meta name="description" content="moon — живой форум о Linux. Общение, дистрибутивы, помощь, райсы и новости. Реальные люди, без фейков.">
   <meta property="og:type" content="website">
   <meta property="og:title" content="moon — форум о Linux">
-  <meta property="og:description" content="Минималистичный форум о Linux. Реальные люди, реальные системы.">
+  <meta property="og:description" content="Живой форум о Linux. Реальные люди, реальные системы.">
   <meta property="og:image" content="https://monadei.github.io/moon/assets/img/og.png">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
@@ -22,7 +22,7 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link rel="preconnect" href="https://lxwykkpwurptqojipwgr.supabase.co" crossorigin>
   <link rel="dns-prefetch" href="https://lxwykkpwurptqojipwgr.supabase.co">
-  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Unbounded:wght@500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="assets/css/style.css">
 </head>
 <body>
@@ -40,9 +40,14 @@
         <a href="#/forum" data-nav="forum">Форум</a>
         <a href="#/news" data-nav="news">Новости</a>
         <a href="#/distros" data-nav="distros">Дистрибутивы</a>
+        <a href="#/members" data-nav="members">Участники</a>
       </nav>
 
       <div class="topbar-actions">
+        <button class="icon-btn notify-btn" id="notifyBtn" type="button" data-action="open-notifications" aria-label="Уведомления" title="Уведомления" hidden>
+          <svg class="icon"><use href="#i-bell"></use></svg>
+          <span class="notify-count" id="notifyCount"></span>
+        </button>
         <button class="icon-btn" type="button" data-action="open-search" aria-label="Поиск" title="Поиск — Ctrl K">
           <svg class="icon"><use href="#i-search"></use></svg>
         </button>
@@ -73,10 +78,10 @@
         <a href="#/forum">Форум</a>
         <a href="#/news">Новости</a>
         <a href="#/distros">Дистрибутивы</a>
+        <a href="#/members">Участники</a>
         <button type="button" data-open-rules>Правила</button>
         <button type="button" data-open-about>О проекте</button>
-        <a href="https://github.com/Monadei/moon" target="_blank" rel="noopener">GitHub</a>
-      </nav>
+        <a href="https://github.com/Monadei/moon" target="_blank" rel="noopener">GitHub</a>      </nav>
       <span class="footer-copy">© 2026 moon</span>
     </div>
   </footer>
@@ -93,6 +98,10 @@
     <a href="#/distros" data-nav="distros">
       <svg class="icon"><use href="#i-disc"></use></svg>
       <span>Дистрибутивы</span>
+    </a>
+    <a href="#/members" data-nav="members">
+      <svg class="icon"><use href="#i-users"></use></svg>
+      <span>Люди</span>
     </a>
     <a href="#/profile" data-nav="profile">
       <svg class="icon"><use href="#i-user"></use></svg>
@@ -148,6 +157,10 @@
     <symbol id="i-info" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 11v6"/><path d="M12 7.5v.5"/></symbol>
     <symbol id="i-at" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M16 8v5a3 3 0 006 0v-1a10 10 0 10-3 7"/></symbol>
     <symbol id="i-folder" viewBox="0 0 24 24"><path d="M3 7a2 2 0 012-2h5l2 2h7a2 2 0 012 2v9a2 2 0 01-2 2H5a2 2 0 01-2-2z"/></symbol>
+    <symbol id="i-bell" viewBox="0 0 24 24"><path d="M18 8a6 6 0 10-12 0c0 7-2 7-2 9h16c0-2-2-2-2-9"/><path d="M10 21h4"/></symbol>
+    <symbol id="i-grid" viewBox="0 0 24 24"><rect x="3" y="3" width="7" height="7" rx="1"/><rect x="14" y="3" width="7" height="7" rx="1"/><rect x="3" y="14" width="7" height="7" rx="1"/><rect x="14" y="14" width="7" height="7" rx="1"/></symbol>
+    <symbol id="i-quote" viewBox="0 0 24 24"><path d="M9 11H5a1 1 0 01-1-1V7a1 1 0 011-1h4a1 1 0 011 1v6c0 3-2 5-4 6"/><path d="M20 11h-4a1 1 0 01-1-1V7a1 1 0 011-1h4a1 1 0 011 1v6c0 3-2 5-4 6"/></symbol>
+    <symbol id="i-eye-off" viewBox="0 0 24 24"><path d="M3 3l18 18"/><path d="M10.6 10.6a2 2 0 002.8 2.8"/><path d="M9.9 5.2A9.7 9.7 0 0112 5c6.5 0 10 7 10 7a17 17 0 01-3.2 4.2"/><path d="M6.6 6.6A17 17 0 002 12s3.5 7 10 7a10 10 0 004.1-.9"/></symbol>
   </svg>
 
   <script src="assets/js/config.js"></script>

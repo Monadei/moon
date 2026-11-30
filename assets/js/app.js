@@ -1,6 +1,6 @@
 /* ============================================================
-   moon — минималистичный форум о Linux.
-   Один экран, никакой обложки: сразу темы и разговор.
+   moon — живой форум о Linux.
+   Форум обо всём: разделы, темы, ответы и сообщество.
    ============================================================ */
 (function () {
   "use strict";
@@ -265,7 +265,11 @@
     } finally {
       state.newsLoading = false;
       if (opts.manual && btn) btn.classList.remove("is-loading");
-      if (state.route.name === "forum") refreshCommunitySidebar();
+      if (state.route.name === "forum") {
+        refreshCommunitySidebar();
+        const newsStat = $('[data-stat="news"]');
+        if (newsStat) newsStat.textContent = num(state.news.length);
+      }
       if (state.route.name === "news") {
         renderNewsResults();
         updateNewsMeta();
@@ -311,9 +315,42 @@
     }
   }
 
+  function notificationsFor(user) {
+    if (!user) return [];
+    let seen = 0;
+    try { seen = Number(localStorage.getItem(`moon.seen.${user.id}`)) || 0; } catch (error) { /* noop */ }
+    const items = [];
+    S.threads().forEach((thread) => {
+      if (thread.authorId !== user.id) return;
+      thread.replies.forEach((reply) => {
+        if (reply.authorId === user.id) return;
+        if (new Date(reply.createdAt).getTime() <= seen) return;
+        items.push({ thread, reply });
+      });
+    });
+    return items.sort((a, b) => new Date(b.reply.createdAt) - new Date(a.reply.createdAt));
+  }
+
+  function updateNotifyButton() {
+    const btn = $("#notifyBtn");
+    const badge = $("#notifyCount");
+    if (!btn || !badge) return;
+    if (!state.user) {
+      btn.hidden = true;
+      badge.textContent = "";
+      return;
+    }
+    const count = notificationsFor(state.user).length;
+    btn.hidden = false;
+    badge.textContent = count ? String(count) : "";
+    badge.classList.toggle("show", count > 0);
+    btn.setAttribute("aria-label", count ? `Уведомления: ${count}` : "Уведомления");
+  }
+
   function updateChrome() {
     renderAuthArea();
-    const active = state.route.name === "thread" ? "forum" : state.route.name;
+    updateNotifyButton();
+    const active = state.route.name === "thread" ? "forum" : state.route.name === "user" ? "members" : state.route.name;
     $$("[data-nav]").forEach((link) => link.classList.toggle("active", link.dataset.nav === active));
     const pill = $("#memberPill");
     if (pill && state.ready) {
@@ -357,8 +394,11 @@
     const author = profileOf(thread.authorId);
     const cat = catMap.get(thread.category) || { name: thread.category };
     const solved = thread.solved ? `<span class="solved">${icon("i-check-circle")} решено</span>` : "";
+    const last = thread.replies[thread.replies.length - 1];
+    const lastAuthor = last ? profileOf(last.authorId) : null;
     return `
       <a class="thread-row" href="#/thread/${encodeURIComponent(thread.id)}">
+        <span class="thread-row__avatar">${avatar(author, "avatar--sm")}</span>
         <span class="thread-row__main">
           <span class="thread-row__title">
             ${thread.pinned ? icon("i-pin", "thread-icon") : ""}
@@ -366,6 +406,7 @@
             ${esc(thread.title)}
             ${solved}
           </span>
+          <span class="thread-row__preview">${esc(thread.excerpt || "")}</span>
           <span class="thread-row__meta">
             <span>${esc(cat.name)}</span>
             <span>${esc(author?.name || "участник")}</span>
@@ -373,9 +414,13 @@
             ${thread.tags.length ? `<span class="thread-row__tags">${thread.tags.slice(0, 3).map((tag) => `#${esc(tag)}`).join(" ")}</span>` : ""}
           </span>
         </span>
-        <span class="thread-row__count">
-          <b>${num(thread.replies.length)}</b>
-          <span>${plural(thread.replies.length, ["ответ", "ответа", "ответов"])}</span>
+        <span class="thread-row__side">
+          <span class="thread-row__count">
+            <b>${num(thread.replies.length)}</b>
+            <span>${plural(thread.replies.length, ["ответ", "ответа", "ответов"])}</span>
+          </span>
+          <span class="thread-row__views">${icon("i-eye")} ${num(thread.views)}</span>
+          ${last ? `<span class="thread-row__last">${esc(lastAuthor?.name || "участник")} · ${relativeTime(last.createdAt)}</span>` : ""}
         </span>
       </a>`;
   }
@@ -418,11 +463,11 @@
         <section class="side-card">
           <h2>Участники</h2>
           ${members.length ? members.map((member) => `
-            <div class="side-member">
+            <a class="side-member" href="#/user/${encodeURIComponent(member.id)}">
               ${avatar(member, "avatar--sm")}
               <span><b>${esc(member.name)}</b><small>${esc(member.distro || "Linux")}</small></span>
               ${member.role !== "member" ? `<em>${roleLabel(member.role)}</em>` : ""}
-            </div>`).join("") : `<p class="side-empty">Пока никого. Станьте первым.</p>`}
+            </a>`).join("") : `<p class="side-empty">Пока никого. Станьте первым.</p>`}
         </section>
 
         <section class="side-card">
@@ -453,28 +498,52 @@
     if (side) side.outerHTML = communitySidebar();
   }
 
+  function forumRail(counts) {
+    return `
+      <aside class="forum-rail" aria-label="Разделы форума">
+        <h2>Разделы</h2>
+        <button class="rail-item${state.forum.cat === "all" ? " active" : ""}" type="button" data-forum-cat="all">
+          ${icon("i-grid")} <span>Все темы</span> <b>${counts.all || 0}</b>
+        </button>
+        ${seed.categories.map((cat) => `
+          <button class="rail-item${state.forum.cat === cat.id ? " active" : ""}" type="button" data-forum-cat="${cat.id}" title="${esc(cat.desc)}">
+            ${icon(cat.icon)} <span>${esc(cat.name)}</span> <b>${counts[cat.id] || 0}</b>
+          </button>`).join("")}
+        <div class="rail-sep"></div>
+        <a class="rail-item" href="#/members">${icon("i-users")} <span>Участники</span> <b>${num(S.stats().members)}</b></a>
+        <button class="rail-item" type="button" data-open-rules>${icon("i-shield")} <span>Правила</span></button>
+      </aside>`;
+  }
+
   function renderForumPage() {
     const counts = forumCounts();
     const list = S.listThreads(forumQuery());
     const stats = S.stats();
     return pageWrap(`
-      ${pageHead(
-        "Форум",
-        "Живое сообщество Linux. Без фейковых аккаунтов и накрученных рейтингов.",
-        `<button class="btn btn--primary btn--sm" type="button" data-action="open-composer">${icon("i-plus")} Новая тема</button>`
-      )}
-      <div class="community-line">
-        ${icon("i-users")}
-        Зарегистрировано <b>${num(stats.members)}</b> ${plural(stats.members, ["участник", "участника", "участников"])}
-        <span>·</span>
-        <b>${num(stats.threads)}</b> ${plural(stats.threads, ["тема", "темы", "тем"])}
-        <span>·</span>
-        <b>${num(stats.replies)}</b> ${plural(stats.replies, ["ответ", "ответа", "ответов"])}
-      </div>
-      <div class="forum-layout">
+      <section class="forum-hero">
+        <div class="forum-hero__copy">
+          <span class="eyebrow">moon / community</span>
+          <h1>Форум</h1>
+          <p>Живое сообщество Linux. Без фейковых аккаунтов и накрученных рейтингов.</p>
+          <p class="forum-hero__note">${state.user ? `Вы вошли как ${esc(state.user.name)} — пишите в любой раздел.` : "Регистрация бесплатная: после неё можно писать в любой раздел."}</p>
+          <div class="forum-hero__stats">
+            <div><b>${num(stats.members)}</b><span>${plural(stats.members, ["участник", "участника", "участников"])}</span></div>
+            <div><b>${num(stats.threads)}</b><span>${plural(stats.threads, ["тема", "темы", "тем"])}</span></div>
+            <div><b>${num(stats.replies)}</b><span>${plural(stats.replies, ["ответ", "ответа", "ответов"])}</span></div>
+            <div><b data-stat="news">${num(state.news.length)}</b><span>${plural(state.news.length, ["новость", "новости", "новостей"])}</span></div>
+          </div>
+        </div>
+        <div class="forum-hero__actions">
+          <button class="btn btn--primary" type="button" data-action="open-composer">${icon("i-plus")} Новая тема</button>
+          <button class="btn btn--ghost btn--sm" type="button" data-action="copy-site-link">${icon("i-copy")} Пригласить</button>
+        </div>
+      </section>
+
+      <div class="forum-layout forum-layout--three">
+        ${forumRail(counts)}
         <div class="forum-main">
           <div class="forum-controls">
-            <div class="chip-row" role="group" aria-label="Разделы">
+            <div class="chip-row forum-mobile-cats" role="group" aria-label="Разделы">
               <button class="chip${state.forum.cat === "all" ? " active" : ""}" type="button" data-forum-cat="all">Все <span>${counts.all || 0}</span></button>
               ${seed.categories.map((cat) => `
                 <button class="chip${state.forum.cat === cat.id ? " active" : ""}" type="button" data-forum-cat="${cat.id}">
@@ -498,7 +567,7 @@
           </div>
           <div class="list-meta">
             <span id="forumCount">${num(list.length)} ${plural(list.length, ["тема", "темы", "тем"])}</span>
-            <span>${num(stats.members)} ${plural(stats.members, ["участник", "участника", "участников"])}</span>
+            <span>${state.forum.q ? "поиск" : "лента"}</span>
           </div>
           <div class="thread-list" id="forumResults">
             ${list.length ? list.map(threadRow).join("") : emptyState(
@@ -528,6 +597,47 @@
      Thread
      ============================================================ */
 
+  function threadSidebar(thread) {
+    const author = profileOf(thread.authorId);
+    const stats = S.userStats(thread.authorId);
+    const related = S.threads()
+      .filter((item) => item.id !== thread.id && item.category === thread.category)
+      .slice(0, 4);
+    return `
+      <aside class="thread-side" aria-label="О теме">
+        <section class="side-card">
+          <h2>Автор</h2>
+          <a class="thread-author" href="#/user/${encodeURIComponent(thread.authorId)}">
+            ${avatar(author, "avatar--lg")}
+            <span><b>${esc(author?.name || "участник")}</b><small>${esc(author?.distro || "Linux")} ${roleBadge(author?.role)}</small></span>
+          </a>
+          <p class="thread-author__bio">${esc(author?.bio || "Пока без био.")}</p>
+          <div class="side-stats">
+            <span><b>${num(stats.threads)}</b> ${plural(stats.threads, ["тема", "темы", "тем"])}</span>
+            <span><b>${num(stats.replies)}</b> ${plural(stats.replies, ["ответ", "ответа", "ответов"])}</span>
+          </div>
+        </section>
+        <section class="side-card">
+          <h2>О теме</h2>
+          <div class="thread-facts">
+            <span><b>${num(thread.replies.length)}</b> ответов</span>
+            <span><b>${num(thread.views)}</b> просмотров</span>
+            <span><b>${shortDate(thread.createdAt)}</b> создана</span>
+            <span><b>${esc(categoryName(thread.category))}</b> раздел</span>
+          </div>
+        </section>
+        <section class="side-card">
+          <h2>Похожие темы</h2>
+          ${related.length ? related.map((item) => `<a class="side-news" href="#/thread/${encodeURIComponent(item.id)}"><span>${esc(categoryName(item.category))}</span><b>${esc(item.title)}</b></a>`).join("") : `<p class="side-empty">В этом разделе пока нет других тем.</p>`}
+        </section>
+        <section class="side-card">
+          <h2>Правила</h2>
+          <p class="side-empty">Уважайте выбор дистрибутива и помогайте по делу.</p>
+          <button class="text-btn" type="button" data-open-rules style="padding-left:0">${icon("i-shield")} Кодекс клуба</button>
+        </section>
+      </aside>`;
+  }
+
   function renderThreadPage(threadId) {
     const thread = S.getThread(threadId);
     if (!thread) return renderNotFound();
@@ -538,80 +648,89 @@
     const saved = Boolean(user && S.isBookmarked(thread.id, user.id));
     const canSolve = Boolean(user && (user.id === thread.authorId || S.canModerate(user)));
     const isMod = S.canModerate(user);
+    const canEdit = Boolean(user && (user.id === thread.authorId || isMod));
 
     return pageWrap(`
-      <div class="breadcrumbs">
-        <a href="#/forum">Форум</a>
-        ${icon("i-chevron-right")}
-        <a href="#/forum?cat=${esc(thread.category)}">${esc(cat.name)}</a>
+      <div class="thread-layout">
+        <div class="thread-main">
+          <div class="breadcrumbs">
+            <a href="#/forum">Форум</a>
+            ${icon("i-chevron-right")}
+            <a href="#/forum?cat=${esc(thread.category)}">${esc(cat.name)}</a>
+          </div>
+
+          <article class="thread-view">
+            <div class="thread-kicker">
+              <span class="badge">${esc(cat.name)}</span>
+              ${thread.pinned ? `<span class="badge">${icon("i-pin")} закреплено</span>` : ""}
+              ${thread.locked ? `<span class="badge">${icon("i-lock")} закрыто</span>` : ""}
+              ${thread.solved ? `<span class="badge badge--solved">${icon("i-check-circle")} решено</span>` : ""}
+            </div>
+            <h1>${esc(thread.title)}</h1>
+            <div class="thread-byline">
+              ${avatar(author, "avatar--sm")}
+              <a href="#/user/${encodeURIComponent(thread.authorId)}">${esc(author?.name || "участник")}</a>
+              ${roleBadge(author?.role)}
+              <span class="dot">·</span>
+              <span>${fullDate(thread.createdAt)}</span>
+              <span class="dot">·</span>
+              <span>${icon("i-eye")} ${num(thread.views)}</span>
+            </div>
+
+            <div class="thread-content">${renderMarkdown(thread.body)}</div>
+
+            <div class="thread-tags">
+              ${thread.tags.map((tag) => `<a class="tag" href="#/forum?q=${encodeURIComponent(tag)}">#${esc(tag)}</a>`).join("")}
+            </div>
+
+            <div class="thread-actions">
+              <button class="text-btn${liked ? " active" : ""}" type="button" data-action="like-thread" data-id="${esc(thread.id)}">
+                ${icon("i-heart")} <span class="js-like-count">${num(thread.likedBy.length)}</span>
+              </button>
+              <button class="text-btn${saved ? " active" : ""}" type="button" data-action="save-thread" data-id="${esc(thread.id)}">
+                ${icon("i-bookmark")} <span class="js-save-label">${saved ? "Сохранено" : "Сохранить"}</span>
+              </button>
+              <button class="text-btn" type="button" data-action="copy-link" data-id="${esc(thread.id)}">
+                ${icon("i-copy")} Поделиться
+              </button>
+              ${canEdit ? `<button class="text-btn" type="button" data-action="edit-thread" data-id="${esc(thread.id)}">${icon("i-edit")} Изменить</button>` : ""}
+              ${isMod ? `
+                <span class="thread-actions__spacer"></span>
+                <button class="text-btn" type="button" data-action="pin-thread" data-id="${esc(thread.id)}">${icon("i-pin")} ${thread.pinned ? "Открепить" : "Закрепить"}</button>
+                <button class="text-btn" type="button" data-action="lock-thread" data-id="${esc(thread.id)}">${icon("i-lock")} ${thread.locked ? "Открыть" : "Закрыть"}</button>` : ""}
+              ${canEdit ? `<button class="text-btn text-btn--danger" type="button" data-action="delete-thread" data-id="${esc(thread.id)}">${icon("i-trash")}</button>` : ""}
+            </div>
+          </article>
+
+          <section class="replies" id="replies">
+            <div class="replies-head">
+              <h2>Ответы <span>${num(thread.replies.length)}</span></h2>
+              ${thread.locked ? `<span class="muted">тема закрыта</span>` : ""}
+            </div>
+            ${thread.replies.length ? thread.replies.map((reply) => renderReply(thread, reply, canSolve)).join("") : `
+              <div class="empty-replies">Пока никто не ответил. Будьте первым.</div>`}
+          </section>
+
+          ${renderReplyComposer(thread)}
+        </div>
+        ${threadSidebar(thread)}
       </div>
-
-      <article class="thread-view">
-        <div class="thread-kicker">
-          <span class="badge">${esc(cat.name)}</span>
-          ${thread.pinned ? `<span class="badge">${icon("i-pin")} закреплено</span>` : ""}
-          ${thread.locked ? `<span class="badge">${icon("i-lock")} закрыто</span>` : ""}
-          ${thread.solved ? `<span class="badge badge--solved">${icon("i-check-circle")} решено</span>` : ""}
-        </div>
-        <h1>${esc(thread.title)}</h1>
-        <div class="thread-byline">
-          ${avatar(author, "avatar--sm")}
-          <span>${esc(author?.name || "участник")}</span>
-          ${roleBadge(author?.role)}
-          <span class="dot">·</span>
-          <span>${fullDate(thread.createdAt)}</span>
-          <span class="dot">·</span>
-          <span>${icon("i-eye")} ${num(thread.views)}</span>
-        </div>
-
-        <div class="thread-content">${renderMarkdown(thread.body)}</div>
-
-        <div class="thread-tags">
-          ${thread.tags.map((tag) => `<a class="tag" href="#/forum?q=${encodeURIComponent(tag)}">#${esc(tag)}</a>`).join("")}
-        </div>
-
-        <div class="thread-actions">
-          <button class="text-btn${liked ? " active" : ""}" type="button" data-action="like-thread" data-id="${esc(thread.id)}">
-            ${icon("i-heart")} <span class="js-like-count">${num(thread.likedBy.length)}</span>
-          </button>
-          <button class="text-btn${saved ? " active" : ""}" type="button" data-action="save-thread" data-id="${esc(thread.id)}">
-            ${icon("i-bookmark")} <span class="js-save-label">${saved ? "Сохранено" : "Сохранить"}</span>
-          </button>
-          <button class="text-btn" type="button" data-action="copy-link" data-id="${esc(thread.id)}">
-            ${icon("i-copy")} Поделиться
-          </button>
-          ${isMod ? `
-            <span class="thread-actions__spacer"></span>
-            <button class="text-btn" type="button" data-action="pin-thread" data-id="${esc(thread.id)}">${icon("i-pin")} ${thread.pinned ? "Открепить" : "Закрепить"}</button>
-            <button class="text-btn" type="button" data-action="lock-thread" data-id="${esc(thread.id)}">${icon("i-lock")} ${thread.locked ? "Открыть" : "Закрыть"}</button>
-            <button class="text-btn text-btn--danger" type="button" data-action="delete-thread" data-id="${esc(thread.id)}">${icon("i-trash")}</button>` : ""}
-        </div>
-      </article>
-
-      <section class="replies" id="replies">
-        <div class="replies-head">
-          <h2>Ответы <span>${num(thread.replies.length)}</span></h2>
-          ${thread.locked ? `<span class="muted">тема закрыта</span>` : ""}
-        </div>
-        ${thread.replies.length ? thread.replies.map((reply) => renderReply(thread, reply, canSolve)).join("") : `
-          <div class="empty-replies">Пока никто не ответил. Будьте первым.</div>`}
-      </section>
-
-      ${renderReplyComposer(thread)}
     `);
   }
 
   function renderReply(thread, reply, canSolve) {
     const author = profileOf(reply.authorId);
     const liked = Boolean(state.user && reply.likedBy?.includes(state.user.id));
+    const canEdit = Boolean(state.user && (state.user.id === reply.authorId || S.canModerate(state.user)));
     return `
       <article class="reply" id="reply-${esc(reply.id)}">
         ${avatar(author, "avatar--sm")}
         <div class="reply__body">
           <div class="reply__head">
-            <b>${esc(author?.name || "участник")}</b>
+            <a href="#/user/${encodeURIComponent(reply.authorId)}"><b>${esc(author?.name || "участник")}</b></a>
             ${roleBadge(author?.role)}
             <span>${relativeTime(reply.createdAt)}</span>
+            ${reply.editedAt ? `<span>изменено</span>` : ""}
             ${reply.solution ? `<span class="solved">${icon("i-check-circle")} решение</span>` : ""}
           </div>
           <div class="reply__text">${renderMarkdown(reply.body)}</div>
@@ -619,7 +738,10 @@
             <button class="text-btn${liked ? " active" : ""}" type="button" data-action="like-reply" data-thread="${esc(thread.id)}" data-reply="${esc(reply.id)}">
               ${icon("i-heart")} <span class="js-reply-like">${num(reply.likedBy?.length || 0)}</span>
             </button>
+            ${state.user ? `<button class="text-btn" type="button" data-action="quote-reply" data-thread="${esc(thread.id)}" data-reply="${esc(reply.id)}">${icon("i-quote")} Цитировать</button>` : ""}
             ${canSolve ? `<button class="text-btn" type="button" data-action="solve-reply" data-thread="${esc(thread.id)}" data-reply="${esc(reply.id)}">${icon("i-check-circle")} ${reply.solution ? "снять решение" : "решение"}</button>` : ""}
+            ${canEdit ? `<button class="text-btn" type="button" data-action="edit-reply" data-thread="${esc(thread.id)}" data-reply="${esc(reply.id)}">${icon("i-edit")} Изменить</button>` : ""}
+            ${canEdit ? `<button class="text-btn text-btn--danger" type="button" data-action="delete-reply" data-thread="${esc(thread.id)}" data-reply="${esc(reply.id)}">${icon("i-trash")}</button>` : ""}
           </div>
         </div>
       </article>`;
@@ -824,7 +946,7 @@
       replies.sort((a, b) => new Date(b.reply.createdAt) - new Date(a.reply.createdAt));
       if (!replies.length) return emptyState("Вы ещё не отвечали", "Найдите тему, где можете помочь.");
       return `<div class="list">${replies.map(({ thread, reply }) => `
-        <a class="thread-row" href="#/thread/${encodeURIComponent(thread.id)}?reply=${encodeURIComponent(reply.id)}">
+        <a class="thread-row thread-row--simple" href="#/thread/${encodeURIComponent(thread.id)}?reply=${encodeURIComponent(reply.id)}">
           <span class="thread-row__main">
             <span class="thread-row__title">${esc(thread.title)}</span>
             <span class="thread-row__meta"><span>${relativeTime(reply.createdAt)}</span><span>${esc(reply.body.replace(/[*`#>]/g, "").slice(0, 120))}</span></span>
@@ -841,7 +963,7 @@
       const list = state.news.filter((item) => ids.includes(item.id));
       if (!list.length) return emptyState("Нет сохранённых новостей", "Нажмите закладку в карточке новости.");
       return `<div class="list">${list.map((item) => `
-        <button class="thread-row" type="button" data-article="${esc(item.id)}">
+        <button class="thread-row thread-row--simple" type="button" data-article="${esc(item.id)}">
           <span class="thread-row__main">
             <span class="thread-row__title">${esc(item.title)}</span>
             <span class="thread-row__meta"><span>${esc(item.source)}</span><span>${shortDate(item.date)}</span></span>
@@ -904,6 +1026,91 @@
           </button>`).join("")}
       </div>
       <div id="profileContent">${renderProfileContent(user)}</div>
+    `);
+  }
+
+  function renderMembersPage() {
+    const members = S.members();
+    const latest = S.listThreads({ sort: "new" }).slice(0, 5);
+    return pageWrap(`
+      ${pageHead(
+        "Участники",
+        `${num(members.length)} ${plural(members.length, ["человек", "человека", "человек"])} в сообществе. Только реальные аккаунты.`,
+        `<div class="empty-actions"><button class="btn btn--ghost btn--sm" type="button" data-action="copy-site-link">${icon("i-copy")} Пригласить</button><a class="btn btn--ghost btn--sm" href="#/forum">${icon("i-message")} На форум</a></div>`
+      )}
+      <div class="members-grid">
+        ${members.map((member) => {
+          const stats = S.userStats(member.id);
+          return `
+            <a class="member-card" href="#/user/${encodeURIComponent(member.id)}">
+              <div class="member-card__top">
+                ${avatar(member, "avatar--lg")}
+                <div>
+                  <h2>${esc(member.name)} ${roleBadge(member.role)}</h2>
+                  <p>${esc(member.distro || "Linux")}</p>
+                </div>
+              </div>
+              <p class="member-card__bio">${esc(member.bio || "Без био.")}</p>
+              <div class="member-card__stats">
+                <span><b>${num(stats.threads)}</b> тем</span>
+                <span><b>${num(stats.replies)}</b> ответов</span>
+                <span><b>${num(stats.likes)}</b> лайков</span>
+              </div>
+            </a>`;
+        }).join("")}
+      </div>
+      <h2 class="section-label">Последние темы сообщества</h2>
+      <div class="list">${latest.length ? latest.map(threadRow).join("") : `<div class="empty-replies">Пока нет тем.</div>`}</div>
+    `);
+  }
+
+  function renderUserPage(userId) {
+    if (state.user && state.user.id === userId) return renderProfilePage();
+    const profile = S.getProfile(userId);
+    if (!profile || profile.id === "deleted") return renderNotFound();
+    const stats = S.userStats(userId);
+    const threads = S.listThreads({ authorId: userId, sort: "new" });
+    const replies = [];
+    S.threads().forEach((thread) => {
+      thread.replies.forEach((reply) => {
+        if (reply.authorId === userId) replies.push({ thread, reply });
+      });
+    });
+    replies.sort((a, b) => new Date(b.reply.createdAt) - new Date(a.reply.createdAt));
+
+    return pageWrap(`
+      <div class="breadcrumbs">
+        <a href="#/members">Участники</a>
+        ${icon("i-chevron-right")}
+        <span>${esc(profile.name)}</span>
+      </div>
+      <section class="profile-head">
+        ${avatar(profile, "avatar--lg")}
+        <div class="profile-head__main">
+          <div class="profile-name">${esc(profile.name)} ${roleBadge(profile.role)}</div>
+          <p>${esc(profile.bio || "Пока без био.")}</p>
+          <div class="profile-meta">
+            <span>${icon("i-disc")} ${esc(profile.distro || "Linux")}</span>
+            <span>${icon("i-calendar")} с ${new Date(profile.joined).toLocaleDateString("ru-RU", { month: "long", year: "numeric" })}</span>
+          </div>
+        </div>
+      </section>
+      <div class="profile-stats">
+        <div><b>${num(stats.threads)}</b><span>тем</span></div>
+        <div><b>${num(stats.replies)}</b><span>ответов</span></div>
+        <div><b>${num(stats.likes)}</b><span>лайков</span></div>
+        <div><b>${num(stats.answers)}</b><span>решений</span></div>
+      </div>
+      <h2 class="section-label">Темы</h2>
+      <div class="list">${threads.length ? threads.map(threadRow).join("") : `<div class="empty-replies">Пока нет тем.</div>`}</div>
+      <h2 class="section-label">Ответы</h2>
+      <div class="list">${replies.length ? replies.slice(0, 20).map(({ thread, reply }) => `
+        <a class="thread-row thread-row--simple" href="#/thread/${encodeURIComponent(thread.id)}?reply=${encodeURIComponent(reply.id)}">
+          <span class="thread-row__main">
+            <span class="thread-row__title">${esc(thread.title)}</span>
+            <span class="thread-row__meta"><span>${relativeTime(reply.createdAt)}</span><span>${esc(reply.body.replace(/[*`#>]/g, "").slice(0, 140))}</span></span>
+          </span>
+        </a>`).join("") : `<div class="empty-replies">Пока нет ответов.</div>`}</div>
     `);
   }
 
@@ -1124,7 +1331,12 @@
         </div>
         <label class="field">
           <span>Текст <small id="bodyCount">0</small></span>
+          <div class="composer-tabs">
+            <button class="composer-tab active" type="button" data-composer-view="write">Текст</button>
+            <button class="composer-tab" type="button" data-composer-view="preview">Превью</button>
+          </div>
           <textarea class="textarea" id="topicBody" name="body" maxlength="12000" placeholder="Система, ядро, что уже пробовали…" required></textarea>
+          <div class="composer-preview" id="topicPreview"></div>
         </label>
         <div class="form-error" id="topicError">${icon("i-alert")}<span></span></div>
         <div class="modal-actions">
@@ -1133,6 +1345,84 @@
         </div>
       </form>
     `, { label: "Новая тема", wide: true });
+  }
+
+  function openEditThread(threadId) {
+    const thread = S.getThread(threadId);
+    if (!thread || !state.user) return;
+    if (thread.authorId !== state.user.id && !S.canModerate(state.user)) {
+      toast("Недостаточно прав", "error");
+      return;
+    }
+    state.composerTags = thread.tags.slice(0, 4);
+    openModal(`
+      <div class="modal-head"><h2>Редактировать тему</h2><p>${esc(categoryName(thread.category))}</p></div>
+      <form class="form" id="editTopicForm" data-thread="${esc(thread.id)}">
+        <label class="field">
+          <span>Заголовок</span>
+          <input class="input" name="title" type="text" maxlength="160" value="${esc(thread.title)}" required autofocus>
+        </label>
+        <label class="field">
+          <span>Текст</span>
+          <textarea class="textarea" name="body" maxlength="12000" required>${esc(thread.body)}</textarea>
+        </label>
+        <div class="form-row">
+          <div class="field">
+            <span>Теги</span>
+            <div class="tag-input"><div id="composerTags"></div><input id="tagInput" type="text" placeholder="Arch, ядро" maxlength="24"></div>
+          </div>
+        </div>
+        <div class="form-error" id="editTopicError">${icon("i-alert")}<span></span></div>
+        <div class="modal-actions">
+          <button class="btn btn--ghost btn--sm" type="button" data-action="close-modal">Отмена</button>
+          <button class="btn btn--primary btn--sm" type="submit">Сохранить</button>
+        </div>
+      </form>
+    `, { label: "Редактировать тему", wide: true });
+    renderComposerTags();
+  }
+
+  function openEditReply(threadId, replyId) {
+    const thread = S.getThread(threadId);
+    const reply = thread?.replies.find((item) => item.id === replyId);
+    if (!reply || !state.user) return;
+    if (reply.authorId !== state.user.id && !S.canModerate(state.user)) {
+      toast("Недостаточно прав", "error");
+      return;
+    }
+    openModal(`
+      <div class="modal-head"><h2>Редактировать ответ</h2></div>
+      <form class="form" id="editReplyForm" data-thread="${esc(threadId)}" data-reply="${esc(replyId)}">
+        <label class="field">
+          <span>Ответ</span>
+          <textarea class="textarea" name="body" maxlength="6000" required autofocus>${esc(reply.body)}</textarea>
+        </label>
+        <div class="form-error" id="editReplyError">${icon("i-alert")}<span></span></div>
+        <div class="modal-actions">
+          <button class="btn btn--ghost btn--sm" type="button" data-action="close-modal">Отмена</button>
+          <button class="btn btn--primary btn--sm" type="submit">Сохранить</button>
+        </div>
+      </form>
+    `, { label: "Редактировать ответ" });
+  }
+
+  function quoteReply(threadId, replyId) {
+    if (!state.user) {
+      openAuth("login");
+      return;
+    }
+    const thread = S.getThread(threadId);
+    const reply = thread?.replies.find((item) => item.id === replyId);
+    const author = reply ? profileOf(reply.authorId) : null;
+    const area = $("#replyBody");
+    if (!reply || !area) {
+      toast("Форма ответа недоступна", "info");
+      return;
+    }
+    const quoted = String(reply.body).split("\n").map((line) => `> ${line}`).join("\n");
+    area.value = `${area.value ? `${area.value.trim()}\n\n` : ""}> **${author?.name || "участник"}:**\n${quoted}\n\n`;
+    area.focus();
+    area.scrollIntoView({ behavior: "smooth", block: "center" });
   }
 
   function openEditProfile() {
@@ -1177,6 +1467,55 @@
      Article / distro / info / search
      ============================================================ */
 
+  async function startDiscussion({ category, title, body, tags }) {
+    if (!state.ready) {
+      toast("Подключение… попробуйте ещё раз", "info");
+      return;
+    }
+    if (!state.user) {
+      state.pending = { type: "discussion", category, title, body, tags };
+      openAuth("login");
+      toast("Войдите — и обсуждение откроется", "info");
+      return;
+    }
+    const existing = S.threads().find((thread) => thread.category === category && thread.title === title);
+    if (existing) {
+      closeModal();
+      navigate(`#/thread/${encodeURIComponent(existing.id)}`);
+      return;
+    }
+    try {
+      const thread = await S.createThread({ category, title, body, tags });
+      closeModal();
+      toast("Обсуждение создано");
+      navigate(`#/thread/${encodeURIComponent(thread.id)}`);
+    } catch (error) {
+      toast(error.message || "Не получилось создать тему", "error");
+    }
+  }
+
+  function discussNews(id) {
+    const item = state.news.find((entry) => entry.id === id);
+    if (!item) return;
+    startDiscussion({
+      category: "news",
+      title: `Обсуждение: ${item.title}`.slice(0, 160),
+      body: `Обсуждаем новость «${item.title}».\n\n${item.lede || item.excerpt}\n\nИсточник: ${item.url}`,
+      tags: [item.source, "новости"]
+    });
+  }
+
+  function discussDistro(name, id) {
+    const distro = distroMap.get(id);
+    const title = `Обсуждение дистрибутива ${name}`.slice(0, 160);
+    startDiscussion({
+      category: "distros",
+      title,
+      body: `Обсуждаем ${name}.\n\n${distro?.description || distro?.tagline || "Расскажите, что думаете о дистрибутиве."}\n\n${distro?.url || ""}`,
+      tags: [name, "дистрибутивы"]
+    });
+  }
+
   function openArticle(id) {
     const item = state.news.find((entry) => entry.id === id);
     if (!item) return;
@@ -1193,6 +1532,7 @@
           <button class="btn btn--ghost btn--sm${saved ? " active" : ""}" type="button" data-action="save-news" data-id="${esc(item.id)}">
             ${icon("i-bookmark")} <span class="js-save-label">${saved ? "Сохранено" : "Сохранить"}</span>
           </button>
+          <button class="btn btn--ghost btn--sm" type="button" data-action="discuss-news" data-id="${esc(item.id)}">${icon("i-message")} Обсудить в форуме</button>
           ${external(item.url, "Источник", "btn btn--primary btn--sm")}
         </div>
       </div>
@@ -1224,7 +1564,7 @@
           <div><h3>Минусы</h3><ul>${distro.cons.map((item) => `<li>${esc(item)}</li>`).join("")}</ul></div>
         </div>
         <div class="article-actions">
-          <button class="btn btn--ghost btn--sm" type="button" data-action="discuss-distro" data-name="${esc(distro.name)}">${icon("i-message")} Обсудить</button>
+          <button class="btn btn--ghost btn--sm" type="button" data-action="discuss-distro" data-id="${esc(distro.id)}" data-name="${esc(distro.name)}">${icon("i-message")} Обсудить</button>
           ${external(distro.url, "Сайт", "btn btn--primary btn--sm")}
         </div>
       </div>
@@ -1251,14 +1591,47 @@
 
   function openAbout() {
     openModal(`
-      <div class="modal-head"><h2>moon</h2><p>Минималистичный форум о Linux.</p></div>
+      <div class="modal-head"><h2>moon</h2><p>Живой форум о Linux и обо всём.</p></div>
       <div class="prose">
-        <p>Без обложки, рекламы и фейковых пользователей. Сразу форум: темы, ответы, новости и дистрибутивы.</p>
+        <p>Без рекламы и фейковых пользователей. Форум обо всём: темы, ответы, новости и дистрибутивы.</p>
         <p>Аккаунты и сообщения хранятся в Supabase, сайт — статика на GitHub Pages.</p>
-        <p>Оформление: только чёрное и белое, без отвлекающих акцентов.</p>
+        <p>Оформление: чёрно-белое, с характером, но без визуального шума.</p>
         <p class="muted">GitHub: <a href="https://github.com/Monadei/moon" target="_blank" rel="noopener">Monadei/moon</a></p>
       </div>
     `, { label: "О проекте", wide: true });
+  }
+
+  function openNotifications() {
+    if (!state.user) {
+      openAuth("login");
+      toast("Войдите, чтобы видеть уведомления", "info");
+      return;
+    }
+    const items = notificationsFor(state.user);
+    openModal(`
+      <div class="modal-head modal-head--row">
+        <div>
+          <h2>Уведомления</h2>
+          <p>${items.length ? `${num(items.length)} новых` : "Новых ответов нет"}</p>
+        </div>
+        ${items.length ? `<button class="btn btn--ghost btn--sm" type="button" data-action="mark-notifications-read">Прочитать все</button>` : ""}
+      </div>
+      <div class="notification-list">
+        ${items.length ? items.map(({ thread, reply }) => {
+          const author = profileOf(reply.authorId);
+          return `
+            <a class="notification-row" href="#/thread/${encodeURIComponent(thread.id)}?reply=${encodeURIComponent(reply.id)}">
+              ${avatar(author, "avatar--sm")}
+              <span>
+                <b>${esc(author?.name || "участник")}</b> ответил в теме
+                <strong>${esc(thread.title)}</strong>
+                <small>${relativeTime(reply.createdAt)}</small>
+              </span>
+              ${icon("i-chevron-right")}
+            </a>`;
+        }).join("") : `<div class="notification-empty">Здесь появятся ответы на ваши темы.</div>`}
+      </div>
+    `, { label: "Уведомления", wide: true });
   }
 
   function openSearch() {
@@ -1281,7 +1654,8 @@
       items.push(
         { type: "page", title: "Форум", sub: "все темы", hash: "#/forum", icon: "i-message" },
         { type: "page", title: "Новости", sub: "Linux-лента", hash: "#/news", icon: "i-newspaper" },
-        { type: "page", title: "Дистрибутивы", sub: "каталог", hash: "#/distros", icon: "i-disc" }
+        { type: "page", title: "Дистрибутивы", sub: "каталог", hash: "#/distros", icon: "i-disc" },
+        { type: "page", title: "Участники", sub: "люди клуба", hash: "#/members", icon: "i-users" }
       );
       S.listThreads({ sort: "new" }).slice(0, 3).forEach((thread) => {
         items.push({ type: "thread", title: thread.title, sub: categoryName(thread.category), id: thread.id, icon: "i-message" });
@@ -1299,6 +1673,11 @@
     seed.distros.forEach((distro) => {
       if (`${distro.name} ${distro.tagline} ${distro.description}`.toLowerCase().includes(q)) {
         items.push({ type: "distro", title: distro.name, sub: distro.tagline, id: distro.id, icon: "i-disc" });
+      }
+    });
+    S.members().forEach((member) => {
+      if (`${member.name} ${member.distro}`.toLowerCase().includes(q)) {
+        items.push({ type: "member", title: member.name, sub: member.distro || "Linux", id: member.id, icon: "i-user" });
       }
     });
     return items.slice(0, 18);
@@ -1332,7 +1711,8 @@
     new URLSearchParams(queryPart || "").forEach((value, key) => { query[key] = value; });
     if (!parts.length || parts[0] === "home") return { name: "forum", query };
     if (parts[0] === "thread" && parts[1]) return { name: "thread", id: decodeURIComponent(parts[1]), query };
-    if (["forum", "news", "distros", "profile"].includes(parts[0])) return { name: parts[0], query };
+    if (parts[0] === "user" && parts[1]) return { name: "user", id: decodeURIComponent(parts[1]), query };
+    if (["forum", "news", "distros", "profile", "members"].includes(parts[0])) return { name: parts[0], query };
     return { name: "notfound", query };
   }
 
@@ -1381,6 +1761,14 @@
         html = renderProfilePage();
         title = "Профиль";
         break;
+      case "members":
+        html = renderMembersPage();
+        title = "Участники";
+        break;
+      case "user":
+        html = renderUserPage(route.id);
+        title = S.getProfile(route.id)?.name || "Участник";
+        break;
       default:
         html = renderNotFound();
         title = "404";
@@ -1427,8 +1815,41 @@
       case "open-search":
         openSearch();
         break;
+      case "open-notifications":
+        openNotifications();
+        break;
+      case "mark-notifications-read":
+        try { localStorage.setItem(`moon.seen.${state.user.id}`, String(Date.now())); } catch (error) { /* noop */ }
+        closeModal();
+        updateNotifyButton();
+        toast("Уведомления прочитаны");
+        break;
       case "open-composer":
         openComposer();
+        break;
+      case "edit-thread":
+        openEditThread(el.dataset.id);
+        break;
+      case "edit-reply":
+        openEditReply(el.dataset.thread, el.dataset.reply);
+        break;
+      case "quote-reply":
+        quoteReply(el.dataset.thread, el.dataset.reply);
+        break;
+      case "delete-reply":
+        openConfirm({
+          title: "Удалить ответ?",
+          text: "Ответ исчезнет из темы.",
+          label: "Удалить",
+          danger: true,
+          onConfirm: async () => {
+            try {
+              await S.deleteReply(el.dataset.thread, el.dataset.reply);
+              toast("Ответ удалён");
+              renderRoute({ preserveScroll: true });
+            } catch (error) { toast(error.message, "error"); }
+          }
+        });
         break;
       case "edit-profile":
         openEditProfile();
@@ -1543,15 +1964,28 @@
         renderComposerTags();
         break;
       }
+      case "composer-view": {
+        const view = el.dataset.composerView;
+        $$("[data-composer-view]").forEach((tab) => tab.classList.toggle("active", tab.dataset.composerView === view));
+        const area = $("#topicBody");
+        const preview = $("#topicPreview");
+        if (area && preview) {
+          area.style.display = view === "write" ? "" : "none";
+          preview.classList.toggle("show", view === "preview");
+          if (view === "preview") preview.innerHTML = renderMarkdown(area.value || "Пока пусто…");
+        }
+        break;
+      }
       case "reset-news-filter":
         state.newsFilter = { cat: "all", q: "", sort: "new" };
         state.route.name = "news";
         renderRoute({ preserveScroll: true });
         break;
+      case "discuss-news":
+        discussNews(el.dataset.id);
+        break;
       case "discuss-distro":
-        closeModal();
-        navigate("#/forum?cat=distros");
-        toast(`Обсуждение ${el.dataset.name} — в разделе «Дистрибутивы»`, "info");
+        discussDistro(el.dataset.name, el.dataset.id);
         break;
       default:
         break;
@@ -1604,6 +2038,7 @@
       if (type === "thread") navigate(`#/thread/${encodeURIComponent(searchRow.dataset.searchId)}`);
       else if (type === "news") openArticle(searchRow.dataset.searchId);
       else if (type === "distro") openDistro(searchRow.dataset.searchId);
+      else if (type === "member") navigate(`#/user/${encodeURIComponent(searchRow.dataset.searchId)}`);
       else if (type === "page") navigate(searchRow.dataset.searchHash);
       return;
     }
@@ -1737,6 +2172,10 @@
         if (state.pending === "composer") {
           state.pending = null;
           setTimeout(openComposer, 120);
+        } else if (state.pending && state.pending.type === "discussion") {
+          const pending = state.pending;
+          state.pending = null;
+          setTimeout(() => startDiscussion(pending), 160);
         } else {
           renderRoute({ preserveScroll: true });
         }
@@ -1768,6 +2207,44 @@
           errorBox.querySelector("span").textContent = error.message;
           errorBox.classList.add("show");
         } else toast(error.message, "error");
+      }
+      return;
+    }
+
+    if (form.id === "editTopicForm") {
+      event.preventDefault();
+      const data = new FormData(form);
+      const errorBox = $("#editTopicError");
+      errorBox?.classList.remove("show");
+      try {
+        await S.updateThreadContent(form.dataset.thread, {
+          title: String(data.get("title") || ""),
+          body: String(data.get("body") || ""),
+          tags: state.composerTags
+        });
+        closeModal();
+        toast("Тема обновлена");
+        renderRoute({ preserveScroll: true });
+      } catch (error) {
+        if (errorBox) { errorBox.querySelector("span").textContent = error.message; errorBox.classList.add("show"); }
+        else toast(error.message, "error");
+      }
+      return;
+    }
+
+    if (form.id === "editReplyForm") {
+      event.preventDefault();
+      const data = new FormData(form);
+      const errorBox = $("#editReplyError");
+      errorBox?.classList.remove("show");
+      try {
+        await S.updateReply(form.dataset.thread, form.dataset.reply, String(data.get("body") || ""));
+        closeModal();
+        toast("Ответ обновлён");
+        renderRoute({ preserveScroll: true });
+      } catch (error) {
+        if (errorBox) { errorBox.querySelector("span").textContent = error.message; errorBox.classList.add("show"); }
+        else toast(error.message, "error");
       }
       return;
     }
@@ -1851,6 +2328,8 @@
     if (event.target.id === "topicBody") {
       const count = $("#bodyCount");
       if (count) count.textContent = String(event.target.value.length);
+      const preview = $("#topicPreview");
+      if (preview?.classList.contains("show")) preview.innerHTML = renderMarkdown(event.target.value || "Пока пусто…");
     }
   });
 

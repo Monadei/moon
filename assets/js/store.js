@@ -608,6 +608,69 @@
     return reply;
   }
 
+  async function updateThreadContent(threadId, { title, body, tags }) {
+    const user = currentUser();
+    const thread = getThread(threadId);
+    if (!user) throw new Error("Войдите в аккаунт.");
+    if (!thread) throw new Error("Тема не найдена.");
+    if (thread.authorId !== user.id && !canModerate(user)) throw new Error("Недостаточно прав.");
+    if (!title || String(title).trim().length < 8) throw new Error("Заголовок должен быть не короче 8 символов.");
+    if (!body || String(body).trim().length < 30) throw new Error("Текст слишком короткий.");
+    const nextTitle = String(title).trim().slice(0, 160);
+    const nextBody = String(body).trim().slice(0, 12000);
+    const nextTags = (tags || []).map((tag) => String(tag).trim().replace(/^#/, "")).filter(Boolean).slice(0, 4);
+    if (cloudMode && cloud) {
+      await cloud.updateThread(threadId, { title: nextTitle, body: nextBody, tags: nextTags });
+    }
+    thread.title = nextTitle;
+    thread.body = nextBody;
+    thread.excerpt = excerptFrom(nextBody);
+    thread.tags = nextTags;
+    save();
+    return thread;
+  }
+
+  async function updateReply(threadId, replyId, body) {
+    const user = currentUser();
+    const thread = getThread(threadId);
+    if (!user) throw new Error("Войдите в аккаунт.");
+    if (!thread) throw new Error("Тема не найдена.");
+    const reply = thread.replies.find((item) => item.id === replyId);
+    if (!reply) throw new Error("Ответ не найден.");
+    if (reply.authorId !== user.id && !canModerate(user)) throw new Error("Недостаточно прав.");
+    if (!body || String(body).trim().length < 2) throw new Error("Ответ слишком короткий.");
+    const nextBody = String(body).trim().slice(0, 6000);
+    if (cloudMode && cloud) await cloud.updateReply(replyId, nextBody);
+    reply.body = nextBody;
+    reply.editedAt = nowIso();
+    save();
+    return reply;
+  }
+
+  async function deleteReply(threadId, replyId) {
+    const user = currentUser();
+    const thread = getThread(threadId);
+    if (!user) throw new Error("Войдите в аккаунт.");
+    if (!thread) throw new Error("Тема не найдена.");
+    const reply = thread.replies.find((item) => item.id === replyId);
+    if (!reply) throw new Error("Ответ не найден.");
+    if (reply.authorId !== user.id && !canModerate(user)) throw new Error("Недостаточно прав.");
+    if (cloudMode && cloud) await cloud.deleteReply(replyId);
+    const wasSolution = thread.solvedReplyId === replyId;
+    if (wasSolution && cloudMode && cloud) {
+      try { await cloud.updateThread(threadId, { solved: false, solved_reply_id: null }); }
+      catch (error) { /* снять флаг может только автор темы или модератор */ }
+    }
+    thread.replies = thread.replies.filter((item) => item.id !== replyId);
+    if (wasSolution) {
+      thread.solved = false;
+      thread.solvedReplyId = null;
+      thread.replies.forEach((item) => { item.solution = false; });
+    }
+    save();
+    return true;
+  }
+
   async function toggleLike(threadId) {
     const user = currentUser();
     if (!user) throw new Error("Войдите, чтобы оценить тему.");
@@ -867,6 +930,9 @@
     markViewed,
     createThread,
     addReply,
+    updateThreadContent,
+    updateReply,
+    deleteReply,
     toggleLike,
     toggleReplyLike,
     toggleBookmark,

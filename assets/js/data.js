@@ -7,7 +7,7 @@
   "use strict";
 
   const CATEGORIES = [
-    { id: "general", name: "Общение", short: "general", desc: "Свободный разговор о Linux и не только", icon: "i-message", hue: 100 },
+    { id: "general", name: "Обо всём", short: "general", desc: "Любые темы: Linux, железо, работа и жизнь", icon: "i-message", hue: 100 },
     { id: "distros", name: "Дистрибутивы", short: "distro", desc: "Выбор, установка и сравнение систем", icon: "i-disc", hue: 195 },
     { id: "help", name: "Помощь", short: "help", desc: "Ошибки, конфиги и спасение системы", icon: "i-shield", hue: 350 },
     { id: "rice", name: "Райсы", short: "rice", desc: "Скриншоты, dotfiles и кастомизация", icon: "i-sparkles", hue: 280 },

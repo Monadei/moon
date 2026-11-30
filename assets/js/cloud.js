@@ -517,6 +517,20 @@
     return rows[0] || null;
   }
 
+  async function updateReply(replyId, body) {
+    const rows = await api(`replies?id=eq.${encodeURIComponent(replyId)}`, {
+      method: "PATCH",
+      body: { body },
+      prefer: "return=representation"
+    });
+    return rows[0] || null;
+  }
+
+  async function deleteReply(replyId) {
+    await api(`replies?id=eq.${encodeURIComponent(replyId)}`, { method: "DELETE" });
+    return true;
+  }
+
   async function deleteThread(threadId) {
     await api(`threads?id=eq.${encodeURIComponent(threadId)}`, { method: "DELETE" });
     return true;
@@ -550,6 +564,8 @@
     toggleBookmark,
     toggleNewsBookmark,
     updateThread,
+    updateReply,
+    deleteReply,
     deleteThread,
     incrementViews,
     clearAuth,
