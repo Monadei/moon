@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-06T20:44:08.356Z",
+  "updatedAt": "2026-12-07T02:41:30.997Z",
   "generatedBy": "rss",
   "sources": [
     "Phoronix",
@@ -21,6 +21,528 @@
     "Variety"
   ],
   "items": [
+    {
+      "id": "auto-f5b4f8f6e2b5",
+      "title": "Проект InputLab помогает провести полный анализ всех устройств ввода в Windows 10/11",
+      "excerpt": "Представлен проект под названием InputLab . Это решение написано с помощью Claude и помогает провести полный анализ всех устройств ввода на ПК с ОС Windows 10/11. Проект анализирует, по каким путям идут USB-входы и…",
+      "lede": "Представлен проект под названием InputLab . Это решение написано с помощью Claude и помогает провести полный анализ всех устройств ввода на ПК с ОС Windows 10/11. Проект анализирует, по каким путям идут USB-входы и замеряет USB-тайминги. Приложение оценивает работу мышки и рекомендует варианты решения проблем, если они есть. Читать далее",
+      "points": [],
+      "category": "tech",
+      "source": "Habr",
+      "sourceUrl": "https://habr.com",
+      "url": "https://habr.com/ru/articles/1116456",
+      "date": "2026-12-07T02:35:07.000Z",
+      "readTime": 3,
+      "tags": [
+        "Habr",
+        "технологии"
+      ],
+      "curated": false
+    },
+    {
+      "id": "auto-0e96d7e48207",
+      "title": "Вышло обновление диагностической утилиты CPU‑Z 3.02.1",
+      "excerpt": "В начале декабря 2026 года вышла новая версия диагностической утилиты CPU‑Z 3.02.1 для ПК на Windows. Решение CPU‑Z 2.0 команда проекта опубликовала в марте 2022 года. Выпуск CPU‑Z CPU‑Z 3.01 с обновлённым…",
+      "lede": "В начале декабря 2026 года вышла новая версия диагностической утилиты CPU‑Z 3.02.1 для ПК на Windows. Решение CPU‑Z 2.0 команда проекта опубликовала в марте 2022 года. Выпуск CPU‑Z CPU‑Z 3.01 с обновлённым онлайн‑сервисом Validator V3 произошёл в августе 2026 года. Читать далее",
+      "points": [],
+      "category": "hardware",
+      "source": "Habr",
+      "sourceUrl": "https://habr.com",
+      "url": "https://habr.com/ru/articles/1116624",
+      "date": "2026-12-07T02:13:13.000Z",
+      "readTime": 3,
+      "tags": [
+        "Habr",
+        "железо"
+      ],
+      "curated": false
+    },
+    {
+      "id": "auto-f7d9688af05f",
+      "title": "Представлен открытый проект VHS Revive Studio Restoration для реставрации оцифрованных VHS-кассет",
+      "excerpt": "Разработчик Аарон Стэнли представил открытый проект под названием VHS Revive Studio Restoration . Это решение на Python для реставрации оцифрованных VHS-кассет. Исходный код проекта опубликован под лицензией MIT. Читать…",
+      "lede": "Разработчик Аарон Стэнли представил открытый проект под названием VHS Revive Studio Restoration . Это решение на Python для реставрации оцифрованных VHS-кассет. Исходный код проекта опубликован под лицензией MIT. Читать далее",
+      "points": [],
+      "category": "tech",
+      "source": "Habr",
+      "sourceUrl": "https://habr.com",
+      "url": "https://habr.com/ru/articles/1116496",
+      "date": "2026-12-07T02:05:44.000Z",
+      "readTime": 3,
+      "tags": [
+        "Habr",
+        "технологии"
+      ],
+      "curated": false
+    },
+    {
+      "id": "auto-6eb8e0738965",
+      "title": "Anonymous Lean proof of resolution of singularities",
+      "excerpt": "Article URL: https://www.math.ias.edu/~bhatt/resolutions/index.html Comments URL: https://news.ycombinator.com/item?id=50790089 Points: 14 # Comments: 1",
+      "lede": "Article URL: https://www.math.ias.edu/~bhatt/resolutions/index.html Comments URL: https://news.ycombinator.com/item?id=50790089 Points: 14 # Comments: 1",
+      "points": [],
+      "category": "tech",
+      "source": "Hacker News",
+      "sourceUrl": "https://news.ycombinator.com",
+      "url": "https://www.math.ias.edu/~bhatt/resolutions/index.html",
+      "date": "2026-12-07T01:58:58.000Z",
+      "readTime": 2,
+      "tags": [
+        "HN",
+        "технологии"
+      ],
+      "curated": false
+    },
+    {
+      "id": "auto-cd5a202ac227",
+      "title": "Co-op card game Arkham Horror is getting a digital edition that 'fully implements the award-winning tabletop game, card for card and ruling for ruling'",
+      "excerpt": "Yep, you can play it solo too.",
+      "lede": "Yep, you can play it solo too.",
+      "points": [],
+      "category": "gaming",
+      "source": "PC Gamer",
+      "sourceUrl": "https://www.pcgamer.com",
+      "url": "https://www.pcgamer.com/games/card-games/co-op-card-game-arkham-horror-is-getting-a-digital-edition-that-fully-implements-the-award-winning-tabletop-game-card-for-card-and-ruling-for-ruling",
+      "date": "2026-12-07T01:41:42.000Z",
+      "readTime": 2,
+      "tags": [
+        "PC Gamer",
+        "игры"
+      ],
+      "curated": false
+    },
+    {
+      "id": "auto-c2b80d4e4abc",
+      "title": "Oscar Predictions: First Wave of Critics and Precursors Point to an Unpredictable Season Ahead",
+      "excerpt": "Variety Awards Circuit section is the home for all awards news and related content throughout the year, featuring the following: the official predictions for the upcoming Oscars, Emmys, Grammys and Tony Awards…",
+      "lede": "Variety Awards Circuit section is the home for all awards news and related content throughout the year, featuring the following: the official predictions for the upcoming Oscars, Emmys, Grammys and Tony Awards ceremonies, curated by Variety chief awards editor Clayton Davis. The prediction pages reflect the current standings in the race…",
+      "points": [],
+      "category": "cinema",
+      "source": "Variety",
+      "sourceUrl": "https://variety.com",
+      "url": "https://variety.com/lists/2027-oscars-predictions",
+      "date": "2026-12-07T01:30:00.000Z",
+      "readTime": 3,
+      "tags": [
+        "Variety",
+        "кино"
+      ],
+      "curated": false
+    },
+    {
+      "id": "auto-86c09723bdea",
+      "title": "Trump reportedly used TikTok settlement to fund DC arch and ballroom projects",
+      "excerpt": "The New York Times is reporting that the Trump administration used $300 million from the TikTok settlement to fund its dramatic remaking of DC, including the stalled arch project and the White House ballroom. The Times…",
+      "lede": "The New York Times is reporting that the Trump administration used $300 million from the TikTok settlement to fund its dramatic remaking of DC, including the stalled arch project and the White House ballroom. The Times notes that these sorts of settlements are normally either deposited into the US Treasury or paid directly to groups […]",
+      "points": [],
+      "category": "tech",
+      "source": "The Verge",
+      "sourceUrl": "https://www.theverge.com",
+      "url": "https://www.theverge.com/policy/1051105/trump-tiktok-settlement-fund-dc-makeover",
+      "date": "2026-12-07T01:05:21.000Z",
+      "readTime": 3,
+      "tags": [
+        "The Verge",
+        "технологии"
+      ],
+      "curated": false
+    },
+    {
+      "id": "auto-35b8dc3cd17c",
+      "title": "Taylor Swift Shares Her Takeaway From ‘Toy Story 5′ in Filmmakers’ Panel: ‘You Can Matter to Someone for Just a Time in Their Life, and That Can Be What It Needed to Be’",
+      "excerpt": "Taylor Swift was one of seven panelists at a “Toy Story 5” event Sunday morning at the Directors Guild, but more eyes were upon the pop superstar than any of the other participants there to represent the film for FYC…",
+      "lede": "Taylor Swift was one of seven panelists at a “Toy Story 5” event Sunday morning at the Directors Guild, but more eyes were upon the pop superstar than any of the other participants there to represent the film for FYC purposes. When the discussion’s host (and fellow animation voice talent), Conan O’Brien, finally got down […]",
+      "points": [],
+      "category": "music",
+      "source": "Variety",
+      "sourceUrl": "https://variety.com",
+      "url": "https://variety.com/2026/music/news/taylor-swift-panel-fyc-toy-story-song-1236967294",
+      "date": "2026-12-07T01:02:57.000Z",
+      "readTime": 3,
+      "tags": [
+        "Variety",
+        "музыка"
+      ],
+      "curated": false
+    },
+    {
+      "id": "auto-4274a6be3e1f",
+      "title": "Kernel prepatch 7.4-rc6",
+      "excerpt": "The <a href=\"https://lwn.net/Articles/1111668/\">7.4-rc6</a> kernel prepatch is out for testing. Linus said that things are beginning to settle, and is encouraging maintainers to get their 7.5 pull requests ready early:…",
+      "lede": "The <a href=\"https://lwn.net/Articles/1111668/\">7.4-rc6</a> kernel prepatch is out for testing. Linus said that things are beginning to settle, and is encouraging maintainers to get their 7.5 pull requests ready early: <p> <blockquote class=\"bq\"> Put another way: the next merge window will be a very leisurely one and I expect to drag my…",
+      "points": [],
+      "category": "kernel",
+      "source": "LWN.net",
+      "sourceUrl": "https://lwn.net",
+      "url": "https://lwn.net/Articles/1111669",
+      "date": "2026-12-07T00:22:57.000Z",
+      "readTime": 3,
+      "tags": [
+        "LWN",
+        "ядро"
+      ],
+      "curated": false
+    },
+    {
+      "id": "auto-6fda55ec98a6",
+      "title": "Marlyne Barrett Remembered as a ‘Truly Gifted Actor’ By ‘Chicago Med’ Co-Stars and More: ‘What a Gift It Is to Have Met You’",
+      "excerpt": "The One Chicago family is paying tribute to Marlyne Barrett, who died on Saturday following a brief illness. She was 48. Barrett starred as charge nurse Maggie Lockwood on NBC’s “Chicago Med” for 10 seasons, during…",
+      "lede": "The One Chicago family is paying tribute to Marlyne Barrett, who died on Saturday following a brief illness. She was 48. Barrett starred as charge nurse Maggie Lockwood on NBC’s “Chicago Med” for 10 seasons, during which she guest-starred on “Chicago Fire” and “Chicago P.D.” for franchise crossovers. Colin Donnell, who starred as Dr.…",
+      "points": [],
+      "category": "cinema",
+      "source": "Variety",
+      "sourceUrl": "https://variety.com",
+      "url": "https://variety.com/2026/tv/news/marlyne-barrett-one-chicago-tributes-1236967285",
+      "date": "2026-12-07T00:04:44.000Z",
+      "readTime": 3,
+      "tags": [
+        "Variety",
+        "кино"
+      ],
+      "curated": false
+    },
+    {
+      "id": "auto-72e53e31ce8d",
+      "title": "\"ARR\" Stands for \"Fraud\"",
+      "excerpt": "Article URL: https://maddo.xxx/thoughts/arr-stands-for-fraud.html Comments URL: https://news.ycombinator.com/item?id=50789142 Points: 80 # Comments: 28",
+      "lede": "Article URL: https://maddo.xxx/thoughts/arr-stands-for-fraud.html Comments URL: https://news.ycombinator.com/item?id=50789142 Points: 80 # Comments: 28",
+      "points": [],
+      "category": "tech",
+      "source": "Hacker News",
+      "sourceUrl": "https://news.ycombinator.com",
+      "url": "https://maddo.xxx/thoughts/arr-stands-for-fraud.html",
+      "date": "2026-12-06T23:45:32.000Z",
+      "readTime": 2,
+      "tags": [
+        "HN",
+        "технологии"
+      ],
+      "curated": false
+    },
+    {
+      "id": "auto-600a2689d988",
+      "title": "Пользователь говорит «ничего не работает»: как L1 превращает это в нормальную заявку",
+      "excerpt": "Пользователь говорит «ничего не работает»: как L1 превращает это в нормальную заявку Для пользователя это вполне понятное описание ситуации. Если из-за сбоя не получается выполнить рабочую задачу, действительно кажется,…",
+      "lede": "Пользователь говорит «ничего не работает»: как L1 превращает это в нормальную заявку Для пользователя это вполне понятное описание ситуации. Если из-за сбоя не получается выполнить рабочую задачу, действительно кажется, что не работает всё сразу. В этот момент человек обычно думает о результате, а не о том, на каком компьютере возникла…",
+      "points": [],
+      "category": "tech",
+      "source": "Habr",
+      "sourceUrl": "https://habr.com",
+      "url": "https://habr.com/ru/articles/1116690",
+      "date": "2026-12-06T23:40:08.000Z",
+      "readTime": 3,
+      "tags": [
+        "Habr",
+        "технологии"
+      ],
+      "curated": false
+    },
+    {
+      "id": "auto-5a753671bcc0",
+      "title": "Linux 7.4-rc6 Released With Plenty More AI Bug Fixes",
+      "excerpt": "While the Linux 7.4 kernel cycle should be slowing down with the \"-rc6\" now released, changes continue to flow heavy in this AI/LLM driven world. Linux 7.4 is still working toward the stable release before the end of…",
+      "lede": "While the Linux 7.4 kernel cycle should be slowing down with the \"-rc6\" now released, changes continue to flow heavy in this AI/LLM driven world. Linux 7.4 is still working toward the stable release before the end of December but patch activity remains high and hopefully will not interfere with Linus Torvalds' food-coma plans for the…",
+      "points": [],
+      "category": "kernel",
+      "source": "Phoronix",
+      "sourceUrl": "https://www.phoronix.com",
+      "url": "https://www.phoronix.com/news/Linux-7.4-rc6",
+      "date": "2026-12-06T23:19:44.000Z",
+      "readTime": 3,
+      "tags": [
+        "Phoronix",
+        "ядро"
+      ],
+      "curated": false
+    },
+    {
+      "id": "auto-251323ae8bee",
+      "title": "Bethesda flew an Elder Scrolls fan with cancer out to play an early Sentinel build: 'Every question I asked about what I wanted, was already planned to be in it or in it'",
+      "excerpt": "\"I know a lot of the complaints have been that 'Maybe they don't care about the game' but this team of people really take pride in and love the stuff they're making.\"",
+      "lede": "\"I know a lot of the complaints have been that 'Maybe they don't care about the game' but this team of people really take pride in and love the stuff they're making.\"",
+      "points": [],
+      "category": "gaming",
+      "source": "PC Gamer",
+      "sourceUrl": "https://www.pcgamer.com",
+      "url": "https://www.pcgamer.com/games/the-elder-scrolls/bethesda-flew-an-elder-scrolls-fan-with-cancer-out-to-play-an-early-sentinel-build-every-question-i-asked-about-what-i-wanted-was-already-planned-to-be-in-it-or-in-it",
+      "date": "2026-12-06T23:17:36.000Z",
+      "readTime": 3,
+      "tags": [
+        "PC Gamer",
+        "игры"
+      ],
+      "curated": false
+    },
+    {
+      "id": "auto-43daf49b5217",
+      "title": "Kevin Godley, 10cc Founding Drummer Behind Hits Like ‘I’m Not In Love,’ Dies at 81",
+      "excerpt": "Kevin Godley, the founding drummer of pop group 10cc, has died. He was 81. Godley’s death was announced by PR entrepreneur Lynne Franks. No cause of death was reported. “The saddest news today from his wife Sue, that my…",
+      "lede": "Kevin Godley, the founding drummer of pop group 10cc, has died. He was 81. Godley’s death was announced by PR entrepreneur Lynne Franks. No cause of death was reported. “The saddest news today from his wife Sue, that my dear friend of fifty years, the talented Kevin Godley brilliant filmmaker, songwriter and of course member […]",
+      "points": [],
+      "category": "music",
+      "source": "Variety",
+      "sourceUrl": "https://variety.com",
+      "url": "https://variety.com/2026/music/people-news/kevin-godley-dead-10cc-drummer-1236967247",
+      "date": "2026-12-06T23:06:43.000Z",
+      "readTime": 3,
+      "tags": [
+        "Variety",
+        "музыка"
+      ],
+      "curated": false
+    },
+    {
+      "id": "auto-3882bd1b45c0",
+      "title": "French chateau owner takes Google to court over fake reviews",
+      "excerpt": "Article URL: https://www.connexionfrance.com/news/french-chateau-owner-takes-google-to-court-over-fake-reviews/823140 Comments URL: https://news.ycombinator.com/item?id=50788870 Points: 67 # Comments: 26",
+      "lede": "Article URL: https://www.connexionfrance.com/news/french-chateau-owner-takes-google-to-court-over-fake-reviews/823140 Comments URL: https://news.ycombinator.com/item?id=50788870 Points: 67 # Comments: 26",
+      "points": [],
+      "category": "tech",
+      "source": "Hacker News",
+      "sourceUrl": "https://news.ycombinator.com",
+      "url": "https://www.connexionfrance.com/news/french-chateau-owner-takes-google-to-court-over-fake-reviews/823140",
+      "date": "2026-12-06T23:06:06.000Z",
+      "readTime": 2,
+      "tags": [
+        "HN",
+        "технологии"
+      ],
+      "curated": false
+    },
+    {
+      "id": "auto-4d9d58236b3d",
+      "title": "A Wave of Data Leaks in Japan Comes from a Single Marketing Tool",
+      "excerpt": "Article URL: https://unseen-japan.com/karte-data-leak-japan-banks/ Comments URL: https://news.ycombinator.com/item?id=50788834 Points: 29 # Comments: 4",
+      "lede": "Article URL: https://unseen-japan.com/karte-data-leak-japan-banks/ Comments URL: https://news.ycombinator.com/item?id=50788834 Points: 29 # Comments: 4",
+      "points": [],
+      "category": "tech",
+      "source": "Hacker News",
+      "sourceUrl": "https://news.ycombinator.com",
+      "url": "https://unseen-japan.com/karte-data-leak-japan-banks",
+      "date": "2026-12-06T22:59:51.000Z",
+      "readTime": 2,
+      "tags": [
+        "HN",
+        "технологии"
+      ],
+      "curated": false
+    },
+    {
+      "id": "auto-1f2be7fdf6ee",
+      "title": "Skarven is a Danish folkloric take on the turn of the millenium and Half-Life filled with nightmarish plant and giant, key-wielding horse men",
+      "excerpt": "There is a borderline obsession with the idea of openness in games that I can occasionally find frustrating because the particularity of concentrated, linear design is something that really shouldn't be ignored. Don't…",
+      "lede": "There is a borderline obsession with the idea of openness in games that I can occasionally find frustrating because the particularity of concentrated, linear design is something that really shouldn't be ignored. Don't get me wrong, I like having some options, I enjoy when a game decides to be a bit imsimy, I just also like having a…",
+      "points": [],
+      "category": "gaming",
+      "source": "Rock Paper Shotgun",
+      "sourceUrl": "https://www.rockpapershotgun.com",
+      "url": "https://www.rockpapershotgun.com/skarven-is-a-danish-folkloric-take-on-the-turn-of-the-millenium-and-half-life-filled-with-nightmarish-plant-and-giant-key-wielding-horse-men",
+      "date": "2026-12-06T22:58:30.000Z",
+      "readTime": 3,
+      "tags": [
+        "RPS",
+        "игры"
+      ],
+      "curated": false
+    },
+    {
+      "id": "auto-4f40585c3936",
+      "title": "DeaDBeef 1.10.4 adds easy layout undo, cover art editing",
+      "excerpt": "A new version of DeaDBeef, the open source audio player, is out with support for playing network streams and HLS via ffmpeg. DeaDBeeF 1.10.4 bolsters handling, re-enabling its MusicBrainz cover art fetcher and adding an…",
+      "lede": "A new version of DeaDBeef, the open source audio player, is out with support for playing network streams and HLS via ffmpeg. DeaDBeeF 1.10.4 bolsters handling, re-enabling its MusicBrainz cover art fetcher and adding an option to hide the inline album art in the media library view, show beside folders or tracks or both. And you can add a…",
+      "points": [],
+      "category": "music",
+      "source": "OMG! Ubuntu",
+      "sourceUrl": "https://www.omgubuntu.co.uk",
+      "url": "https://www.omgubuntu.co.uk/2026/12/deadbeef-1104-update-album-artwork",
+      "date": "2026-12-06T22:57:23.000Z",
+      "readTime": 3,
+      "tags": [
+        "OMG! Ubuntu",
+        "музыка"
+      ],
+      "curated": false
+    },
+    {
+      "id": "auto-597141b7e5cc",
+      "title": "Claude now burns your own tokens preparing bug reports for Anthropic",
+      "excerpt": "Article URL: https://twitter.com/game00dev/status/2129709935953076495 Comments URL: https://news.ycombinator.com/item?id=50788769 Points: 156 # Comments: 39",
+      "lede": "Article URL: https://twitter.com/game00dev/status/2129709935953076495 Comments URL: https://news.ycombinator.com/item?id=50788769 Points: 156 # Comments: 39",
+      "points": [],
+      "category": "gaming",
+      "source": "Hacker News",
+      "sourceUrl": "https://news.ycombinator.com",
+      "url": "https://twitter.com/game00dev/status/2129709935953076495",
+      "date": "2026-12-06T22:53:09.000Z",
+      "readTime": 2,
+      "tags": [
+        "HN",
+        "игры"
+      ],
+      "curated": false
+    },
+    {
+      "id": "auto-99d6bfad7f67",
+      "title": "British Independent Film Awards: ‘I See Buildings Fall Like Lightning’ Claims Top Honor as Newcomer Jonathan Jules Wins Best Lead Performance",
+      "excerpt": "“I See Buildings Fall Like Lightning,” Clio Barnard’s drama about a group of disillusioned working-class friends navigating adulthood and inequality, has claimed the top honor at the British Independent Film Awards. The…",
+      "lede": "“I See Buildings Fall Like Lightning,” Clio Barnard’s drama about a group of disillusioned working-class friends navigating adulthood and inequality, has claimed the top honor at the British Independent Film Awards. The film — which first bowed to acclaim in Cannes and stars Anthony Boyle, Joe Cole, Lola Petticrew, Jay Lycurgo and Daryl…",
+      "points": [],
+      "category": "cinema",
+      "source": "Variety",
+      "sourceUrl": "https://variety.com",
+      "url": "https://variety.com/2026/film/global/bifa-winners-announced-i-see-buildings-top-award-1236967048",
+      "date": "2026-12-06T22:41:01.000Z",
+      "readTime": 3,
+      "tags": [
+        "Variety",
+        "кино"
+      ],
+      "curated": false
+    },
+    {
+      "id": "auto-85480a1741f5",
+      "title": "Opus 5.5 quietly changed business instructions in 42.8% of enterprise prompts",
+      "excerpt": "Article URL: https://twitter.com/rohanpaul_ai/status/2128994665320079536 Comments URL: https://news.ycombinator.com/item?id=50788570 Points: 126 # Comments: 50",
+      "lede": "Article URL: https://twitter.com/rohanpaul_ai/status/2128994665320079536 Comments URL: https://news.ycombinator.com/item?id=50788570 Points: 126 # Comments: 50",
+      "points": [],
+      "category": "tech",
+      "source": "Hacker News",
+      "sourceUrl": "https://news.ycombinator.com",
+      "url": "https://twitter.com/rohanpaul_ai/status/2128994665320079536",
+      "date": "2026-12-06T22:32:45.000Z",
+      "readTime": 2,
+      "tags": [
+        "HN",
+        "технологии"
+      ],
+      "curated": false
+    },
+    {
+      "id": "auto-cb141883418e",
+      "title": "Номерок не оставлю. 7 мессенджеров для переписки без обмена телефонами",
+      "excerpt": "— В этой статье мы рассмотрим 7 мессенджеров для приватной переписки: SimpleX Chat, Signal, Session, Threema, Briar, Element и Jami. Разберём, где можно завести аккаунт без номера телефона, кто умеет передавать…",
+      "lede": "— В этой статье мы рассмотрим 7 мессенджеров для приватной переписки: SimpleX Chat, Signal, Session, Threema, Briar, Element и Jami. Разберём, где можно завести аккаунт без номера телефона, кто умеет передавать сообщения без интернета и в каком приложении получится поднять собственный сервер для друзей. У каждого — короткое описание,…",
+      "points": [],
+      "category": "tech",
+      "source": "Habr",
+      "sourceUrl": "https://habr.com",
+      "url": "https://habr.com/ru/articles/1116674",
+      "date": "2026-12-06T22:21:32.000Z",
+      "readTime": 3,
+      "tags": [
+        "Habr",
+        "технологии"
+      ],
+      "curated": false
+    },
+    {
+      "id": "auto-4ff2382e8805",
+      "title": "Создаём 3 д‑миниатюрки от картинки до печати",
+      "excerpt": "Здесь я поделюсь своим опытом как я делал себе миниатюрки к настольной игре Чёрная Книга. Так как моделей оказалось много, а результат мне понравился далеко не сразу — у меня было время чтобы отладить процесс. Здесь я…",
+      "lede": "Здесь я поделюсь своим опытом как я делал себе миниатюрки к настольной игре Чёрная Книга. Так как моделей оказалось много, а результат мне понравился далеко не сразу — у меня было время чтобы отладить процесс. Здесь я расскажу по горячим следам с какими проблемами я столкнулся и как превратить почти любую картинку в модельку. Сначала -…",
+      "points": [],
+      "category": "gaming",
+      "source": "Habr",
+      "sourceUrl": "https://habr.com",
+      "url": "https://habr.com/ru/articles/1116672",
+      "date": "2026-12-06T21:58:16.000Z",
+      "readTime": 3,
+      "tags": [
+        "Habr",
+        "игры"
+      ],
+      "curated": false
+    },
+    {
+      "id": "auto-fd031f071c27",
+      "title": "Denis Villeneuve Says He’s ‘Meditating’ on Florence Pugh’s Request to Play a Bond Villain: ‘One Thing at a Time’",
+      "excerpt": "Florence Pugh has made her desire to play a villain in Denis Villeneuve’s forthcoming James Bond film abundantly clear, and now the director is weighing in on the chances of seeing the “Dune: Part Three” star pop up in…",
+      "lede": "Florence Pugh has made her desire to play a villain in Denis Villeneuve’s forthcoming James Bond film abundantly clear, and now the director is weighing in on the chances of seeing the “Dune: Part Three” star pop up in the world of 007. In a newly shared video clip from Time magazine, a pre-recorded Pugh […]",
+      "points": [],
+      "category": "cinema",
+      "source": "Variety",
+      "sourceUrl": "https://variety.com",
+      "url": "https://variety.com/2026/film/news/denis-villeneuve-florence-pugh-bond-villain-1236967213",
+      "date": "2026-12-06T21:53:46.000Z",
+      "readTime": 3,
+      "tags": [
+        "Variety",
+        "кино"
+      ],
+      "curated": false
+    },
+    {
+      "id": "auto-080241bb61df",
+      "title": "Show HN: German Enigma Machine Walkthrough",
+      "excerpt": "Article URL: https://raemond.com/enigma/ Comments URL: https://news.ycombinator.com/item?id=50788058 Points: 77 # Comments: 8",
+      "lede": "Article URL: https://raemond.com/enigma/ Comments URL: https://news.ycombinator.com/item?id=50788058 Points: 77 # Comments: 8",
+      "points": [],
+      "category": "tech",
+      "source": "Hacker News",
+      "sourceUrl": "https://news.ycombinator.com",
+      "url": "https://raemond.com/enigma",
+      "date": "2026-12-06T21:36:50.000Z",
+      "readTime": 2,
+      "tags": [
+        "HN",
+        "технологии"
+      ],
+      "curated": false
+    },
+    {
+      "id": "auto-a14bfd5ac315",
+      "title": "Мне грустно об этом говорить, но фронтенд всё",
+      "excerpt": "Я пришел во фронтенд-разработку 10 лет назад и до сих пор очень люблю эту профессию. Но, наблюдая за тем, как меняется разработка с появлением ИИ, я все больше убеждаюсь, что фронтенд как отдельная профессия постепенно…",
+      "lede": "Я пришел во фронтенд-разработку 10 лет назад и до сих пор очень люблю эту профессию. Но, наблюдая за тем, как меняется разработка с появлением ИИ, я все больше убеждаюсь, что фронтенд как отдельная профессия постепенно исчезает. И, как ни парадоксально, именно те преимущества, за которые мы когда-то любили фронтенд, сейчас могут его и…",
+      "points": [],
+      "category": "tech",
+      "source": "Habr",
+      "sourceUrl": "https://habr.com",
+      "url": "https://habr.com/ru/articles/1116666",
+      "date": "2026-12-06T21:36:35.000Z",
+      "readTime": 3,
+      "tags": [
+        "Habr",
+        "технологии"
+      ],
+      "curated": false
+    },
+    {
+      "id": "auto-1c4d1b71c780",
+      "title": "Who's Aller is a Y2K, furry take on the creature collector that takes an Into the Breach shaped hammer to Pokemon's turn-based combat",
+      "excerpt": "My number one rule when it comes to creature collectors is that I have to like the guys. Nothing else matters! Okay maybe the mechanics do a little bit, but they really are secondary to having guys that I actually want…",
+      "lede": "My number one rule when it comes to creature collectors is that I have to like the guys. Nothing else matters! Okay maybe the mechanics do a little bit, but they really are secondary to having guys that I actually want to spend time with. On a first look, Who's Aller might have some guys I could clown with, as well as some 2000s era,…",
+      "points": [],
+      "category": "gaming",
+      "source": "Rock Paper Shotgun",
+      "sourceUrl": "https://www.rockpapershotgun.com",
+      "url": "https://www.rockpapershotgun.com/whos-aller-is-a-y2k-furry-take-on-the-creature-collector-that-takes-an-into-the-breach-shaped-hammer-to-pokemons-turn-based-combat",
+      "date": "2026-12-06T21:27:00.000Z",
+      "readTime": 3,
+      "tags": [
+        "RPS",
+        "игры"
+      ],
+      "curated": false
+    },
+    {
+      "id": "auto-3c8324068562",
+      "title": "Gwyneth Paltrow Says Madonna Wrote a Letter Urging Her to Quit Smoking as a Teen and Signed It ‘Good Girls Live Longer’",
+      "excerpt": "Gwyneth Paltrow recently recalled the time she received a letter from Madonna encouraging her to stop smoking as a teenager. The actor and Goop founder revealed her father, Bruce Paltrow, had caught her smoking when she…",
+      "lede": "Gwyneth Paltrow recently recalled the time she received a letter from Madonna encouraging her to stop smoking as a teenager. The actor and Goop founder revealed her father, Bruce Paltrow, had caught her smoking when she was 13. At the time, Sean Penn’s dad worked as a director on her father’s show and was married […]",
+      "points": [],
+      "category": "cinema",
+      "source": "Variety",
+      "sourceUrl": "https://variety.com",
+      "url": "https://variety.com/2026/film/news/madonna-letter-gwyneth-paltrow-smoking-1236967177",
+      "date": "2026-12-06T21:20:23.000Z",
+      "readTime": 3,
+      "tags": [
+        "Variety",
+        "кино"
+      ],
+      "curated": false
+    },
     {
       "id": "auto-6c44d11438ce",
       "title": "Intel Further Enhancing USB4STREAM PC-To-PC Transfers With New Coupling Feature",
@@ -58,78 +580,6 @@
       "curated": false
     },
     {
-      "id": "auto-010ebba222e8",
-      "title": "10 движков для Qwen3.8 Flash-Next на мини-ПК GMKtec EVO-X2 с AMD Ryzen AI Max+ 395",
-      "excerpt": "На моём мини-ПК один и тот же запрос с длинным текстом занял 42 секунды у Halogen и 3 минуты 38 секунд у LM Studio. Я сравнил десять движков и проверил ещё две вещи: сколько придётся ждать при возврате в первый чат и…",
-      "lede": "На моём мини-ПК один и тот же запрос с длинным текстом занял 42 секунды у Halogen и 3 минуты 38 секунд у LM Studio. Я сравнил десять движков и проверил ещё две вещи: сколько придётся ждать при возврате в первый чат и что получится, если модель целиком не помещается в оперативную память. Читать далее",
-      "points": [],
-      "category": "hardware",
-      "source": "Habr",
-      "sourceUrl": "https://habr.com",
-      "url": "https://habr.com/ru/articles/1116646",
-      "date": "2026-12-06T20:29:21.000Z",
-      "readTime": 3,
-      "tags": [
-        "Habr",
-        "железо"
-      ],
-      "curated": false
-    },
-    {
-      "id": "auto-11a6c9c88ddf",
-      "title": "Zendaya Stuns at ‘Dune: Part Three’ Premiere in Berlin, Amanda Seyfried Celebrates Hosting ‘SNL’ and More Celeb Red Carpet Photos: December 2026",
-      "excerpt": "December started with a rain day in Los Angeles. The world premiere of “Dune: Part Three” was postponed from Dec. 1 to the following day due to the storm that clobbered much of the area with rain and high winds. When…",
-      "lede": "December started with a rain day in Los Angeles. The world premiere of “Dune: Part Three” was postponed from Dec. 1 to the following day due to the storm that clobbered much of the area with rain and high winds. When the (dry) carpet was eventually rolled out, Zendaya, Timothée Chalamet, Anya Taylor-Joy and Florence […]",
-      "points": [],
-      "category": "cinema",
-      "source": "Variety",
-      "sourceUrl": "https://variety.com",
-      "url": "https://variety.com/gallery/best-red-carpet-photos-celeb-december-2026",
-      "date": "2026-12-06T20:25:10.000Z",
-      "readTime": 3,
-      "tags": [
-        "Variety",
-        "кино"
-      ],
-      "curated": false
-    },
-    {
-      "id": "auto-219209f72908",
-      "title": "Из технаря в предприниматели: 3 книги про методики изобретательства и технологического бизнеса",
-      "excerpt": "Привет, Хабр! Этот цикл статей будет о том, как из специалиста технического спектра двигаться в сторону технологического и инновационного предпринимательства. Без менеджерских сложных прослоек, воды, воздуха, земли под…",
-      "lede": "Привет, Хабр! Этот цикл статей будет о том, как из специалиста технического спектра двигаться в сторону технологического и инновационного предпринимательства. Без менеджерских сложных прослоек, воды, воздуха, земли под ногами и полыхающего огня (сами понимаете откуда). В этой статье начнём с главного - с методики по поиску коммерчески…",
-      "points": [],
-      "category": "tech",
-      "source": "Habr",
-      "sourceUrl": "https://habr.com",
-      "url": "https://habr.com/ru/articles/1116652",
-      "date": "2026-12-06T20:17:53.000Z",
-      "readTime": 3,
-      "tags": [
-        "Habr",
-        "технологии"
-      ],
-      "curated": false
-    },
-    {
-      "id": "auto-7192752be297",
-      "title": "«Принять» можно не нажимать — вас уже приняли",
-      "excerpt": "Я проверил 560 популярных сайтов Рунета, изучил их политики конфиденциальности и документы о cookie. Хотелось разобраться, что происходит в браузере посетителя, пока он ещё ни на что не согласился. Нас интересуют пять…",
-      "lede": "Я проверил 560 популярных сайтов Рунета, изучил их политики конфиденциальности и документы о cookie. Хотелось разобраться, что происходит в браузере посетителя, пока он ещё ни на что не согласился. Нас интересуют пять простых вопросов: Обращается ли браузер к зарубежным сервисам? Есть ли сервисы, о которых не сказано в политике?…",
-      "points": [],
-      "category": "tech",
-      "source": "Habr",
-      "sourceUrl": "https://habr.com",
-      "url": "https://habr.com/ru/articles/1116648",
-      "date": "2026-12-06T20:02:40.000Z",
-      "readTime": 3,
-      "tags": [
-        "Habr",
-        "технологии"
-      ],
-      "curated": false
-    },
-    {
       "id": "auto-d07d8783dea5",
       "title": "GTA 6 gave Steam a weaker November than the previous year for the first time ever and 83% of new Steam games failed to crack 10 concurrent players, but it's still on track for a…",
       "excerpt": "It's a weird time for enjoying games on the personal computer.",
@@ -148,24 +598,6 @@
       "curated": false
     },
     {
-      "id": "auto-0f5dd836ab80",
-      "title": "David Corenswet Addresses His Future as Superman After James Gunn’s DC Exit: I’ll ‘Accept the Call’ If They Decide I’m ‘Who Should Be Doing It’",
-      "excerpt": "David Corenswet is addressing his future as Superman following the departure of former DC Studio co-heads James Gunn and Peter Safran. Corenswet first stepped into the role of Clark Kent for Gunn’s “Superman,” released…",
-      "lede": "David Corenswet is addressing his future as Superman following the departure of former DC Studio co-heads James Gunn and Peter Safran. Corenswet first stepped into the role of Clark Kent for Gunn’s “Superman,” released in 2025, and reprised the iconic character in the forthcoming sequel, “Man of Tomorrow,” also directed and written by…",
-      "points": [],
-      "category": "distro",
-      "source": "Variety",
-      "sourceUrl": "https://variety.com",
-      "url": "https://variety.com/2026/film/news/david-corenswet-superman-james-gunns-dc-exit-1236967126",
-      "date": "2026-12-06T19:29:17.000Z",
-      "readTime": 3,
-      "tags": [
-        "Variety",
-        "дистрибутивы"
-      ],
-      "curated": false
-    },
-    {
       "id": "auto-de9e873ad996",
       "title": "Apple could build an App Store for AI agents",
       "excerpt": "We know Apple is racing to turn Siri into a fully agentic AI chatbot and is working to integrate it with third-party services. There had been speculation that those third-party extensions could get their own section of…",
@@ -179,60 +611,6 @@
       "readTime": 3,
       "tags": [
         "The Verge",
-        "технологии"
-      ],
-      "curated": false
-    },
-    {
-      "id": "auto-9ff5bc040c1a",
-      "title": "Ловушка автопилота для медиков: как алгоритмы в клинике могут незаметно отучить врачей и руководителей думать",
-      "excerpt": "Когда алгоритмы возьмут на себя рутину, в клинике ускорятся бизнес-процессы, но появится риск потери когнитивной самостоятельности команды. Сотрудники быстрее увидят готовые выводы и реже станут проходить путь от…",
-      "lede": "Когда алгоритмы возьмут на себя рутину, в клинике ускорятся бизнес-процессы, но появится риск потери когнитивной самостоятельности команды. Сотрудники быстрее увидят готовые выводы и реже станут проходить путь от первичных данных до гипотезы. Что произойдёт с людьми, которые отвечают за результат? Читать далее",
-      "points": [],
-      "category": "tech",
-      "source": "Habr",
-      "sourceUrl": "https://habr.com",
-      "url": "https://habr.com/ru/articles/1116640",
-      "date": "2026-12-06T19:08:39.000Z",
-      "readTime": 3,
-      "tags": [
-        "Habr",
-        "технологии"
-      ],
-      "curated": false
-    },
-    {
-      "id": "auto-95d980d7d656",
-      "title": "Antarctica Romance ‘Shiver,’ Starring Olivia De Jonge and Xavier Samuel, Gets First Looks From Netflix",
-      "excerpt": "Netflix has unveiled first looks at “Shiver,” a love story set in Antarctica from Australian filmmaker Robert Connolly, with Olivia De Jonge (“Elvis”) and Xavier Samuel (“Blonde”) in the lead roles. The production…",
-      "lede": "Netflix has unveiled first looks at “Shiver,” a love story set in Antarctica from Australian filmmaker Robert Connolly, with Olivia De Jonge (“Elvis”) and Xavier Samuel (“Blonde”) in the lead roles. The production filmed on location on the frozen continent. No Australian narrative feature had been shot there before. De Jonge plays Fin, a…",
-      "points": [],
-      "category": "cinema",
-      "source": "Variety",
-      "sourceUrl": "https://variety.com",
-      "url": "https://variety.com/2026/tv/news/antarctica-romance-shiver-first-look-netflix-1236966479",
-      "date": "2026-12-06T19:00:00.000Z",
-      "readTime": 3,
-      "tags": [
-        "Variety",
-        "кино"
-      ],
-      "curated": false
-    },
-    {
-      "id": "auto-79714f8e026c",
-      "title": "Нам обещали квантовую угрозу. Но, возможно, проблема пришла раньше",
-      "excerpt": "Скажу сразу, я инженер-разработчик, магистр технических наук, даже курсы по безопасности заканчивал и участвовал в CTF. Однако, до уровня людей, про которых мы будем говорить, мне далеко, и я просто упорно несколько…",
-      "lede": "Скажу сразу, я инженер-разработчик, магистр технических наук, даже курсы по безопасности заканчивал и участвовал в CTF. Однако, до уровня людей, про которых мы будем говорить, мне далеко, и я просто упорно несколько вечеров разбирался и пылесосил сеть товарища Маска. Погнали. Мы привыкли думать, что Bitcoin защищён математикой. Не…",
-      "points": [],
-      "category": "tech",
-      "source": "Habr",
-      "sourceUrl": "https://habr.com",
-      "url": "https://habr.com/ru/articles/1116638",
-      "date": "2026-12-06T18:58:44.000Z",
-      "readTime": 3,
-      "tags": [
-        "Habr",
         "технологии"
       ],
       "curated": false
@@ -256,60 +634,6 @@
       "curated": false
     },
     {
-      "id": "auto-89a805364afa",
-      "title": "Почему LLM так уверенно врут",
-      "excerpt": "Недавно я наткнулся на интересный кейс использования LLM в юриспруденции. В 2023 году нью-йоркский адвокат Стивен Шварц попросил ChatGPT помочь с поиском судебных прецедентов по делу против авиакомпании Avianca. Модель…",
-      "lede": "Недавно я наткнулся на интересный кейс использования LLM в юриспруденции. В 2023 году нью-йоркский адвокат Стивен Шварц попросил ChatGPT помочь с поиском судебных прецедентов по делу против авиакомпании Avianca. Модель предоставила список подходящих дел, их номера и даже цитаты из судебных решений. Уже в суде выяснилось, что этих дел…",
-      "points": [],
-      "category": "tech",
-      "source": "Habr",
-      "sourceUrl": "https://habr.com",
-      "url": "https://habr.com/ru/articles/1116608",
-      "date": "2026-12-06T18:49:41.000Z",
-      "readTime": 3,
-      "tags": [
-        "Habr",
-        "технологии"
-      ],
-      "curated": false
-    },
-    {
-      "id": "auto-c2c393b348e5",
-      "title": "‘90210’ Star Jennie Garth Says She Still Has a ‘Very Hard Time Accepting’ Luke Perry’s Death",
-      "excerpt": "Jennie Garth, who rose to fame while playing Kelly Taylor on “Beverly Hills, 90210,” recently admitted that she still has a “very hard time accepting” the death of her co-star, Luke Perry, on an episode of her “9021OMG”…",
-      "lede": "Jennie Garth, who rose to fame while playing Kelly Taylor on “Beverly Hills, 90210,” recently admitted that she still has a “very hard time accepting” the death of her co-star, Luke Perry, on an episode of her “9021OMG” rewatch podcast. During a recent episode, the actress was joined by guest Randy James, her manager, and […]",
-      "points": [],
-      "category": "cinema",
-      "source": "Variety",
-      "sourceUrl": "https://variety.com",
-      "url": "https://variety.com/2026/tv/news/90210-jennie-garth-luke-perry-death-1236967109",
-      "date": "2026-12-06T18:39:37.000Z",
-      "readTime": 3,
-      "tags": [
-        "Variety",
-        "кино"
-      ],
-      "curated": false
-    },
-    {
-      "id": "auto-a5c307d74d0b",
-      "title": "Robotic Dog Designed to Scare Off Bears, Research Team in Akita, Japan",
-      "excerpt": "Article URL: https://japannews.yomiuri.co.jp/science-nature/technology/20261018-354306/ Comments URL: https://news.ycombinator.com/item?id=50786310 Points: 16 # Comments: 20",
-      "lede": "Article URL: https://japannews.yomiuri.co.jp/science-nature/technology/20261018-354306/ Comments URL: https://news.ycombinator.com/item?id=50786310 Points: 16 # Comments: 20",
-      "points": [],
-      "category": "tech",
-      "source": "Hacker News",
-      "sourceUrl": "https://news.ycombinator.com",
-      "url": "https://japannews.yomiuri.co.jp/science-nature/technology/20261018-354306",
-      "date": "2026-12-06T18:38:33.000Z",
-      "readTime": 2,
-      "tags": [
-        "HN",
-        "технологии"
-      ],
-      "curated": false
-    },
-    {
       "id": "auto-3ae0972f9e11",
       "title": "Джефф Кили опубликовал «хайп-трейлер» The Game Awards 2026",
       "excerpt": "Продолжение традиции. <img src=\"https://leonardo.osnova.io/30b2bd08-6298-59a7-bd04-3620ac0a14a8/-/resize/1300/\" width=\"1280\" height=\"900\" alt />",
@@ -324,42 +648,6 @@
       "tags": [
         "DTF",
         "игры"
-      ],
-      "curated": false
-    },
-    {
-      "id": "auto-a6e1015574fc",
-      "title": "Переехал локально на Qwen 4: что намерил и почему новый Сбер хочется, но нет",
-      "excerpt": "Дома на Mac M1 Max 64 ГБ кручу локального ассистента для рабочих созвонов. За две недели вышли Qwen4-35B-A3B, GigaChat4-37B-A4B и GigaAM-v4. Прогнал все три на одних и тех же записях: в итоге переехал на Qwen 4, а оба…",
-      "lede": "Дома на Mac M1 Max 64 ГБ кручу локального ассистента для рабочих созвонов. За две недели вышли Qwen4-35B-A3B, GigaChat4-37B-A4B и GigaAM-v4. Прогнал все три на одних и тех же записях: в итоге переехал на Qwen 4, а оба новых Сбера очень хочется поставить, но пока упираются в MLX, JSON, лицензию. Читать далее",
-      "points": [],
-      "category": "tech",
-      "source": "Habr",
-      "sourceUrl": "https://habr.com",
-      "url": "https://habr.com/ru/articles/1116636",
-      "date": "2026-12-06T18:32:11.000Z",
-      "readTime": 3,
-      "tags": [
-        "Habr",
-        "технологии"
-      ],
-      "curated": false
-    },
-    {
-      "id": "auto-16a07a570a98",
-      "title": "‘Sense and Sensibility’ Costume Designer Grace Snell ‘Had to Get Really Personal’ for Her First Foray Into Period Work",
-      "excerpt": "Twenty years ago, a pair of Converse sneakers included in Sofia Coppola’s period drama “Marie Antoinette” hit the world of costume design like an atom bomb. It was a simple, yet punk-rock, artistic choice that perfectly…",
-      "lede": "Twenty years ago, a pair of Converse sneakers included in Sofia Coppola’s period drama “Marie Antoinette” hit the world of costume design like an atom bomb. It was a simple, yet punk-rock, artistic choice that perfectly embodied the disruptive energy the film brought to the sometimes-stodgy period-piece genre. At the Academy Awards in…",
-      "points": [],
-      "category": "cinema",
-      "source": "Variety",
-      "sourceUrl": "https://variety.com",
-      "url": "https://variety.com/2026/awards/news/sense-and-sensibility-costume-designer-first-period-drama-1236965282",
-      "date": "2026-12-06T18:30:00.000Z",
-      "readTime": 3,
-      "tags": [
-        "Variety",
-        "кино"
       ],
       "curated": false
     },
@@ -454,114 +742,6 @@
       "curated": false
     },
     {
-      "id": "auto-82bed62c182c",
-      "title": "‘P-Valley’ Is Back, But Its Long Absence Says Plenty About Black Women’s Stories On Television",
-      "excerpt": "More than six years ago, amid a global pandemic and a contentious presidential race, Katori Hall’s dazzling drama series, “P-Valley,” debuted on Starz. The television landscape is no stranger to stories about sex work,…",
-      "lede": "More than six years ago, amid a global pandemic and a contentious presidential race, Katori Hall’s dazzling drama series, “P-Valley,” debuted on Starz. The television landscape is no stranger to stories about sex work, and in the the years preceding “P-Valley,” HBO’s “The Deuce” and Starz’s “The Girlfriend Experience” had explored the…",
-      "points": [],
-      "category": "cinema",
-      "source": "Variety",
-      "sourceUrl": "https://variety.com",
-      "url": "https://variety.com/2026/tv/columns/p-valley-season-3-is-back-bigger-bolder-1236964496",
-      "date": "2026-12-06T18:00:00.000Z",
-      "readTime": 3,
-      "tags": [
-        "Variety",
-        "кино"
-      ],
-      "curated": false
-    },
-    {
-      "id": "auto-501f1ae12dc5",
-      "title": "How fast can you break an elliptic curve?",
-      "excerpt": "Article URL: https://ecdlp.live/ Comments URL: https://news.ycombinator.com/item?id=50785772 Points: 126 # Comments: 30",
-      "lede": "Article URL: https://ecdlp.live/ Comments URL: https://news.ycombinator.com/item?id=50785772 Points: 126 # Comments: 30",
-      "points": [],
-      "category": "tech",
-      "source": "Hacker News",
-      "sourceUrl": "https://news.ycombinator.com",
-      "url": "https://ecdlp.live",
-      "date": "2026-12-06T17:44:04.000Z",
-      "readTime": 2,
-      "tags": [
-        "HN",
-        "технологии"
-      ],
-      "curated": false
-    },
-    {
-      "id": "auto-eec2a17135a0",
-      "title": "Show HN: Opsh – A terminal AI assistant for Linux servers over SSH",
-      "excerpt": "Article URL: https://opsh.dev/ Comments URL: https://news.ycombinator.com/item?id=50785564 Points: 20 # Comments: 11",
-      "lede": "Article URL: https://opsh.dev/ Comments URL: https://news.ycombinator.com/item?id=50785564 Points: 20 # Comments: 11",
-      "points": [],
-      "category": "tech",
-      "source": "Hacker News",
-      "sourceUrl": "https://news.ycombinator.com",
-      "url": "https://opsh.dev",
-      "date": "2026-12-06T17:20:26.000Z",
-      "readTime": 2,
-      "tags": [
-        "HN",
-        "технологии"
-      ],
-      "curated": false
-    },
-    {
-      "id": "auto-1f1d6ae5df9c",
-      "title": "Los Angeles Film Critics Awards 2026: Winners List (Updating Live)",
-      "excerpt": "The Los Angeles Film Critics Association is voting on the best in film for 2026, with winners being announced beginning at 9:30 a.m. PST throughout the day. The 52nd annual vote arrives at a pivotal point in the season.…",
-      "lede": "The Los Angeles Film Critics Association is voting on the best in film for 2026, with winners being announced beginning at 9:30 a.m. PST throughout the day. The 52nd annual vote arrives at a pivotal point in the season. LAFCA has long been the West Coast critics’ counterweight to the industry consensus, a group as […]",
-      "points": [],
-      "category": "cinema",
-      "source": "Variety",
-      "sourceUrl": "https://variety.com",
-      "url": "https://variety.com/2026/film/awards/los-angeles-film-critics-lafca-winners-2026-1236967081",
-      "date": "2026-12-06T17:20:00.000Z",
-      "readTime": 3,
-      "tags": [
-        "Variety",
-        "кино"
-      ],
-      "curated": false
-    },
-    {
-      "id": "auto-36c7f1e7a273",
-      "title": "Mid-conversation system instructions in the Gemini API",
-      "excerpt": "Article URL: https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/ Comments URL: https://news.ycombinator.com/item?id=50785466 Points: 62 # Comments: 18",
-      "lede": "Article URL: https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/ Comments URL: https://news.ycombinator.com/item?id=50785466 Points: 62 # Comments: 18",
-      "points": [],
-      "category": "tech",
-      "source": "Hacker News",
-      "sourceUrl": "https://news.ycombinator.com",
-      "url": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates",
-      "date": "2026-12-06T17:08:35.000Z",
-      "readTime": 2,
-      "tags": [
-        "HN",
-        "технологии"
-      ],
-      "curated": false
-    },
-    {
-      "id": "auto-cfbdd9f87c81",
-      "title": "Artie (YC S23) Is Hiring Senior/Staff Engineers and Enterprise AES",
-      "excerpt": "Article URL: https://artie.com/careers Comments URL: https://news.ycombinator.com/item?id=50785408 Points: 0 # Comments: 0",
-      "lede": "Article URL: https://artie.com/careers Comments URL: https://news.ycombinator.com/item?id=50785408 Points: 0 # Comments: 0",
-      "points": [],
-      "category": "tech",
-      "source": "Hacker News",
-      "sourceUrl": "https://news.ycombinator.com",
-      "url": "https://artie.com/careers",
-      "date": "2026-12-06T17:04:06.000Z",
-      "readTime": 2,
-      "tags": [
-        "HN",
-        "технологии"
-      ],
-      "curated": false
-    },
-    {
       "id": "auto-e6b9dc6fc960",
       "title": "Crusader Kings 3's director admits to using AI to help write its latest DLC and concludes that the main problem is the writing was bad, not how it was written",
       "excerpt": "You know what's really fun? Discovering a game has used genAI/LLMs in its development process! I lied, actually, it's miserable. In this particular case I'm talking about Crusader Kings 3 and, specifically, its most…",
@@ -630,42 +810,6 @@
       "tags": [
         "Pitchfork",
         "музыка"
-      ],
-      "curated": false
-    },
-    {
-      "id": "auto-489fd6c2b96b",
-      "title": "Using Kindle Paperwhite first gen (5th gen) in 2026",
-      "excerpt": "Article URL: https://issei.space/blog/kindle-paperwhite-5th-gen-2026/ Comments URL: https://news.ycombinator.com/item?id=50785178 Points: 51 # Comments: 36",
-      "lede": "Article URL: https://issei.space/blog/kindle-paperwhite-5th-gen-2026/ Comments URL: https://news.ycombinator.com/item?id=50785178 Points: 51 # Comments: 36",
-      "points": [],
-      "category": "tech",
-      "source": "Hacker News",
-      "sourceUrl": "https://news.ycombinator.com",
-      "url": "https://issei.space/blog/kindle-paperwhite-5th-gen-2026",
-      "date": "2026-12-06T16:38:31.000Z",
-      "readTime": 2,
-      "tags": [
-        "HN",
-        "технологии"
-      ],
-      "curated": false
-    },
-    {
-      "id": "auto-b80fe27342d8",
-      "title": "Mirage: VLM and OCR and Detection and Segment and Decide in 22 MB",
-      "excerpt": "Article URL: https://cactuscompute.com/blog/mirage Comments URL: https://news.ycombinator.com/item?id=50785139 Points: 40 # Comments: 10",
-      "lede": "Article URL: https://cactuscompute.com/blog/mirage Comments URL: https://news.ycombinator.com/item?id=50785139 Points: 40 # Comments: 10",
-      "points": [],
-      "category": "tech",
-      "source": "Hacker News",
-      "sourceUrl": "https://news.ycombinator.com",
-      "url": "https://cactuscompute.com/blog/mirage",
-      "date": "2026-12-06T16:35:19.000Z",
-      "readTime": 2,
-      "tags": [
-        "HN",
-        "технологии"
       ],
       "curated": false
     },
@@ -773,42 +917,6 @@
       "readTime": 2,
       "tags": [
         "LWN",
-        "игры"
-      ],
-      "curated": false
-    },
-    {
-      "id": "auto-0df2ed3cff75",
-      "title": "Thief: The Dark Project Remastered benefited hugely from Nightdive's previous work on System Shock 2: 'Using the same team definitely made things quicker this time around'",
-      "excerpt": "\"We learned a lot about the fundamentals of the engine from System Shock 2.\"",
-      "lede": "\"We learned a lot about the fundamentals of the engine from System Shock 2.\"",
-      "points": [],
-      "category": "gaming",
-      "source": "PC Gamer",
-      "sourceUrl": "https://www.pcgamer.com",
-      "url": "https://www.pcgamer.com/games/sim/thief-the-dark-project-remastered-benefited-hugely-from-nightdives-previous-work-on-system-shock-2-using-the-same-team-definitely-made-things-quicker-this-time-around",
-      "date": "2026-12-06T15:04:07.000Z",
-      "readTime": 2,
-      "tags": [
-        "PC Gamer",
-        "игры"
-      ],
-      "curated": false
-    },
-    {
-      "id": "auto-941843dc285c",
-      "title": "Not all puzzle games have to be mind-bending migraines, some can just be straightforward fun like Woodo",
-      "excerpt": "Those geese are going to be the death of me.",
-      "lede": "Those geese are going to be the death of me.",
-      "points": [],
-      "category": "gaming",
-      "source": "PC Gamer",
-      "sourceUrl": "https://www.pcgamer.com",
-      "url": "https://www.pcgamer.com/games/puzzle/not-all-puzzle-games-have-to-be-mind-bending-migraines-some-can-just-be-straightforward-fun-like-woodo",
-      "date": "2026-12-06T15:00:00.000Z",
-      "readTime": 2,
-      "tags": [
-        "PC Gamer",
         "игры"
       ],
       "curated": false
@@ -958,42 +1066,6 @@
       "curated": false
     },
     {
-      "id": "auto-aafba438af50",
-      "title": "GNOME-Focused Moose Local AI App Reaches v1.0",
-      "excerpt": "Moose is one of the applications working on local AI integration for the GNOME desktop. The third-party project built around GTK/libadwaita and leveraging Ollama for the heavy lifting is now at version 1.0...",
-      "lede": "Moose is one of the applications working on local AI integration for the GNOME desktop. The third-party project built around GTK/libadwaita and leveraging Ollama for the heavy lifting is now at version 1.0...",
-      "points": [],
-      "category": "gaming",
-      "source": "Phoronix",
-      "sourceUrl": "https://www.phoronix.com",
-      "url": "https://www.phoronix.com/news/GNOME-Moose-1.0",
-      "date": "2026-12-06T11:05:53.000Z",
-      "readTime": 3,
-      "tags": [
-        "Phoronix",
-        "игры"
-      ],
-      "curated": false
-    },
-    {
-      "id": "auto-592abba39d53",
-      "title": "The Sunday Papers",
-      "excerpt": "Sundays are for chopping up and responsibly disposing of the company credit card that you’ve had for two years but never actually used, because some of us are independent spirits who can pay for our own continental…",
-      "lede": "Sundays are for chopping up and responsibly disposing of the company credit card that you’ve had for two years but never actually used, because some of us are independent spirits who can pay for our own continental breakfasts, thank you very much. Also the expenses system is very complicated and frightening. While I do some googling to…",
-      "points": [],
-      "category": "gaming",
-      "source": "Rock Paper Shotgun",
-      "sourceUrl": "https://www.rockpapershotgun.com",
-      "url": "https://www.rockpapershotgun.com/the-sunday-papers-839",
-      "date": "2026-12-06T10:00:00.000Z",
-      "readTime": 3,
-      "tags": [
-        "RPS",
-        "игры"
-      ],
-      "curated": false
-    },
-    {
       "id": "auto-a8b4ef726779",
       "title": "Боевик «Дом у дороги 2» с Джейком Джилленхолом выйдет 31 марта 2027 года",
       "excerpt": "Трейлер покажут 7 декабря. <img src=\"https://leonardo.osnova.io/2ac56e0d-4aa9-529e-9f23-187f08383938/-/resize/1300/\" width=\"1280\" height=\"900\" alt />",
@@ -1008,24 +1080,6 @@
       "tags": [
         "DTF",
         "кино"
-      ],
-      "curated": false
-    },
-    {
-      "id": "auto-c13d8ecd691b",
-      "title": "Эд Бун: следующая Mortal Kombat не станет ещё одним перезапуском",
-      "excerpt": "Разработчик быстро ответил на распространившиеся слухи. <img src=\"https://leonardo.osnova.io/f7eff45c-5510-5f79-b9e4-e9835c53bd63/-/resize/1300/\" width=\"1280\" height=\"900\" alt />",
-      "lede": "Разработчик быстро ответил на распространившиеся слухи. <img src=\"https://leonardo.osnova.io/f7eff45c-5510-5f79-b9e4-e9835c53bd63/-/resize/1300/\" width=\"1280\" height=\"900\" alt />",
-      "points": [],
-      "category": "gaming",
-      "source": "DTF",
-      "sourceUrl": "https://dtf.ru",
-      "url": "https://dtf.ru/games/5456632-ed-bun-o-sleduyushchey-mortal-kombat-ne-budet-perezapuska?from=rss",
-      "date": "2026-12-06T09:00:59.000Z",
-      "readTime": 2,
-      "tags": [
-        "DTF",
-        "игры"
       ],
       "curated": false
     },
@@ -1084,24 +1138,6 @@
       "curated": false
     },
     {
-      "id": "auto-69cd96645768",
-      "title": "Yo, one of the most pointless apps ever, is back",
-      "excerpt": "A decade after it originally shut down, Yo is back. In 2014, one of the silliest apps ever created, Yo, debuted. It allowed you to send a \"yo\" to a friend - literally just the word \"yo\" - and then they could send one…",
-      "lede": "A decade after it originally shut down, Yo is back. In 2014, one of the silliest apps ever created, Yo, debuted. It allowed you to send a \"yo\" to a friend - literally just the word \"yo\" - and then they could send one back. That was it. It eventually added some actual features, but […]",
-      "points": [],
-      "category": "tech",
-      "source": "The Verge",
-      "sourceUrl": "https://www.theverge.com",
-      "url": "https://www.theverge.com/tech/1050940/yo-social-app-back",
-      "date": "2026-12-05T20:55:57.000Z",
-      "readTime": 3,
-      "tags": [
-        "The Verge",
-        "технологии"
-      ],
-      "curated": false
-    },
-    {
       "id": "auto-a94fa6840645",
       "title": "KDE - End of Year Fundraiser 2026",
       "excerpt": "<p>Like in the years before, KDE does an <a target=\"_blank\" href=\"https://kde.org/fundraisers/yearend2026/\">end of the year fundraiser campaign</a>.</p> <p>Beside that Plasma will show some small popup to ask if you…",
@@ -1116,42 +1152,6 @@
       "tags": [
         "KDE",
         "рабочий стол"
-      ],
-      "curated": false
-    },
-    {
-      "id": "auto-0ab528593278",
-      "title": "«Сто лет тому вперёд» получит сериальное продолжение «Академия светлого будущего» — к своим ролям вернутся Марк Эйдельштейн и Даша Верещагина",
-      "excerpt": "Релиз шоу состоится в 2028 году. <img src=\"https://leonardo.osnova.io/4e7ce482-00f1-5386-b3e1-5d8022f71e08/-/resize/1300/\" width=\"1280\" height=\"720\" alt />",
-      "lede": "Релиз шоу состоится в 2028 году. <img src=\"https://leonardo.osnova.io/4e7ce482-00f1-5386-b3e1-5d8022f71e08/-/resize/1300/\" width=\"1280\" height=\"720\" alt />",
-      "points": [],
-      "category": "cinema",
-      "source": "DTF",
-      "sourceUrl": "https://dtf.ru",
-      "url": "https://dtf.ru/cinema/5455701-akademiya-svetlogo-budushchego?from=rss",
-      "date": "2026-12-05T15:42:59.000Z",
-      "readTime": 2,
-      "tags": [
-        "DTF",
-        "кино"
-      ],
-      "curated": false
-    },
-    {
-      "id": "auto-0bfcf299408a",
-      "title": "Parrot OS 7.5 Security-Focused Distro Released with Hyprland Edition",
-      "excerpt": "Parrot OS 7.5 security-oriented distribution is now available for download with Limux kernel 7.2, new Hyprland edition, as well as new and updated tools. The post Parrot OS 7.5 Security-Focused Distro Released with…",
-      "lede": "Parrot OS 7.5 security-oriented distribution is now available for download with Limux kernel 7.2, new Hyprland edition, as well as new and updated tools. The post Parrot OS 7.5 Security-Focused Distro Released with Hyprland Edition appeared first on 9to5Linux - do not reproduce this article without permission. This RSS feed is intended…",
-      "points": [],
-      "category": "security",
-      "source": "9to5Linux",
-      "sourceUrl": "https://9to5linux.com",
-      "url": "https://9to5linux.com/parrot-os-7-5-security-focused-distro-released-with-hyprland-edition",
-      "date": "2026-12-05T14:11:42.000Z",
-      "readTime": 3,
-      "tags": [
-        "9to5Linux",
-        "безопасность"
       ],
       "curated": false
     },
