@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-17T22:16:31.377Z",
+  "updatedAt": "2026-12-18T05:38:45.440Z",
   "generatedBy": "rss",
   "sources": [
     "Phoronix",
@@ -22,16 +22,304 @@
   ],
   "items": [
     {
-      "id": "auto-5f05c79fba6c",
-      "title": "Letitia Wright Says ‘Hella Fight Scenes Were Cut’ From ‘Avengers: Doomsday’ and Tells Upset Fan to ‘Talk to the Studio’",
-      "excerpt": "“Black Panther” star Letitia Wright is returning as the Wakandan hero in “Avengers: Doomsday,” but she has a much smaller role than she did in her original 2018 film and the 2022 sequel. On Instagram, she claimed that…",
-      "lede": "“Black Panther” star Letitia Wright is returning as the Wakandan hero in “Avengers: Doomsday,” but she has a much smaller role than she did in her original 2018 film and the 2022 sequel. On Instagram, she claimed that multiple fight scenes were cut, leading to her reduced part onscreen. In the comment section of a […]",
+      "id": "auto-998691f6d1b2",
+      "title": "Meta* открыла код Origami Studio — собственного инструмента для создания прототипов приложений",
+      "excerpt": "Meta* открыла исходный код Origami Studio — инструмента для создания интерактивных прототипов приложений. В компании отмечают, что на протяжении десяти лет с помощью Origami создавали продукты внутри Meta* и в других…",
+      "lede": "Meta* открыла исходный код Origami Studio — инструмента для создания интерактивных прототипов приложений. В компании отмечают, что на протяжении десяти лет с помощью Origami создавали продукты внутри Meta* и в других командах. Теперь сообщество может изучать устройство программы и предлагать улучшения. Читать далее",
+      "points": [],
+      "category": "tech",
+      "source": "Habr",
+      "sourceUrl": "https://habr.com",
+      "url": "https://habr.com/ru/articles/1121732",
+      "date": "2026-12-18T05:36:21.000Z",
+      "readTime": 3,
+      "tags": [
+        "Habr",
+        "технологии"
+      ],
+      "curated": false
+    },
+    {
+      "id": "auto-6bb065685c2c",
+      "title": "Выпуск текстового редактора GNU nano 9.4",
+      "excerpt": "В середине декабря 2026 года состоялся релиз релиз консольного текстового редактора GNU nano 9.4 (сборка Oncilla), предлагаемого в качестве редактора по умолчанию во многих пользовательских дистрибутивах Linux,…",
+      "lede": "В середине декабря 2026 года состоялся релиз релиз консольного текстового редактора GNU nano 9.4 (сборка Oncilla), предлагаемого в качестве редактора по умолчанию во многих пользовательских дистрибутивах Linux, разработчики которых считают редактор Vim слишком сложным для освоения. Читать далее",
+      "points": [],
+      "category": "gaming",
+      "source": "Habr",
+      "sourceUrl": "https://habr.com",
+      "url": "https://habr.com/ru/articles/1121630",
+      "date": "2026-12-18T05:14:05.000Z",
+      "readTime": 3,
+      "tags": [
+        "Habr",
+        "игры"
+      ],
+      "curated": false
+    },
+    {
+      "id": "auto-b8f19cf32b2a",
+      "title": "Я год платила программисту 1С, а потом сама сделала за месяц то, чего ждала от него",
+      "excerpt": "В конце 2024 года мне понадобилась своя 1С. У меня интернет-магазины, продажи идут в переписке, и типовые конфигурации под это не подходили. Мне нужно было, чтобы заказы из CRM сами попадали в учёт, менеджерам считался…",
+      "lede": "В конце 2024 года мне понадобилась своя 1С. У меня интернет-магазины, продажи идут в переписке, и типовые конфигурации под это не подходили. Мне нужно было, чтобы заказы из CRM сами попадали в учёт, менеджерам считался процент от их заказов, было видно, сколько денег у компании и куда они уходят, а выписка из банка подтягивалась сама. Я…",
+      "points": [],
+      "category": "tech",
+      "source": "Habr",
+      "sourceUrl": "https://habr.com",
+      "url": "https://habr.com/ru/articles/1108378",
+      "date": "2026-12-18T05:13:40.000Z",
+      "readTime": 3,
+      "tags": [
+        "Habr",
+        "технологии"
+      ],
+      "curated": false
+    },
+    {
+      "id": "auto-167ed3c41df5",
+      "title": "Apple выпустила модель машинного обучения FLiTo для генерации 3D‑объектов по одному изображению",
+      "excerpt": "Apple опубликовала код и веса FLiTo — модели машинного обучения, которая генерирует трёхмерные объекты по одному изображению. Нейросеть работает локально, и на MacBook с чипом M5 одношаговая версия справляется за 3,2…",
+      "lede": "Apple опубликовала код и веса FLiTo — модели машинного обучения, которая генерирует трёхмерные объекты по одному изображению. Нейросеть работает локально, и на MacBook с чипом M5 одношаговая версия справляется за 3,2 секунды, а на ускорителе Nvidia B200 — за 0,2 секунды. Читать далее",
+      "points": [],
+      "category": "hardware",
+      "source": "Habr",
+      "sourceUrl": "https://habr.com",
+      "url": "https://habr.com/ru/articles/1121730",
+      "date": "2026-12-18T04:59:00.000Z",
+      "readTime": 3,
+      "tags": [
+        "Habr",
+        "железо"
+      ],
+      "curated": false
+    },
+    {
+      "id": "auto-33c883f1b4af",
+      "title": "The Hacker News community in your city",
+      "excerpt": "Article URL: https://meet.hn Comments URL: https://news.ycombinator.com/item?id=50947153 Points: 14 # Comments: 1",
+      "lede": "Article URL: https://meet.hn Comments URL: https://news.ycombinator.com/item?id=50947153 Points: 14 # Comments: 1",
+      "points": [],
+      "category": "tech",
+      "source": "Hacker News",
+      "sourceUrl": "https://news.ycombinator.com",
+      "url": "https://meet.hn",
+      "date": "2026-12-18T04:55:30.000Z",
+      "readTime": 2,
+      "tags": [
+        "HN",
+        "технологии"
+      ],
+      "curated": false
+    },
+    {
+      "id": "auto-d9ff09033faa",
+      "title": "Без VPN висит, с VPN тоже: две сетевые ловушки iOS-приложения, которые мы нашли по журналам и записи трафика",
+      "excerpt": "Три дня подряд нам писали одно и то же: «Без VPN приложение не грузится. С VPN всё работает». А когда мы с этим разобрались, выяснилось, что и с VPN не всё гладко: сразу после включения VPN приложение 20–25 секунд стоит…",
+      "lede": "Три дня подряд нам писали одно и то же: «Без VPN приложение не грузится. С VPN всё работает». А когда мы с этим разобрались, выяснилось, что и с VPN не всё гладко: сразу после включения VPN приложение 20–25 секунд стоит намертво, а потом как ни в чём не бывало оживает. Прозвучит как шутка, но для российского разработчика это перевёрнутая…",
+      "points": [],
+      "category": "gaming",
+      "source": "Habr",
+      "sourceUrl": "https://habr.com",
+      "url": "https://habr.com/ru/articles/1121728",
+      "date": "2026-12-18T04:42:00.000Z",
+      "readTime": 3,
+      "tags": [
+        "Habr",
+        "игры"
+      ],
+      "curated": false
+    },
+    {
+      "id": "auto-5d8c901f0c34",
+      "title": "Relic-Y2K is a new model trained with a knowledge cutoff of 31st December 1999",
+      "excerpt": "Article URL: https://www.gr.inc/releases/relic Comments URL: https://news.ycombinator.com/item?id=50946994 Points: 6 # Comments: 2",
+      "lede": "Article URL: https://www.gr.inc/releases/relic Comments URL: https://news.ycombinator.com/item?id=50946994 Points: 6 # Comments: 2",
+      "points": [],
+      "category": "distro",
+      "source": "Hacker News",
+      "sourceUrl": "https://news.ycombinator.com",
+      "url": "https://www.gr.inc/releases/relic",
+      "date": "2026-12-18T04:32:10.000Z",
+      "readTime": 2,
+      "tags": [
+        "HN",
+        "дистрибутивы"
+      ],
+      "curated": false
+    },
+    {
+      "id": "auto-c4e54fc50951",
+      "title": "Почему уменьшить порцию — проще, чем сесть на диету с изменением рациона",
+      "excerpt": "Объяснение - вполне физиологичное и даже, пожалуй, научное. Не эзотерика и мои домыслы, я лишь в практику похудения переложил.Нашёл я это объяснение в прекрасной книге Джулии Эндерс \"Очаровательный кишечник\". Кстати,…",
+      "lede": "Объяснение - вполне физиологичное и даже, пожалуй, научное. Не эзотерика и мои домыслы, я лишь в практику похудения переложил.Нашёл я это объяснение в прекрасной книге Джулии Эндерс \"Очаровательный кишечник\". Кстати, эта книга сильно повлияла на все мои эксперименты с едой и телом, так что рекомендую к прочтению. Т.к. книга про кишечник,…",
+      "points": [],
+      "category": "cinema",
+      "source": "Habr",
+      "sourceUrl": "https://habr.com",
+      "url": "https://habr.com/ru/articles/1121726",
+      "date": "2026-12-18T04:28:57.000Z",
+      "readTime": 3,
+      "tags": [
+        "Habr",
+        "кино"
+      ],
+      "curated": false
+    },
+    {
+      "id": "auto-81d9c933b5c4",
+      "title": "ChromYa (Хромя) — улучшатель Chrome на замену Yandex Browser",
+      "excerpt": "До последнего времени куча классных, удобных функций держала меня на Яндекс-Браузере: перевод слов, удобная новая вкладка, удобный проигрыватель картинка-в-картинке (PIP), читалка fb2/epub, чтение статей вслух. Но на…",
+      "lede": "До последнего времени куча классных, удобных функций держала меня на Яндекс-Браузере: перевод слов, удобная новая вкладка, удобный проигрыватель картинка-в-картинке (PIP), читалка fb2/epub, чтение статей вслух. Но на днях браузер самостоятельно решил почистить историю моих посещений, а заодно даже запиненные ссылки на новой вкладке, что…",
+      "points": [],
+      "category": "gaming",
+      "source": "Habr",
+      "sourceUrl": "https://habr.com",
+      "url": "https://habr.com/ru/articles/1121024",
+      "date": "2026-12-18T04:28:00.000Z",
+      "readTime": 3,
+      "tags": [
+        "Habr",
+        "игры"
+      ],
+      "curated": false
+    },
+    {
+      "id": "auto-75194fd660f8",
+      "title": "Justin Timberlake Was ‘Hurt’ by Britney Spears Writing About Her Abortion: ‘We Both Agreed We’d Never Talk About It’ and Then It Got ‘Weaponized Against Me’",
+      "excerpt": "SPOILER ALERT: The following story contains details from Episode 3 of “Timberlake,” now streaming on Apple TV. Justin Timberlake was caught off guard when he learned that Britney Spears had written about her abortion in…",
+      "lede": "SPOILER ALERT: The following story contains details from Episode 3 of “Timberlake,” now streaming on Apple TV. Justin Timberlake was caught off guard when he learned that Britney Spears had written about her abortion in her 2023 memoir “The Woman in Me.” In the third epsiode of the Apple TV docuseries about his life, “Timberlake,” […]",
+      "points": [],
+      "category": "music",
+      "source": "Variety",
+      "sourceUrl": "https://variety.com",
+      "url": "https://variety.com/2026/music/news/justin-timberlake-hurt-britney-spears-abortion-memoir-1236976371",
+      "date": "2026-12-18T03:45:00.000Z",
+      "readTime": 3,
+      "tags": [
+        "Variety",
+        "музыка"
+      ],
+      "curated": false
+    },
+    {
+      "id": "auto-f54044a25fa2",
+      "title": "‘Avengers: Doomsday’ Cast: All the Deaths and Who Survives for ‘Secret Wars’",
+      "excerpt": "SPOILER ALERT: This article contains major spoilers for “Avengers: Doomsday,” now playing in theaters. “Avengers: Doomsday” raises the death tolls significantly from “Infinity War” and “Endgame.” As always, death isn’t…",
+      "lede": "SPOILER ALERT: This article contains major spoilers for “Avengers: Doomsday,” now playing in theaters. “Avengers: Doomsday” raises the death tolls significantly from “Infinity War” and “Endgame.” As always, death isn’t permanent in the MCU, but some of these fatalities in “Doomsday” sure look hard to recover from. “Infinity War” killed…",
+      "points": [],
+      "category": "gaming",
+      "source": "Variety",
+      "sourceUrl": "https://variety.com",
+      "url": "https://variety.com/lists/avengers-doomsday-cast-deaths-thor-ant-man",
+      "date": "2026-12-18T03:30:00.000Z",
+      "readTime": 3,
+      "tags": [
+        "Variety",
+        "игры"
+      ],
+      "curated": false
+    },
+    {
+      "id": "auto-6f5cfc91a9a3",
+      "title": "Blast to Host Largest Esports Event in North American History in Las Vegas in 2028",
+      "excerpt": "The global competitive entertainment company Blast will host the Las Vegas Major, bringing three weeks of “Counter-Strike” to Las Vegas from Nov. 17 — Dec. 3, 2028. Blast says this competition will mark the largest…",
+      "lede": "The global competitive entertainment company Blast will host the Las Vegas Major, bringing three weeks of “Counter-Strike” to Las Vegas from Nov. 17 — Dec. 3, 2028. Blast says this competition will mark the largest esports event in North American history. “Counter-Strike” is a five-versus-five-player game where teams face off in an…",
+      "points": [],
+      "category": "gaming",
+      "source": "Variety",
+      "sourceUrl": "https://variety.com",
+      "url": "https://variety.com/2026/digital/news/blast-esports-event-las-vegas-2028-1236976074",
+      "date": "2026-12-18T03:30:00.000Z",
+      "readTime": 3,
+      "tags": [
+        "Variety",
+        "игры"
+      ],
+      "curated": false
+    },
+    {
+      "id": "auto-642e1f0eb1ec",
+      "title": "Formally Verifying Signal's Security at the Machine-Code Level",
+      "excerpt": "Article URL: https://arxiv.org/abs/2612.26424 Comments URL: https://news.ycombinator.com/item?id=50946331 Points: 33 # Comments: 7",
+      "lede": "Article URL: https://arxiv.org/abs/2612.26424 Comments URL: https://news.ycombinator.com/item?id=50946331 Points: 33 # Comments: 7",
+      "points": [],
+      "category": "security",
+      "source": "Hacker News",
+      "sourceUrl": "https://news.ycombinator.com",
+      "url": "https://arxiv.org/abs/2612.26424",
+      "date": "2026-12-18T02:53:49.000Z",
+      "readTime": 2,
+      "tags": [
+        "HN",
+        "безопасность"
+      ],
+      "curated": false
+    },
+    {
+      "id": "auto-2f65b8932453",
+      "title": "GCC, Clang and Rust string sorting is quadratically slow",
+      "excerpt": "Article URL: https://github.com/tczajka/slow-sort Comments URL: https://news.ycombinator.com/item?id=50946046 Points: 18 # Comments: 7",
+      "lede": "Article URL: https://github.com/tczajka/slow-sort Comments URL: https://news.ycombinator.com/item?id=50946046 Points: 18 # Comments: 7",
+      "points": [],
+      "category": "tech",
+      "source": "Hacker News",
+      "sourceUrl": "https://news.ycombinator.com",
+      "url": "https://github.com/tczajka/slow-sort",
+      "date": "2026-12-18T02:14:33.000Z",
+      "readTime": 2,
+      "tags": [
+        "HN",
+        "технологии"
+      ],
+      "curated": false
+    },
+    {
+      "id": "auto-51ece29d8d93",
+      "title": "Meta’s massive AI data center is putting Congress’ new permitting law to the test",
+      "excerpt": "To power Meta's planned data center in rural Louisiana, local utility Entergy wants to build seven new gas-fired power plants. It's an egregious example of how energy-hungry AI could saddle nearby residents with higher…",
+      "lede": "To power Meta's planned data center in rural Louisiana, local utility Entergy wants to build seven new gas-fired power plants. It's an egregious example of how energy-hungry AI could saddle nearby residents with higher electricity bills when utilities try to recoup the costs of building new infrastructure. The Louisiana Public Service…",
+      "points": [],
+      "category": "tech",
+      "source": "The Verge",
+      "sourceUrl": "https://www.theverge.com",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1058774/meta-ai-data-center-baaja-permitting-law",
+      "date": "2026-12-18T02:01:55.000Z",
+      "readTime": 3,
+      "tags": [
+        "The Verge",
+        "технологии"
+      ],
+      "curated": false
+    },
+    {
+      "id": "auto-81d2da3d2bc5",
+      "title": "Justin Timberlake Reveals He Was Sexually Abused as a Child: ‘I Didn’t Know How to Process What Had Happened to Me’",
+      "excerpt": "SPOILER ALERT: The following story contains details from Episode 3 of “Timberlake,” now streaming on Apple TV. Justin Timberlake has opened up about being abused when he was a child, recounting his experience in an…",
+      "lede": "SPOILER ALERT: The following story contains details from Episode 3 of “Timberlake,” now streaming on Apple TV. Justin Timberlake has opened up about being abused when he was a child, recounting his experience in an emotional moment during the third episode of Apple TV’s “Timberlake.” The four-part documentary series, directed by Fisher…",
+      "points": [],
+      "category": "music",
+      "source": "Variety",
+      "sourceUrl": "https://variety.com",
+      "url": "https://variety.com/2026/music/news/justin-timberlake-child-abuse-documentary-1236978217",
+      "date": "2026-12-18T02:00:00.000Z",
+      "readTime": 3,
+      "tags": [
+        "Variety",
+        "музыка"
+      ],
+      "curated": false
+    },
+    {
+      "id": "auto-32d033bcddb2",
+      "title": "Robert Pattinson and Matt Reeves to Produce Remake of ‘The Hidden’ at New Line",
+      "excerpt": "Robert Pattinson and Matt Reeves, the star and director behind “The Batman,” are teaming up once again to produce a remake of the 1987 sci-fi horror film “The Hidden” for New Line, Variety has confirmed. A director,…",
+      "lede": "Robert Pattinson and Matt Reeves, the star and director behind “The Batman,” are teaming up once again to produce a remake of the 1987 sci-fi horror film “The Hidden” for New Line, Variety has confirmed. A director, writer and stars have yet to be attached. “The Hidden” reunites Pattinson with his “Primetime” scribe Ajon Singh, […]",
       "points": [],
       "category": "cinema",
       "source": "Variety",
       "sourceUrl": "https://variety.com",
-      "url": "https://variety.com/2026/film/news/letitia-wright-avengers-doomsday-fight-scenes-cut-1236978417",
-      "date": "2026-12-17T22:07:25.000Z",
+      "url": "https://variety.com/2026/film/news/robert-pattinson-matt-reeves-the-hidden-remake-new-line-1236978610",
+      "date": "2026-12-18T01:59:44.000Z",
       "readTime": 3,
       "tags": [
         "Variety",
@@ -40,20 +328,182 @@
       "curated": false
     },
     {
-      "id": "auto-997fec4d572b",
-      "title": "Charlamagne Tha God Talks AI, Midterm Politics and Trump, Media Consolidation and the Death of Monoculture: ‘All That Infrastructure Means Nothing if You Don’t Have the Creators’",
-      "excerpt": "Charlamagne Tha God has a 360-degree perspective on the year in media as a multihyphenate who works in front of and behind the microphone and is running a growing portfolio of media and consumer businesses. On the…",
-      "lede": "Charlamagne Tha God has a 360-degree perspective on the year in media as a multihyphenate who works in front of and behind the microphone and is running a growing portfolio of media and consumer businesses. On the latest episode of Variety’s “Strictly Business” podcast, the “Breakfast Club” host weighs in on everything from AI to […]",
+      "id": "auto-c4616ca31e52",
+      "title": "Intel Xe3 Graphics On Linux See Up To +12.6% Performance From One Line Of Code",
+      "excerpt": "For those on Intel Xe3 graphics with Panther Lake or Wildcat Lake as well as affecting Intel graphics hardware moving forward like Xe3P, altering what amounts to a single line of code is showing some nice performance…",
+      "lede": "For those on Intel Xe3 graphics with Panther Lake or Wildcat Lake as well as affecting Intel graphics hardware moving forward like Xe3P, altering what amounts to a single line of code is showing some nice performance gains for Intel Linux gaming...",
       "points": [],
-      "category": "distro",
+      "category": "gaming",
+      "source": "Phoronix",
+      "sourceUrl": "https://www.phoronix.com",
+      "url": "https://www.phoronix.com/news/Intel-Xe3-Subgroup-32",
+      "date": "2026-12-18T01:56:46.000Z",
+      "readTime": 3,
+      "tags": [
+        "Phoronix",
+        "игры"
+      ],
+      "curated": false
+    },
+    {
+      "id": "auto-5376d6c6765c",
+      "title": "‘Avengers: Doomsday’ Ending Explained: [SPOILER] Returns and What That Credits Scene Means for ‘Secret Wars’",
+      "excerpt": "SPOILER ALERT: This article contains major spoilers for “Avengers: Doomsday,” now playing in theaters. The ending of “Avengers: Doomsday” has a high bar to pass after “Infinity War” wiped out half the universe and…",
+      "lede": "SPOILER ALERT: This article contains major spoilers for “Avengers: Doomsday,” now playing in theaters. The ending of “Avengers: Doomsday” has a high bar to pass after “Infinity War” wiped out half the universe and “Endgame” brought together every MCU hero in an epic battle. Just like Josh Brolin’s purple, Infinity Gauntlet-wearing…",
+      "points": [],
+      "category": "gaming",
       "source": "Variety",
       "sourceUrl": "https://variety.com",
-      "url": "https://variety.com/2026/biz/news/charlamagne-tha-god-ai-trump-druski-kai-cenat-strictly-1236978343",
-      "date": "2026-12-17T22:03:30.000Z",
+      "url": "https://variety.com/lists/avengers-doomsday-ending-tony-stark-red-hulk-credits-scene-explained",
+      "date": "2026-12-18T01:30:00.000Z",
       "readTime": 3,
       "tags": [
         "Variety",
-        "дистрибутивы"
+        "игры"
+      ],
+      "curated": false
+    },
+    {
+      "id": "auto-043598f10033",
+      "title": "Matt Damon Jokes He’s a Better Actor Than Ben Affleck Because His ‘The Rip’ Character Scored Higher With Netflix Data Team",
+      "excerpt": "Is Matt Damon or Ben Affleck a better actor? According to Damon, the answer is Matt Damon. When David Letterman asked him that question on his Netflix talk show “My Next Guest Needs No Introduction,” Damon had the…",
+      "lede": "Is Matt Damon or Ben Affleck a better actor? According to Damon, the answer is Matt Damon. When David Letterman asked him that question on his Netflix talk show “My Next Guest Needs No Introduction,” Damon had the perfect anecdote. “We just did this movie for Netflix called ‘The Rip,'” Damon said. “After 28 days, […]",
+      "points": [],
+      "category": "cinema",
+      "source": "Variety",
+      "sourceUrl": "https://variety.com",
+      "url": "https://variety.com/2026/film/news/matt-damon-better-actor-ben-affleck-1236978598",
+      "date": "2026-12-18T01:19:09.000Z",
+      "readTime": 3,
+      "tags": [
+        "Variety",
+        "кино"
+      ],
+      "curated": false
+    },
+    {
+      "id": "auto-be504cf6b2a3",
+      "title": "Mathocalypse Tracker",
+      "excerpt": "Article URL: https://defensesindepth.bio/mathocalypse-tracker/ Comments URL: https://news.ycombinator.com/item?id=50945279 Points: 105 # Comments: 84",
+      "lede": "Article URL: https://defensesindepth.bio/mathocalypse-tracker/ Comments URL: https://news.ycombinator.com/item?id=50945279 Points: 105 # Comments: 84",
+      "points": [],
+      "category": "tech",
+      "source": "Hacker News",
+      "sourceUrl": "https://news.ycombinator.com",
+      "url": "https://defensesindepth.bio/mathocalypse-tracker",
+      "date": "2026-12-18T00:33:39.000Z",
+      "readTime": 2,
+      "tags": [
+        "HN",
+        "технологии"
+      ],
+      "curated": false
+    },
+    {
+      "id": "auto-1b66b2a55ac5",
+      "title": "Π1: Expanding the Horizon of Physical Autonomy",
+      "excerpt": "Article URL: https://www.pi.website/blog/pi1 Comments URL: https://news.ycombinator.com/item?id=50945268 Points: 78 # Comments: 19",
+      "lede": "Article URL: https://www.pi.website/blog/pi1 Comments URL: https://news.ycombinator.com/item?id=50945268 Points: 78 # Comments: 19",
+      "points": [],
+      "category": "tech",
+      "source": "Hacker News",
+      "sourceUrl": "https://news.ycombinator.com",
+      "url": "https://www.pi.website/blog/pi1",
+      "date": "2026-12-18T00:32:18.000Z",
+      "readTime": 2,
+      "tags": [
+        "HN",
+        "технологии"
+      ],
+      "curated": false
+    },
+    {
+      "id": "auto-af911d5975de",
+      "title": "6 underappreciated games to buy in the Steam Winter Sale",
+      "excerpt": "It's that time of year again! Here are some of our less obvious suggestions for your Steam Sale shopping cart.",
+      "lede": "It's that time of year again! Here are some of our less obvious suggestions for your Steam Sale shopping cart.",
+      "points": [],
+      "category": "gaming",
+      "source": "PC Gamer",
+      "sourceUrl": "https://www.pcgamer.com",
+      "url": "https://www.pcgamer.com/games/6-underappreciated-games-to-buy-in-the-steam-winter-sale",
+      "date": "2026-12-18T00:27:20.000Z",
+      "readTime": 2,
+      "tags": [
+        "PC Gamer",
+        "игры"
+      ],
+      "curated": false
+    },
+    {
+      "id": "auto-378c5fc4fee3",
+      "title": "NYC passes Delivery Protection Act that would limit Amazon’s third-party deliveries",
+      "excerpt": "The New York City Council approved the Delivery Protection Act on Thursday, which the New York Times says makes it the first city in the US to regulate \"last mile deliveries\" by Amazon and other companies. Amazon has…",
+      "lede": "The New York City Council approved the Delivery Protection Act on Thursday, which the New York Times says makes it the first city in the US to regulate \"last mile deliveries\" by Amazon and other companies. Amazon has been opposing the bill for weeks, with shipping labels, website banners, and push notifications claiming it will […]",
+      "points": [],
+      "category": "tech",
+      "source": "The Verge",
+      "sourceUrl": "https://www.theverge.com",
+      "url": "https://www.theverge.com/policy/1058863/new-york-city-delivery-protection-act-passed-amazon",
+      "date": "2026-12-17T23:52:44.000Z",
+      "readTime": 3,
+      "tags": [
+        "The Verge",
+        "технологии"
+      ],
+      "curated": false
+    },
+    {
+      "id": "auto-e2f418501409",
+      "title": "Dreame drops out of CES 2027 amid signs of financial trouble",
+      "excerpt": "At CES this year, a Dreame PR representative told me the company had just signed the agreement for CES 2027 and would have the biggest booth in CES history. Fast forward 11 months, and the robot vacuum company, which…",
+      "lede": "At CES this year, a Dreame PR representative told me the company had just signed the agreement for CES 2027 and would have the biggest booth in CES history. Fast forward 11 months, and the robot vacuum company, which has much grander aspirations, confirmed it has pulled out of the show, despite publicizing its attendance […]",
+      "points": [],
+      "category": "tech",
+      "source": "The Verge",
+      "sourceUrl": "https://www.theverge.com",
+      "url": "https://www.theverge.com/tech/1058720/dreame-cancels-ces-2027-booth-reported-financial-trouble",
+      "date": "2026-12-17T23:05:35.000Z",
+      "readTime": 3,
+      "tags": [
+        "The Verge",
+        "технологии"
+      ],
+      "curated": false
+    },
+    {
+      "id": "auto-6e037fee46f1",
+      "title": "Netflix will stream the World Cup in 2030 and 2034",
+      "excerpt": "Netflix is the official home of the next two World Cups. The company announced today that it has landed the exclusive English and Spanish broadcast rights in the US for the 2030 and 2034 men's World Cup events. As part…",
+      "lede": "Netflix is the official home of the next two World Cups. The company announced today that it has landed the exclusive English and Spanish broadcast rights in the US for the 2030 and 2034 men's World Cup events. As part of the deal, all 104 matches of both World Cups will stream on Netflix on […]",
+      "points": [],
+      "category": "cinema",
+      "source": "The Verge",
+      "sourceUrl": "https://www.theverge.com",
+      "url": "https://www.theverge.com/streaming/1058778/netflix-world-cup-broadcast-rights-2030-2034",
+      "date": "2026-12-17T23:04:20.000Z",
+      "readTime": 3,
+      "tags": [
+        "The Verge",
+        "кино"
+      ],
+      "curated": false
+    },
+    {
+      "id": "auto-d4707c24b5a4",
+      "title": "Show HN: Kitten Red – compression ratios close to zlib -9, LZ4-like decode speed",
+      "excerpt": "Article URL: https://github.com/FedNazar/KittenRed Comments URL: https://news.ycombinator.com/item?id=50944081 Points: 64 # Comments: 17",
+      "lede": "Article URL: https://github.com/FedNazar/KittenRed Comments URL: https://news.ycombinator.com/item?id=50944081 Points: 64 # Comments: 17",
+      "points": [],
+      "category": "tech",
+      "source": "Hacker News",
+      "sourceUrl": "https://news.ycombinator.com",
+      "url": "https://github.com/FedNazar/KittenRed",
+      "date": "2026-12-17T22:46:15.000Z",
+      "readTime": 2,
+      "tags": [
+        "HN",
+        "технологии"
       ],
       "curated": false
     },
@@ -76,60 +526,6 @@
       "curated": false
     },
     {
-      "id": "auto-c2c4b209c922",
-      "title": "How Netflix’s ‘Unaccustomed Earth’ Puts Jhumpa Lahiri’s Characters Around One Thanksgiving Table – and Why Its Creative Team Doubts Hollywood Has Changed",
-      "excerpt": "Madhuri Shekar, a playwright who wrote on Netflix’s “3 Body Problem,” had a puzzle on her hands. She had signed on to adapt Jhumpa Lahiri’s “Unaccustomed Earth,” a 2008 collection of self-contained short stories by the…",
-      "lede": "Madhuri Shekar, a playwright who wrote on Netflix’s “3 Body Problem,” had a puzzle on her hands. She had signed on to adapt Jhumpa Lahiri’s “Unaccustomed Earth,” a 2008 collection of self-contained short stories by the Pulitzer Prize-winning author, and she had no intention of making an anthology. The answer arrived as a single image: […]",
-      "points": [],
-      "category": "cinema",
-      "source": "Variety",
-      "sourceUrl": "https://variety.com",
-      "url": "https://variety.com/2026/tv/news/unaccustomed-earth-jhumpa-lahiri-stories-netflix-1236975039",
-      "date": "2026-12-17T22:00:00.000Z",
-      "readTime": 3,
-      "tags": [
-        "Variety",
-        "кино"
-      ],
-      "curated": false
-    },
-    {
-      "id": "auto-d768554b2d52",
-      "title": "Netflix Announces FIFA Men’s World Cup Deal; 2030 and 2034 Tournaments to Stream on All Subscriber Tiers in U.S.",
-      "excerpt": "Netflix has confirmed that it’s going big on the beautiful game — announcing a landmark pact for U.S. rights to the 2030 and 2034 men’s FIFA World Cup tournaments. The deal is Netflix’s biggest ever in sports: The…",
-      "lede": "Netflix has confirmed that it’s going big on the beautiful game — announcing a landmark pact for U.S. rights to the 2030 and 2034 men’s FIFA World Cup tournaments. The deal is Netflix’s biggest ever in sports: The company will pay nearly $4 billion for the U.S. English- and Spanish-language media rights to the two […]",
-      "points": [],
-      "category": "gaming",
-      "source": "Variety",
-      "sourceUrl": "https://variety.com",
-      "url": "https://variety.com/2026/tv/news/netflix-announces-fifa-men-world-cup-deal-2030-2034-1236978381",
-      "date": "2026-12-17T22:00:00.000Z",
-      "readTime": 3,
-      "tags": [
-        "Variety",
-        "игры"
-      ],
-      "curated": false
-    },
-    {
-      "id": "auto-96c86e018081",
-      "title": "Australia’s $1.7 Billion Drama Production Spend Is Second-Highest on Record as International Shoots Climb",
-      "excerpt": "Drama production in Australia generated AUD2.7 billion ($1.73 billion) in spending across 146 titles in the 2025-26 financial year, the second-best result on record, according to the annual Drama Report from federal…",
-      "lede": "Drama production in Australia generated AUD2.7 billion ($1.73 billion) in spending across 146 titles in the 2025-26 financial year, the second-best result on record, according to the annual Drama Report from federal screen agency Screen Australia. The total was 10% lower than in 2024-25 but 16% higher than the five-year average.…",
-      "points": [],
-      "category": "cinema",
-      "source": "Variety",
-      "sourceUrl": "https://variety.com",
-      "url": "https://variety.com/2026/tv/news/australia-1-7-billion-drama-spend-second-highest-record-1236977963",
-      "date": "2026-12-17T22:00:00.000Z",
-      "readTime": 3,
-      "tags": [
-        "Variety",
-        "кино"
-      ],
-      "curated": false
-    },
-    {
       "id": "auto-cdc41b42f54c",
       "title": "Congress found a guy they’re madder at than Jensen Huang",
       "excerpt": "Commerce Secretary Howard Lutnick confronted a skeptical - and often openly contemptuous - bipartisan panel of senators with \"LFG\" energy. But over three hours, his attempt to redirect blame for the suspected smuggling…",
@@ -144,60 +540,6 @@
       "tags": [
         "The Verge",
         "железо"
-      ],
-      "curated": false
-    },
-    {
-      "id": "auto-50f6659637f7",
-      "title": "Топ вопросов на собеседовании Frontend-разработчика в 2027 году",
-      "excerpt": "Подборка вопросов, которые стоит изучить перед техническим собеседованием на позицию Frontend Developer. Вопросы разделены по технологиям и темам: от HTML и CSS до JavaScript, TypeScript, React, Next.js, браузерных API…",
-      "lede": "Подборка вопросов, которые стоит изучить перед техническим собеседованием на позицию Frontend Developer. Вопросы разделены по технологиям и темам: от HTML и CSS до JavaScript, TypeScript, React, Next.js, браузерных API и архитектуры приложений. Читать далее",
-      "points": [],
-      "category": "gaming",
-      "source": "Habr",
-      "sourceUrl": "https://habr.com",
-      "url": "https://habr.com/ru/articles/1121692",
-      "date": "2026-12-17T21:49:06.000Z",
-      "readTime": 3,
-      "tags": [
-        "Habr",
-        "игры"
-      ],
-      "curated": false
-    },
-    {
-      "id": "auto-1501d4588131",
-      "title": "AI companies said the quiet part out loud",
-      "excerpt": "Article URL: https://coryalthoff.com/essays/ai-companies-finally-said-the-quiet-part-out-loud Comments URL: https://news.ycombinator.com/item?id=50943084 Points: 36 # Comments: 24",
-      "lede": "Article URL: https://coryalthoff.com/essays/ai-companies-finally-said-the-quiet-part-out-loud Comments URL: https://news.ycombinator.com/item?id=50943084 Points: 36 # Comments: 24",
-      "points": [],
-      "category": "tech",
-      "source": "Hacker News",
-      "sourceUrl": "https://news.ycombinator.com",
-      "url": "https://coryalthoff.com/essays/ai-companies-finally-said-the-quiet-part-out-loud",
-      "date": "2026-12-17T21:33:07.000Z",
-      "readTime": 2,
-      "tags": [
-        "HN",
-        "технологии"
-      ],
-      "curated": false
-    },
-    {
-      "id": "auto-698a58a9c85d",
-      "title": "Gold House Reaches $10 Million Deployment Goal",
-      "excerpt": "Asian Pacific cultural institution Gold House has surpassed $10 million in funding via Gold House Labs, including direct grants, investments, paid work opportunities and program value across the entertainment industry.…",
-      "lede": "Asian Pacific cultural institution Gold House has surpassed $10 million in funding via Gold House Labs, including direct grants, investments, paid work opportunities and program value across the entertainment industry. Founded in 2021, Gold House Labs is dedicated to funding, developing and championing artists within the creative…",
-      "points": [],
-      "category": "gaming",
-      "source": "Variety",
-      "sourceUrl": "https://variety.com",
-      "url": "https://variety.com/2026/biz/news/gold-house-10-million-deployment-goal-1236978117",
-      "date": "2026-12-17T21:15:00.000Z",
-      "readTime": 3,
-      "tags": [
-        "Variety",
-        "игры"
       ],
       "curated": false
     },
@@ -256,24 +598,6 @@
       "curated": false
     },
     {
-      "id": "auto-7543a9d56425",
-      "title": "Sprites (YC W22) is hiring an AI harness engineer in San Francisco",
-      "excerpt": "Article URL: https://www.workatastartup.com/jobs/131519 Comments URL: https://news.ycombinator.com/item?id=50942629 Points: 0 # Comments: 0",
-      "lede": "Article URL: https://www.workatastartup.com/jobs/131519 Comments URL: https://news.ycombinator.com/item?id=50942629 Points: 0 # Comments: 0",
-      "points": [],
-      "category": "tech",
-      "source": "Hacker News",
-      "sourceUrl": "https://news.ycombinator.com",
-      "url": "https://www.workatastartup.com/jobs/131519",
-      "date": "2026-12-17T21:00:10.000Z",
-      "readTime": 2,
-      "tags": [
-        "HN",
-        "технологии"
-      ],
-      "curated": false
-    },
-    {
       "id": "auto-fcc1744d1a84",
       "title": "I’ve tested many Switch 2 controllers, and these are the best",
       "excerpt": "If you choose to get an extra controller for your Nintendo Switch 2, you can spend a lot — and get a lot in return. Buying Nintendo’s own $89 Switch 2 Pro Controller, for instance, will net you the console’s only…",
@@ -288,150 +612,6 @@
       "tags": [
         "The Verge",
         "технологии"
-      ],
-      "curated": false
-    },
-    {
-      "id": "auto-0dfaca7d3bbf",
-      "title": "‘Elsbeth’ Casts Ben Platt, Cynthia Nixon and Joel McHale as Season 4 Guest Stars (EXCLUSIVE)",
-      "excerpt": "“Elsbeth” has added a few more suspects in Season 4. Ben Platt, Cynthia Nixon and Joel McHale have joined the CBS crime drama as guest stars. According to the character descriptions, “Ben Platt stars as Byron Reed, a…",
-      "lede": "“Elsbeth” has added a few more suspects in Season 4. Ben Platt, Cynthia Nixon and Joel McHale have joined the CBS crime drama as guest stars. According to the character descriptions, “Ben Platt stars as Byron Reed, a rich young man who wants to be a rock star so bad, he buys a band. Unfortunately, […]",
-      "points": [],
-      "category": "music",
-      "source": "Variety",
-      "sourceUrl": "https://variety.com",
-      "url": "https://variety.com/2026/tv/news/elsbeth-ben-platt-cynthia-nixon-joel-mchale-season-4-1236978089",
-      "date": "2026-12-17T21:00:00.000Z",
-      "readTime": 3,
-      "tags": [
-        "Variety",
-        "музыка"
-      ],
-      "curated": false
-    },
-    {
-      "id": "auto-cd989661fbc6",
-      "title": "Нужно ли нам проектировать интерфейсы под ИИ?",
-      "excerpt": "Сегодня всё больше приложений получают встроенных ИИ-ассистентов, а внешние агенты учатся взаимодействовать с веб-сайтами через браузер. Но возникает вопрос: насколько рационально заставлять искусственный интеллект…",
-      "lede": "Сегодня всё больше приложений получают встроенных ИИ-ассистентов, а внешние агенты учатся взаимодействовать с веб-сайтами через браузер. Но возникает вопрос: насколько рационально заставлять искусственный интеллект пользоваться интерфейсами, которые изначально проектировались для человека? Пришло ли время поговорить об AI Accessibility?…",
-      "points": [],
-      "category": "tech",
-      "source": "Habr",
-      "sourceUrl": "https://habr.com",
-      "url": "https://habr.com/ru/articles/1121672",
-      "date": "2026-12-17T20:49:57.000Z",
-      "readTime": 3,
-      "tags": [
-        "Habr",
-        "технологии"
-      ],
-      "curated": false
-    },
-    {
-      "id": "auto-b2038f33b676",
-      "title": "9.6 CVE in RedHat's Keycloak actively being exploited",
-      "excerpt": "Article URL: https://nvd.nist.gov/vuln/detail/cve-2026-127227 Comments URL: https://news.ycombinator.com/item?id=50942394 Points: 113 # Comments: 22",
-      "lede": "Article URL: https://nvd.nist.gov/vuln/detail/cve-2026-127227 Comments URL: https://news.ycombinator.com/item?id=50942394 Points: 113 # Comments: 22",
-      "points": [],
-      "category": "security",
-      "source": "Hacker News",
-      "sourceUrl": "https://news.ycombinator.com",
-      "url": "https://nvd.nist.gov/vuln/detail/cve-2026-127227",
-      "date": "2026-12-17T20:44:55.000Z",
-      "readTime": 2,
-      "tags": [
-        "HN",
-        "безопасность"
-      ],
-      "curated": false
-    },
-    {
-      "id": "auto-0ab4d9d8532f",
-      "title": "[Перевод] Несколько недель сознания (12): Дэниел Деннет: Сознание — это не чудо. Это фокус",
-      "excerpt": "@avshkol до 31 декабря 2026 года планирует опубликовать (под общим тегом \"Несколько недель сознания\") ряд переводов наиболее интересных, классических, фундаментальных, или, наоборот, идущих с ними вразрез, статей о…",
-      "lede": "@avshkol до 31 декабря 2026 года планирует опубликовать (под общим тегом \"Несколько недель сознания\") ряд переводов наиболее интересных, классических, фундаментальных, или, наоборот, идущих с ними вразрез, статей о природе сознания. Это интервью с Дэниэлом Деннетом, философом-новатором и научным натуралистом, ушедшим из жизни в 2024…",
-      "points": [],
-      "category": "music",
-      "source": "Habr",
-      "sourceUrl": "https://habr.com",
-      "url": "https://habr.com/ru/articles/1117684",
-      "date": "2026-12-17T20:32:14.000Z",
-      "readTime": 3,
-      "tags": [
-        "Habr",
-        "музыка"
-      ],
-      "curated": false
-    },
-    {
-      "id": "auto-8b76ba3d5b90",
-      "title": "Magnolia, a free post-quantum CA operated in Europe",
-      "excerpt": "Article URL: https://blog.magnolia-ca.eu/hello/ Comments URL: https://news.ycombinator.com/item?id=50942178 Points: 35 # Comments: 3",
-      "lede": "Article URL: https://blog.magnolia-ca.eu/hello/ Comments URL: https://news.ycombinator.com/item?id=50942178 Points: 35 # Comments: 3",
-      "points": [],
-      "category": "tech",
-      "source": "Hacker News",
-      "sourceUrl": "https://news.ycombinator.com",
-      "url": "https://blog.magnolia-ca.eu/hello",
-      "date": "2026-12-17T20:30:57.000Z",
-      "readTime": 2,
-      "tags": [
-        "HN",
-        "технологии"
-      ],
-      "curated": false
-    },
-    {
-      "id": "auto-19dfaf9d1d58",
-      "title": "Hoto’s electric PixelDrive screwdriver is matching its lowest price to date",
-      "excerpt": "If you’re looking to expand your toolbox and tackle some projects over the holidays, Hoto’s rechargeable tools are discounted by up to 40 percent until December 24th. This includes the company’s excellent PixelDrive…",
-      "lede": "If you’re looking to expand your toolbox and tackle some projects over the holidays, Hoto’s rechargeable tools are discounted by up to 40 percent until December 24th. This includes the company’s excellent PixelDrive Cordless Screwdriver, which is currently matching its all-time low of $59.99 ($20 off) at Amazon and Hoto’s online…",
-      "points": [],
-      "category": "hardware",
-      "source": "The Verge",
-      "sourceUrl": "https://www.theverge.com",
-      "url": "https://www.theverge.com/gadgets/1058254/hoto-pixeldrive-electric-screwdriver-nex-playground-deal-sale",
-      "date": "2026-12-17T20:15:00.000Z",
-      "readTime": 3,
-      "tags": [
-        "The Verge",
-        "железо"
-      ],
-      "curated": false
-    },
-    {
-      "id": "auto-68958c17aab6",
-      "title": "Как Google проверяла Gemini Titanium на коде Chromium и в тестовых сетях",
-      "excerpt": "Команда Chrome нашла с помощью Gemini Titanium 140 ранее неизвестных уязвимостей в Chromium. В тесте на воспроизведение ошибок движков JavaScript модель опередила Gemini 4 Neon всего на 1,7 процентного пункта. Когда для…",
-      "lede": "Команда Chrome нашла с помощью Gemini Titanium 140 ранее неизвестных уязвимостей в Chromium. В тесте на воспроизведение ошибок движков JavaScript модель опередила Gemini 4 Neon всего на 1,7 процентного пункта. Когда для зачёта потребовалось выполнить произвольный код в Chrome, разрыв составил уже 55,8 пункта. Что именно проверяли Google…",
-      "points": [],
-      "category": "tech",
-      "source": "Habr",
-      "sourceUrl": "https://habr.com",
-      "url": "https://habr.com/ru/articles/1121660",
-      "date": "2026-12-17T20:04:25.000Z",
-      "readTime": 3,
-      "tags": [
-        "Habr",
-        "технологии"
-      ],
-      "curated": false
-    },
-    {
-      "id": "auto-b66b567f85a5",
-      "title": "Почти миллион строк и десять ИИ-агентов. Что я им показал, прежде чем они начали хорошо строить",
-      "excerpt": "Сколько кода в вашем проекте сейчас пишут агенты, и что вы им принципиально не отдаёте? Я автор redb, redb.Route, Tsak и redb.Identity: это библиотеки для .NET, которые выходят на nuget.org . Выкладывать их я начал,…",
-      "lede": "Сколько кода в вашем проекте сейчас пишут агенты, и что вы им принципиально не отдаёте? Я автор redb, redb.Route, Tsak и redb.Identity: это библиотеки для .NET, которые выходят на nuget.org . Выкладывать их я начал, когда ими стало можно пользоваться не только внутри компаний, но и снаружи. Код я сначала писал руками целиком. Потом…",
-      "points": [],
-      "category": "music",
-      "source": "Habr",
-      "sourceUrl": "https://habr.com",
-      "url": "https://habr.com/ru/articles/1121656",
-      "date": "2026-12-17T19:49:41.000Z",
-      "readTime": 3,
-      "tags": [
-        "Habr",
-        "музыка"
       ],
       "curated": false
     },
@@ -472,42 +652,6 @@
       "curated": false
     },
     {
-      "id": "auto-296cbff213e9",
-      "title": "Show HN: Whiteboard (YC W26) – code review for the 10k-line PR",
-      "excerpt": "Hello, we're the co-founders of Whiteboard, a tool which turns pull requests into visually rich, interactive RFCs. It's similar to internal code review tools at Anthropic [1]. Each Whiteboard starts with videos and…",
-      "lede": "Hello, we're the co-founders of Whiteboard, a tool which turns pull requests into visually rich, interactive RFCs. It's similar to internal code review tools at Anthropic [1]. Each Whiteboard starts with videos and diagrams focusing on software architecture. You can click each diagram to zoom down to the actual line-by-line diff, like…",
-      "points": [],
-      "category": "gaming",
-      "source": "Hacker News",
-      "sourceUrl": "https://news.ycombinator.com",
-      "url": "https://whiteboard.build",
-      "date": "2026-12-17T19:35:30.000Z",
-      "readTime": 3,
-      "tags": [
-        "HN",
-        "игры"
-      ],
-      "curated": false
-    },
-    {
-      "id": "auto-1ace5e564af2",
-      "title": "Тринадцать новых заказов на Бирже заказов Инфостарта",
-      "excerpt": "В магазин автозапчастей обращаются с VIN, а найти нужную деталь нужно в учётной системе. Перевозчикам нужна единая форма заказа, а двум продуктовым магазинам — общий справочник товаров. Эти задачи вошли в подборку Биржи…",
-      "lede": "В магазин автозапчастей обращаются с VIN, а найти нужную деталь нужно в учётной системе. Перевозчикам нужна единая форма заказа, а двум продуктовым магазинам — общий справочник товаров. Эти задачи вошли в подборку Биржи заказов Инфостарта за 17 декабря. Есть и проект с ИИ. Заказчик хочет, чтобы сервис разбирал входящие заявки, находил…",
-      "points": [],
-      "category": "music",
-      "source": "Habr",
-      "sourceUrl": "https://habr.com",
-      "url": "https://habr.com/ru/companies/infostart/articles/1121650",
-      "date": "2026-12-17T19:35:11.000Z",
-      "readTime": 3,
-      "tags": [
-        "Habr",
-        "музыка"
-      ],
-      "curated": false
-    },
-    {
       "id": "auto-ec9bce2ce88d",
       "title": "The first 10 GTA 6 mods we want when it comes to PC",
       "excerpt": "Fully unlocked cheats, restrictions removed from photomode, and more mods we hope to see after the GTA 6 PC launch.",
@@ -544,42 +688,6 @@
       "curated": false
     },
     {
-      "id": "auto-8a8dc2979bb1",
-      "title": "Кодекс чести специалистов по информационной безопасности",
-      "excerpt": "Специалисты по информационной безопасности могут иметь доступ к охраняемой законом информации, привилегированные права в системе или работать на критически важных объектах. Отсутствие единых принципов этики в работе…",
-      "lede": "Специалисты по информационной безопасности могут иметь доступ к охраняемой законом информации, привилегированные права в системе или работать на критически важных объектах. Отсутствие единых принципов этики в работе может приводить к подмене понятий добра и зла, хорошего и плохого, честного и бессовестного, должного и халатного…",
-      "points": [],
-      "category": "cinema",
-      "source": "Habr",
-      "sourceUrl": "https://habr.com",
-      "url": "https://habr.com/ru/articles/1120588",
-      "date": "2026-12-17T19:18:26.000Z",
-      "readTime": 3,
-      "tags": [
-        "Habr",
-        "кино"
-      ],
-      "curated": false
-    },
-    {
-      "id": "auto-314173d4f39d",
-      "title": "People are going viral turning GPT-6.3 Astra into a surveillance machine",
-      "excerpt": "From guessing PINs and reading lips to reconstructing shredded documents and deciphering handwriting from the movement of a pen, OpenAI's latest flagship model appears to have an uncanny ability to uncover information…",
-      "lede": "From guessing PINs and reading lips to reconstructing shredded documents and deciphering handwriting from the movement of a pen, OpenAI's latest flagship model appears to have an uncanny ability to uncover information many people would probably rather stay private. Or so an explosion of viral clips would have you believe. Just days after…",
-      "points": [],
-      "category": "distro",
-      "source": "The Verge",
-      "sourceUrl": "https://www.theverge.com",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1058449/openai-gpt-astra-surveillance-machine",
-      "date": "2026-12-17T18:53:08.000Z",
-      "readTime": 3,
-      "tags": [
-        "The Verge",
-        "дистрибутивы"
-      ],
-      "curated": false
-    },
-    {
       "id": "auto-b1f14de219b2",
       "title": "Crimson Desert, Forza Horizon 6, RE Requiem, 007 First Light и Phantom Blade Zero претендуют на звание игры года на премии Steam",
       "excerpt": "Победителей в этой и других номинациях объявят 2 января. <img src=\"https://leonardo.osnova.io/82edba74-06ea-574b-8ccb-82ce5115aabc/-/resize/1300/\" width=\"1280\" height=\"900\" alt />",
@@ -598,26 +706,8 @@
       "curated": false
     },
     {
-      "id": "auto-329aa057841b",
-      "title": "Mistral 5 Nano and Flash",
-      "excerpt": "Article URL: https://mistral.ai/news/mistral-5/ Comments URL: https://news.ycombinator.com/item?id=50940325 Points: 634 # Comments: 188",
-      "lede": "Article URL: https://mistral.ai/news/mistral-5/ Comments URL: https://news.ycombinator.com/item?id=50940325 Points: 634 # Comments: 188",
-      "points": [],
-      "category": "tech",
-      "source": "Hacker News",
-      "sourceUrl": "https://news.ycombinator.com",
-      "url": "https://mistral.ai/news/mistral-5",
-      "date": "2026-12-17T18:33:57.000Z",
-      "readTime": 2,
-      "tags": [
-        "HN",
-        "технологии"
-      ],
-      "curated": false
-    },
-    {
       "id": "auto-70872ca350fa",
-      "title": "A notorious puzzle stumped this roguelike's community for seven years, then it was solved using AI: 'It's like running a marathon 90% of the way and then I pick you up with a golf…",
+      "title": "A notorious puzzle stumped this roguelike's community for 7 years, then it was solved using AI: 'It's like running a marathon 90% of the way and then I pick you up with a golf…",
       "excerpt": "Noita's furiously complex Eye cipher has apparently been broken with the aid of LLMs.",
       "lede": "Noita's furiously complex Eye cipher has apparently been broken with the aid of LLMs.",
       "points": [],
@@ -629,42 +719,6 @@
       "readTime": 2,
       "tags": [
         "PC Gamer",
-        "игры"
-      ],
-      "curated": false
-    },
-    {
-      "id": "auto-bd3f7bc849b7",
-      "title": "You can use Claude to dictate text in other apps and websites now",
-      "excerpt": "A new quick write beta feature in the Claude desktop app lets you have the AI type in text as you speak directly in other apps on Windows, Mac, and Linux, rather than copying over dictations from the Claude app. After…",
-      "lede": "A new quick write beta feature in the Claude desktop app lets you have the AI type in text as you speak directly in other apps on Windows, Mac, and Linux, rather than copying over dictations from the Claude app. After turning on quick write in Claude's settings, you can click a text field in […]",
-      "points": [],
-      "category": "tech",
-      "source": "The Verge",
-      "sourceUrl": "https://www.theverge.com",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1058421/anthropic-claude-quick-write-dictation",
-      "date": "2026-12-17T18:12:25.000Z",
-      "readTime": 3,
-      "tags": [
-        "The Verge",
-        "технологии"
-      ],
-      "curated": false
-    },
-    {
-      "id": "auto-afc9bbeb56b5",
-      "title": "Nintendo’s Switch 2 Sports Resort bundle is $50 off for the holidays",
-      "excerpt": "If you’re looking for last-minute deals on Nintendo games and consoles ahead of the holidays, you’re in luck. Now through December 19th, the Nintendo Switch 2 and Switch Sports Resort Bundle, which includes a…",
-      "lede": "If you’re looking for last-minute deals on Nintendo games and consoles ahead of the holidays, you’re in luck. Now through December 19th, the Nintendo Switch 2 and Switch Sports Resort Bundle, which includes a three-month individual subscription to Nintendo Switch Online and a digital copy of Switch Sports Resort, is available for $499…",
-      "points": [],
-      "category": "gaming",
-      "source": "The Verge",
-      "sourceUrl": "https://www.theverge.com",
-      "url": "https://www.theverge.com/gadgets/1051710/nintendo-switch-2-sports-resort-bundle-holiday-game-sale-2026",
-      "date": "2026-12-17T18:12:00.000Z",
-      "readTime": 3,
-      "tags": [
-        "The Verge",
         "игры"
       ],
       "curated": false
@@ -720,24 +774,6 @@
       "tags": [
         "RPS",
         "игры"
-      ],
-      "curated": false
-    },
-    {
-      "id": "auto-ea1cc6005f36",
-      "title": "1Password autofill leaked name, email and partial card numbers",
-      "excerpt": "Article URL: https://www.terra.security/blog/1leak-1password-autofill-leak Comments URL: https://news.ycombinator.com/item?id=50939439 Points: 195 # Comments: 100",
-      "lede": "Article URL: https://www.terra.security/blog/1leak-1password-autofill-leak Comments URL: https://news.ycombinator.com/item?id=50939439 Points: 195 # Comments: 100",
-      "points": [],
-      "category": "security",
-      "source": "Hacker News",
-      "sourceUrl": "https://news.ycombinator.com",
-      "url": "https://www.terra.security/blog/1leak-1password-autofill-leak",
-      "date": "2026-12-17T17:43:42.000Z",
-      "readTime": 2,
-      "tags": [
-        "HN",
-        "безопасность"
       ],
       "curated": false
     },
@@ -809,24 +845,6 @@
       "readTime": 3,
       "tags": [
         "RPS",
-        "игры"
-      ],
-      "curated": false
-    },
-    {
-      "id": "auto-ccfc8ee10385",
-      "title": "Matthew Mercer's 'very proud' of how Brennan Lee Mulligan has taken to Critical Role's dungeon master seat: 'He's killing it'",
-      "excerpt": "\"I saw that urge in him to write a little more classic, Tolkien-esque fantasy.\"",
-      "lede": "\"I saw that urge in him to write a little more classic, Tolkien-esque fantasy.\"",
-      "points": [],
-      "category": "gaming",
-      "source": "PC Gamer",
-      "sourceUrl": "https://www.pcgamer.com",
-      "url": "https://www.pcgamer.com/movies-tv/matthew-mercers-very-proud-of-how-brennan-lee-mulligan-has-taken-to-critical-roles-dungeon-master-seat-hes-killing-it",
-      "date": "2026-12-17T17:08:16.000Z",
-      "readTime": 2,
-      "tags": [
-        "PC Gamer",
         "игры"
       ],
       "curated": false
@@ -936,42 +954,6 @@
       "tags": [
         "LWN",
         "дистрибутивы"
-      ],
-      "curated": false
-    },
-    {
-      "id": "auto-b22e549f5203",
-      "title": "The GOG Preservation Program expands with lots of classics like Krush Kill 'N Destroy Xtreme",
-      "excerpt": "The GOG Preservation Program has been expanded with 20+ more games, keeping them easily accessible and updated to keep working.<p><img…",
-      "lede": "The GOG Preservation Program has been expanded with 20+ more games, keeping them easily accessible and updated to keep working.<p><img src=\"https://www.gamingonlinux.com/uploads/articles/tagline_images/2070787224id30446gol.webp\" alt /></p><p>Read the full article on <a…",
-      "points": [],
-      "category": "gaming",
-      "source": "GamingOnLinux",
-      "sourceUrl": "https://www.gamingonlinux.com",
-      "url": "https://www.gamingonlinux.com/2026/12/the-gog-preservation-program-expands-with-lots-of-classics-like-krush-kill-n-destroy-xtreme",
-      "date": "2026-12-17T15:34:40.000Z",
-      "readTime": 3,
-      "tags": [
-        "GamingOnLinux",
-        "игры"
-      ],
-      "curated": false
-    },
-    {
-      "id": "auto-361158ee7443",
-      "title": "Undertale and Spelunky engine builders GameMaker lay off staff, citing need to \"change our business model\"",
-      "excerpt": "YoYoGames, the company behind GameMaker, have announced an unspecified number of layoffs across the team who work on the game creation tool which provided the foundation for the likes of Undertale , Spelunky , and Hyper…",
-      "lede": "YoYoGames, the company behind GameMaker, have announced an unspecified number of layoffs across the team who work on the game creation tool which provided the foundation for the likes of Undertale , Spelunky , and Hyper Light Drifter . The company say this bout of restructuring comes from a need to rethink their business model and, as is…",
-      "points": [],
-      "category": "gaming",
-      "source": "Rock Paper Shotgun",
-      "sourceUrl": "https://www.rockpapershotgun.com",
-      "url": "https://www.rockpapershotgun.com/undertale-and-spelunky-engine-builders-gamemaker-lay-off-staff-citing-need-to-change-our-business-model",
-      "date": "2026-12-17T15:31:10.000Z",
-      "readTime": 3,
-      "tags": [
-        "RPS",
-        "игры"
       ],
       "curated": false
     },
@@ -1102,24 +1084,6 @@
       "curated": false
     },
     {
-      "id": "auto-de2e4e7659e0",
-      "title": "Ubuntu Core Manager To Help In Managing Snap-Focused Ubuntu Core Setups",
-      "excerpt": "Canonical engineer and Ubuntu Core developer Oliver Grawert today presented Ubuntu Core Manager as an appliance control app for Ubuntu Core deployments. Ubuntu Core Manager caters toward Ubuntu Core and their heavy…",
-      "lede": "Canonical engineer and Ubuntu Core developer Oliver Grawert today presented Ubuntu Core Manager as an appliance control app for Ubuntu Core deployments. Ubuntu Core Manager caters toward Ubuntu Core and their heavy focus on Snaps...",
-      "points": [],
-      "category": "distro",
-      "source": "Phoronix",
-      "sourceUrl": "https://www.phoronix.com",
-      "url": "https://www.phoronix.com/news/Ubuntu-Core-Manager",
-      "date": "2026-12-17T13:57:41.000Z",
-      "readTime": 3,
-      "tags": [
-        "Phoronix",
-        "дистрибутивы"
-      ],
-      "curated": false
-    },
-    {
       "id": "auto-1085b843e6c2",
       "title": "Дени Вильнёв про образ следующего Джеймса Бонда: «Он будет больше похож на звезду рок-н-ролла»",
       "excerpt": "Режиссёр уверен, что у Роберта Паттинсона получится многогранный герой. <img src=\"https://leonardo.osnova.io/a76e5549-ec90-50ea-a081-c535670cb184/-/resize/1300/\" width=\"1000\" height=\"613\" alt />",
@@ -1152,6 +1116,42 @@
       "tags": [
         "DTF",
         "кино"
+      ],
+      "curated": false
+    },
+    {
+      "id": "auto-94532e219710",
+      "title": "Debian-Based BunsenLabs Carbon 2 Released with Out-of-the-Box Wayland Support",
+      "excerpt": "BunsenLabs Carbon 2 Linux distribution is now available for download with out-of-the-box Wayland support and latest updates from Debian 13 “Trixie”. The post Debian-Based BunsenLabs Carbon 2 Released with Out-of-the-Box…",
+      "lede": "BunsenLabs Carbon 2 Linux distribution is now available for download with out-of-the-box Wayland support and latest updates from Debian 13 “Trixie”. The post Debian-Based BunsenLabs Carbon 2 Released with Out-of-the-Box Wayland Support appeared first on 9to5Linux - do not reproduce this article without permission. This RSS feed is…",
+      "points": [],
+      "category": "desktop",
+      "source": "9to5Linux",
+      "sourceUrl": "https://9to5linux.com",
+      "url": "https://9to5linux.com/debian-based-bunsenlabs-carbon-2-released-with-out-of-the-box-wayland-support",
+      "date": "2026-12-17T11:48:43.000Z",
+      "readTime": 3,
+      "tags": [
+        "9to5Linux",
+        "рабочий стол"
+      ],
+      "curated": false
+    },
+    {
+      "id": "auto-2f8a47b2c3ee",
+      "title": "Qt Creator 21.0.1 released",
+      "excerpt": "<p>We are happy to announce the release of Qt Creator 21.0.1!</p> <img src=\"https://track-eu1.hubspot.com/__ptq.gif?a=149513&amp;k=14&amp;r=https%3A%2F%2Fwww.qt.io%2Fblog%2Fqt-creator-21.0.1-released&amp;bu=https%253A%25…",
+      "lede": "<p>We are happy to announce the release of Qt Creator 21.0.1!</p> <img src=\"https://track-eu1.hubspot.com/__ptq.gif?a=149513&amp;k=14&amp;r=https%3A%2F%2Fwww.qt.io%2Fblog%2Fqt-creator-21.0.1-released&amp;bu=https%253A%252F%252Fwww.qt.io%252Fblog&amp;bvt=rss\" alt=\"\" width=\"1\" height=\"1\"…",
+      "points": [],
+      "category": "distro",
+      "source": "Planet KDE",
+      "sourceUrl": "https://kde.org",
+      "url": "https://www.qt.io/blog/qt-creator-21.0.1-released",
+      "date": "2026-12-17T11:30:59.000Z",
+      "readTime": 2,
+      "tags": [
+        "KDE",
+        "дистрибутивы"
       ],
       "curated": false
     },
