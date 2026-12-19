@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-19T00:42:49.248Z",
+  "updatedAt": "2026-12-19T09:28:01.380Z",
   "generatedBy": "rss",
   "sources": [
     "Phoronix",
@@ -22,8 +22,422 @@
   ],
   "items": [
     {
+      "id": "auto-aaeab280d3da",
+      "title": "«Яндекс» объяснил списание крупных сумм с банковских карт пользователей их задолженностями за подписку «Станций» и «ТВ»",
+      "excerpt": "В «Яндексе» объяснили списание крупных сумм с банковских карт некоторых пользователей. В компании заявили, что списанные суммы были накопленной задолженностью пользователей, которые приобрели ранее «Яндекс Станции» или…",
+      "lede": "В «Яндексе» объяснили списание крупных сумм с банковских карт некоторых пользователей. В компании заявили, что списанные суммы были накопленной задолженностью пользователей, которые приобрели ранее «Яндекс Станции» или телевизоры с подпиской «Яндекс Плюс», но со временем перестали вносить за них ежемесячную плату, При этом в «Яндексе»…",
+      "points": [],
+      "category": "tech",
+      "source": "Habr",
+      "sourceUrl": "https://habr.com",
+      "url": "https://habr.com/ru/articles/1122324",
+      "date": "2026-12-19T09:23:08.000Z",
+      "readTime": 3,
+      "tags": [
+        "Habr",
+        "технологии"
+      ],
+      "curated": false
+    },
+    {
+      "id": "auto-131fbc94e7bf",
+      "title": "«Чёрное зеркало», сезон 2: как продать 190 млн. аккаунтов, не зная, какие из них детские",
+      "excerpt": "Помните, я рассказывал на Хабре , как обанкротилась Character.AI — и вместе с сайтом, приложениями и нейросетями на торги выставили переписки миллионов людей с виртуальными психологами, любовниками и друзьями? Продажу…",
+      "lede": "Помните, я рассказывал на Хабре , как обанкротилась Character.AI — и вместе с сайтом, приложениями и нейросетями на торги выставили переписки миллионов людей с виртуальными психологами, любовниками и друзьями? Продажу разрешили . За 32 миллиона долларов — вместе с историей разговоров. Казалось бы, приехали — финал в духе «Чёрного…",
+      "points": [],
+      "category": "tech",
+      "source": "Habr",
+      "sourceUrl": "https://habr.com",
+      "url": "https://habr.com/ru/articles/1122320",
+      "date": "2026-12-19T09:22:06.000Z",
+      "readTime": 3,
+      "tags": [
+        "Habr",
+        "технологии"
+      ],
+      "curated": false
+    },
+    {
+      "id": "auto-6beba7a92a80",
+      "title": "«ZX Combine: магнитофон для ретрокомпьютеров, который не жуёт кассеты (и не только)»",
+      "excerpt": "Снова здравствуйте. Давно ничего не писал, прошу прощения: работа, семья, лето в конце концов… Ну и попутно был занят новым проектом. Забегая немного вперед, хочу сказать — именно о нем и будет речь. Небольшое…",
+      "lede": "Снова здравствуйте. Давно ничего не писал, прошу прощения: работа, семья, лето в конце концов… Ну и попутно был занят новым проектом. Забегая немного вперед, хочу сказать — именно о нем и будет речь. Небольшое вступление, или Снова о ретро-гикстве Если кто читал мои прошлые статьи, то он знает, что я своего рода ретро-гик. Не в…",
+      "points": [],
+      "category": "music",
+      "source": "Habr",
+      "sourceUrl": "https://habr.com",
+      "url": "https://habr.com/ru/articles/1122318",
+      "date": "2026-12-19T09:17:24.000Z",
+      "readTime": 3,
+      "tags": [
+        "Habr",
+        "музыка"
+      ],
+      "curated": false
+    },
+    {
+      "id": "auto-097b1898bfd0",
+      "title": "Японец сгенерировал с помощью Suno 250 треков и попал в Книгу рекордов Гиннесса",
+      "excerpt": "Японский IT‑специалист под псевдонимом Poppo попал в Книгу рекордов Гиннесса в категории «Наибольшее количество цифровых синглов, выпущенных музыкальным исполнителем за 24 часа». Автор смог сгенерировать с помощью…",
+      "lede": "Японский IT‑специалист под псевдонимом Poppo попал в Книгу рекордов Гиннесса в категории «Наибольшее количество цифровых синглов, выпущенных музыкальным исполнителем за 24 часа». Автор смог сгенерировать с помощью нейросети Suno 250 треков и выпустить их за сутки. Читать далее",
+      "points": [],
+      "category": "music",
+      "source": "Habr",
+      "sourceUrl": "https://habr.com",
+      "url": "https://habr.com/ru/articles/1122312",
+      "date": "2026-12-19T09:07:56.000Z",
+      "readTime": 3,
+      "tags": [
+        "Habr",
+        "музыка"
+      ],
+      "curated": false
+    },
+    {
+      "id": "auto-5f004be22bc0",
+      "title": "3257 километров без поломок: как «Руссо-Балт» покорял Монте-Карло",
+      "excerpt": "В январе 1912 года из Санкт-Петербурга в Монако отправились два российских автомобилиста — Андрей Нагель и Вадим Михайлов. Им предстояло преодолеть более трех тысяч километров по зимним дорогам на автомобиле без…",
+      "lede": "В январе 1912 года из Санкт-Петербурга в Монако отправились два российских автомобилиста — Андрей Нагель и Вадим Михайлов. Им предстояло преодолеть более трех тысяч километров по зимним дорогам на автомобиле без отопителя и даже лобового стекла. Причем собрали эту машину не во Франции или Германии, а на Русско-Балтийском вагонном заводе…",
+      "points": [],
+      "category": "cinema",
+      "source": "Habr",
+      "sourceUrl": "https://habr.com",
+      "url": "https://habr.com/ru/companies/ru_mts/articles/1122052",
+      "date": "2026-12-19T09:05:55.000Z",
+      "readTime": 3,
+      "tags": [
+        "Habr",
+        "кино"
+      ],
+      "curated": false
+    },
+    {
+      "id": "auto-a62161a3c3e1",
+      "title": "История письма, часть 18. Как это делали в Америке: письменности майя, ацтеков, чероки, и чем кипу инков похожи на Excel",
+      "excerpt": "Два американских континента с прилегающими островами относительно Старого Света до Колумба можно было сравнить с другой планетой. Определённые контакты бывали и раньше: плавания скандинавов к Ньюфаундленду считаются…",
+      "lede": "Два американских континента с прилегающими островами относительно Старого Света до Колумба можно было сравнить с другой планетой. Определённые контакты бывали и раньше: плавания скандинавов к Ньюфаундленду считаются доказанными, да и сами предки коренных американцев в древности пришли на новые бескрайние земли через Берингию, — но в…",
+      "points": [],
+      "category": "music",
+      "source": "Habr",
+      "sourceUrl": "https://habr.com",
+      "url": "https://habr.com/ru/companies/ruvds/articles/1122156",
+      "date": "2026-12-19T09:01:55.000Z",
+      "readTime": 3,
+      "tags": [
+        "Habr",
+        "музыка"
+      ],
+      "curated": false
+    },
+    {
+      "id": "auto-fd3c1b1bc136",
+      "title": "Google может объединить технологии Intel и TSMC в будущих ИИ-ускорителях TPU v10",
+      "excerpt": "Производителям серверных процессоров и ИИ-ускорителей уже недостаточно просто наращивать число транзисторов — все сложнее разместить в одном корпусе больше кристаллов и высокоскоростной памяти. Одно из возможных решений…",
+      "lede": "Производителям серверных процессоров и ИИ-ускорителей уже недостаточно просто наращивать число транзисторов — все сложнее разместить в одном корпусе больше кристаллов и высокоскоростной памяти. Одно из возможных решений — объединить технологии упаковки разных производителей. Этот подход сейчас рассматривает MediaTek для будущих…",
+      "points": [],
+      "category": "hardware",
+      "source": "Habr",
+      "sourceUrl": "https://habr.com",
+      "url": "https://habr.com/ru/companies/selectel/articles/1121746",
+      "date": "2026-12-19T09:00:55.000Z",
+      "readTime": 3,
+      "tags": [
+        "Habr",
+        "железо"
+      ],
+      "curated": false
+    },
+    {
+      "id": "auto-44a42c1f2f15",
+      "title": "‘Dune: Part Three’ China Premiere With Denis Villeneuve Canceled",
+      "excerpt": "The China premiere of “Dune: Part Three,” which director Denis Villeneuve had been set to attend in Beijing on Dec. 21–22, has been canceled, a day after advance screenings were pulled across the country amid a row over…",
+      "lede": "The China premiere of “Dune: Part Three,” which director Denis Villeneuve had been set to attend in Beijing on Dec. 21–22, has been canceled, a day after advance screenings were pulled across the country amid a row over costume designer Jacqueline West’s Dalai Lama remarks. The film’s official Weibo account announced the cancellation of…",
+      "points": [],
+      "category": "cinema",
+      "source": "Variety",
+      "sourceUrl": "https://variety.com",
+      "url": "https://variety.com/2026/film/news/dune-part-three-china-premiere-denis-villeneuve-canceled-1236979734",
+      "date": "2026-12-19T08:50:38.000Z",
+      "readTime": 3,
+      "tags": [
+        "Variety",
+        "кино"
+      ],
+      "curated": false
+    },
+    {
+      "id": "auto-8f58de16530f",
+      "title": "Четвёртый сезон «Магической битвы» стартует в октябре 2027 года — трейлер",
+      "excerpt": "Студия назвала актрис, которые озвучат Хану Курусу и Ангела. <img src=\"https://leonardo.osnova.io/f0052cac-8abc-574c-8ea7-11953a3fe1af/-/resize/1300/\" width=\"1280\" height=\"900\" alt />",
+      "lede": "Студия назвала актрис, которые озвучат Хану Курусу и Ангела. <img src=\"https://leonardo.osnova.io/f0052cac-8abc-574c-8ea7-11953a3fe1af/-/resize/1300/\" width=\"1280\" height=\"900\" alt />",
+      "points": [],
+      "category": "cinema",
+      "source": "DTF",
+      "sourceUrl": "https://dtf.ru",
+      "url": "https://dtf.ru/anime/5483029-chetvyortyy-sezon-magicheskoy-bitvy?from=rss",
+      "date": "2026-12-19T08:39:21.000Z",
+      "readTime": 2,
+      "tags": [
+        "DTF",
+        "кино"
+      ],
+      "curated": false
+    },
+    {
+      "id": "auto-1f4f1dab898b",
+      "title": "Humble's Handheld Verified Collection has a nice selection of games to grab",
+      "excerpt": "If you want more Steam Deck Verified games - check out the new Handheld Verified Collection Humble Bundle.<p><img src=\"https://www.gamingonlinux.com/uploads/articles/tagline_images/1472251638id30457gol.webp\" alt…",
+      "lede": "If you want more Steam Deck Verified games - check out the new Handheld Verified Collection Humble Bundle.<p><img src=\"https://www.gamingonlinux.com/uploads/articles/tagline_images/1472251638id30457gol.webp\" alt /></p><p>Read the full article on <a…",
+      "points": [],
+      "category": "gaming",
+      "source": "GamingOnLinux",
+      "sourceUrl": "https://www.gamingonlinux.com",
+      "url": "https://www.gamingonlinux.com/2026/12/humbles-handheld-verified-collection-has-a-nice-selection-of-games-to-grab",
+      "date": "2026-12-19T08:27:21.000Z",
+      "readTime": 3,
+      "tags": [
+        "GamingOnLinux",
+        "игры"
+      ],
+      "curated": false
+    },
+    {
+      "id": "auto-3be9046d13c6",
+      "title": "What are we all playing this weekend?",
+      "excerpt": "Things are winding down for the holiday break here in the Treehouse. Most of the team finished for the holidays yesterday, packing up their suitcases with gaming-related knick knacks and heading out into the cold winter…",
+      "lede": "Things are winding down for the holiday break here in the Treehouse. Most of the team finished for the holidays yesterday, packing up their suitcases with gaming-related knick knacks and heading out into the cold winter winds to spend time with their \"loved ones\". Those of us that are left will keep the fires stoked until Christmas Eve…",
+      "points": [],
+      "category": "gaming",
+      "source": "Rock Paper Shotgun",
+      "sourceUrl": "https://www.rockpapershotgun.com",
+      "url": "https://www.rockpapershotgun.com/what-are-we-all-playing-this-weekend-413",
+      "date": "2026-12-19T08:00:00.000Z",
+      "readTime": 3,
+      "tags": [
+        "RPS",
+        "игры"
+      ],
+      "curated": false
+    },
+    {
+      "id": "auto-99ee110bde92",
+      "title": "‘Dune: Part Three’ China Advance Screenings Canceled Amid Dalai Lama Controversy",
+      "excerpt": "China’s film regulator has halted all promotion for “Dune: Part Three,” according to an industry source, after weekend advance screenings were canceled amid online speculation linking the move to costume designer…",
+      "lede": "China’s film regulator has halted all promotion for “Dune: Part Three,” according to an industry source, after weekend advance screenings were canceled amid online speculation linking the move to costume designer Jacqueline West’s remarks that star Timothee Chalamet’s look in the film drew on the Dalai Lama. The first round of previews…",
+      "points": [],
+      "category": "cinema",
+      "source": "Variety",
+      "sourceUrl": "https://variety.com",
+      "url": "https://variety.com/2026/film/news/dune-part-three-china-previews-canceled-dalai-lama-row-1236978753",
+      "date": "2026-12-19T07:52:56.000Z",
+      "readTime": 3,
+      "tags": [
+        "Variety",
+        "кино"
+      ],
+      "curated": false
+    },
+    {
+      "id": "auto-2dd145746863",
+      "title": "Show HN: ML News – Hacker News for machine learning related content",
+      "excerpt": "I'm learning ML at the moment + having fun creating \"news\" sites where agents can do content discovery (see https://tradernews.fyi and https://venturenews.fyi ). ML News ( https://mlnews.fyi/ ) is for ML. Every day it…",
+      "lede": "I'm learning ML at the moment + having fun creating \"news\" sites where agents can do content discovery (see https://tradernews.fyi and https://venturenews.fyi ). ML News ( https://mlnews.fyi/ ) is for ML. Every day it finds interesting ML papers, opinion articles, educational articles + YT videos and podcasts. It also has: * A dashboard…",
+      "points": [],
+      "category": "gaming",
+      "source": "Hacker News",
+      "sourceUrl": "https://news.ycombinator.com",
+      "url": "https://mlnews.fyi",
+      "date": "2026-12-19T07:25:36.000Z",
+      "readTime": 3,
+      "tags": [
+        "HN",
+        "игры"
+      ],
+      "curated": false
+    },
+    {
+      "id": "auto-895e8ec31a96",
+      "title": "Discord: Enabling Project Phoenix",
+      "excerpt": "Article URL: http://ashwinnaren.com/blog/2026_12_18_discord_phoenix_short/ Comments URL: https://news.ycombinator.com/item?id=50962124 Points: 14 # Comments: 12",
+      "lede": "Article URL: http://ashwinnaren.com/blog/2026_12_18_discord_phoenix_short/ Comments URL: https://news.ycombinator.com/item?id=50962124 Points: 14 # Comments: 12",
+      "points": [],
+      "category": "tech",
+      "source": "Hacker News",
+      "sourceUrl": "https://news.ycombinator.com",
+      "url": "http://ashwinnaren.com/blog/2026_12_18_discord_phoenix_short",
+      "date": "2026-12-19T06:16:28.000Z",
+      "readTime": 2,
+      "tags": [
+        "HN",
+        "технологии"
+      ],
+      "curated": false
+    },
+    {
+      "id": "auto-a123c3cfef34",
+      "title": "“Reject all” didn’t stop tracking on popular websites where the click worked",
+      "excerpt": "Article URL: https://opendingo.com/research/2026-11-popular-websites Comments URL: https://news.ycombinator.com/item?id=50961743 Points: 248 # Comments: 121",
+      "lede": "Article URL: https://opendingo.com/research/2026-11-popular-websites Comments URL: https://news.ycombinator.com/item?id=50961743 Points: 248 # Comments: 121",
+      "points": [],
+      "category": "tech",
+      "source": "Hacker News",
+      "sourceUrl": "https://news.ycombinator.com",
+      "url": "https://opendingo.com/research/2026-11-popular-websites",
+      "date": "2026-12-19T05:17:10.000Z",
+      "readTime": 2,
+      "tags": [
+        "HN",
+        "технологии"
+      ],
+      "curated": false
+    },
+    {
+      "id": "auto-6fd4ea654686",
+      "title": "Gitlab.com now supports post-quantum SSH keys",
+      "excerpt": "Article URL: https://about.gitlab.com/blog/gitlabcom-now-supports-post-quantum-ssh/ Comments URL: https://news.ycombinator.com/item?id=50961089 Points: 70 # Comments: 6",
+      "lede": "Article URL: https://about.gitlab.com/blog/gitlabcom-now-supports-post-quantum-ssh/ Comments URL: https://news.ycombinator.com/item?id=50961089 Points: 70 # Comments: 6",
+      "points": [],
+      "category": "tech",
+      "source": "Hacker News",
+      "sourceUrl": "https://news.ycombinator.com",
+      "url": "https://about.gitlab.com/blog/gitlabcom-now-supports-post-quantum-ssh",
+      "date": "2026-12-19T03:32:27.000Z",
+      "readTime": 2,
+      "tags": [
+        "HN",
+        "технологии"
+      ],
+      "curated": false
+    },
+    {
+      "id": "auto-550f5b152a1e",
+      "title": "Ask HN: How can one help improve open models?",
+      "excerpt": "in the wake of anthropic's restrictions on pretraining research, i am curious, how can one help improve open models? Comments URL: https://news.ycombinator.com/item?id=50960937 Points: 219 # Comments: 68",
+      "lede": "in the wake of anthropic's restrictions on pretraining research, i am curious, how can one help improve open models? Comments URL: https://news.ycombinator.com/item?id=50960937 Points: 219 # Comments: 68",
+      "points": [],
+      "category": "tech",
+      "source": "Hacker News",
+      "sourceUrl": "https://news.ycombinator.com",
+      "url": "https://news.ycombinator.com/item?id=50960937",
+      "date": "2026-12-19T03:07:18.000Z",
+      "readTime": 3,
+      "tags": [
+        "HN",
+        "технологии"
+      ],
+      "curated": false
+    },
+    {
+      "id": "auto-e678a92323c3",
+      "title": "Miike Takashi, Sato Sakichi’s Amnesia Crime-Comedy ‘The Chain of Roses’ Boarded by Low Light Films, Clip Unveiled (EXCLUSIVE)",
+      "excerpt": "Japanese filmmaker Miike Takashi (“Audition,” “13 Assassins”) takes a substantial acting role in Sato Sakichi’s “The Chain of Roses,” and he appears in a new promo clip that Variety is debuting exclusively.…",
+      "lede": "Japanese filmmaker Miike Takashi (“Audition,” “13 Assassins”) takes a substantial acting role in Sato Sakichi’s “The Chain of Roses,” and he appears in a new promo clip that Variety is debuting exclusively. Barcelona-based Low Light Films has taken on worldwide sales of the film outside Japan. The film also stars Maruyama Ryuhei,…",
+      "points": [],
+      "category": "cinema",
+      "source": "Variety",
+      "sourceUrl": "https://variety.com",
+      "url": "https://variety.com/2026/film/news/miike-takashi-sato-sakichi-chain-of-roses-sales-clip-1236977982",
+      "date": "2026-12-19T03:00:00.000Z",
+      "readTime": 3,
+      "tags": [
+        "Variety",
+        "кино"
+      ],
+      "curated": false
+    },
+    {
+      "id": "auto-3126df763492",
+      "title": "Xbox и Skydance анонсировали сериал по Warcraft и фильм по Halo",
+      "excerpt": "Среди исполнительных продюсеров шоу — Джонатан Нолан. <img src=\"https://leonardo.osnova.io/a3311f33-96b3-5498-bf4b-9fbb7815f62e/-/resize/1300/\" width=\"1280\" height=\"900\" alt />",
+      "lede": "Среди исполнительных продюсеров шоу — Джонатан Нолан. <img src=\"https://leonardo.osnova.io/a3311f33-96b3-5498-bf4b-9fbb7815f62e/-/resize/1300/\" width=\"1280\" height=\"900\" alt />",
+      "points": [],
+      "category": "cinema",
+      "source": "DTF",
+      "sourceUrl": "https://dtf.ru",
+      "url": "https://dtf.ru/cinema/5482705-serial-po-warcraft-i-film-po-halo-ot-xbox-i-skydance?from=rss",
+      "date": "2026-12-19T02:15:43.000Z",
+      "readTime": 2,
+      "tags": [
+        "DTF",
+        "кино"
+      ],
+      "curated": false
+    },
+    {
+      "id": "auto-1c94dd827c13",
+      "title": "Skydance Expands Partnership With Xbox to Develop ‘Halo’ Movie and ‘Warcraft’ TV Show",
+      "excerpt": "Skydance has expanded its partnership with Xbox to develop a movie based on the massively popular sci-fi shooter “Halo” and a TV series based on the sprawling fantasy game franchise “Warcraft,” the two companies…",
+      "lede": "Skydance has expanded its partnership with Xbox to develop a movie based on the massively popular sci-fi shooter “Halo” and a TV series based on the sprawling fantasy game franchise “Warcraft,” the two companies revealed late Friday. The “Warcraft” series will pull from the real-time strategy game and the MMO RPG. Kilter Films’ Jonathan…",
+      "points": [],
+      "category": "gaming",
+      "source": "Variety",
+      "sourceUrl": "https://variety.com",
+      "url": "https://variety.com/2026/film/news/skydance-xbox-deal-halo-movie-david-ellison-1236979656",
+      "date": "2026-12-19T01:51:27.000Z",
+      "readTime": 3,
+      "tags": [
+        "Variety",
+        "игры"
+      ],
+      "curated": false
+    },
+    {
+      "id": "auto-5c20b18e2074",
+      "title": "KDE Plasma 6.9's KWin Ends 2026 With Nice Multi-GPU Improvement",
+      "excerpt": "Among other nice year-end improvements now merged for KDE Plasma 6.9 is a nice multi-GPU improvement for the KWin compositor...",
+      "lede": "Among other nice year-end improvements now merged for KDE Plasma 6.9 is a nice multi-GPU improvement for the KWin compositor...",
+      "points": [],
+      "category": "desktop",
+      "source": "Phoronix",
+      "sourceUrl": "https://www.phoronix.com",
+      "url": "https://www.phoronix.com/news/KDE-Plasma-6.9-More-Multi-GPU",
+      "date": "2026-12-19T01:51:12.000Z",
+      "readTime": 2,
+      "tags": [
+        "Phoronix",
+        "рабочий стол"
+      ],
+      "curated": false
+    },
+    {
+      "id": "auto-1e81f7a864f1",
+      "title": "Expanding our safeguards on AI research",
+      "excerpt": "Article URL: https://www.anthropic.com/news/expanding-safeguards-ai-research Comments URL: https://news.ycombinator.com/item?id=50960304 Points: 509 # Comments: 527",
+      "lede": "Article URL: https://www.anthropic.com/news/expanding-safeguards-ai-research Comments URL: https://news.ycombinator.com/item?id=50960304 Points: 509 # Comments: 527",
+      "points": [],
+      "category": "tech",
+      "source": "Hacker News",
+      "sourceUrl": "https://news.ycombinator.com",
+      "url": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
+      "date": "2026-12-19T01:45:19.000Z",
+      "readTime": 2,
+      "tags": [
+        "HN",
+        "технологии"
+      ],
+      "curated": false
+    },
+    {
+      "id": "auto-4cb2c144b712",
+      "title": "Cyberpunk 2077 playable at 70fps on Linux on M5 Max MacBook",
+      "excerpt": "Article URL: https://weirdware.io/aurora/cyberpunk-performance.html Comments URL: https://news.ycombinator.com/item?id=50960211 Points: 214 # Comments: 119",
+      "lede": "Article URL: https://weirdware.io/aurora/cyberpunk-performance.html Comments URL: https://news.ycombinator.com/item?id=50960211 Points: 214 # Comments: 119",
+      "points": [],
+      "category": "tech",
+      "source": "Hacker News",
+      "sourceUrl": "https://news.ycombinator.com",
+      "url": "https://weirdware.io/aurora/cyberpunk-performance.html",
+      "date": "2026-12-19T01:31:44.000Z",
+      "readTime": 2,
+      "tags": [
+        "HN",
+        "технологии"
+      ],
+      "curated": false
+    },
+    {
       "id": "auto-702bbf76ea5b",
-      "title": "‘The Watch: America’s Nuclear Mission’ Review: A Bracing Documentary Look Behind the Curtain of America’s Nuclear Deterrence",
+      "title": "‘The Watch: America’s Nuclear Mission’ Review: A Bracing Documentary Looks Behind the Curtain of America’s Nuclear Deterrence",
       "excerpt": "If you don’t approach nuclear weapons with primal fear and awe, you’re probably not living in the real world. Yet it’s also true nuclear weapons, after so many decades, can seem mythological — darkly magical — in their…",
       "lede": "If you don’t approach nuclear weapons with primal fear and awe, you’re probably not living in the real world. Yet it’s also true nuclear weapons, after so many decades, can seem mythological — darkly magical — in their power and terror. That’s what makes \"The Watch: America’s Nuclear Mission\" such a potent, bracing, and eye-opening…",
       "points": [],
@@ -41,7 +455,7 @@
     },
     {
       "id": "auto-277014c49ec2",
-      "title": "Dean Hall has a new submarine management game out, and a new games platform to launch it on",
+      "title": "Dean Hall has a new submarine management game out, and a new games store to launch it on",
       "excerpt": "Torpedia enters early access after almost nine years of development, on a games platform that's only a couple of months old.",
       "lede": "Torpedia enters early access after almost nine years of development, on a games platform that's only a couple of months old.",
       "points": [],
@@ -112,114 +526,6 @@
       "curated": false
     },
     {
-      "id": "auto-3bbdb2129e59",
-      "title": "Обучаем с нуля русскоязычную T2I модель генерации изображений 0.4B (Sana-DiT + DC-AE) без предобученных весов — Часть 1",
-      "excerpt": "Создание моделей генерации изображений \"Text-to-Image\" зачастую ассоциируется с крупными моделями уровня FLUX или Stable Diffusion на миллиарды параметров, где обучение с нуля может длиться месяцами на огромных…",
-      "lede": "Создание моделей генерации изображений \"Text-to-Image\" зачастую ассоциируется с крупными моделями уровня FLUX или Stable Diffusion на миллиарды параметров, где обучение с нуля может длиться месяцами на огромных датасетах и вычислительных кластерах из сотен H100. Но для небольших узкоспециализированных генераторов изображений, как и для…",
-      "points": [],
-      "category": "hardware",
-      "source": "Habr",
-      "sourceUrl": "https://habr.com",
-      "url": "https://habr.com/ru/articles/1121674",
-      "date": "2026-12-18T23:39:50.000Z",
-      "readTime": 3,
-      "tags": [
-        "Habr",
-        "железо"
-      ],
-      "curated": false
-    },
-    {
-      "id": "auto-d6e91687e660",
-      "title": "АИ: конец математики, программирования, науки: и о сингулярности",
-      "excerpt": "Личные соображения об убивании науки, программирования и человечества со стороны AI. Кажется все озвучиваемые на каждом шагу опасения реализованы уже давно и без всякого AI. Читать далее",
-      "lede": "Личные соображения об убивании науки, программирования и человечества со стороны AI. Кажется все озвучиваемые на каждом шагу опасения реализованы уже давно и без всякого AI. Читать далее",
-      "points": [],
-      "category": "tech",
-      "source": "Habr",
-      "sourceUrl": "https://habr.com",
-      "url": "https://habr.com/ru/articles/1122260",
-      "date": "2026-12-18T23:37:27.000Z",
-      "readTime": 3,
-      "tags": [
-        "Habr",
-        "технологии"
-      ],
-      "curated": false
-    },
-    {
-      "id": "auto-1f4e8a17abc6",
-      "title": "Операционная система — от начала до конца",
-      "excerpt": "Ну вот я наконец смог выделить немного времени на подготовку очередной короткой статьи. Сразу отвечу на вопрос: Нет, я не планирую «лить воду», просто попробую собрать как можно больше информации связанной с…",
-      "lede": "Ну вот я наконец смог выделить немного времени на подготовку очередной короткой статьи. Сразу отвечу на вопрос: Нет, я не планирую «лить воду», просто попробую собрать как можно больше информации связанной с Операционными Системами, при этом придётся отводить каждую статью отдельной теме. Собственно, на Хабре была статья про ошибку…",
-      "points": [],
-      "category": "tech",
-      "source": "Habr",
-      "sourceUrl": "https://habr.com",
-      "url": "https://habr.com/ru/articles/1122258",
-      "date": "2026-12-18T23:23:10.000Z",
-      "readTime": 3,
-      "tags": [
-        "Habr",
-        "технологии"
-      ],
-      "curated": false
-    },
-    {
-      "id": "auto-4f0cfe63d6ac",
-      "title": "Если получаете больше 174 тысяч на руки, с 2027 года налог на прибыль от акций для вас вырастет",
-      "excerpt": "С 1 января 2027 года начинает действовать закон 363-ФЗ . Для тех, кто держит акции, облигации или паи на брокерском счете, в нем главное одно изменение: прибыль от продажи бумаг перестанут считать отдельно от зарплаты.…",
-      "lede": "С 1 января 2027 года начинает действовать закон 363-ФЗ . Для тех, кто держит акции, облигации или паи на брокерском счете, в нем главное одно изменение: прибыль от продажи бумаг перестанут считать отдельно от зарплаты. Сейчас с нее берут 13%, пока вся такая прибыль за год не больше 2,4 млн ₽, и зарплата на это не влияет. С 2027 года…",
-      "points": [],
-      "category": "tech",
-      "source": "Habr",
-      "sourceUrl": "https://habr.com",
-      "url": "https://habr.com/ru/articles/1122256",
-      "date": "2026-12-18T23:20:03.000Z",
-      "readTime": 3,
-      "tags": [
-        "Habr",
-        "технологии"
-      ],
-      "curated": false
-    },
-    {
-      "id": "auto-0aac0c93d4c4",
-      "title": "Three bugs in Anthropic's verified Rattle parser",
-      "excerpt": "Article URL: https://modulovalue.com/blog/bugs-in-a-verified-parser/ Comments URL: https://news.ycombinator.com/item?id=50958822 Points: 125 # Comments: 15",
-      "lede": "Article URL: https://modulovalue.com/blog/bugs-in-a-verified-parser/ Comments URL: https://news.ycombinator.com/item?id=50958822 Points: 125 # Comments: 15",
-      "points": [],
-      "category": "tech",
-      "source": "Hacker News",
-      "sourceUrl": "https://news.ycombinator.com",
-      "url": "https://modulovalue.com/blog/bugs-in-a-verified-parser",
-      "date": "2026-12-18T23:17:24.000Z",
-      "readTime": 2,
-      "tags": [
-        "HN",
-        "технологии"
-      ],
-      "curated": false
-    },
-    {
-      "id": "auto-82d8145ebaed",
-      "title": "LePallas: Lean-Assisted Formal Verification of TPU Pallas Kernels",
-      "excerpt": "Article URL: https://arxiv.org/abs/2612.14168 Comments URL: https://news.ycombinator.com/item?id=50958793 Points: 12 # Comments: 2",
-      "lede": "Article URL: https://arxiv.org/abs/2612.14168 Comments URL: https://news.ycombinator.com/item?id=50958793 Points: 12 # Comments: 2",
-      "points": [],
-      "category": "kernel",
-      "source": "Hacker News",
-      "sourceUrl": "https://news.ycombinator.com",
-      "url": "https://arxiv.org/abs/2612.14168",
-      "date": "2026-12-18T23:14:46.000Z",
-      "readTime": 2,
-      "tags": [
-        "HN",
-        "ядро"
-      ],
-      "curated": false
-    },
-    {
       "id": "auto-08a8a94523be",
       "title": "Samuel L. Jackson Grills Marvel After Nick Fury Misses Out on ‘Avengers: Doomsday,’ ‘Endgame’ and More: ‘How the F— Did I Miss That?’",
       "excerpt": "Samuel L. Jackson gave rise to the birth of the Avengers on the big screen when he made his Marvel debut as S.H.I.E.L.D. director Nick Fury in the credits scene of 2008’s “Iron Man,” where his character approaches…",
@@ -274,24 +580,6 @@
       "curated": false
     },
     {
-      "id": "auto-2ca23ce6d4a6",
-      "title": "Данные без противоречий: HL7 через три больницы",
-      "excerpt": "31 декабря, 20:15, гололёд, перелом шейки бедра. Назавтра пациентку по ошибке выписывают и через час с небольшим отменяют выписку, потом переводят в другую больницу, где у неё уже другой номер карты. Настоящих людей тут…",
-      "lede": "31 декабря, 20:15, гололёд, перелом шейки бедра. Назавтра пациентку по ошибке выписывают и через час с небольшим отменяют выписку, потом переводят в другую больницу, где у неё уже другой номер карты. Настоящих людей тут нет: это синтетика, и таких историй десять миллионов. Разбираю, как описать путь пациента одним конфигом, получить…",
-      "points": [],
-      "category": "tech",
-      "source": "Habr",
-      "sourceUrl": "https://habr.com",
-      "url": "https://habr.com/ru/articles/1122254",
-      "date": "2026-12-18T22:43:23.000Z",
-      "readTime": 3,
-      "tags": [
-        "Habr",
-        "технологии"
-      ],
-      "curated": false
-    },
-    {
       "id": "auto-d2f963af8d6b",
       "title": "FTC and DOJ say that reverse acquihires need to go through antitrust review",
       "excerpt": "Deals where one company acquires both talent and technology from another have become common for tech giants swallowing up startups, particularly in the age of AI. Now the Federal Trade Commission (FTC) and the…",
@@ -306,42 +594,6 @@
       "tags": [
         "The Verge",
         "технологии"
-      ],
-      "curated": false
-    },
-    {
-      "id": "auto-3089d0aea305",
-      "title": "Next-token prediction in 0.76 milliseconds on a single CPU core",
-      "excerpt": "Article URL: https://arxiv.org/abs/2612.28930 Comments URL: https://news.ycombinator.com/item?id=50958326 Points: 17 # Comments: 0",
-      "lede": "Article URL: https://arxiv.org/abs/2612.28930 Comments URL: https://news.ycombinator.com/item?id=50958326 Points: 17 # Comments: 0",
-      "points": [],
-      "category": "hardware",
-      "source": "Hacker News",
-      "sourceUrl": "https://news.ycombinator.com",
-      "url": "https://arxiv.org/abs/2612.28930",
-      "date": "2026-12-18T22:32:29.000Z",
-      "readTime": 2,
-      "tags": [
-        "HN",
-        "железо"
-      ],
-      "curated": false
-    },
-    {
-      "id": "auto-3e0a66780446",
-      "title": "‘Beef’ Season 3 Is Currently Being Cast, Says Creator Lee Sung Jin",
-      "excerpt": "“Beef” creator Lee Sung Jin says plans for Season 3 are underway. While Season 2 of the Netflix series heads into the Golden Globes with five nominations — the most of any TV show — expect news regarding a third season…",
-      "lede": "“Beef” creator Lee Sung Jin says plans for Season 3 are underway. While Season 2 of the Netflix series heads into the Golden Globes with five nominations — the most of any TV show — expect news regarding a third season sooner rather than later. “There are some rumblings about Season 3 casting that will […]",
-      "points": [],
-      "category": "cinema",
-      "source": "Variety",
-      "sourceUrl": "https://variety.com",
-      "url": "https://variety.com/2026/tv/columns/beef-season-3-lee-sun-jin-x-men-script-1236978925",
-      "date": "2026-12-18T22:24:35.000Z",
-      "readTime": 3,
-      "tags": [
-        "Variety",
-        "кино"
       ],
       "curated": false
     },
@@ -364,132 +616,6 @@
       "curated": false
     },
     {
-      "id": "auto-de0462af8b96",
-      "title": "‘Hawaii Five-O’ Star Chi McBride’s Cause of Death Revealed",
-      "excerpt": "“Hawaii Five-O” star Kenneth “Chi” McBride’s cause of death was arteriosclerotic cardiovascular disease, according to his death certificate that was obtained by People. Chronic kidney disease and class I obesity were…",
-      "lede": "“Hawaii Five-O” star Kenneth “Chi” McBride’s cause of death was arteriosclerotic cardiovascular disease, according to his death certificate that was obtained by People. Chronic kidney disease and class I obesity were significant conditions contributing to his death, but didn’t result in the underlying cause. McBride’s son, Courtney,…",
-      "points": [],
-      "category": "cinema",
-      "source": "Variety",
-      "sourceUrl": "https://variety.com",
-      "url": "https://variety.com/2026/tv/news/chi-mcbride-cause-of-death-hawaii-five-o-1236963939",
-      "date": "2026-12-18T22:07:39.000Z",
-      "readTime": 3,
-      "tags": [
-        "Variety",
-        "кино"
-      ],
-      "curated": false
-    },
-    {
-      "id": "auto-ea5094096c59",
-      "title": "‘Kingdom Hearts 4,’ ‘The Simpsons: Hit & Run’ Remake and More Big News From 2026 Game Awards",
-      "excerpt": "A week out from the 2026 Game Awards, and the internet is still buzzing from all the big titles announced and trailers unveiled in between the presentations of the night’s top honors. Among the slew of splashy pieces of…",
-      "lede": "A week out from the 2026 Game Awards, and the internet is still buzzing from all the big titles announced and trailers unveiled in between the presentations of the night’s top honors. Among the slew of splashy pieces of news were Lady Gaga joining “The Witcher 4″; Amazon’s “Secret Level” Season 2 trailer; Post Malone’s […]",
-      "points": [],
-      "category": "gaming",
-      "source": "Variety",
-      "sourceUrl": "https://variety.com",
-      "url": "https://variety.com/2026/gaming/news/kingdom-hearts-4-simpsons-game-awards-announcements-roundup-1236976889",
-      "date": "2026-12-18T22:04:47.000Z",
-      "readTime": 3,
-      "tags": [
-        "Variety",
-        "игры"
-      ],
-      "curated": false
-    },
-    {
-      "id": "auto-60841fd2fbec",
-      "title": "College Football Playoff 2026: Here’s Where to Watch Indiana Hoosiers vs. BYU Cougars Live Online",
-      "excerpt": "With the end of the 2026-2027 NCAA College Football season, the College Football Playoff begins with the No. 9-ranked Indiana Hoosiers (11-2) vs. No. 8-ranked BYU Cougars (10-2) at LaVell Edwards Stadium in Provo, Utah.…",
-      "lede": "With the end of the 2026-2027 NCAA College Football season, the College Football Playoff begins with the No. 9-ranked Indiana Hoosiers (11-2) vs. No. 8-ranked BYU Cougars (10-2) at LaVell Edwards Stadium in Provo, Utah. The CFP game happens on Friday, Dec. 18, with a start time of 7 p.m. ET/4 p.m. PT. You can […]",
-      "points": [],
-      "category": "gaming",
-      "source": "Variety",
-      "sourceUrl": "https://variety.com",
-      "url": "https://variety.com/2026/shopping/news/how-to-watch-cfp-2026-indiana-vs-byu-live-online-free-1236977075",
-      "date": "2026-12-18T22:00:00.000Z",
-      "readTime": 3,
-      "tags": [
-        "Variety",
-        "игры"
-      ],
-      "curated": false
-    },
-    {
-      "id": "auto-3d80ca32f9a6",
-      "title": "GTA VI Now Playable at 30 FPS on Linux",
-      "excerpt": "Article URL: https://portwatch-vi.xyz/ Comments URL: https://news.ycombinator.com/item?id=50957790 Points: 163 # Comments: 126",
-      "lede": "Article URL: https://portwatch-vi.xyz/ Comments URL: https://news.ycombinator.com/item?id=50957790 Points: 163 # Comments: 126",
-      "points": [],
-      "category": "tech",
-      "source": "Hacker News",
-      "sourceUrl": "https://news.ycombinator.com",
-      "url": "https://portwatch-vi.xyz",
-      "date": "2026-12-18T21:47:17.000Z",
-      "readTime": 2,
-      "tags": [
-        "HN",
-        "технологии"
-      ],
-      "curated": false
-    },
-    {
-      "id": "auto-c0c7f0abf1ca",
-      "title": "Muse Glimmer 1.5",
-      "excerpt": "https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B Comments URL: https://news.ycombinator.com/item?id=50957517 Points: 251 # Comments: 88",
-      "lede": "https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B Comments URL: https://news.ycombinator.com/item?id=50957517 Points: 251 # Comments: 88",
-      "points": [],
-      "category": "tech",
-      "source": "Hacker News",
-      "sourceUrl": "https://news.ycombinator.com",
-      "url": "https://dev.meta.ai/models/muse-glimmer",
-      "date": "2026-12-18T21:24:54.000Z",
-      "readTime": 2,
-      "tags": [
-        "HN",
-        "технологии"
-      ],
-      "curated": false
-    },
-    {
-      "id": "auto-c226ed6d151d",
-      "title": "Redis confirms GitHub breach: Hijacked accounts hit signing key",
-      "excerpt": "Article URL: https://knoxcall.com/blog/article/redis-github-breach-package-signing-key Comments URL: https://news.ycombinator.com/item?id=50957204 Points: 149 # Comments: 53",
-      "lede": "Article URL: https://knoxcall.com/blog/article/redis-github-breach-package-signing-key Comments URL: https://news.ycombinator.com/item?id=50957204 Points: 149 # Comments: 53",
-      "points": [],
-      "category": "gaming",
-      "source": "Hacker News",
-      "sourceUrl": "https://news.ycombinator.com",
-      "url": "https://knoxcall.com/blog/article/redis-github-breach-package-signing-key",
-      "date": "2026-12-18T20:56:56.000Z",
-      "readTime": 2,
-      "tags": [
-        "HN",
-        "игры"
-      ],
-      "curated": false
-    },
-    {
-      "id": "auto-147a343cc3cb",
-      "title": "PiSKuit: WPA2/WPA3 Bypasses (and More) on GL.iNet's Fixed Mediatek Driver",
-      "excerpt": "Article URL: https://subjective.work/blog/piskuit/en.html Comments URL: https://news.ycombinator.com/item?id=50957129 Points: 26 # Comments: 1",
-      "lede": "Article URL: https://subjective.work/blog/piskuit/en.html Comments URL: https://news.ycombinator.com/item?id=50957129 Points: 26 # Comments: 1",
-      "points": [],
-      "category": "hardware",
-      "source": "Hacker News",
-      "sourceUrl": "https://news.ycombinator.com",
-      "url": "https://subjective.work/blog/piskuit/en.html",
-      "date": "2026-12-18T20:51:03.000Z",
-      "readTime": 2,
-      "tags": [
-        "HN",
-        "железо"
-      ],
-      "curated": false
-    },
-    {
       "id": "auto-7d57be1f4643",
       "title": "Lou Reed to Posthumously Join Songwriters Hall of Fame",
       "excerpt": "Laurie Anderson, Reed’s widow, will accept the award in his stead at a ceremony early next year",
@@ -508,24 +634,6 @@
       "curated": false
     },
     {
-      "id": "auto-aa7b64b8e50c",
-      "title": "Sound‑машина: многофункциональная модель вычислений",
-      "excerpt": "Статья о любительском проекте создания вычислительной системы, которая должна выполняться детерминированно и поразрядно одинаково на любой платформе. К настоящему времени с помощью вайб-кодинга реализованы две…",
-      "lede": "Статья о любительском проекте создания вычислительной системы, которая должна выполняться детерминированно и поразрядно одинаково на любой платформе. К настоящему времени с помощью вайб-кодинга реализованы две разновидности стековой модели вычислений на основе машины с неограниченными регистрами. Программа на Sound-машине транслируется в…",
-      "points": [],
-      "category": "tech",
-      "source": "Habr",
-      "sourceUrl": "https://habr.com",
-      "url": "https://habr.com/ru/articles/1122236",
-      "date": "2026-12-18T20:12:00.000Z",
-      "readTime": 3,
-      "tags": [
-        "Habr",
-        "технологии"
-      ],
-      "curated": false
-    },
-    {
       "id": "auto-0108dfe20c0c",
       "title": "Ace Combat 8: Wings of Theve launches a free demo on Steam",
       "excerpt": "Fly before you buy.",
@@ -540,24 +648,6 @@
       "tags": [
         "PC Gamer",
         "игры"
-      ],
-      "curated": false
-    },
-    {
-      "id": "auto-be5658787394",
-      "title": "Локальный инференс: sherpa‑onnx для русской речи и LiteRT‑LM против llama.cpp",
-      "excerpt": "Всем привет! Меня зовут Артем, я DS в RnD команде компании Raft. Сегодня я хотел бы рассказать о sherpa-onnx и LiteRT LM и о том, как мы внедряли эти решения в наши задачи. В частности, речь пойдёт о распознавании…",
-      "lede": "Всем привет! Меня зовут Артем, я DS в RnD команде компании Raft. Сегодня я хотел бы рассказать о sherpa-onnx и LiteRT LM и о том, как мы внедряли эти решения в наши задачи. В частности, речь пойдёт о распознавании русской речи и их обработке локально на CPU и о том, какие модели показали себя лучше. Это больше заметка, чем полноценная…",
-      "points": [],
-      "category": "hardware",
-      "source": "Habr",
-      "sourceUrl": "https://habr.com",
-      "url": "https://habr.com/ru/companies/raft/articles/1122146",
-      "date": "2026-12-18T19:59:58.000Z",
-      "readTime": 3,
-      "tags": [
-        "Habr",
-        "железо"
       ],
       "curated": false
     },
@@ -1048,24 +1138,6 @@
       "curated": false
     },
     {
-      "id": "auto-684e1559ca5b",
-      "title": "IOI объявила о разработке сиквела 007 First Light",
-      "excerpt": "Студия хочет развить всё то, что понравилось игрокам в первой части. <img src=\"https://leonardo.osnova.io/2d967165-47f7-5086-8f8a-a17852bfb14c/-/resize/1300/\" width=\"1280\" height=\"900\" alt />",
-      "lede": "Студия хочет развить всё то, что понравилось игрокам в первой части. <img src=\"https://leonardo.osnova.io/2d967165-47f7-5086-8f8a-a17852bfb14c/-/resize/1300/\" width=\"1280\" height=\"900\" alt />",
-      "points": [],
-      "category": "gaming",
-      "source": "DTF",
-      "sourceUrl": "https://dtf.ru",
-      "url": "https://dtf.ru/games/5481743-sikvel-007-first-light-ot-io-interactive-i-amazon-mgm-studios?from=rss",
-      "date": "2026-12-18T14:22:09.000Z",
-      "readTime": 2,
-      "tags": [
-        "DTF",
-        "игры"
-      ],
-      "curated": false
-    },
-    {
       "id": "auto-5b1777f01e1d",
       "title": "Аарон Тейлор-Джонсон учился бегать на четвереньках и шесть недель не разговаривал ради роли в «Оборотне»",
       "excerpt": "Актёр также наблюдал за настоящими волками в заповеднике. <img src=\"https://leonardo.osnova.io/80b6cfc5-52e5-5ee8-8362-2748880159c4/-/resize/1300/\" width=\"1280\" height=\"900\" alt />",
@@ -1080,78 +1152,6 @@
       "tags": [
         "DTF",
         "кино"
-      ],
-      "curated": false
-    },
-    {
-      "id": "auto-7347d92a338e",
-      "title": "Justin Timberlake Alleges Childhood Sexual Abuse by Daycare Worker",
-      "excerpt": "“It took me a long time to sort of come to terms with what it actually was because you‘re a kid,” the singer shared in a new episode of his Apple TV docuseries Timberlake",
-      "lede": "“It took me a long time to sort of come to terms with what it actually was because you‘re a kid,” the singer shared in a new episode of his Apple TV docuseries Timberlake",
-      "points": [],
-      "category": "music",
-      "source": "Pitchfork",
-      "sourceUrl": "https://pitchfork.com",
-      "url": "https://pitchfork.com/story/justin-timberlake-alleges-childhood-sexual-abuse-by-daycare-worker",
-      "date": "2026-12-18T14:16:17.000Z",
-      "readTime": 3,
-      "tags": [
-        "Pitchfork",
-        "музыка"
-      ],
-      "curated": false
-    },
-    {
-      "id": "auto-e9dc3ff3ed6b",
-      "title": "Nintendo проведёт Direct, посвящённый фильму по The Legend of Zelda, 22 декабря",
-      "excerpt": "На трансляции в том числе покажут кадры из картины. <img src=\"https://leonardo.osnova.io/a36b7d81-8ece-5150-b6a8-fadac00091d6/-/resize/1300/\" width=\"1280\" height=\"720\" alt />",
-      "lede": "На трансляции в том числе покажут кадры из картины. <img src=\"https://leonardo.osnova.io/a36b7d81-8ece-5150-b6a8-fadac00091d6/-/resize/1300/\" width=\"1280\" height=\"720\" alt />",
-      "points": [],
-      "category": "cinema",
-      "source": "DTF",
-      "sourceUrl": "https://dtf.ru",
-      "url": "https://dtf.ru/cinema/5481719-nintendo-direct-o-filme-the-legend-of-zelda?from=rss",
-      "date": "2026-12-18T14:10:44.000Z",
-      "readTime": 2,
-      "tags": [
-        "DTF",
-        "кино"
-      ],
-      "curated": false
-    },
-    {
-      "id": "auto-1ad850179c6f",
-      "title": "ARM64 BTI Being Re-Enabled For Linux 7.5, Cleanups From \"Ongoing AI Onslaught\"",
-      "excerpt": "In advance of the Linux 7.5 merge window expected to open next week, all of the ARM64 architectural changes have already been mailed out to Linus Torvalds to prepare for this next kernel version...",
-      "lede": "In advance of the Linux 7.5 merge window expected to open next week, all of the ARM64 architectural changes have already been mailed out to Linus Torvalds to prepare for this next kernel version...",
-      "points": [],
-      "category": "kernel",
-      "source": "Phoronix",
-      "sourceUrl": "https://www.phoronix.com",
-      "url": "https://www.phoronix.com/news/Linux-7.5-ARM64",
-      "date": "2026-12-18T13:52:45.000Z",
-      "readTime": 3,
-      "tags": [
-        "Phoronix",
-        "ядро"
-      ],
-      "curated": false
-    },
-    {
-      "id": "auto-d968ebd1cbc2",
-      "title": "How to Upgrade Linux Mint 22.3 to Linux Mint 27",
-      "excerpt": "Linux Mint 22.3 “Zena” users can now upgrade their installations to the Linux Mint 27 “Adrien” release. Here’s a step-by-step tutorial on how to achieve that! The post How to Upgrade Linux Mint 22.3 to Linux Mint 27…",
-      "lede": "Linux Mint 22.3 “Zena” users can now upgrade their installations to the Linux Mint 27 “Adrien” release. Here’s a step-by-step tutorial on how to achieve that! The post How to Upgrade Linux Mint 22.3 to Linux Mint 27 appeared first on 9to5Linux - do not reproduce this article without permission. This RSS feed is intended for readers, not…",
-      "points": [],
-      "category": "distro",
-      "source": "9to5Linux",
-      "sourceUrl": "https://9to5linux.com",
-      "url": "https://9to5linux.com/how-to-upgrade-linux-mint-22-3-to-linux-mint-27",
-      "date": "2026-12-18T13:45:29.000Z",
-      "readTime": 3,
-      "tags": [
-        "9to5Linux",
-        "дистрибутивы"
       ],
       "curated": false
     },
