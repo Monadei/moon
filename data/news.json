@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-18T19:51:48.772Z",
+  "updatedAt": "2026-12-19T00:42:49.248Z",
   "generatedBy": "rss",
   "sources": [
     "Phoronix",
@@ -22,20 +22,542 @@
   ],
   "items": [
     {
-      "id": "auto-b347417fb4db",
-      "title": "Перекидные часы на ESP32",
-      "excerpt": "После того, как мы научились выводить точки и символы на ILI9341 , захотелось что-нибудь на нём нарисовать. Что можно первое нарисовать, после того как написал “Привет, Мир!”? На ум приходят часы. Мой первый смартфон…",
-      "lede": "После того, как мы научились выводить точки и символы на ILI9341 , захотелось что-нибудь на нём нарисовать. Что можно первое нарисовать, после того как написал “Привет, Мир!”? На ум приходят часы. Мой первый смартфон был HTC Desire и мне очень нравились его часы - так что буду рисовать их. Перекидные часы с двумя тёмными карточками, часы…",
+      "id": "auto-702bbf76ea5b",
+      "title": "‘The Watch: America’s Nuclear Mission’ Review: A Bracing Documentary Look Behind the Curtain of America’s Nuclear Deterrence",
+      "excerpt": "If you don’t approach nuclear weapons with primal fear and awe, you’re probably not living in the real world. Yet it’s also true nuclear weapons, after so many decades, can seem mythological — darkly magical — in their…",
+      "lede": "If you don’t approach nuclear weapons with primal fear and awe, you’re probably not living in the real world. Yet it’s also true nuclear weapons, after so many decades, can seem mythological — darkly magical — in their power and terror. That’s what makes \"The Watch: America’s Nuclear Mission\" such a potent, bracing, and eye-opening…",
+      "points": [],
+      "category": "cinema",
+      "source": "Variety",
+      "sourceUrl": "https://variety.com",
+      "url": "https://variety.com/2026/film/reviews/the-watch-americas-nuclear-mission-review-1236979339",
+      "date": "2026-12-19T00:42:18.000Z",
+      "readTime": 3,
+      "tags": [
+        "Variety",
+        "кино"
+      ],
+      "curated": false
+    },
+    {
+      "id": "auto-277014c49ec2",
+      "title": "Dean Hall has a new submarine management game out, and a new games platform to launch it on",
+      "excerpt": "Torpedia enters early access after almost nine years of development, on a games platform that's only a couple of months old.",
+      "lede": "Torpedia enters early access after almost nine years of development, on a games platform that's only a couple of months old.",
+      "points": [],
+      "category": "gaming",
+      "source": "PC Gamer",
+      "sourceUrl": "https://www.pcgamer.com",
+      "url": "https://www.pcgamer.com/games/survival-crafting/dean-hall-has-a-new-submarine-management-game-out-and-a-new-games-platform-to-launch-it-on",
+      "date": "2026-12-19T00:11:02.000Z",
+      "readTime": 2,
+      "tags": [
+        "PC Gamer",
+        "игры"
+      ],
+      "curated": false
+    },
+    {
+      "id": "auto-609c3bdb2ebf",
+      "title": "This Week in Plasma: End-of-Year Goodies",
+      "excerpt": "<p>Welcome to a new issue of <em>This Week in Plasma</em> — the last one for 2026. Over the next two weeks, we’ll take a break to rest and spend time with friends and family, and see you again in 2027!</p> <p>This week…",
+      "lede": "<p>Welcome to a new issue of <em>This Week in Plasma</em> — the last one for 2026. Over the next two weeks, we’ll take a break to rest and spend time with friends and family, and see you again in 2027!</p> <p>This week once again saw a focus on features, UI polish, and performance. That’s in addition to the expected background level of…",
+      "points": [],
+      "category": "gaming",
+      "source": "Planet KDE",
+      "sourceUrl": "https://kde.org",
+      "url": "https://blogs.kde.org/2026/12/19/this-week-in-plasma-end-of-year-goodies",
+      "date": "2026-12-19T00:00:01.000Z",
+      "readTime": 3,
+      "tags": [
+        "KDE",
+        "игры"
+      ],
+      "curated": false
+    },
+    {
+      "id": "auto-4e8687a07b17",
+      "title": "Wine 12.0-rc3 Brings 50 Bug Fixes, Including For A 19 Year Old Bug",
+      "excerpt": "Wine 12.0 is one step closer to releasing with today's Wine 12.0-rc3 test candidate...",
+      "lede": "Wine 12.0 is one step closer to releasing with today's Wine 12.0-rc3 test candidate...",
+      "points": [],
+      "category": "gaming",
+      "source": "Phoronix",
+      "sourceUrl": "https://www.phoronix.com",
+      "url": "https://www.phoronix.com/news/Wine-12.0-rc3-Released",
+      "date": "2026-12-18T23:55:18.000Z",
+      "readTime": 2,
+      "tags": [
+        "Phoronix",
+        "игры"
+      ],
+      "curated": false
+    },
+    {
+      "id": "auto-92b78ba7f8d5",
+      "title": "Linux app support fixes one of the Googlebooks’ biggest problems",
+      "excerpt": "Googlebooks finally have something they should have launched with: a full desktop version of Chrome. When we tested the first handful of Googlebooks earlier this year, they were limited to mobile browsers. The version…",
+      "lede": "Googlebooks finally have something they should have launched with: a full desktop version of Chrome. When we tested the first handful of Googlebooks earlier this year, they were limited to mobile browsers. The version of Chrome for Android that they shipped with had support for extensions, but lacked other important desktop features,…",
+      "points": [],
+      "category": "tech",
+      "source": "The Verge",
+      "sourceUrl": "https://www.theverge.com",
+      "url": "https://www.theverge.com/gadgets/1059753/googlebooks-linux-chrome-apps-lab",
+      "date": "2026-12-18T23:47:42.000Z",
+      "readTime": 3,
+      "tags": [
+        "The Verge",
+        "технологии"
+      ],
+      "curated": false
+    },
+    {
+      "id": "auto-3bbdb2129e59",
+      "title": "Обучаем с нуля русскоязычную T2I модель генерации изображений 0.4B (Sana-DiT + DC-AE) без предобученных весов — Часть 1",
+      "excerpt": "Создание моделей генерации изображений \"Text-to-Image\" зачастую ассоциируется с крупными моделями уровня FLUX или Stable Diffusion на миллиарды параметров, где обучение с нуля может длиться месяцами на огромных…",
+      "lede": "Создание моделей генерации изображений \"Text-to-Image\" зачастую ассоциируется с крупными моделями уровня FLUX или Stable Diffusion на миллиарды параметров, где обучение с нуля может длиться месяцами на огромных датасетах и вычислительных кластерах из сотен H100. Но для небольших узкоспециализированных генераторов изображений, как и для…",
+      "points": [],
+      "category": "hardware",
+      "source": "Habr",
+      "sourceUrl": "https://habr.com",
+      "url": "https://habr.com/ru/articles/1121674",
+      "date": "2026-12-18T23:39:50.000Z",
+      "readTime": 3,
+      "tags": [
+        "Habr",
+        "железо"
+      ],
+      "curated": false
+    },
+    {
+      "id": "auto-d6e91687e660",
+      "title": "АИ: конец математики, программирования, науки: и о сингулярности",
+      "excerpt": "Личные соображения об убивании науки, программирования и человечества со стороны AI. Кажется все озвучиваемые на каждом шагу опасения реализованы уже давно и без всякого AI. Читать далее",
+      "lede": "Личные соображения об убивании науки, программирования и человечества со стороны AI. Кажется все озвучиваемые на каждом шагу опасения реализованы уже давно и без всякого AI. Читать далее",
       "points": [],
       "category": "tech",
       "source": "Habr",
       "sourceUrl": "https://habr.com",
-      "url": "https://habr.com/ru/articles/1122220",
-      "date": "2026-12-18T19:38:32.000Z",
+      "url": "https://habr.com/ru/articles/1122260",
+      "date": "2026-12-18T23:37:27.000Z",
       "readTime": 3,
       "tags": [
         "Habr",
         "технологии"
+      ],
+      "curated": false
+    },
+    {
+      "id": "auto-1f4e8a17abc6",
+      "title": "Операционная система — от начала до конца",
+      "excerpt": "Ну вот я наконец смог выделить немного времени на подготовку очередной короткой статьи. Сразу отвечу на вопрос: Нет, я не планирую «лить воду», просто попробую собрать как можно больше информации связанной с…",
+      "lede": "Ну вот я наконец смог выделить немного времени на подготовку очередной короткой статьи. Сразу отвечу на вопрос: Нет, я не планирую «лить воду», просто попробую собрать как можно больше информации связанной с Операционными Системами, при этом придётся отводить каждую статью отдельной теме. Собственно, на Хабре была статья про ошибку…",
+      "points": [],
+      "category": "tech",
+      "source": "Habr",
+      "sourceUrl": "https://habr.com",
+      "url": "https://habr.com/ru/articles/1122258",
+      "date": "2026-12-18T23:23:10.000Z",
+      "readTime": 3,
+      "tags": [
+        "Habr",
+        "технологии"
+      ],
+      "curated": false
+    },
+    {
+      "id": "auto-4f0cfe63d6ac",
+      "title": "Если получаете больше 174 тысяч на руки, с 2027 года налог на прибыль от акций для вас вырастет",
+      "excerpt": "С 1 января 2027 года начинает действовать закон 363-ФЗ . Для тех, кто держит акции, облигации или паи на брокерском счете, в нем главное одно изменение: прибыль от продажи бумаг перестанут считать отдельно от зарплаты.…",
+      "lede": "С 1 января 2027 года начинает действовать закон 363-ФЗ . Для тех, кто держит акции, облигации или паи на брокерском счете, в нем главное одно изменение: прибыль от продажи бумаг перестанут считать отдельно от зарплаты. Сейчас с нее берут 13%, пока вся такая прибыль за год не больше 2,4 млн ₽, и зарплата на это не влияет. С 2027 года…",
+      "points": [],
+      "category": "tech",
+      "source": "Habr",
+      "sourceUrl": "https://habr.com",
+      "url": "https://habr.com/ru/articles/1122256",
+      "date": "2026-12-18T23:20:03.000Z",
+      "readTime": 3,
+      "tags": [
+        "Habr",
+        "технологии"
+      ],
+      "curated": false
+    },
+    {
+      "id": "auto-0aac0c93d4c4",
+      "title": "Three bugs in Anthropic's verified Rattle parser",
+      "excerpt": "Article URL: https://modulovalue.com/blog/bugs-in-a-verified-parser/ Comments URL: https://news.ycombinator.com/item?id=50958822 Points: 125 # Comments: 15",
+      "lede": "Article URL: https://modulovalue.com/blog/bugs-in-a-verified-parser/ Comments URL: https://news.ycombinator.com/item?id=50958822 Points: 125 # Comments: 15",
+      "points": [],
+      "category": "tech",
+      "source": "Hacker News",
+      "sourceUrl": "https://news.ycombinator.com",
+      "url": "https://modulovalue.com/blog/bugs-in-a-verified-parser",
+      "date": "2026-12-18T23:17:24.000Z",
+      "readTime": 2,
+      "tags": [
+        "HN",
+        "технологии"
+      ],
+      "curated": false
+    },
+    {
+      "id": "auto-82d8145ebaed",
+      "title": "LePallas: Lean-Assisted Formal Verification of TPU Pallas Kernels",
+      "excerpt": "Article URL: https://arxiv.org/abs/2612.14168 Comments URL: https://news.ycombinator.com/item?id=50958793 Points: 12 # Comments: 2",
+      "lede": "Article URL: https://arxiv.org/abs/2612.14168 Comments URL: https://news.ycombinator.com/item?id=50958793 Points: 12 # Comments: 2",
+      "points": [],
+      "category": "kernel",
+      "source": "Hacker News",
+      "sourceUrl": "https://news.ycombinator.com",
+      "url": "https://arxiv.org/abs/2612.14168",
+      "date": "2026-12-18T23:14:46.000Z",
+      "readTime": 2,
+      "tags": [
+        "HN",
+        "ядро"
+      ],
+      "curated": false
+    },
+    {
+      "id": "auto-08a8a94523be",
+      "title": "Samuel L. Jackson Grills Marvel After Nick Fury Misses Out on ‘Avengers: Doomsday,’ ‘Endgame’ and More: ‘How the F— Did I Miss That?’",
+      "excerpt": "Samuel L. Jackson gave rise to the birth of the Avengers on the big screen when he made his Marvel debut as S.H.I.E.L.D. director Nick Fury in the credits scene of 2008’s “Iron Man,” where his character approaches…",
+      "lede": "Samuel L. Jackson gave rise to the birth of the Avengers on the big screen when he made his Marvel debut as S.H.I.E.L.D. director Nick Fury in the credits scene of 2008’s “Iron Man,” where his character approaches Robert Downey Jr.’s Tony Stark to discuss the “Avengers Initiative.” But for as pivotal of a role […]",
+      "points": [],
+      "category": "gaming",
+      "source": "Variety",
+      "sourceUrl": "https://variety.com",
+      "url": "https://variety.com/2026/film/news/samuel-l-jackson-marvel-avengers-doomsday-endgame-missing-nick-fury-1236979425",
+      "date": "2026-12-18T23:11:35.000Z",
+      "readTime": 3,
+      "tags": [
+        "Variety",
+        "игры"
+      ],
+      "curated": false
+    },
+    {
+      "id": "auto-2fe628f83eba",
+      "title": "ChatGPT’s Skydive voice control is now on Windows",
+      "excerpt": "OpenAI just launched its Skydive voice control mode for computers on macOS earlier this week, but it's now available on the ChatGPT desktop app for Windows, OpenAI announced today. The company is also opening up Skydive…",
+      "lede": "OpenAI just launched its Skydive voice control mode for computers on macOS earlier this week, but it's now available on the ChatGPT desktop app for Windows, OpenAI announced today. The company is also opening up Skydive access to more affordable ChatGPT plans, at least temporarily; the feature initially launched for Pro plans (which…",
+      "points": [],
+      "category": "tech",
+      "source": "The Verge",
+      "sourceUrl": "https://www.theverge.com",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1059712/openai-chatgpt-skydive-windows-voice-control",
+      "date": "2026-12-18T23:04:08.000Z",
+      "readTime": 3,
+      "tags": [
+        "The Verge",
+        "технологии"
+      ],
+      "curated": false
+    },
+    {
+      "id": "auto-cf44a54bdb32",
+      "title": "SAG-AFTRA’s Top Spokesperson to Step Aside in February",
+      "excerpt": "Pam Greenwalt, the head of communications and marketing at SAG-AFTRA, will step aside in February after 20 years as the union’s lead spokesperson. Greenwalt will take on a consulting role, with the title of senior…",
+      "lede": "Pam Greenwalt, the head of communications and marketing at SAG-AFTRA, will step aside in February after 20 years as the union’s lead spokesperson. Greenwalt will take on a consulting role, with the title of senior strategic advisor, as she explores new “creative and professional opportunities,” the union said in a statement. Greenwalt…",
+      "points": [],
+      "category": "distro",
+      "source": "Variety",
+      "sourceUrl": "https://variety.com",
+      "url": "https://variety.com/2026/film/news/sag-aftra-pam-greenwalt-spokesperson-step-aside-1236979394",
+      "date": "2026-12-18T23:03:32.000Z",
+      "readTime": 3,
+      "tags": [
+        "Variety",
+        "дистрибутивы"
+      ],
+      "curated": false
+    },
+    {
+      "id": "auto-2ca23ce6d4a6",
+      "title": "Данные без противоречий: HL7 через три больницы",
+      "excerpt": "31 декабря, 20:15, гололёд, перелом шейки бедра. Назавтра пациентку по ошибке выписывают и через час с небольшим отменяют выписку, потом переводят в другую больницу, где у неё уже другой номер карты. Настоящих людей тут…",
+      "lede": "31 декабря, 20:15, гололёд, перелом шейки бедра. Назавтра пациентку по ошибке выписывают и через час с небольшим отменяют выписку, потом переводят в другую больницу, где у неё уже другой номер карты. Настоящих людей тут нет: это синтетика, и таких историй десять миллионов. Разбираю, как описать путь пациента одним конфигом, получить…",
+      "points": [],
+      "category": "tech",
+      "source": "Habr",
+      "sourceUrl": "https://habr.com",
+      "url": "https://habr.com/ru/articles/1122254",
+      "date": "2026-12-18T22:43:23.000Z",
+      "readTime": 3,
+      "tags": [
+        "Habr",
+        "технологии"
+      ],
+      "curated": false
+    },
+    {
+      "id": "auto-d2f963af8d6b",
+      "title": "FTC and DOJ say that reverse acquihires need to go through antitrust review",
+      "excerpt": "Deals where one company acquires both talent and technology from another have become common for tech giants swallowing up startups, particularly in the age of AI. Now the Federal Trade Commission (FTC) and the…",
+      "lede": "Deals where one company acquires both talent and technology from another have become common for tech giants swallowing up startups, particularly in the age of AI. Now the Federal Trade Commission (FTC) and the Department of Justice (DOJ) issued a policy statement about these \"reverse acquihires\" saying that the deals still need to be…",
+      "points": [],
+      "category": "tech",
+      "source": "The Verge",
+      "sourceUrl": "https://www.theverge.com",
+      "url": "https://www.theverge.com/policy/1059671/ftc-doj-reverse-acquihires-antitrust",
+      "date": "2026-12-18T22:37:33.000Z",
+      "readTime": 3,
+      "tags": [
+        "The Verge",
+        "технологии"
+      ],
+      "curated": false
+    },
+    {
+      "id": "auto-3089d0aea305",
+      "title": "Next-token prediction in 0.76 milliseconds on a single CPU core",
+      "excerpt": "Article URL: https://arxiv.org/abs/2612.28930 Comments URL: https://news.ycombinator.com/item?id=50958326 Points: 17 # Comments: 0",
+      "lede": "Article URL: https://arxiv.org/abs/2612.28930 Comments URL: https://news.ycombinator.com/item?id=50958326 Points: 17 # Comments: 0",
+      "points": [],
+      "category": "hardware",
+      "source": "Hacker News",
+      "sourceUrl": "https://news.ycombinator.com",
+      "url": "https://arxiv.org/abs/2612.28930",
+      "date": "2026-12-18T22:32:29.000Z",
+      "readTime": 2,
+      "tags": [
+        "HN",
+        "железо"
+      ],
+      "curated": false
+    },
+    {
+      "id": "auto-3e0a66780446",
+      "title": "‘Beef’ Season 3 Is Currently Being Cast, Says Creator Lee Sung Jin",
+      "excerpt": "“Beef” creator Lee Sung Jin says plans for Season 3 are underway. While Season 2 of the Netflix series heads into the Golden Globes with five nominations — the most of any TV show — expect news regarding a third season…",
+      "lede": "“Beef” creator Lee Sung Jin says plans for Season 3 are underway. While Season 2 of the Netflix series heads into the Golden Globes with five nominations — the most of any TV show — expect news regarding a third season sooner rather than later. “There are some rumblings about Season 3 casting that will […]",
+      "points": [],
+      "category": "cinema",
+      "source": "Variety",
+      "sourceUrl": "https://variety.com",
+      "url": "https://variety.com/2026/tv/columns/beef-season-3-lee-sun-jin-x-men-script-1236978925",
+      "date": "2026-12-18T22:24:35.000Z",
+      "readTime": 3,
+      "tags": [
+        "Variety",
+        "кино"
+      ],
+      "curated": false
+    },
+    {
+      "id": "auto-d21163ba593f",
+      "title": "Steam won't allow third-party events to fill in for the cancelled Next Fest because of the same 'build review process and backlog' that caused the Next Fest to be cancelled in the…",
+      "excerpt": "Rules for third-party events on Steam are being changed to make things better for organizers, and to avoid the problem that brought down the Next Fest planned for February.",
+      "lede": "Rules for third-party events on Steam are being changed to make things better for organizers, and to avoid the problem that brought down the Next Fest planned for February.",
+      "points": [],
+      "category": "gaming",
+      "source": "PC Gamer",
+      "sourceUrl": "https://www.pcgamer.com",
+      "url": "https://www.pcgamer.com/software/platforms/steam-wont-allow-third-party-events-to-fill-in-for-the-cancelled-next-fest-because-of-the-same-build-review-process-and-backlog-that-caused-the-next-fest-to-be-cancelled-in-the-first-place",
+      "date": "2026-12-18T22:18:01.000Z",
+      "readTime": 3,
+      "tags": [
+        "PC Gamer",
+        "игры"
+      ],
+      "curated": false
+    },
+    {
+      "id": "auto-de0462af8b96",
+      "title": "‘Hawaii Five-O’ Star Chi McBride’s Cause of Death Revealed",
+      "excerpt": "“Hawaii Five-O” star Kenneth “Chi” McBride’s cause of death was arteriosclerotic cardiovascular disease, according to his death certificate that was obtained by People. Chronic kidney disease and class I obesity were…",
+      "lede": "“Hawaii Five-O” star Kenneth “Chi” McBride’s cause of death was arteriosclerotic cardiovascular disease, according to his death certificate that was obtained by People. Chronic kidney disease and class I obesity were significant conditions contributing to his death, but didn’t result in the underlying cause. McBride’s son, Courtney,…",
+      "points": [],
+      "category": "cinema",
+      "source": "Variety",
+      "sourceUrl": "https://variety.com",
+      "url": "https://variety.com/2026/tv/news/chi-mcbride-cause-of-death-hawaii-five-o-1236963939",
+      "date": "2026-12-18T22:07:39.000Z",
+      "readTime": 3,
+      "tags": [
+        "Variety",
+        "кино"
+      ],
+      "curated": false
+    },
+    {
+      "id": "auto-ea5094096c59",
+      "title": "‘Kingdom Hearts 4,’ ‘The Simpsons: Hit & Run’ Remake and More Big News From 2026 Game Awards",
+      "excerpt": "A week out from the 2026 Game Awards, and the internet is still buzzing from all the big titles announced and trailers unveiled in between the presentations of the night’s top honors. Among the slew of splashy pieces of…",
+      "lede": "A week out from the 2026 Game Awards, and the internet is still buzzing from all the big titles announced and trailers unveiled in between the presentations of the night’s top honors. Among the slew of splashy pieces of news were Lady Gaga joining “The Witcher 4″; Amazon’s “Secret Level” Season 2 trailer; Post Malone’s […]",
+      "points": [],
+      "category": "gaming",
+      "source": "Variety",
+      "sourceUrl": "https://variety.com",
+      "url": "https://variety.com/2026/gaming/news/kingdom-hearts-4-simpsons-game-awards-announcements-roundup-1236976889",
+      "date": "2026-12-18T22:04:47.000Z",
+      "readTime": 3,
+      "tags": [
+        "Variety",
+        "игры"
+      ],
+      "curated": false
+    },
+    {
+      "id": "auto-60841fd2fbec",
+      "title": "College Football Playoff 2026: Here’s Where to Watch Indiana Hoosiers vs. BYU Cougars Live Online",
+      "excerpt": "With the end of the 2026-2027 NCAA College Football season, the College Football Playoff begins with the No. 9-ranked Indiana Hoosiers (11-2) vs. No. 8-ranked BYU Cougars (10-2) at LaVell Edwards Stadium in Provo, Utah.…",
+      "lede": "With the end of the 2026-2027 NCAA College Football season, the College Football Playoff begins with the No. 9-ranked Indiana Hoosiers (11-2) vs. No. 8-ranked BYU Cougars (10-2) at LaVell Edwards Stadium in Provo, Utah. The CFP game happens on Friday, Dec. 18, with a start time of 7 p.m. ET/4 p.m. PT. You can […]",
+      "points": [],
+      "category": "gaming",
+      "source": "Variety",
+      "sourceUrl": "https://variety.com",
+      "url": "https://variety.com/2026/shopping/news/how-to-watch-cfp-2026-indiana-vs-byu-live-online-free-1236977075",
+      "date": "2026-12-18T22:00:00.000Z",
+      "readTime": 3,
+      "tags": [
+        "Variety",
+        "игры"
+      ],
+      "curated": false
+    },
+    {
+      "id": "auto-3d80ca32f9a6",
+      "title": "GTA VI Now Playable at 30 FPS on Linux",
+      "excerpt": "Article URL: https://portwatch-vi.xyz/ Comments URL: https://news.ycombinator.com/item?id=50957790 Points: 163 # Comments: 126",
+      "lede": "Article URL: https://portwatch-vi.xyz/ Comments URL: https://news.ycombinator.com/item?id=50957790 Points: 163 # Comments: 126",
+      "points": [],
+      "category": "tech",
+      "source": "Hacker News",
+      "sourceUrl": "https://news.ycombinator.com",
+      "url": "https://portwatch-vi.xyz",
+      "date": "2026-12-18T21:47:17.000Z",
+      "readTime": 2,
+      "tags": [
+        "HN",
+        "технологии"
+      ],
+      "curated": false
+    },
+    {
+      "id": "auto-c0c7f0abf1ca",
+      "title": "Muse Glimmer 1.5",
+      "excerpt": "https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B Comments URL: https://news.ycombinator.com/item?id=50957517 Points: 251 # Comments: 88",
+      "lede": "https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B Comments URL: https://news.ycombinator.com/item?id=50957517 Points: 251 # Comments: 88",
+      "points": [],
+      "category": "tech",
+      "source": "Hacker News",
+      "sourceUrl": "https://news.ycombinator.com",
+      "url": "https://dev.meta.ai/models/muse-glimmer",
+      "date": "2026-12-18T21:24:54.000Z",
+      "readTime": 2,
+      "tags": [
+        "HN",
+        "технологии"
+      ],
+      "curated": false
+    },
+    {
+      "id": "auto-c226ed6d151d",
+      "title": "Redis confirms GitHub breach: Hijacked accounts hit signing key",
+      "excerpt": "Article URL: https://knoxcall.com/blog/article/redis-github-breach-package-signing-key Comments URL: https://news.ycombinator.com/item?id=50957204 Points: 149 # Comments: 53",
+      "lede": "Article URL: https://knoxcall.com/blog/article/redis-github-breach-package-signing-key Comments URL: https://news.ycombinator.com/item?id=50957204 Points: 149 # Comments: 53",
+      "points": [],
+      "category": "gaming",
+      "source": "Hacker News",
+      "sourceUrl": "https://news.ycombinator.com",
+      "url": "https://knoxcall.com/blog/article/redis-github-breach-package-signing-key",
+      "date": "2026-12-18T20:56:56.000Z",
+      "readTime": 2,
+      "tags": [
+        "HN",
+        "игры"
+      ],
+      "curated": false
+    },
+    {
+      "id": "auto-147a343cc3cb",
+      "title": "PiSKuit: WPA2/WPA3 Bypasses (and More) on GL.iNet's Fixed Mediatek Driver",
+      "excerpt": "Article URL: https://subjective.work/blog/piskuit/en.html Comments URL: https://news.ycombinator.com/item?id=50957129 Points: 26 # Comments: 1",
+      "lede": "Article URL: https://subjective.work/blog/piskuit/en.html Comments URL: https://news.ycombinator.com/item?id=50957129 Points: 26 # Comments: 1",
+      "points": [],
+      "category": "hardware",
+      "source": "Hacker News",
+      "sourceUrl": "https://news.ycombinator.com",
+      "url": "https://subjective.work/blog/piskuit/en.html",
+      "date": "2026-12-18T20:51:03.000Z",
+      "readTime": 2,
+      "tags": [
+        "HN",
+        "железо"
+      ],
+      "curated": false
+    },
+    {
+      "id": "auto-7d57be1f4643",
+      "title": "Lou Reed to Posthumously Join Songwriters Hall of Fame",
+      "excerpt": "Laurie Anderson, Reed’s widow, will accept the award in his stead at a ceremony early next year",
+      "lede": "Laurie Anderson, Reed’s widow, will accept the award in his stead at a ceremony early next year",
+      "points": [],
+      "category": "music",
+      "source": "Pitchfork",
+      "sourceUrl": "https://pitchfork.com",
+      "url": "https://pitchfork.com/story/lou-reed-to-posthumously-join-songwriters-hall-of-fame",
+      "date": "2026-12-18T20:46:03.000Z",
+      "readTime": 2,
+      "tags": [
+        "Pitchfork",
+        "музыка"
+      ],
+      "curated": false
+    },
+    {
+      "id": "auto-aa7b64b8e50c",
+      "title": "Sound‑машина: многофункциональная модель вычислений",
+      "excerpt": "Статья о любительском проекте создания вычислительной системы, которая должна выполняться детерминированно и поразрядно одинаково на любой платформе. К настоящему времени с помощью вайб-кодинга реализованы две…",
+      "lede": "Статья о любительском проекте создания вычислительной системы, которая должна выполняться детерминированно и поразрядно одинаково на любой платформе. К настоящему времени с помощью вайб-кодинга реализованы две разновидности стековой модели вычислений на основе машины с неограниченными регистрами. Программа на Sound-машине транслируется в…",
+      "points": [],
+      "category": "tech",
+      "source": "Habr",
+      "sourceUrl": "https://habr.com",
+      "url": "https://habr.com/ru/articles/1122236",
+      "date": "2026-12-18T20:12:00.000Z",
+      "readTime": 3,
+      "tags": [
+        "Habr",
+        "технологии"
+      ],
+      "curated": false
+    },
+    {
+      "id": "auto-0108dfe20c0c",
+      "title": "Ace Combat 8: Wings of Theve launches a free demo on Steam",
+      "excerpt": "Fly before you buy.",
+      "lede": "Fly before you buy.",
+      "points": [],
+      "category": "gaming",
+      "source": "PC Gamer",
+      "sourceUrl": "https://www.pcgamer.com",
+      "url": "https://www.pcgamer.com/games/sim/ace-combat-8-wings-of-theve-launches-a-free-demo-on-steam",
+      "date": "2026-12-18T20:04:21.000Z",
+      "readTime": 2,
+      "tags": [
+        "PC Gamer",
+        "игры"
+      ],
+      "curated": false
+    },
+    {
+      "id": "auto-be5658787394",
+      "title": "Локальный инференс: sherpa‑onnx для русской речи и LiteRT‑LM против llama.cpp",
+      "excerpt": "Всем привет! Меня зовут Артем, я DS в RnD команде компании Raft. Сегодня я хотел бы рассказать о sherpa-onnx и LiteRT LM и о том, как мы внедряли эти решения в наши задачи. В частности, речь пойдёт о распознавании…",
+      "lede": "Всем привет! Меня зовут Артем, я DS в RnD команде компании Raft. Сегодня я хотел бы рассказать о sherpa-onnx и LiteRT LM и о том, как мы внедряли эти решения в наши задачи. В частности, речь пойдёт о распознавании русской речи и их обработке локально на CPU и о том, какие модели показали себя лучше. Это больше заметка, чем полноценная…",
+      "points": [],
+      "category": "hardware",
+      "source": "Habr",
+      "sourceUrl": "https://habr.com",
+      "url": "https://habr.com/ru/companies/raft/articles/1122146",
+      "date": "2026-12-18T19:59:58.000Z",
+      "readTime": 3,
+      "tags": [
+        "Habr",
+        "железо"
       ],
       "curated": false
     },
@@ -58,24 +580,6 @@
       "curated": false
     },
     {
-      "id": "auto-b78344ddff56",
-      "title": "Scarlett Johansson on Why Singing for Netflix’s ‘Ray Gunn’ Was ‘Daunting’ — Even Though It’s an Animated Movie",
-      "excerpt": "Brad Bird’s “Ray Gunn,” which is now streaming on Netflix, follows Raymond “Ray” Gunn (Sam Rockwell), a detective, and Venus Nova (Scarlett Johansson), a pop star facing a scandal that could end her career — or her. Ray…",
-      "lede": "Brad Bird’s “Ray Gunn,” which is now streaming on Netflix, follows Raymond “Ray” Gunn (Sam Rockwell), a detective, and Venus Nova (Scarlett Johansson), a pop star facing a scandal that could end her career — or her. Ray encounters a mysterious woman named Red at Merkerson’s gun shop. She comes to his rescue. Later, he […]",
-      "points": [],
-      "category": "cinema",
-      "source": "Variety",
-      "sourceUrl": "https://variety.com",
-      "url": "https://variety.com/2026/film/news/ray-gunn-scarlett-johansson-singing-1236979007",
-      "date": "2026-12-18T19:33:31.000Z",
-      "readTime": 3,
-      "tags": [
-        "Variety",
-        "кино"
-      ],
-      "curated": false
-    },
-    {
       "id": "auto-72ae0f8513c1",
       "title": "«Я — дух твоего отца, обречённый по ночам скитаться»: тизер и кадры анимационной адаптации «Гамлета» от студии авторов «Кастлвании»",
       "excerpt": "Новый взгляд на классику. <img src=\"https://leonardo.osnova.io/6008df76-2e83-5d29-a594-2d4dadf0e406/-/resize/1300/\" width=\"1280\" height=\"720\" alt />",
@@ -90,114 +594,6 @@
       "tags": [
         "DTF",
         "кино"
-      ],
-      "curated": false
-    },
-    {
-      "id": "auto-10c4771b51f1",
-      "title": "‘Scrubs’ Writer Eric Weinberg Convicted on 11 Felony Counts of Rape and Sex Assault",
-      "excerpt": "Former “Scrubs” and “Californication” writer Eric Weinberg was convicted on Friday of 11 felony counts of rape and sexual assault. The jurors acquitted him of 11 other felony charges, but convicted him of lesser…",
-      "lede": "Former “Scrubs” and “Californication” writer Eric Weinberg was convicted on Friday of 11 felony counts of rape and sexual assault. The jurors acquitted him of 11 other felony charges, but convicted him of lesser misdemeanor counts. The jury also hung on one count. As the verdict was read, Weinberg rubbed his temple with his left […]",
-      "points": [],
-      "category": "cinema",
-      "source": "Variety",
-      "sourceUrl": "https://variety.com",
-      "url": "https://variety.com/2026/tv/news/scrubs-writer-eric-weinberg-convicted-rape-1236969334",
-      "date": "2026-12-18T19:23:42.000Z",
-      "readTime": 3,
-      "tags": [
-        "Variety",
-        "кино"
-      ],
-      "curated": false
-    },
-    {
-      "id": "auto-ff866797a89e",
-      "title": "Personal data of 600k Belgians stolen in cyberattack on tax authority",
-      "excerpt": "Article URL: https://www.vrt.be/vrtnws/nl/2026/12/18/cyberaanval-fod-financien/ Comments URL: https://news.ycombinator.com/item?id=50956133 Points: 14 # Comments: 0",
-      "lede": "Article URL: https://www.vrt.be/vrtnws/nl/2026/12/18/cyberaanval-fod-financien/ Comments URL: https://news.ycombinator.com/item?id=50956133 Points: 14 # Comments: 0",
-      "points": [],
-      "category": "tech",
-      "source": "Hacker News",
-      "sourceUrl": "https://news.ycombinator.com",
-      "url": "https://www.vrt.be/vrtnws/nl/2026/12/18/cyberaanval-fod-financien",
-      "date": "2026-12-18T19:22:34.000Z",
-      "readTime": 2,
-      "tags": [
-        "HN",
-        "технологии"
-      ],
-      "curated": false
-    },
-    {
-      "id": "auto-5c5ca011cf79",
-      "title": "Токсичность как метрика. Можно ли оценить качество общения в чатах? История длиной в 6 лет",
-      "excerpt": "Можно ли получить в чате исчерпывающий ответ на свой вопрос и больше не захотеть туда писать? Искала людей, с которыми мне было бы интересно и комфортно общаться, а в итоге разработала собственный рубрикатор оценки…",
-      "lede": "Можно ли получить в чате исчерпывающий ответ на свой вопрос и больше не захотеть туда писать? Искала людей, с которыми мне было бы интересно и комфортно общаться, а в итоге разработала собственный рубрикатор оценки токсичности чата, сравнила 47 чатов по девяти параметрам, потратила на это 6 лет. На первом этапе IT-сообщества получили…",
-      "points": [],
-      "category": "gaming",
-      "source": "Habr",
-      "sourceUrl": "https://habr.com",
-      "url": "https://habr.com/ru/articles/1122176",
-      "date": "2026-12-18T19:12:36.000Z",
-      "readTime": 3,
-      "tags": [
-        "Habr",
-        "игры"
-      ],
-      "curated": false
-    },
-    {
-      "id": "auto-e71f5cd314bc",
-      "title": "’Would You Say This to Ben Affleck?’: Edward Norton on the Financiers Who Didn’t Want Olivia Wilde to Direct and Star in ‘The Invite’",
-      "excerpt": "Edward Norton has a message for anyone now claiming they believed in Olivia Wilde’s “The Invite” all along. “There are a lot of people racing to take credit for something they were really pretty savage to her about,…",
-      "lede": "Edward Norton has a message for anyone now claiming they believed in Olivia Wilde’s “The Invite” all along. “There are a lot of people racing to take credit for something they were really pretty savage to her about, quite frankly,” Norton tells Variety. The comedy, which Wilde directs and stars opposite Norton, Seth Rogen and […]",
-      "points": [],
-      "category": "cinema",
-      "source": "Variety",
-      "sourceUrl": "https://variety.com",
-      "url": "https://variety.com/2026/film/awards/edward-norton-the-invite-olivia-wilde-rounders-fight-club-1236978897",
-      "date": "2026-12-18T19:12:07.000Z",
-      "readTime": 3,
-      "tags": [
-        "Variety",
-        "кино"
-      ],
-      "curated": false
-    },
-    {
-      "id": "auto-0dc0b1f79503",
-      "title": "Эмбеддер Perplexity, у которого не было GGUF: собрал сам, запустил без PyTorch и разогнал на Radeon 890M в 11 раз",
-      "excerpt": "У новой модели эмбеддингов pplx-embed-v2-context от Perplexity не было GGUF. Ни у кого. Я сконвертировал её штатным конвертером llama.cpp, не поменяв в нём ни строчки, сверил с оригиналом до косинуса 0,9999996 и выложил…",
-      "lede": "У новой модели эмбеддингов pplx-embed-v2-context от Perplexity не было GGUF. Ни у кого. Я сконвертировал её штатным конвертером llama.cpp, не поменяв в нём ни строчки, сверил с оригиналом до косинуса 0,9999996 и выложил на Hugging Face. А потом взялся за ускорение на видеоядре и выяснил, что тормозило вовсе не оно, а JSON. В статье: чем…",
-      "points": [],
-      "category": "tech",
-      "source": "Habr",
-      "sourceUrl": "https://habr.com",
-      "url": "https://habr.com/ru/articles/1122210",
-      "date": "2026-12-18T19:10:27.000Z",
-      "readTime": 3,
-      "tags": [
-        "Habr",
-        "технологии"
-      ],
-      "curated": false
-    },
-    {
-      "id": "auto-2118d40216d1",
-      "title": "[Перевод] Собрал руками плату 10×12 мм с ПЛИС и STM32, а ПЛИС перестала прошиваться по JTAG",
-      "excerpt": "Инженер Эндрю Зоненберг решил проверить, насколько маленькую полезную плату он сможет собрать руками. Получился модуль 10,1 × 12,2 мм: ПЛИС Efinix Trion T20, микроконтроллер STM32L431 и ещё шесть микросхем в корпусах…",
-      "lede": "Инженер Эндрю Зоненберг решил проверить, насколько маленькую полезную плату он сможет собрать руками. Получился модуль 10,1 × 12,2 мм: ПЛИС Efinix Trion T20, микроконтроллер STM32L431 и ещё шесть микросхем в корпусах WLCSP, то есть почти голые кристаллы с шариками припоя, а вокруг конденсаторы и резисторы 0201. Пасту он наносил через…",
-      "points": [],
-      "category": "tech",
-      "source": "Habr",
-      "sourceUrl": "https://habr.com",
-      "url": "https://habr.com/ru/articles/1122214",
-      "date": "2026-12-18T19:09:54.000Z",
-      "readTime": 3,
-      "tags": [
-        "Habr",
-        "технологии"
       ],
       "curated": false
     },
@@ -222,8 +618,8 @@
     {
       "id": "auto-b600dea6435c",
       "title": "Vampire Survivors’ new ‘time-waster’ party spinoff is free until Sunday",
-      "excerpt": "Vampire Survivors developer Poncle's next title is Vampire Party, a party game with a retro style where you throw rocks at your opponents. It's out now on Steam, and you can get it for free until December 18th at 11AM…",
-      "lede": "Vampire Survivors developer Poncle's next title is Vampire Party, a party game with a retro style where you throw rocks at your opponents. It's out now on Steam, and you can get it for free until December 18th at 11AM ET. After that, it will cost $1.99. Vampire Party seems to be inspired by Nintendo […]",
+      "excerpt": "Vampire Survivors developer Poncle's next title is Vampire Party, a party game with a retro style where you throw rocks at your opponents. It's out now on Steam, and you can get it for free until December 20th at 11AM…",
+      "lede": "Vampire Survivors developer Poncle's next title is Vampire Party, a party game with a retro style where you throw rocks at your opponents. It's out now on Steam, and you can get it for free until December 20th at 11AM ET. After that, it will cost $1.99. Vampire Party seems to be inspired by Nintendo […]",
       "points": [],
       "category": "gaming",
       "source": "The Verge",
@@ -256,114 +652,6 @@
       "curated": false
     },
     {
-      "id": "auto-13bf3a48147e",
-      "title": "AFA Founders Kenan Thompson, John Ryan Jr. Launch Talent Management Company, Sign ‘All That’ Alum Alisa Reyes (EXCLUSIVE)",
-      "excerpt": "Artists for Artists (AFA) founders Kenan Thompson and John Ryan Jr. are launching a new talent management company dubbed AFA Clients, Variety has learned exclusively. The move brings AFA beyond production into talent…",
-      "lede": "Artists for Artists (AFA) founders Kenan Thompson and John Ryan Jr. are launching a new talent management company dubbed AFA Clients, Variety has learned exclusively. The move brings AFA beyond production into talent representation. The company will focus on creating new opportunities for its clients while championing an artist-first…",
-      "points": [],
-      "category": "cinema",
-      "source": "Variety",
-      "sourceUrl": "https://variety.com",
-      "url": "https://variety.com/2026/tv/news/afa-kenan-thompson-john-ryan-talent-management-alisa-reyes-1236978986",
-      "date": "2026-12-18T19:00:00.000Z",
-      "readTime": 3,
-      "tags": [
-        "Variety",
-        "кино"
-      ],
-      "curated": false
-    },
-    {
-      "id": "auto-26d24a29ce4a",
-      "title": "Google выпустила Gemini Helium",
-      "excerpt": "Google представила Gemini Helium. Новая, быстрая и относительно дешевая модель для повседневной работы с большим количеством запросов. Лучше всего походит для разработки, автоматизации процессов и многошаговых задач.…",
-      "lede": "Google представила Gemini Helium. Новая, быстрая и относительно дешевая модель для повседневной работы с большим количеством запросов. Лучше всего походит для разработки, автоматизации процессов и многошаговых задач. Читать далее",
-      "points": [],
-      "category": "tech",
-      "source": "Habr",
-      "sourceUrl": "https://habr.com",
-      "url": "https://habr.com/ru/companies/bothub/articles/1122206",
-      "date": "2026-12-18T18:56:45.000Z",
-      "readTime": 3,
-      "tags": [
-        "Habr",
-        "технологии"
-      ],
-      "curated": false
-    },
-    {
-      "id": "auto-aa602a6565d9",
-      "title": "Первое нормальное исследование найма, зарплат, влияния ИИ и перспектив IT-отрасли в России и мире",
-      "excerpt": "Многие из нас в текущей ситуации испытывают беспокойство. Уважаемые доны в последнее время опубликовали ряд статей на Хабре, и массу комментариев, посвященных судьбе IT-индустрии в целом, и специалистов в частности. Но…",
-      "lede": "Многие из нас в текущей ситуации испытывают беспокойство. Уважаемые доны в последнее время опубликовали ряд статей на Хабре, и массу комментариев, посвященных судьбе IT-индустрии в целом, и специалистов в частности. Но практически все эти статьи или глубоко эмоциональны, или опирались на узкий корпус фактов: один два показателя, на…",
-      "points": [],
-      "category": "tech",
-      "source": "Habr",
-      "sourceUrl": "https://habr.com",
-      "url": "https://habr.com/ru/articles/1122204",
-      "date": "2026-12-18T18:56:08.000Z",
-      "readTime": 3,
-      "tags": [
-        "Habr",
-        "технологии"
-      ],
-      "curated": false
-    },
-    {
-      "id": "auto-30319716768f",
-      "title": "Lily Collins Pulled Out of ‘Emily in Paris’ Event Over JD Vance’s Attendance",
-      "excerpt": "Lily Collins pulled out of an “Emily in Paris” reception at the French ambassador’s residence in Washington last week after learning that Vice President JD Vance would be attending, Variety has confirmed. According to…",
-      "lede": "Lily Collins pulled out of an “Emily in Paris” reception at the French ambassador’s residence in Washington last week after learning that Vice President JD Vance would be attending, Variety has confirmed. According to Vanity Fair, Vance, an outspoken fan of the Netflix series, was not initially invited to the event but his team reached…",
-      "points": [],
-      "category": "gaming",
-      "source": "Variety",
-      "sourceUrl": "https://variety.com",
-      "url": "https://variety.com/2026/tv/news/lily-collins-emily-in-paris-jd-vance-1236979016",
-      "date": "2026-12-18T18:48:54.000Z",
-      "readTime": 3,
-      "tags": [
-        "Variety",
-        "игры"
-      ],
-      "curated": false
-    },
-    {
-      "id": "auto-51ee449fa4ff",
-      "title": "M 7.1 – East of Hokkaido, Japan",
-      "excerpt": "Article URL: https://earthquake.usgs.gov/earthquakes/eventpage/us7000u727/executive Comments URL: https://news.ycombinator.com/item?id=50955630 Points: 65 # Comments: 10",
-      "lede": "Article URL: https://earthquake.usgs.gov/earthquakes/eventpage/us7000u727/executive Comments URL: https://news.ycombinator.com/item?id=50955630 Points: 65 # Comments: 10",
-      "points": [],
-      "category": "tech",
-      "source": "Hacker News",
-      "sourceUrl": "https://news.ycombinator.com",
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u727/executive",
-      "date": "2026-12-18T18:48:12.000Z",
-      "readTime": 2,
-      "tags": [
-        "HN",
-        "технологии"
-      ],
-      "curated": false
-    },
-    {
-      "id": "auto-192cd6f6f93c",
-      "title": "Удалил одну строку из патча Gemini Helium и сломал поиск. Все 64 теста прошли",
-      "excerpt": "Я попросил Gemini Helium исправить баг в поиске на React. Патч прошёл все 64 теста. Я удалил из него строку, которая очищает список, и снова прошли все 64. Я перебрал 48 комбинаций ответов и каждый раз менял запрос,…",
-      "lede": "Я попросил Gemini Helium исправить баг в поиске на React. Патч прошёл все 64 теста. Я удалил из него строку, которая очищает список, и снова прошли все 64. Я перебрал 48 комбинаций ответов и каждый раз менял запрос, пока список был пуст. В 65-м тесте я сначала дождался, пока в подсказках появится Можайск, и только потом дописал «москва».…",
-      "points": [],
-      "category": "gaming",
-      "source": "Habr",
-      "sourceUrl": "https://habr.com",
-      "url": "https://habr.com/ru/articles/1122196",
-      "date": "2026-12-18T18:47:13.000Z",
-      "readTime": 3,
-      "tags": [
-        "Habr",
-        "игры"
-      ],
-      "curated": false
-    },
-    {
       "id": "auto-c9cfa798a74d",
       "title": "QEMU 11.2 Released with ARM, RISC-V, PowerPC, and x86 Emulation Improvements",
       "excerpt": "QEMU 11.2 open-source virtualization software is now available for download with ARM, RISC-V, PowerPC, HPPA, Hexagon, and x86 emulation improvements. The post QEMU 11.2 Released with ARM, RISC-V, PowerPC, and x86…",
@@ -378,96 +666,6 @@
       "tags": [
         "9to5Linux",
         "дистрибутивы"
-      ],
-      "curated": false
-    },
-    {
-      "id": "auto-87325173affb",
-      "title": "‘The Gilded Age’ Helped Open TV Viewers’ Minds to the 1880s. Now the Era Has Never Been More Popular",
-      "excerpt": "HBO Sunday nights set the standard of prestige TV. The residents of that time slot have delivered audiences some of the most stunning twists in history, but the fabled spot on the schedule is delivering something else…",
-      "lede": "HBO Sunday nights set the standard of prestige TV. The residents of that time slot have delivered audiences some of the most stunning twists in history, but the fabled spot on the schedule is delivering something else this winter: a history lesson. When “The Gilded Age” and its golden accents of privilege and progress first […]",
-      "points": [],
-      "category": "cinema",
-      "source": "Variety",
-      "sourceUrl": "https://variety.com",
-      "url": "https://variety.com/2026/tv/news/the-gilded-age-1880s-tv-shows-east-of-eden-1236972920",
-      "date": "2026-12-18T18:35:00.000Z",
-      "readTime": 3,
-      "tags": [
-        "Variety",
-        "кино"
-      ],
-      "curated": false
-    },
-    {
-      "id": "auto-b990067db2fa",
-      "title": "Ranking the MCU: Every Marvel Studios Movie and Show, From Worst to Best",
-      "excerpt": "SPOILER ALERT: This list contains spoilers for every MCU movie and TV show, but “Avengers: Doomsday” remains spoiler-free. After 39 films, 19 shows and three TV specials, “Doomsday” has hit the MCU – and its biggest…",
-      "lede": "SPOILER ALERT: This list contains spoilers for every MCU movie and TV show, but “Avengers: Doomsday” remains spoiler-free. After 39 films, 19 shows and three TV specials, “Doomsday” has hit the MCU – and its biggest star is back. Robert Downey Jr. founded the epic, sprawling Marvel Cinematic Universe back in 2008 as Iron Man, […]",
-      "points": [],
-      "category": "cinema",
-      "source": "Variety",
-      "sourceUrl": "https://variety.com",
-      "url": "https://variety.com/lists/marvel-movies-best-worst",
-      "date": "2026-12-18T18:32:23.000Z",
-      "readTime": 3,
-      "tags": [
-        "Variety",
-        "кино"
-      ],
-      "curated": false
-    },
-    {
-      "id": "auto-79f9ae1bf403",
-      "title": "DHS Software Used to Find Noncitizen Voters Had a 22% False Positive Rate",
-      "excerpt": "Article URL: https://www.techdirt.com/2026/12/18/dhs-software-used-to-find-noncitizen-voters-had-a-22-false-positive-rate/ Comments URL: https://news.ycombinator.com/item?id=50955266 Points: 22 # Comments: 1",
-      "lede": "Article URL: https://www.techdirt.com/2026/12/18/dhs-software-used-to-find-noncitizen-voters-had-a-22-false-positive-rate/ Comments URL: https://news.ycombinator.com/item?id=50955266 Points: 22 # Comments: 1",
-      "points": [],
-      "category": "tech",
-      "source": "Hacker News",
-      "sourceUrl": "https://news.ycombinator.com",
-      "url": "https://www.techdirt.com/2026/12/18/dhs-software-used-to-find-noncitizen-voters-had-a-22-false-positive-rate",
-      "date": "2026-12-18T18:23:29.000Z",
-      "readTime": 2,
-      "tags": [
-        "HN",
-        "технологии"
-      ],
-      "curated": false
-    },
-    {
-      "id": "auto-92642746f4c0",
-      "title": "British tax agency was hacked and never told 8.5M people their data was stolen",
-      "excerpt": "Article URL: https://therecord.media/british-tax-agency-hacked-and-never-told-victims Comments URL: https://news.ycombinator.com/item?id=50955223 Points: 78 # Comments: 12",
-      "lede": "Article URL: https://therecord.media/british-tax-agency-hacked-and-never-told-victims Comments URL: https://news.ycombinator.com/item?id=50955223 Points: 78 # Comments: 12",
-      "points": [],
-      "category": "tech",
-      "source": "Hacker News",
-      "sourceUrl": "https://news.ycombinator.com",
-      "url": "https://therecord.media/british-tax-agency-hacked-and-never-told-victims",
-      "date": "2026-12-18T18:20:59.000Z",
-      "readTime": 2,
-      "tags": [
-        "HN",
-        "технологии"
-      ],
-      "curated": false
-    },
-    {
-      "id": "auto-056f282c45ab",
-      "title": "Major US retailers pull AI chatbot toys after troubling consumer tests",
-      "excerpt": "Article URL: https://apnews.com/article/toys-artificial-intelligence-chatbots-amazon-walmart-136f07eec327f3bedce3e30873ad2bfc Comments URL: https://news.ycombinator.com/item?id=50955160 Points: 35 # Comments: 10",
-      "lede": "Article URL: https://apnews.com/article/toys-artificial-intelligence-chatbots-amazon-walmart-136f07eec327f3bedce3e30873ad2bfc Comments URL: https://news.ycombinator.com/item?id=50955160 Points: 35 # Comments: 10",
-      "points": [],
-      "category": "hardware",
-      "source": "Hacker News",
-      "sourceUrl": "https://news.ycombinator.com",
-      "url": "https://apnews.com/article/toys-artificial-intelligence-chatbots-amazon-walmart-136f07eec327f3bedce3e30873ad2bfc",
-      "date": "2026-12-18T18:16:57.000Z",
-      "readTime": 2,
-      "tags": [
-        "HN",
-        "железо"
       ],
       "curated": false
     },
@@ -503,42 +701,6 @@
       "readTime": 2,
       "tags": [
         "PC Gamer",
-        "технологии"
-      ],
-      "curated": false
-    },
-    {
-      "id": "auto-4a96f2ab217a",
-      "title": "Anna's Archive Torrent Swarm Triage",
-      "excerpt": "Article URL: https://project-elyx.github.io/ATor/ Comments URL: https://news.ycombinator.com/item?id=50955002 Points: 336 # Comments: 126",
-      "lede": "Article URL: https://project-elyx.github.io/ATor/ Comments URL: https://news.ycombinator.com/item?id=50955002 Points: 336 # Comments: 126",
-      "points": [],
-      "category": "tech",
-      "source": "Hacker News",
-      "sourceUrl": "https://news.ycombinator.com",
-      "url": "https://project-elyx.github.io/ATor",
-      "date": "2026-12-18T18:06:01.000Z",
-      "readTime": 2,
-      "tags": [
-        "HN",
-        "технологии"
-      ],
-      "curated": false
-    },
-    {
-      "id": "auto-54092eafef1c",
-      "title": "Swarmholler: Search Anna's Archive and other book and paper catalogs offline",
-      "excerpt": "\"Swarmholler is a local search engine for books and papers. It builds SQLite indexes from Anna’s Archive database dumps and other catalogs. You can search them offline from a browser or terminal. When you pick a file,…",
-      "lede": "\"Swarmholler is a local search engine for books and papers. It builds SQLite indexes from Anna’s Archive database dumps and other catalogs. You can search them offline from a browser or terminal. When you pick a file, Swarmholler can look up which torrent contains it, fetch the pieces it needs, and check the result against the catalog…",
-      "points": [],
-      "category": "tech",
-      "source": "Hacker News",
-      "sourceUrl": "https://news.ycombinator.com",
-      "url": "https://github.com/emberian/swarmholler",
-      "date": "2026-12-18T18:04:36.000Z",
-      "readTime": 3,
-      "tags": [
-        "HN",
         "технологии"
       ],
       "curated": false
@@ -616,24 +778,6 @@
       "curated": false
     },
     {
-      "id": "auto-5d5ee3579b69",
-      "title": "The producer behind Cregger's Resident Evil film and the distributor of Exit 8 are joining forces with Red Barrels for an Outlast film",
-      "excerpt": "I hope The Groom makes an appearance.",
-      "lede": "I hope The Groom makes an appearance.",
-      "points": [],
-      "category": "cinema",
-      "source": "PC Gamer",
-      "sourceUrl": "https://www.pcgamer.com",
-      "url": "https://www.pcgamer.com/movies-tv/the-producer-behind-creggers-resident-evil-film-and-the-distributor-of-exit-8-are-joining-forces-with-red-barrels-for-an-outlast-film",
-      "date": "2026-12-18T17:01:25.000Z",
-      "readTime": 2,
-      "tags": [
-        "PC Gamer",
-        "кино"
-      ],
-      "curated": false
-    },
-    {
       "id": "auto-b30139eae7e7",
       "title": "Hooded Horse release new trailer for long-awaited space RTS Falling Frontier, with the devs now working on a demo after a \"huge and productive\" 2026",
       "excerpt": "Of all the many strategy games massing in the gravity well of publishers Hooded Horse, Falling Frontier is the most alluring… and the most frustrating, because it's been six years since Australian developer Stutter Fox…",
@@ -666,24 +810,6 @@
       "tags": [
         "DTF",
         "кино"
-      ],
-      "curated": false
-    },
-    {
-      "id": "auto-dca20e199088",
-      "title": "Queen's Domain, 2026's best metroidvania, has sold half a million copies",
-      "excerpt": "\"Thank you so much for all the support!\"",
-      "lede": "\"Thank you so much for all the support!\"",
-      "points": [],
-      "category": "gaming",
-      "source": "PC Gamer",
-      "sourceUrl": "https://www.pcgamer.com",
-      "url": "https://www.pcgamer.com/games/rpg/queens-domain-2026s-best-metroidvania-has-sold-half-a-million-copies",
-      "date": "2026-12-18T16:11:57.000Z",
-      "readTime": 2,
-      "tags": [
-        "PC Gamer",
-        "игры"
       ],
       "curated": false
     },
@@ -738,24 +864,6 @@
       "tags": [
         "KDE",
         "рабочий стол"
-      ],
-      "curated": false
-    },
-    {
-      "id": "auto-94e6da76c3cb",
-      "title": "A First Light sequel is in the works, and IO Interactive is making it",
-      "excerpt": "Announcement arrives after speculation that Amazon might take over the series.",
-      "lede": "Announcement arrives after speculation that Amazon might take over the series.",
-      "points": [],
-      "category": "gaming",
-      "source": "PC Gamer",
-      "sourceUrl": "https://www.pcgamer.com",
-      "url": "https://www.pcgamer.com/games/action/a-first-light-sequel-is-in-the-works-and-io-interactive-is-making-it",
-      "date": "2026-12-18T15:34:33.000Z",
-      "readTime": 2,
-      "tags": [
-        "PC Gamer",
-        "игры"
       ],
       "curated": false
     },
@@ -958,24 +1066,6 @@
       "curated": false
     },
     {
-      "id": "auto-1ad46f1099ea",
-      "title": "The first live-action Zelda movie footage is coming next week",
-      "excerpt": "Nintendo has one big reveal in store for 2026. This morning the company announced that it's holding a Nintendo Direct presentation next week, and this one will be focused entirely on the live-action Legend of Zelda…",
-      "lede": "Nintendo has one big reveal in store for 2026. This morning the company announced that it's holding a Nintendo Direct presentation next week, and this one will be focused entirely on the live-action Legend of Zelda movie. The company says that the stream \"will feature footage from the film, giving a first look at the […]",
-      "points": [],
-      "category": "gaming",
-      "source": "The Verge",
-      "sourceUrl": "https://www.theverge.com",
-      "url": "https://www.theverge.com/games/1059045/legend-of-zelda-movie-trailer-date",
-      "date": "2026-12-18T14:21:39.000Z",
-      "readTime": 3,
-      "tags": [
-        "The Verge",
-        "игры"
-      ],
-      "curated": false
-    },
-    {
       "id": "auto-5b1777f01e1d",
       "title": "Аарон Тейлор-Джонсон учился бегать на четвереньках и шесть недель не разговаривал ради роли в «Оборотне»",
       "excerpt": "Актёр также наблюдал за настоящими волками в заповеднике. <img src=\"https://leonardo.osnova.io/80b6cfc5-52e5-5ee8-8362-2748880159c4/-/resize/1300/\" width=\"1280\" height=\"900\" alt />",
@@ -990,42 +1080,6 @@
       "tags": [
         "DTF",
         "кино"
-      ],
-      "curated": false
-    },
-    {
-      "id": "auto-f042f2edd679",
-      "title": "Security updates for Friday",
-      "excerpt": "Security updates have been issued by <b>AlmaLinux</b> (cockpit-appstream, freerdp, grafana, kernel, mariadb-devel:10.3, nodejs22, nodejs24, nodejs:22, perl-libwww-perl:6.34, postgresql-odbc, redis:6, and redis:7),…",
-      "lede": "Security updates have been issued by <b>AlmaLinux</b> (cockpit-appstream, freerdp, grafana, kernel, mariadb-devel:10.3, nodejs22, nodejs24, nodejs:22, perl-libwww-perl:6.34, postgresql-odbc, redis:6, and redis:7), <b>Debian</b> (dropbear, libtomcrypt, php8.2, and php8.4), <b>Fedora</b> (certbot, expat, perl-Error, php, php-getid3,…",
-      "points": [],
-      "category": "gaming",
-      "source": "LWN.net",
-      "sourceUrl": "https://lwn.net",
-      "url": "https://lwn.net/Articles/1115133",
-      "date": "2026-12-18T14:20:01.000Z",
-      "readTime": 3,
-      "tags": [
-        "LWN",
-        "игры"
-      ],
-      "curated": false
-    },
-    {
-      "id": "auto-f32d97a58e60",
-      "title": "Leaked specs reveal a better processor and battery life for the Google Pixel 11a",
-      "excerpt": "An Australian electronics retailer appears to have leaked details about Google's next midrange Pixel phone. A Redditor snapped a photo of a display at a JB Hi-Fi store detailing the improvements coming to the Pixel 11A…",
-      "lede": "An Australian electronics retailer appears to have leaked details about Google's next midrange Pixel phone. A Redditor snapped a photo of a display at a JB Hi-Fi store detailing the improvements coming to the Pixel 11A before Google has officially announced it, as spotted by Android Authority. The most notable upgrade is that the 11A […]",
-      "points": [],
-      "category": "tech",
-      "source": "The Verge",
-      "sourceUrl": "https://www.theverge.com",
-      "url": "https://www.theverge.com/tech/1059042/google-pixel-11a-tensor-g6-processor-battery-life-leak",
-      "date": "2026-12-18T14:18:28.000Z",
-      "readTime": 3,
-      "tags": [
-        "The Verge",
-        "технологии"
       ],
       "curated": false
     },
@@ -1066,42 +1120,6 @@
       "curated": false
     },
     {
-      "id": "auto-600588e57139",
-      "title": "Every female Like A Dragon player ditching the series would be fine as long as plenty of blokes stick around, RGG studio head says for reasons I can't fathom",
-      "excerpt": "'That's no way he's actually said that, right? It has to be a mistranslation.' That's been my immediate reaction to a couple of things that Masayoshi Yokoyama, head of Like A Dragon makers RGG Studio, is reported to…",
-      "lede": "'That's no way he's actually said that, right? It has to be a mistranslation.' That's been my immediate reaction to a couple of things that Masayoshi Yokoyama, head of Like A Dragon makers RGG Studio, is reported to have said this year. Sayings such as how he didn't intend the studio's recent casting choices to \"take the spotlight and…",
-      "points": [],
-      "category": "gaming",
-      "source": "Rock Paper Shotgun",
-      "sourceUrl": "https://www.rockpapershotgun.com",
-      "url": "https://www.rockpapershotgun.com/every-female-like-a-dragon-player-ditching-the-series-would-be-fine-as-long-as-plenty-of-blokes-stick-around-rgg-studio-head-says-for-reasons-i-cant-fathom",
-      "date": "2026-12-18T14:00:00.000Z",
-      "readTime": 3,
-      "tags": [
-        "RPS",
-        "игры"
-      ],
-      "curated": false
-    },
-    {
-      "id": "auto-33d54d62b180",
-      "title": "Silksong’s first expansion feels like a grand pirate adventure",
-      "excerpt": "Hollow Knight: Silksong was already a vast game before its new, free Sea of Sorrow expansion was released last week. With Silksong, developer Team Cherry constructed an intricately crafted world using color, sound,…",
-      "lede": "Hollow Knight: Silksong was already a vast game before its new, free Sea of Sorrow expansion was released last week. With Silksong, developer Team Cherry constructed an intricately crafted world using color, sound, platforming, and combat. Each area felt distinct from the rest, whether it was a town covered in bells or a gross green […]",
-      "points": [],
-      "category": "gaming",
-      "source": "The Verge",
-      "sourceUrl": "https://www.theverge.com",
-      "url": "https://www.theverge.com/games/1058487/hollow-knight-silksong-sea-of-sorrow-review",
-      "date": "2026-12-18T14:00:00.000Z",
-      "readTime": 3,
-      "tags": [
-        "The Verge",
-        "игры"
-      ],
-      "curated": false
-    },
-    {
       "id": "auto-1ad850179c6f",
       "title": "ARM64 BTI Being Re-Enabled For Linux 7.5, Cleanups From \"Ongoing AI Onslaught\"",
       "excerpt": "In advance of the Linux 7.5 merge window expected to open next week, all of the ARM64 architectural changes have already been mailed out to Linus Torvalds to prepare for this next kernel version...",
@@ -1134,24 +1152,6 @@
       "tags": [
         "9to5Linux",
         "дистрибутивы"
-      ],
-      "curated": false
-    },
-    {
-      "id": "auto-a2a229c35c68",
-      "title": "Sex Pistols Cancel Tour After Steve Jones’ Hospitalization",
-      "excerpt": "Having announced their final shows would go ahead, the band now says the guitarist needs more recovery time",
-      "lede": "Having announced their final shows would go ahead, the band now says the guitarist needs more recovery time",
-      "points": [],
-      "category": "music",
-      "source": "Pitchfork",
-      "sourceUrl": "https://pitchfork.com",
-      "url": "https://pitchfork.com/story/sex-pistols-cancel-tour-after-steve-jones-hospitalization",
-      "date": "2026-12-18T12:53:11.000Z",
-      "readTime": 2,
-      "tags": [
-        "Pitchfork",
-        "музыка"
       ],
       "curated": false
     },
