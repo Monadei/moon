@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-19T21:30:10.319Z",
+  "updatedAt": "2026-12-20T05:21:18.438Z",
   "generatedBy": "rss",
   "sources": [
     "Phoronix",
@@ -22,16 +22,52 @@
   ],
   "items": [
     {
-      "id": "auto-c6fabd853b71",
-      "title": "Однобитный ЦАП из SPI-трансивера на STM32",
-      "excerpt": "В этом тексте я показал как сделать однобитный ЦАП из SPI на STM32. Это полезный трюк, который может кому-нибудь пригодится. У меня есть PCB JZ-F407VET6 c микроконтроллером STM32F407VE. Буду делать эксперименты на ней.…",
-      "lede": "В этом тексте я показал как сделать однобитный ЦАП из SPI на STM32. Это полезный трюк, который может кому-нибудь пригодится. У меня есть PCB JZ-F407VET6 c микроконтроллером STM32F407VE. Буду делать эксперименты на ней. Читать далее",
+      "id": "auto-fdb55ef7ba8d",
+      "title": "Timothée Chalamet’s ‘SNL’ Monologue Crashed by Michael B. Jordan, Tina Fey and Jason Momoa; ‘Dune’ Star Recaps Getting ‘Feelings Hurt at The Oscars’",
+      "excerpt": "Timothée Chalamet opened the last “SNL” of 2026 by reliving his greatest hits of the year amid cameos from Michael B. Jordan, Tina Fey and Jason Momoa. “This is my fourth time hosting ‘SNL,’ and man, so much has…",
+      "lede": "Timothée Chalamet opened the last “SNL” of 2026 by reliving his greatest hits of the year amid cameos from Michael B. Jordan, Tina Fey and Jason Momoa. “This is my fourth time hosting ‘SNL,’ and man, so much has happened since the last time I was here,” Chalamet said from the Studio 8H stage. “But […]",
+      "points": [],
+      "category": "cinema",
+      "source": "Variety",
+      "sourceUrl": "https://variety.com",
+      "url": "https://variety.com/2026/tv/news/timothee-chalamets-snl-monologue-michael-b-jordan-tina-fey-1236980439",
+      "date": "2026-12-20T05:12:52.000Z",
+      "readTime": 3,
+      "tags": [
+        "Variety",
+        "кино"
+      ],
+      "curated": false
+    },
+    {
+      "id": "auto-baa628b6afa6",
+      "title": "Убрал из топа новинок GitHub проекты с ИИ-тегами. Ответ на главный вопрос — 42%",
+      "excerpt": "ИИИИИИИИИИИИИИ. Понимаю, что вы от него устали, особенно под Новый год. Но давайте перед концом года выясним, насколько всё плохо на GitHub. И плохо ли вообще. Я взял 5 542 самых популярных репозитория, созданных в 2026…",
+      "lede": "ИИИИИИИИИИИИИИ. Понимаю, что вы от него устали, особенно под Новый год. Но давайте перед концом года выясним, насколько всё плохо на GitHub. И плохо ли вообще. Я взял 5 542 самых популярных репозитория, созданных в 2026 году, и убрал все, у которых есть хотя бы один из 40 тегов про ИИ. Осталось 3 527 проектов. Сколько из них всё равно…",
+      "points": [],
+      "category": "cinema",
+      "source": "Habr",
+      "sourceUrl": "https://habr.com",
+      "url": "https://habr.com/ru/articles/1122516",
+      "date": "2026-12-20T05:12:15.000Z",
+      "readTime": 3,
+      "tags": [
+        "Habr",
+        "кино"
+      ],
+      "curated": false
+    },
+    {
+      "id": "auto-8a37a93ec5c2",
+      "title": "Восстановление ТВ-бокса на Amlogic S905X: из полного кирпича до Armbian",
+      "excerpt": "Всех приветствую. В этой статье я поделюсь своим опытом восстановления окирпиченной ТВ-приставки Eltex NV-711-Wac: от стертых загрузочных разделов, до работающего домашнего сервера на Armbian. Мне понадобился USB-TTL…",
+      "lede": "Всех приветствую. В этой статье я поделюсь своим опытом восстановления окирпиченной ТВ-приставки Eltex NV-711-Wac: от стертых загрузочных разделов, до работающего домашнего сервера на Armbian. Мне понадобился USB-TTL переходник (подошел на чипе CH430) и компьютер с Amlogic USB Burning Tool. Читать далее",
       "points": [],
       "category": "tech",
       "source": "Habr",
       "sourceUrl": "https://habr.com",
-      "url": "https://habr.com/ru/articles/1122492",
-      "date": "2026-12-19T21:25:24.000Z",
+      "url": "https://habr.com/ru/articles/1122556",
+      "date": "2026-12-20T04:54:11.000Z",
       "readTime": 3,
       "tags": [
         "Habr",
@@ -40,16 +76,52 @@
       "curated": false
     },
     {
-      "id": "auto-cd3725db19cc",
-      "title": "Что же там с биткоином: атакуем Taproot-ключи с нуля",
-      "excerpt": "11 декабря 2026 года мне попалась весьма интересная научная работа, посвящённая проблемам генерации цифровых подписей в различных криптографических системах. В частности, авторы исследовали реальные транзакции в…",
-      "lede": "11 декабря 2026 года мне попалась весьма интересная научная работа, посвящённая проблемам генерации цифровых подписей в различных криптографических системах. В частности, авторы исследовали реальные транзакции в блокчейне Bitcoin и последствия ошибок, допущенных разработчиками Ledger при реализации криптографических алгоритмов в своих…",
+      "id": "auto-6042d69c36c0",
+      "title": "Pete Davidson Returns to ‘SNL’ as Howard Lutnick, Mocks Trump: ‘Once the Epstein Files Are Released, His Privates Will Be Public’",
+      "excerpt": "Pete Davidson has returned to Studio 8H. During the cold open of the Dec. 19 episode of “Saturday Night Live,” Davidson played United States Secretary of Commerce Howard Lutnick during Dec. 17’s Senate Banking Committee…",
+      "lede": "Pete Davidson has returned to Studio 8H. During the cold open of the Dec. 19 episode of “Saturday Night Live,” Davidson played United States Secretary of Commerce Howard Lutnick during Dec. 17’s Senate Banking Committee hearing discussing Jensen Huang and Nvidia. “I am Howard Lutnick, secretary of commerce, former CEO of Cantor…",
+      "points": [],
+      "category": "hardware",
+      "source": "Variety",
+      "sourceUrl": "https://variety.com",
+      "url": "https://variety.com/2026/tv/news/pete-davidson-snl-howard-lutnick-mocks-trump-1236980437",
+      "date": "2026-12-20T04:53:38.000Z",
+      "readTime": 3,
+      "tags": [
+        "Variety",
+        "железо"
+      ],
+      "curated": false
+    },
+    {
+      "id": "auto-425392db9537",
+      "title": "‘Dan Da Dan’ Heads to Theaters With ‘Zuma Arc’ Movie in 2028, Sets July Launch for Season 3",
+      "excerpt": "Hit occult anime “Dan Da Dan” is getting its first standalone feature film, an adaptation of the manga’s fan-favorite “Zuma Arc,” which will reach theaters in 2028. Season 3 of the TV series will start airing in July…",
+      "lede": "Hit occult anime “Dan Da Dan” is getting its first standalone feature film, an adaptation of the manga’s fan-favorite “Zuma Arc,” which will reach theaters in 2028. Season 3 of the TV series will start airing in July 2027. Both projects were unveiled at Jump Festa 2027, where the production also confirmed that Science Saru, […]",
+      "points": [],
+      "category": "gaming",
+      "source": "Variety",
+      "sourceUrl": "https://variety.com",
+      "url": "https://variety.com/2026/film/news/dan-da-dan-zuma-arc-movie-2028-season-3-july-2027-1236979000",
+      "date": "2026-12-20T04:40:00.000Z",
+      "readTime": 3,
+      "tags": [
+        "Variety",
+        "игры"
+      ],
+      "curated": false
+    },
+    {
+      "id": "auto-793e7c15c6cc",
+      "title": "Релиз стабильной версии systemd 263",
+      "excerpt": "В декабре 2026 года состоялся релиз стабильной версии подсистемы инициализации и управления службами в Linux systemd 263 . Среди примечательных нововведений — добавление брокера псевдотерминалов (pseudo-TTY broker),…",
+      "lede": "В декабре 2026 года состоялся релиз стабильной версии подсистемы инициализации и управления службами в Linux systemd 263 . Среди примечательных нововведений — добавление брокера псевдотерминалов (pseudo-TTY broker), возможность ограничивать отображение пунктов меню загрузки с помощью профилей UKI в systemd-boot, новые поставщики метрик…",
       "points": [],
       "category": "tech",
       "source": "Habr",
       "sourceUrl": "https://habr.com",
-      "url": "https://habr.com/ru/articles/1122500",
-      "date": "2026-12-19T21:17:00.000Z",
+      "url": "https://habr.com/ru/articles/1122410",
+      "date": "2026-12-20T04:37:29.000Z",
       "readTime": 3,
       "tags": [
         "Habr",
@@ -58,20 +130,398 @@
       "curated": false
     },
     {
-      "id": "auto-326a37176b26",
-      "title": "Почему в real‑time face swap лицо «плавает» и как я это чинил",
-      "excerpt": "Я сделал бесплатную программу для Windows, которая в реальном времени меняет лицо на веб‑камере и отдаёт картинку в OBS Virtual Camera. Дальше её можно выбрать как обычную камеру в OBS, Discord, Telegram или Zoom. Сама…",
-      "lede": "Я сделал бесплатную программу для Windows, которая в реальном времени меняет лицо на веб‑камере и отдаёт картинку в OBS Virtual Camera. Дальше её можно выбрать как обычную камеру в OBS, Discord, Telegram или Zoom. Сама замена лица — давно решённая задача. Готовых программ много: Deep‑Live‑Cam, FaceFusion, DeepFaceLive, и почти все они…",
+      "id": "auto-a7e35e71c63e",
+      "title": "Вышло обновление свободного проекта для создания музыкальных миксов Mixxx 2.5.7",
+      "excerpt": "В декабре 2026 года состоялся релиз свободного мультиплатформенного проекта для создания музыкальных миксов Mixxx 2.5.7. Это решение для сведения музыкальных композиций в живые DJ‑миксы, которое является бесплатным…",
+      "lede": "В декабре 2026 года состоялся релиз свободного мультиплатформенного проекта для создания музыкальных миксов Mixxx 2.5.7. Это решение для сведения музыкальных композиций в живые DJ‑миксы, которое является бесплатным аналогом Rekordbox и Serato. Исходный код проекта написан на C++ и JavaScript и опубликован на GitHub под лицензией General…",
       "points": [],
       "category": "music",
       "source": "Habr",
       "sourceUrl": "https://habr.com",
-      "url": "https://habr.com/ru/articles/1122494",
-      "date": "2026-12-19T20:57:26.000Z",
+      "url": "https://habr.com/ru/articles/1122416",
+      "date": "2026-12-20T04:23:06.000Z",
       "readTime": 3,
       "tags": [
         "Habr",
         "музыка"
+      ],
+      "curated": false
+    },
+    {
+      "id": "auto-9aed9d86ba87",
+      "title": "[Перевод] Учителя велели снова писать от руки, и я построил плоттер, который пишет моим почерком",
+      "excerpt": "Daniel Yordanov построил перьевой плоттер, который пишет на бумаге почерком своего создателя. Шрифтов в нём нет: нейросеть учится движениям пера, записанным с графического планшета, и каждый раз выводит буквы немного…",
+      "lede": "Daniel Yordanov построил перьевой плоттер, который пишет на бумаге почерком своего создателя. Шрифтов в нём нет: нейросеть учится движениям пера, записанным с графического планшета, и каждый раз выводит буквы немного по-разному. Вторая сеть перечитывает каждую строку, и если прочитанное не совпало с заданным текстом, строка рисуется…",
+      "points": [],
+      "category": "tech",
+      "source": "Habr",
+      "sourceUrl": "https://habr.com",
+      "url": "https://habr.com/ru/articles/1122554",
+      "date": "2026-12-20T04:13:31.000Z",
+      "readTime": 3,
+      "tags": [
+        "Habr",
+        "технологии"
+      ],
+      "curated": false
+    },
+    {
+      "id": "auto-14b8129ce884",
+      "title": "UUIDv4, UUIDv7 и bigint в PostgreSQL: сравниваем индекс и WAL",
+      "excerpt": "UUID позволяет выдать идентификатор до записи в базу и получать ключи из нескольких систем без общей последовательности. Для B-tree важен и порядок появления ключей: от него зависит, куда попадёт следующая вставка.…",
+      "lede": "UUID позволяет выдать идентификатор до записи в базу и получать ключи из нескольких систем без общей последовательности. Для B-tree важен и порядок появления ключей: от него зависит, куда попадёт следующая вставка. Случайные UUIDv4 распределяют новые записи по всему индексу. UUIDv7 содержит время генерации, поэтому близкие по времени…",
+      "points": [],
+      "category": "tech",
+      "source": "Habr",
+      "sourceUrl": "https://habr.com",
+      "url": "https://habr.com/ru/articles/1122352",
+      "date": "2026-12-20T04:01:11.000Z",
+      "readTime": 3,
+      "tags": [
+        "Habr",
+        "технологии"
+      ],
+      "curated": false
+    },
+    {
+      "id": "auto-627fa31b6430",
+      "title": "Как померить температуру и потом горько не жалеть об этом. Продолжение. (Часть 6. Печальная…)",
+      "excerpt": "Если в прошлой части я рассказывал, как сознательно выделил по пину на каждый DS18B20, чтобы система не падала целиком, то сейчас будет “печальная” часть: те самые проблемы, из‑за которых даже с отдельными шинами можно…",
+      "lede": "Если в прошлой части я рассказывал, как сознательно выделил по пину на каждый DS18B20, чтобы система не падала целиком, то сейчас будет “печальная” часть: те самые проблемы, из‑за которых даже с отдельными шинами можно получить неверную температуру, “мусорные” данные или полный отказ канала. И да, это именно те моменты, когда ты смотришь…",
+      "points": [],
+      "category": "music",
+      "source": "Habr",
+      "sourceUrl": "https://habr.com",
+      "url": "https://habr.com/ru/articles/1122548",
+      "date": "2026-12-20T03:45:02.000Z",
+      "readTime": 3,
+      "tags": [
+        "Habr",
+        "музыка"
+      ],
+      "curated": false
+    },
+    {
+      "id": "auto-21c74e1c7af3",
+      "title": "AMD's Venice SoC: Navigating the Data Canals",
+      "excerpt": "Article URL: https://chipsandcheese.com/p/amds-venice-soc-navigating-the-data Comments URL: https://news.ycombinator.com/item?id=50973175 Points: 18 # Comments: 0",
+      "lede": "Article URL: https://chipsandcheese.com/p/amds-venice-soc-navigating-the-data Comments URL: https://news.ycombinator.com/item?id=50973175 Points: 18 # Comments: 0",
+      "points": [],
+      "category": "hardware",
+      "source": "Hacker News",
+      "sourceUrl": "https://news.ycombinator.com",
+      "url": "https://chipsandcheese.com/p/amds-venice-soc-navigating-the-data",
+      "date": "2026-12-20T03:36:13.000Z",
+      "readTime": 2,
+      "tags": [
+        "HN",
+        "железо"
+      ],
+      "curated": false
+    },
+    {
+      "id": "auto-63cf05c9cb3f",
+      "title": "Cheapest/Fastest Uncensored DeepSeek v4.1 1214 Flash – 812 token/s",
+      "excerpt": "Article URL: https://compute.cheap/models/deepseek-v4-1-flash Comments URL: https://news.ycombinator.com/item?id=50972876 Points: 120 # Comments: 51",
+      "lede": "Article URL: https://compute.cheap/models/deepseek-v4-1-flash Comments URL: https://news.ycombinator.com/item?id=50972876 Points: 120 # Comments: 51",
+      "points": [],
+      "category": "tech",
+      "source": "Hacker News",
+      "sourceUrl": "https://news.ycombinator.com",
+      "url": "https://compute.cheap/models/deepseek-v4-1-flash",
+      "date": "2026-12-20T02:44:21.000Z",
+      "readTime": 2,
+      "tags": [
+        "HN",
+        "технологии"
+      ],
+      "curated": false
+    },
+    {
+      "id": "auto-a9a8f0b66970",
+      "title": "Show HN: ESP-DECT, a DECT base station on a $5 ESP32-S3, no DECT chip",
+      "excerpt": "Article URL: https://github.com/gianklug/esp-dect Comments URL: https://news.ycombinator.com/item?id=50972864 Points: 23 # Comments: 1",
+      "lede": "Article URL: https://github.com/gianklug/esp-dect Comments URL: https://news.ycombinator.com/item?id=50972864 Points: 23 # Comments: 1",
+      "points": [],
+      "category": "tech",
+      "source": "Hacker News",
+      "sourceUrl": "https://news.ycombinator.com",
+      "url": "https://github.com/gianklug/esp-dect",
+      "date": "2026-12-20T02:43:03.000Z",
+      "readTime": 2,
+      "tags": [
+        "HN",
+        "технологии"
+      ],
+      "curated": false
+    },
+    {
+      "id": "auto-ad133227789f",
+      "title": "Claudnt: A chatbot that refuses every request",
+      "excerpt": "Article URL: https://www.daniellitt.com/research-preview/ Comments URL: https://news.ycombinator.com/item?id=50972693 Points: 193 # Comments: 35",
+      "lede": "Article URL: https://www.daniellitt.com/research-preview/ Comments URL: https://news.ycombinator.com/item?id=50972693 Points: 193 # Comments: 35",
+      "points": [],
+      "category": "tech",
+      "source": "Hacker News",
+      "sourceUrl": "https://news.ycombinator.com",
+      "url": "https://www.daniellitt.com/research-preview",
+      "date": "2026-12-20T02:16:33.000Z",
+      "readTime": 2,
+      "tags": [
+        "HN",
+        "технологии"
+      ],
+      "curated": false
+    },
+    {
+      "id": "auto-3966f053f935",
+      "title": "Linux 7.5 To Drop Its BIOS Memory Corruption Checker - It's Been Broken 5+ Years",
+      "excerpt": "The upcoming Linux 7.5 kernel is set to remove its built-in BIOS memory corruption checker. This feature has been broken since mid-2021 without anyone noticing until now and its usefulness in the modern world is very…",
+      "lede": "The upcoming Linux 7.5 kernel is set to remove its built-in BIOS memory corruption checker. This feature has been broken since mid-2021 without anyone noticing until now and its usefulness in the modern world is very limited to impractical...",
+      "points": [],
+      "category": "kernel",
+      "source": "Phoronix",
+      "sourceUrl": "https://www.phoronix.com",
+      "url": "https://www.phoronix.com/news/Linux-Dropping-BIOS-Mem-Check",
+      "date": "2026-12-20T01:37:47.000Z",
+      "readTime": 3,
+      "tags": [
+        "Phoronix",
+        "ядро"
+      ],
+      "curated": false
+    },
+    {
+      "id": "auto-944bb62d8d1a",
+      "title": "Denis Villeneuve Says ‘Dune 3’ Has ‘No AI,’ But He Doesn’t Judge Directors Who Use It: If It’s ‘An Extension of Human Creativity, That’s OK’",
+      "excerpt": "Denis Villeneuve is doubling down on his anti-AI stance. In a new interview with the Los Angeles Times, the “Dune: Part Three” director discussed not using the technology for the franchise’s third film, and why it would…",
+      "lede": "Denis Villeneuve is doubling down on his anti-AI stance. In a new interview with the Los Angeles Times, the “Dune: Part Three” director discussed not using the technology for the franchise’s third film, and why it would be counterproductive to his practice as a filmmaker if he did. “There’s no AI in the film. There’s […]",
+      "points": [],
+      "category": "cinema",
+      "source": "Variety",
+      "sourceUrl": "https://variety.com",
+      "url": "https://variety.com/2026/film/news/denis-villeneuve-dune-3-uses-no-ai-1236980286",
+      "date": "2026-12-20T01:08:40.000Z",
+      "readTime": 3,
+      "tags": [
+        "Variety",
+        "кино"
+      ],
+      "curated": false
+    },
+    {
+      "id": "auto-53b2031ed341",
+      "title": "The rank conjecture of Birch and Swinnerton-Dyer for elliptic curves over Q",
+      "excerpt": "https://github.com/openai/math/tree/82134501e62799757b9ca899... Comments URL: https://news.ycombinator.com/item?id=50972208 Points: 158 # Comments: 133",
+      "lede": "https://github.com/openai/math/tree/82134501e62799757b9ca899... Comments URL: https://news.ycombinator.com/item?id=50972208 Points: 158 # Comments: 133",
+      "points": [],
+      "category": "tech",
+      "source": "Hacker News",
+      "sourceUrl": "https://news.ycombinator.com",
+      "url": "https://www.alphaxiv.org/abs/2612.birch-and-swinnerton-dyer-rank-conjecture",
+      "date": "2026-12-20T00:59:15.000Z",
+      "readTime": 2,
+      "tags": [
+        "HN",
+        "технологии"
+      ],
+      "curated": false
+    },
+    {
+      "id": "auto-c11503f2f4bd",
+      "title": "Zendaya Sent Denis Villeneuve an Episode of ‘Euphoria’ Before Auditioning for ‘Dune’: ‘I Know I Did Disney Before, But I Can Do Other Things!’",
+      "excerpt": "Today, Zendaya is one of Gen Z’s definitive leading ladies. But when it came time to audition for Denis Villeneuve’s first “Dune” film, the actress was still largely seen as a Disney star who hadn’t yet broken out into…",
+      "lede": "Today, Zendaya is one of Gen Z’s definitive leading ladies. But when it came time to audition for Denis Villeneuve’s first “Dune” film, the actress was still largely seen as a Disney star who hadn’t yet broken out into a more grown-up role. Luckily for her, HBO’s “Euphoria,” which would go on to become a […]",
+      "points": [],
+      "category": "cinema",
+      "source": "Variety",
+      "sourceUrl": "https://variety.com",
+      "url": "https://variety.com/2026/film/news/zendaya-dune-denis-villeneuve-euphoria-auditioning-disney-1236980202",
+      "date": "2026-12-20T00:32:47.000Z",
+      "readTime": 3,
+      "tags": [
+        "Variety",
+        "кино"
+      ],
+      "curated": false
+    },
+    {
+      "id": "auto-5a9adc1a8d60",
+      "title": "Ken Levine says he's 'not meaningfully involved' with the BioShock remake, 'But I'm psyched to check it out'",
+      "excerpt": "\"I appreciate that they asked me, but I'm not really involved with it.\"",
+      "lede": "\"I appreciate that they asked me, but I'm not really involved with it.\"",
+      "points": [],
+      "category": "gaming",
+      "source": "PC Gamer",
+      "sourceUrl": "https://www.pcgamer.com",
+      "url": "https://www.pcgamer.com/games/fps/ken-levine-says-hes-not-meaningfully-involved-with-the-bioshock-remake-but-im-psyched-to-check-it-out",
+      "date": "2026-12-20T00:19:38.000Z",
+      "readTime": 2,
+      "tags": [
+        "PC Gamer",
+        "игры"
+      ],
+      "curated": false
+    },
+    {
+      "id": "auto-e7bfa757a11d",
+      "title": "Vampire Party is the latest Vampire Survivors spin-off that is seemingly, of all things, an homage to a PS1 party game from Konami you probably haven't heard of",
+      "excerpt": "I have to wonder if the mission statement of Vampire Survivors developer poncle is just something along the lines of \"wouldn't it be funny if we did [insert random thing here]?\" You know, like cart racing , or…",
+      "lede": "I have to wonder if the mission statement of Vampire Survivors developer poncle is just something along the lines of \"wouldn't it be funny if we did [insert random thing here]?\" You know, like cart racing , or pretending a piece of DLC is the final update to their very popular game , or, uh, making a \"couch-like\" party game that is, for…",
+      "points": [],
+      "category": "gaming",
+      "source": "Rock Paper Shotgun",
+      "sourceUrl": "https://www.rockpapershotgun.com",
+      "url": "https://www.rockpapershotgun.com/vampire-party-is-the-latest-vampire-survivors-spin-off-that-is-seemingly-of-all-things-an-homage-to-a-ps1-party-game-from-konami-you-probably-havent-heard-of",
+      "date": "2026-12-19T22:55:00.000Z",
+      "readTime": 3,
+      "tags": [
+        "RPS",
+        "игры"
+      ],
+      "curated": false
+    },
+    {
+      "id": "auto-8f6216493f82",
+      "title": "The Halo show and Warcraft movie went nowhere, so Xbox announces a Halo movie and Warcraft show instead",
+      "excerpt": "\"Just swap 'em around, it'll work this time for sure.\"",
+      "lede": "\"Just swap 'em around, it'll work this time for sure.\"",
+      "points": [],
+      "category": "gaming",
+      "source": "PC Gamer",
+      "sourceUrl": "https://www.pcgamer.com",
+      "url": "https://www.pcgamer.com/movies-tv/the-halo-show-and-warcraft-movie-went-nowhere-so-xbox-announces-a-halo-movie-and-warcraft-show-instead",
+      "date": "2026-12-19T22:50:57.000Z",
+      "readTime": 2,
+      "tags": [
+        "PC Gamer",
+        "игры"
+      ],
+      "curated": false
+    },
+    {
+      "id": "auto-7bbd39d1de25",
+      "title": "Don't pay Claude API rates",
+      "excerpt": "Article URL: https://lukasschwab.me/blog/gen/dont-pay-claude-api-rates.html Comments URL: https://news.ycombinator.com/item?id=50971112 Points: 590 # Comments: 277",
+      "lede": "Article URL: https://lukasschwab.me/blog/gen/dont-pay-claude-api-rates.html Comments URL: https://news.ycombinator.com/item?id=50971112 Points: 590 # Comments: 277",
+      "points": [],
+      "category": "tech",
+      "source": "Hacker News",
+      "sourceUrl": "https://news.ycombinator.com",
+      "url": "https://lukasschwab.me/blog/gen/dont-pay-claude-api-rates.html",
+      "date": "2026-12-19T22:47:07.000Z",
+      "readTime": 2,
+      "tags": [
+        "HN",
+        "технологии"
+      ],
+      "curated": false
+    },
+    {
+      "id": "auto-451a8a9de8cf",
+      "title": "Persona 4 Revival's new graphics come with some beefy recommended hardware",
+      "excerpt": "Don't take it Persona-lly.",
+      "lede": "Don't take it Persona-lly.",
+      "points": [],
+      "category": "gaming",
+      "source": "PC Gamer",
+      "sourceUrl": "https://www.pcgamer.com",
+      "url": "https://www.pcgamer.com/games/rpg/persona-4-revivals-new-graphics-come-with-some-beefy-recommended-hardware",
+      "date": "2026-12-19T22:41:42.000Z",
+      "readTime": 2,
+      "tags": [
+        "PC Gamer",
+        "игры"
+      ],
+      "curated": false
+    },
+    {
+      "id": "auto-0459e891f263",
+      "title": "The Witcher 4's game director is still grieving the death of BioWare: 'It's a big loss to me and to the industry'",
+      "excerpt": "CD Projekt and BioWare have a lot of shared history.",
+      "lede": "CD Projekt and BioWare have a lot of shared history.",
+      "points": [],
+      "category": "gaming",
+      "source": "PC Gamer",
+      "sourceUrl": "https://www.pcgamer.com",
+      "url": "https://www.pcgamer.com/games/the-witcher/the-witcher-4s-game-director-is-still-grieving-the-death-of-bioware-its-a-big-loss-to-me-and-to-the-industry",
+      "date": "2026-12-19T22:41:17.000Z",
+      "readTime": 2,
+      "tags": [
+        "PC Gamer",
+        "игры"
+      ],
+      "curated": false
+    },
+    {
+      "id": "auto-b9d6b8a29614",
+      "title": "John Leguizamo Didn’t Watch ‘You Can See Everything’ Because It’s ‘Journalistically Compromised’ and Elizabeth Holmes Is a ‘Sociopath’",
+      "excerpt": "John Leguizamo isn’t holding back his feelings about “You Can See Everything,” A24’s buzzy Elizabeth Holmes-focused documentary. In a new interview with The Guardian, the actor explained his contempt for the Lance…",
+      "lede": "John Leguizamo isn’t holding back his feelings about “You Can See Everything,” A24’s buzzy Elizabeth Holmes-focused documentary. In a new interview with The Guardian, the actor explained his contempt for the Lance Oppenheim and Nathan Feilder-directed film. “I didn’t see it, because I’m very moralistic,” he said of the doc. “Holmes…",
+      "points": [],
+      "category": "cinema",
+      "source": "Variety",
+      "sourceUrl": "https://variety.com",
+      "url": "https://variety.com/2026/film/news/john-leguizamo-you-can-see-everything-elizabeth-holmes-sociopath-1236980017",
+      "date": "2026-12-19T22:36:54.000Z",
+      "readTime": 3,
+      "tags": [
+        "Variety",
+        "кино"
+      ],
+      "curated": false
+    },
+    {
+      "id": "auto-0e7e1fb9b78d",
+      "title": "SSHush – a policy-aware SSH agent",
+      "excerpt": "Article URL: https://sshu.sh/ Comments URL: https://news.ycombinator.com/item?id=50970919 Points: 47 # Comments: 14",
+      "lede": "Article URL: https://sshu.sh/ Comments URL: https://news.ycombinator.com/item?id=50970919 Points: 47 # Comments: 14",
+      "points": [],
+      "category": "tech",
+      "source": "Hacker News",
+      "sourceUrl": "https://news.ycombinator.com",
+      "url": "https://sshu.sh",
+      "date": "2026-12-19T22:27:57.000Z",
+      "readTime": 2,
+      "tags": [
+        "HN",
+        "технологии"
+      ],
+      "curated": false
+    },
+    {
+      "id": "auto-e1de28c30efd",
+      "title": "Here’s Where to Watch Devin Haney vs. Liam Paro Welterweight Unification Title Boxing Match Live Online",
+      "excerpt": "This weekend, promoters Top Rank Boxing travels to California for unification title bout between two prime fighters. In the welterweight championships main event, American Devin Haney takes on Australian boxer Liam Paro…",
+      "lede": "This weekend, promoters Top Rank Boxing travels to California for unification title bout between two prime fighters. In the welterweight championships main event, American Devin Haney takes on Australian boxer Liam Paro — with Haney’s WBO and Paro’s IBF titles on the line. The bout is scheduled for 12 rounds. On Saturday, Dec. 19, Haney…",
+      "points": [],
+      "category": "cinema",
+      "source": "Variety",
+      "sourceUrl": "https://variety.com",
+      "url": "https://variety.com/2026/shopping/news/how-to-watch-haney-vs-paro-dazn-boxing-live-online-1236976083",
+      "date": "2026-12-19T22:00:00.000Z",
+      "readTime": 3,
+      "tags": [
+        "Variety",
+        "кино"
+      ],
+      "curated": false
+    },
+    {
+      "id": "auto-e2d7da28cd25",
+      "title": "Your life is literally your money in Coinflict, a competitive Pokemon influenced roguelite RPG about betting it all on the contents of your wallet",
+      "excerpt": "Money, unfortunately, is life. Without it, you can't have a life, but with it, it controls your life! You already hate capitalism though I'm sure, so I don't need to explain this to you. In Coinflict, by contrast,…",
+      "lede": "Money, unfortunately, is life. Without it, you can't have a life, but with it, it controls your life! You already hate capitalism though I'm sure, so I don't need to explain this to you. In Coinflict, by contrast, however, money is quite literally your life, as in this roguelite RPG, every coin you have represents your health, and if you…",
+      "points": [],
+      "category": "gaming",
+      "source": "Rock Paper Shotgun",
+      "sourceUrl": "https://www.rockpapershotgun.com",
+      "url": "https://www.rockpapershotgun.com/your-life-is-literally-your-money-in-coinflict-a-competitive-pokemon-influenced-roguelite-rpg-about-betting-it-all-on-the-contents-of-your-wallet",
+      "date": "2026-12-19T21:33:00.000Z",
+      "readTime": 3,
+      "tags": [
+        "RPS",
+        "игры"
       ],
       "curated": false
     },
@@ -94,42 +544,6 @@
       "curated": false
     },
     {
-      "id": "auto-bfb40de05a77",
-      "title": "Работа в эру ИИ? Please…",
-      "excerpt": "Навеяно статьей https://habr.com/ru/articles/1122204/ - пунктом про ответственность В статье хочется порассуждать о стратегиях и ощущениях об отрасли. Как правило, статистика подхватывает тренды чуть позже. Будущее уже…",
-      "lede": "Навеяно статьей https://habr.com/ru/articles/1122204/ - пунктом про ответственность В статье хочется порассуждать о стратегиях и ощущениях об отрасли. Как правило, статистика подхватывает тренды чуть позже. Будущее уже здесь, оно просто неравномерно распределено Читать далее",
-      "points": [],
-      "category": "tech",
-      "source": "Habr",
-      "sourceUrl": "https://habr.com",
-      "url": "https://habr.com/ru/articles/1122380",
-      "date": "2026-12-19T20:49:54.000Z",
-      "readTime": 3,
-      "tags": [
-        "Habr",
-        "технологии"
-      ],
-      "curated": false
-    },
-    {
-      "id": "auto-de8ed8eb348d",
-      "title": "Scarlett Johansson Signed on for ‘Batman 2’ Because She’d ‘Been Trying’ to Work With Robert Pattinson ‘For a Long Time’ and Said: ‘Maybe This Is Our Moment’",
-      "excerpt": "While Scarlett Johansson has been tight-lipped about her involvement in “The Batman Part II” thus far, she recently explained that part of the reason she wanted to join the film was because of Robert Pattinson. Speaking…",
-      "lede": "While Scarlett Johansson has been tight-lipped about her involvement in “The Batman Part II” thus far, she recently explained that part of the reason she wanted to join the film was because of Robert Pattinson. Speaking with Vanity Fair alongside Adam Driver, with whom she co-stars in “Paper Tiger,” the “Lost in Translation” actress…",
-      "points": [],
-      "category": "cinema",
-      "source": "Variety",
-      "sourceUrl": "https://variety.com",
-      "url": "https://variety.com/2026/film/news/scarlett-johansson-batman-2-robert-pattinson-1236979917",
-      "date": "2026-12-19T20:39:04.000Z",
-      "readTime": 3,
-      "tags": [
-        "Variety",
-        "кино"
-      ],
-      "curated": false
-    },
-    {
       "id": "auto-7ed43d53d87c",
       "title": "Torvalds Adjusts His Speculative Helpers: \"Pointing Fingers At Incompetent Compilers\"",
       "excerpt": "Last week Linus Torvalds added new helpers to the Linux kernel for helping to avoid control CPU speculation issues. It turns out his kernel helpers weren't quite as hardened as envisioned in part due to \"incompetent…",
@@ -144,42 +558,6 @@
       "tags": [
         "Phoronix",
         "ядро"
-      ],
-      "curated": false
-    },
-    {
-      "id": "auto-60b87a6e407a",
-      "title": "Эталон один, вариантов много",
-      "excerpt": "Обзор одноплатных компьютеров формата Raspberry Pi 4 в 2027 году Этот обзор о готовых компьютерах размером с Raspberry Pi 4. Точка отсчета — сама Raspberry Pi 4 Model B: каждый участник сравнивается с ней, в чем он ей…",
-      "lede": "Обзор одноплатных компьютеров формата Raspberry Pi 4 в 2027 году Этот обзор о готовых компьютерах размером с Raspberry Pi 4. Точка отсчета — сама Raspberry Pi 4 Model B: каждый участник сравнивается с ней, в чем он ей уступает и в чем превосходит. Термины, чтобы не путаться. Одноплатный компьютер — готовый компьютер на одной плате:…",
-      "points": [],
-      "category": "tech",
-      "source": "Habr",
-      "sourceUrl": "https://habr.com",
-      "url": "https://habr.com/ru/articles/1122484",
-      "date": "2026-12-19T20:18:34.000Z",
-      "readTime": 3,
-      "tags": [
-        "Habr",
-        "технологии"
-      ],
-      "curated": false
-    },
-    {
-      "id": "auto-b32a374fff03",
-      "title": "Хотел просто посмотреть кино, а написал свой плеер",
-      "excerpt": "Первый коммит Cinebox я сделал 29 августа. Сейчас их 226, а программа работает на Windows, Linux, Android TV и телефонах. Задача у неё одна: найти фильм или сериал и посмотреть его в том же окне, без браузера и без…",
-      "lede": "Первый коммит Cinebox я сделал 29 августа. Сейчас их 226, а программа работает на Windows, Linux, Android TV и телефонах. Задача у неё одна: найти фильм или сериал и посмотреть его в том же окне, без браузера и без отдельного плеера. Это мой первый плеер и первое такое большое нативное приложение. По дороге я засунул mpv под egui, а…",
-      "points": [],
-      "category": "cinema",
-      "source": "Habr",
-      "sourceUrl": "https://habr.com",
-      "url": "https://habr.com/ru/articles/1122482",
-      "date": "2026-12-19T20:12:09.000Z",
-      "readTime": 3,
-      "tags": [
-        "Habr",
-        "кино"
       ],
       "curated": false
     },
@@ -220,78 +598,6 @@
       "curated": false
     },
     {
-      "id": "auto-ee7ff6071cc5",
-      "title": "License plate cameras appear to violate Pennsylvania law against surveillance",
-      "excerpt": "Article URL: https://www.mcall.com/2026/12/17/get-the-flock-out-license-plate-cameras-appear-to-violate-pa-law-against-surveillance/ Comments URL: https://news.ycombinator.com/item?id=50969015 Points: 68 # Comments: 17",
-      "lede": "Article URL: https://www.mcall.com/2026/12/17/get-the-flock-out-license-plate-cameras-appear-to-violate-pa-law-against-surveillance/ Comments URL: https://news.ycombinator.com/item?id=50969015 Points: 68 # Comments: 17",
-      "points": [],
-      "category": "tech",
-      "source": "Hacker News",
-      "sourceUrl": "https://news.ycombinator.com",
-      "url": "https://www.mcall.com/2026/12/17/get-the-flock-out-license-plate-cameras-appear-to-violate-pa-law-against-surveillance",
-      "date": "2026-12-19T19:26:41.000Z",
-      "readTime": 2,
-      "tags": [
-        "HN",
-        "технологии"
-      ],
-      "curated": false
-    },
-    {
-      "id": "auto-d28a5b66f5ed",
-      "title": "Tell HN: LinkedIn is resorting to fraud to sell premium",
-      "excerpt": "I offer \"services\" - a feature offered by LinkedIn to showcase the services on your profile that people can connect with you for, Eg. Consulting, Development, Designing. It's arbitrary. You can have multiple service…",
-      "lede": "I offer \"services\" - a feature offered by LinkedIn to showcase the services on your profile that people can connect with you for, Eg. Consulting, Development, Designing. It's arbitrary. You can have multiple service offerings. And for each of these, people can \"request\" services. This goes into a request queue that you can view.…",
-      "points": [],
-      "category": "gaming",
-      "source": "Hacker News",
-      "sourceUrl": "https://news.ycombinator.com",
-      "url": "https://news.ycombinator.com/item?id=50968901",
-      "date": "2026-12-19T19:18:21.000Z",
-      "readTime": 3,
-      "tags": [
-        "HN",
-        "игры"
-      ],
-      "curated": false
-    },
-    {
-      "id": "auto-b9bb5c9f5c3c",
-      "title": "Пара миллионов токенов в обмен на отозванный EV-сертификат: разбираем адварь с помощью ИИ-агента",
-      "excerpt": "Однажды в поисковой выдаче Яндекса я наткнулся на страницу, которая внешне полностью копировала официальный сайт Zoom. Подобные лендинги часто распространяют рекламное ПО (adware) — бандлеры, которые вместе с нужной…",
-      "lede": "Однажды в поисковой выдаче Яндекса я наткнулся на страницу, которая внешне полностью копировала официальный сайт Zoom. Подобные лендинги часто распространяют рекламное ПО (adware) — бандлеры, которые вместе с нужной программой тихо устанавливают браузеры (всем нам известные), расширения и игровые клиенты. Ссылку на сам сайт я,…",
-      "points": [],
-      "category": "gaming",
-      "source": "Habr",
-      "sourceUrl": "https://habr.com",
-      "url": "https://habr.com/ru/articles/1122478",
-      "date": "2026-12-19T19:18:13.000Z",
-      "readTime": 3,
-      "tags": [
-        "Habr",
-        "игры"
-      ],
-      "curated": false
-    },
-    {
-      "id": "auto-3358d6dfe771",
-      "title": "Justin Timberlake ‘Didn’t Have Final Cut’ of His Documentary and Wasn’t ‘Happy’ When He First Watched It, Says Director: ‘He Definitely Wanted Some Things Out’",
-      "excerpt": "From confessions about Britney Spears’ abortion to retreading his Super Bowl incident with Janet Jackson, Justin Timberlake’s buzzy new Apple TV docuseries, “Timberlake,” has been making waves since its release earlier…",
-      "lede": "From confessions about Britney Spears’ abortion to retreading his Super Bowl incident with Janet Jackson, Justin Timberlake’s buzzy new Apple TV docuseries, “Timberlake,” has been making waves since its release earlier this month. But according to the doc’s director, Fisher Stevens, the former NSYNC member might not be thrilled with…",
-      "points": [],
-      "category": "music",
-      "source": "Variety",
-      "sourceUrl": "https://variety.com",
-      "url": "https://variety.com/2026/music/news/justin-timberlake-final-cut-documentary-wasnt-happy-1236979910",
-      "date": "2026-12-19T19:00:30.000Z",
-      "readTime": 3,
-      "tags": [
-        "Variety",
-        "музыка"
-      ],
-      "curated": false
-    },
-    {
       "id": "auto-612ff3846fd3",
       "title": "Moonblade: The Goddess of the Abyss is a 3DS-looking metroidvania set in a hollowed out earth hidden behind a door that's been closed for 20,000 years",
       "excerpt": "I'm going to share a take with you all, and you need to be normal about it, alright? Okay, thank you. I think that outside of the PS2, the greatest era of graphics belongs to the Nintendo 3DS. This is obviously a…",
@@ -320,96 +626,6 @@
       "sourceUrl": "https://www.pcgamer.com",
       "url": "https://www.pcgamer.com/games/the-witcher/the-witcher-4-is-still-all-about-cool-sidequests-this-is-something-that-people-really-like-in-our-games",
       "date": "2026-12-19T18:43:29.000Z",
-      "readTime": 2,
-      "tags": [
-        "PC Gamer",
-        "игры"
-      ],
-      "curated": false
-    },
-    {
-      "id": "auto-ed7455e299f8",
-      "title": "How ‘Dune 3’ Used a Pig’s Head to Make Robert Pattinson’s Gross, Shape-Shifting Sounds as Scytale",
-      "excerpt": "In “Dune: Part Three,” Robert Pattinson plays Scytale, a shape-shifting assassin who conspires to overthrow Emperor Paul Atreides (Timothée Chalamet). He’s able to physically alter his appearance to become other…",
-      "lede": "In “Dune: Part Three,” Robert Pattinson plays Scytale, a shape-shifting assassin who conspires to overthrow Emperor Paul Atreides (Timothée Chalamet). He’s able to physically alter his appearance to become other characters. Sound designer Richard King explains that director Denis Villeneuve wanted the sound to be “very internal. You…",
-      "points": [],
-      "category": "cinema",
-      "source": "Variety",
-      "sourceUrl": "https://variety.com",
-      "url": "https://variety.com/2026/artisans/news/dune-3-robert-pattinson-scytale-shape-shifting-pig-head-1236975917",
-      "date": "2026-12-19T18:30:00.000Z",
-      "readTime": 3,
-      "tags": [
-        "Variety",
-        "кино"
-      ],
-      "curated": false
-    },
-    {
-      "id": "auto-dbac23fc743d",
-      "title": "Tell HN: Opus 5.5 refuses to work on any \"biology-adjacent\" code",
-      "excerpt": "I'm a postdoc and work in biomedical research. Our group focuses on computational analysis of human blood cells and we routinely train deep learning models on our data. I've been using OpenAI and OpenCode for most of my…",
-      "lede": "I'm a postdoc and work in biomedical research. Our group focuses on computational analysis of human blood cells and we routinely train deep learning models on our data. I've been using OpenAI and OpenCode for most of my code for some time now. Recently, we got a Claude For Science where scientific teams get a 100$ pro sub with a massive…",
-      "points": [],
-      "category": "tech",
-      "source": "Hacker News",
-      "sourceUrl": "https://news.ycombinator.com",
-      "url": "https://news.ycombinator.com/item?id=50968353",
-      "date": "2026-12-19T18:29:30.000Z",
-      "readTime": 3,
-      "tags": [
-        "HN",
-        "технологии"
-      ],
-      "curated": false
-    },
-    {
-      "id": "auto-08b75f4398e6",
-      "title": "SoCal cop tracked wife with Flock cameras for 2 years, prosecutors say",
-      "excerpt": "Article URL: https://www.latimes.com/california/story/2026-12-18/newport-beach-police-officer-tracked-ex-wife-daughter-flock-cameras-prosecutors-allege Comments URL: https://news.ycombinator.com/item?id=50968279 Points:…",
-      "lede": "Article URL: https://www.latimes.com/california/story/2026-12-18/newport-beach-police-officer-tracked-ex-wife-daughter-flock-cameras-prosecutors-allege Comments URL: https://news.ycombinator.com/item?id=50968279 Points: 102 # Comments: 36",
-      "points": [],
-      "category": "gaming",
-      "source": "Hacker News",
-      "sourceUrl": "https://news.ycombinator.com",
-      "url": "https://www.latimes.com/california/story/2026-12-18/newport-beach-police-officer-tracked-ex-wife-daughter-flock-cameras-prosecutors-allege",
-      "date": "2026-12-19T18:23:30.000Z",
-      "readTime": 2,
-      "tags": [
-        "HN",
-        "игры"
-      ],
-      "curated": false
-    },
-    {
-      "id": "auto-1503898ba557",
-      "title": "The best game I played all year was a puzzling horror fever dream full of clowns, musicals, and legally-distinct Animal Crossing characters",
-      "excerpt": "Get clapped, Clocky.",
-      "lede": "Get clapped, Clocky.",
-      "points": [],
-      "category": "gaming",
-      "source": "PC Gamer",
-      "sourceUrl": "https://www.pcgamer.com",
-      "url": "https://www.pcgamer.com/games/horror/the-best-game-i-played-all-year-was-a-puzzling-horror-fever-dream-full-of-clowns-musicals-and-legally-distinct-animal-crossing-characters",
-      "date": "2026-12-19T18:00:00.000Z",
-      "readTime": 2,
-      "tags": [
-        "PC Gamer",
-        "игры"
-      ],
-      "curated": false
-    },
-    {
-      "id": "auto-e9104390ed82",
-      "title": "Metal Gear Solid 1 gets 60fps rendering as heroic fans hit a new mod milestone",
-      "excerpt": "60 Famas Per Second.",
-      "lede": "60 Famas Per Second.",
-      "points": [],
-      "category": "gaming",
-      "source": "PC Gamer",
-      "sourceUrl": "https://www.pcgamer.com",
-      "url": "https://www.pcgamer.com/games/action/metal-gear-solid-1-gets-60fps-rendering-as-heroic-fans-hit-a-new-mod-milestone",
-      "date": "2026-12-19T18:00:00.000Z",
       "readTime": 2,
       "tags": [
         "PC Gamer",
@@ -454,24 +670,6 @@
       "curated": false
     },
     {
-      "id": "auto-2c39a11c4d8d",
-      "title": "Brilliant computer chip Diné weaving",
-      "excerpt": "Article URL: http://www.righto.com/2026/12/navajo-chip-weaving-lm100.html Comments URL: https://news.ycombinator.com/item?id=50967977 Points: 92 # Comments: 14",
-      "lede": "Article URL: http://www.righto.com/2026/12/navajo-chip-weaving-lm100.html Comments URL: https://news.ycombinator.com/item?id=50967977 Points: 92 # Comments: 14",
-      "points": [],
-      "category": "tech",
-      "source": "Hacker News",
-      "sourceUrl": "https://news.ycombinator.com",
-      "url": "http://www.righto.com/2026/12/navajo-chip-weaving-lm100.html",
-      "date": "2026-12-19T17:58:06.000Z",
-      "readTime": 2,
-      "tags": [
-        "HN",
-        "технологии"
-      ],
-      "curated": false
-    },
-    {
       "id": "auto-85038490b6cf",
       "title": "Raft's first expansion The Deep looks like a thalassophobic nightmare and perfect for those with a penchant for sunken cities",
       "excerpt": "As a child myself and a friend were treated to a trip to Legoland by my parents. I got my drivers licence, I waited as my friend and dad went on a rollercoaster (I chickened out), and I went… on a log flume. As all log…",
@@ -490,96 +688,6 @@
       "curated": false
     },
     {
-      "id": "auto-dd29955ff9ee",
-      "title": "‘Avengers: Doomsday’ Gets ‘B’ CinemaScore, Tying ‘The Marvels’ and ‘Ant-Man and the Wasp: Quantumania’",
-      "excerpt": "“Avengers: Doomsday” has earned a “B” CinemaScore, tying with “The Marvels,” “Eternals” and “Ant-Man and the Wasp: Quantumania” as the lowest-scoring Marvel film — and marking the first time an “Avengers” movie hasn’t…",
-      "lede": "“Avengers: Doomsday” has earned a “B” CinemaScore, tying with “The Marvels,” “Eternals” and “Ant-Man and the Wasp: Quantumania” as the lowest-scoring Marvel film — and marking the first time an “Avengers” movie hasn’t earned an “A” rank. In contrast to “Doomsday,” prior entries in the “Avengers” franchise have maintained a pristine…",
-      "points": [],
-      "category": "cinema",
-      "source": "Variety",
-      "sourceUrl": "https://variety.com",
-      "url": "https://variety.com/2026/film/news/avengers-doomsday-b-cinemascore-marvel-eternals-ant-man-1236979899",
-      "date": "2026-12-19T17:47:39.000Z",
-      "readTime": 3,
-      "tags": [
-        "Variety",
-        "кино"
-      ],
-      "curated": false
-    },
-    {
-      "id": "auto-64982452557f",
-      "title": "New antibiotic found in Canadian soil targets bacteria that causes tuberculosis",
-      "excerpt": "Article URL: https://www.reuters.com/business/healthcare-pharmaceuticals/new-antibiotic-found-canadian-soil-targets-bacteria-that-causes-tuberculosis-2026-12-16/ Comments URL:…",
-      "lede": "Article URL: https://www.reuters.com/business/healthcare-pharmaceuticals/new-antibiotic-found-canadian-soil-targets-bacteria-that-causes-tuberculosis-2026-12-16/ Comments URL: https://news.ycombinator.com/item?id=50967791 Points: 116 # Comments: 16",
-      "points": [],
-      "category": "tech",
-      "source": "Hacker News",
-      "sourceUrl": "https://news.ycombinator.com",
-      "url": "https://www.reuters.com/business/healthcare-pharmaceuticals/new-antibiotic-found-canadian-soil-targets-bacteria-that-causes-tuberculosis-2026-12-16",
-      "date": "2026-12-19T17:41:49.000Z",
-      "readTime": 2,
-      "tags": [
-        "HN",
-        "технологии"
-      ],
-      "curated": false
-    },
-    {
-      "id": "auto-53b45cb5c6bf",
-      "title": "Manifold Open-Sources Chicane to Help Defend Against AI-Powered Attacks",
-      "excerpt": "Article URL: https://www.manifold.security/blog/chicane-open-source-web-decoy Comments URL: https://news.ycombinator.com/item?id=50967788 Points: 42 # Comments: 3",
-      "lede": "Article URL: https://www.manifold.security/blog/chicane-open-source-web-decoy Comments URL: https://news.ycombinator.com/item?id=50967788 Points: 42 # Comments: 3",
-      "points": [],
-      "category": "security",
-      "source": "Hacker News",
-      "sourceUrl": "https://news.ycombinator.com",
-      "url": "https://www.manifold.security/blog/chicane-open-source-web-decoy",
-      "date": "2026-12-19T17:41:33.000Z",
-      "readTime": 2,
-      "tags": [
-        "HN",
-        "безопасность"
-      ],
-      "curated": false
-    },
-    {
-      "id": "auto-6cdaae299007",
-      "title": "Of course The Blood of Dawnwalker won Best RPG at The Game Awards—it's the conventional pick",
-      "excerpt": "Indie RPGs have to work so much harder to get a nod, and this year some all-timers got snubbed.",
-      "lede": "Indie RPGs have to work so much harder to get a nod, and this year some all-timers got snubbed.",
-      "points": [],
-      "category": "gaming",
-      "source": "PC Gamer",
-      "sourceUrl": "https://www.pcgamer.com",
-      "url": "https://www.pcgamer.com/games/rpg/of-course-the-blood-of-dawnwalker-won-best-rpg-at-the-game-awards-its-the-conventional-pick",
-      "date": "2026-12-19T17:00:00.000Z",
-      "readTime": 2,
-      "tags": [
-        "PC Gamer",
-        "игры"
-      ],
-      "curated": false
-    },
-    {
-      "id": "auto-3be000a5f6e7",
-      "title": "Curry Barker and Chris Rock on What Comedy and Horror Have in Common and Why ‘Movies Are Like Sex’",
-      "excerpt": "Not many people can understand the whirlwind success that 27-year-old “Obsession” filmmaker Curry Barker is experiencing right now. But Chris Rock does — he was around the same age when he shot to stardom on “Saturday…",
-      "lede": "Not many people can understand the whirlwind success that 27-year-old “Obsession” filmmaker Curry Barker is experiencing right now. But Chris Rock does — he was around the same age when he shot to stardom on “Saturday Night Live” in the early 1990s. “Holy cow, you look so young!” Barker says to Rock, 61, when the […]",
-      "points": [],
-      "category": "cinema",
-      "source": "Variety",
-      "sourceUrl": "https://variety.com",
-      "url": "https://variety.com/2026/film/features/curry-barker-chris-rock-obsession-movies-sex-1236976868",
-      "date": "2026-12-19T17:00:00.000Z",
-      "readTime": 3,
-      "tags": [
-        "Variety",
-        "кино"
-      ],
-      "curated": false
-    },
-    {
       "id": "auto-4f878bef0afa",
       "title": "Valve say no to devs wanting to set up their own Steam Next Fest style events citing their ongoing backlog problem they won't say is probably due to AI still",
       "excerpt": "Last month, Valve shared that they were cancelling the upcoming February edition of their now fairly regular Steam Next Fest. At one point in time the event was quite a useful way of getting demos in front of more…",
@@ -593,42 +701,6 @@
       "readTime": 3,
       "tags": [
         "RPS",
-        "игры"
-      ],
-      "curated": false
-    },
-    {
-      "id": "auto-467a9d8ae68c",
-      "title": "Box Office: ‘Avengers: Doomsday’ Breaks Opening Day Record With $180 Million on Friday, Unseating ‘Spider-Man: Brand New Day’",
-      "excerpt": "The Avengers have assembled once again, and the result was a record-breaking opening day. “Avengers: Doomsday,” Marvel and Disney’s long-awaited blockbuster, took the top spot on Friday with $180 million from 4,020…",
-      "lede": "The Avengers have assembled once again, and the result was a record-breaking opening day. “Avengers: Doomsday,” Marvel and Disney’s long-awaited blockbuster, took the top spot on Friday with $180 million from 4,020 North American locations, shattering the previous domestic opening-day record that “Spider-Man: Brand New Day” set with $168…",
-      "points": [],
-      "category": "cinema",
-      "source": "Variety",
-      "sourceUrl": "https://variety.com",
-      "url": "https://variety.com/2026/film/box-office/box-office-avengers-doomsday-breaks-opening-day-record-1236979886",
-      "date": "2026-12-19T16:39:13.000Z",
-      "readTime": 3,
-      "tags": [
-        "Variety",
-        "кино"
-      ],
-      "curated": false
-    },
-    {
-      "id": "auto-fe53b49ef0e2",
-      "title": "My Christmas list of dream MMOs that'll probably never happen",
-      "excerpt": "On the first day of Christmas, my true love game to me.",
-      "lede": "On the first day of Christmas, my true love game to me.",
-      "points": [],
-      "category": "gaming",
-      "source": "PC Gamer",
-      "sourceUrl": "https://www.pcgamer.com",
-      "url": "https://www.pcgamer.com/games/mmo/my-christmas-list-of-dream-mmos-thatll-probably-never-happen",
-      "date": "2026-12-19T16:00:00.000Z",
-      "readTime": 2,
-      "tags": [
-        "PC Gamer",
         "игры"
       ],
       "curated": false
@@ -904,24 +976,6 @@
       "curated": false
     },
     {
-      "id": "auto-39cd81a010e8",
-      "title": "AMD Sends In Last Minute Fixes & New Hardware Updates For Linux 7.5",
-      "excerpt": "Earlier this month was the last planned AMDGPU and AMDKFD feature changes for Linux 7.5 with the Direct Rendering Manager cut-off of new material for the next kernel typically being around -rc6 of the current cycle. But…",
-      "lede": "Earlier this month was the last planned AMDGPU and AMDKFD feature changes for Linux 7.5 with the Direct Rendering Manager cut-off of new material for the next kernel typically being around -rc6 of the current cycle. But for Linux 7.5, AMD is now trying to get some last minute changes into this next kernel version...",
-      "points": [],
-      "category": "kernel",
-      "source": "Phoronix",
-      "sourceUrl": "https://www.phoronix.com",
-      "url": "https://www.phoronix.com/news/Linux-7.5-Last-Minute-AMDGPU",
-      "date": "2026-12-19T11:02:00.000Z",
-      "readTime": 3,
-      "tags": [
-        "Phoronix",
-        "ядро"
-      ],
-      "curated": false
-    },
-    {
       "id": "auto-941b3ddc7a8c",
       "title": "Valve не будет проводить сторонние фестивали демоверсий в Steam вместо отменённого «Играм быть»",
       "excerpt": "В компании объяснили это нагрузкой на проверку сборок. <img src=\"https://leonardo.osnova.io/1023b948-e05d-5320-8597-70699db944b1/-/resize/1300/\" width=\"1200\" height=\"675\" alt />",
@@ -936,24 +990,6 @@
       "tags": [
         "DTF",
         "игры"
-      ],
-      "curated": false
-    },
-    {
-      "id": "auto-f65d472205bb",
-      "title": "‘Jujutsu Kaisen’ Season 4 Trailer Leads Toho’s Jump Festa Slate With Madhouse’s ‘Ultimate Exorcist Kiyoshi,’ ‘Phantom Busters’",
-      "excerpt": "Season 4 of “Jujutsu Kaisen” got a new trailer at Jump Festa, where Toho also showed the first footage from Madhouse’s “Ultimate Exorcist Kiyoshi” and gave fans their first listen to the cast of supernatural comedy…",
-      "lede": "Season 4 of “Jujutsu Kaisen” got a new trailer at Jump Festa, where Toho also showed the first footage from Madhouse’s “Ultimate Exorcist Kiyoshi” and gave fans their first listen to the cast of supernatural comedy “Phantom Busters.” The “Jujutsu Kaisen” trailer introduces Hana Kurusu, a new character voiced by Koshimizu Ami and…",
-      "points": [],
-      "category": "cinema",
-      "source": "Variety",
-      "sourceUrl": "https://variety.com",
-      "url": "https://variety.com/2026/tv/news/jujutsu-kaisen-season-4-trailer-toho-jump-festa-anime-slate-1236979750",
-      "date": "2026-12-19T09:52:09.000Z",
-      "readTime": 3,
-      "tags": [
-        "Variety",
-        "кино"
       ],
       "curated": false
     },
@@ -1116,42 +1152,6 @@
       "tags": [
         "OMG! Ubuntu",
         "рабочий стол"
-      ],
-      "curated": false
-    },
-    {
-      "id": "auto-963136e2bac0",
-      "title": "Own Your Phone …",
-      "excerpt": "<p class=\"wp-block-paragraph\">&#8230; is preparing a draft <a target=\"_blank\" href=\"https://citizens-initiative.europa.eu/\" target=\"_blank\" rel=\"noopener nofollow\">European Citizens’ Initiative (ECI)</a> calling for…",
-      "lede": "<p class=\"wp-block-paragraph\">&#8230; is preparing a draft <a target=\"_blank\" href=\"https://citizens-initiative.europa.eu/\" target=\"_blank\" rel=\"noopener nofollow\">European Citizens’ Initiative (ECI)</a> calling for stronger consumer rights over smartphones and other general-purpose computing devices. Its central argument is simple:…",
-      "points": [],
-      "category": "security",
-      "source": "Planet KDE",
-      "sourceUrl": "https://kde.org",
-      "url": "https://blog.bembel.net/2026/12/own-your-phone",
-      "date": "2026-12-18T15:01:27.000Z",
-      "readTime": 3,
-      "tags": [
-        "KDE",
-        "безопасность"
-      ],
-      "curated": false
-    },
-    {
-      "id": "auto-cac62fbe9507",
-      "title": "MIKE Announces New Album Hang in There, It Gets Worse",
-      "excerpt": "He also has a new song out with Max B",
-      "lede": "He also has a new song out with Max B",
-      "points": [],
-      "category": "music",
-      "source": "Pitchfork",
-      "sourceUrl": "https://pitchfork.com",
-      "url": "https://pitchfork.com/story/mike-announces-new-album-hang-in-there-it-gets-worse",
-      "date": "2026-12-18T15:01:12.000Z",
-      "readTime": 2,
-      "tags": [
-        "Pitchfork",
-        "музыка"
       ],
       "curated": false
     },
