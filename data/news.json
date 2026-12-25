@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-24T18:58:35.538Z",
+  "updatedAt": "2026-12-25T01:28:19.347Z",
   "generatedBy": "rss",
   "sources": [
     "Phoronix",
@@ -22,16 +22,34 @@
   ],
   "items": [
     {
-      "id": "auto-0bd69262dc71",
-      "title": "Язык T: искусственный язык с синтаксисом C++ для однозначного общения человека и ИИ",
-      "excerpt": "Язык T + был спроектирован 15 лет назад, а сейчас, c помощью современных ИИ, он наконец-то доведен до рабочего стояния. Его цель, состоит в такоми расширении формальной нотации С++, чтобы ее можно было использовать для…",
-      "lede": "Язык T + был спроектирован 15 лет назад, а сейчас, c помощью современных ИИ, он наконец-то доведен до рабочего стояния. Его цель, состоит в такоми расширении формальной нотации С++, чтобы ее можно было использовать для одногозначного выражения любой информации, передаваемой естественными языками. Основные языковые особенности Грамматика.…",
+      "id": "auto-ee7d575b52b9",
+      "title": "Distrobox 2.0 Released with a Complete Rewrite in Go and a New Migration Tool",
+      "excerpt": "Distrobox 2.0 open-source software for running any Linux distribution inside a terminal is now available for download completely rewritten in Go. Here's what's new! The post Distrobox 2.0 Released with a Complete…",
+      "lede": "Distrobox 2.0 open-source software for running any Linux distribution inside a terminal is now available for download completely rewritten in Go. Here's what's new! The post Distrobox 2.0 Released with a Complete Rewrite in Go and a New Migration Tool appeared first on 9to5Linux - do not reproduce this article without permission. This…",
+      "points": [],
+      "category": "distro",
+      "source": "9to5Linux",
+      "sourceUrl": "https://9to5linux.com",
+      "url": "https://9to5linux.com/distrobox-2-0-released-with-a-complete-rewrite-in-go-and-a-new-migration-tool",
+      "date": "2026-12-25T01:06:52.000Z",
+      "readTime": 3,
+      "tags": [
+        "9to5Linux",
+        "дистрибутивы"
+      ],
+      "curated": false
+    },
+    {
+      "id": "auto-c5228109d8f6",
+      "title": "Мониторинг с тремя исходами: почему проверка молчала 48 дней и что показал прогон журнала заново",
+      "excerpt": "12 октября я поставил на сервер маленькую проверку, которая раз в час смотрела, жив ли счёт у платного внешнего API. 23 октября она перестала что-либо видеть и ещё 48 дней исправно запускалась, писала строку в журнал и…",
+      "lede": "12 октября я поставил на сервер маленькую проверку, которая раз в час смотрела, жив ли счёт у платного внешнего API. 23 октября она перестала что-либо видеть и ещё 48 дней исправно запускалась, писала строку в журнал и молчала. Ниже разбор сторожа, которым я её заменил: зачем проверке третий ответ «не вижу», как не завалить себя…",
       "points": [],
       "category": "tech",
       "source": "Habr",
       "sourceUrl": "https://habr.com",
-      "url": "https://habr.com/ru/articles/1124880",
-      "date": "2026-12-24T18:50:07.000Z",
+      "url": "https://habr.com/ru/articles/1124930",
+      "date": "2026-12-25T00:59:09.000Z",
       "readTime": 3,
       "tags": [
         "Habr",
@@ -40,20 +58,560 @@
       "curated": false
     },
     {
-      "id": "auto-392ecee4705d",
-      "title": "Как запас в 1 ГБ на карту замедлил модель почти вдвое",
-      "excerpt": "Как запас в 1 ГБ на карту замедлил модель почти вдвое Я запустил модель на 17 ГБ на восьми видеокартах по 3 ГБ и получил 56 токенов в секунду. Та же модель на одной большой карте выдаёт около 134. Ошибок в логе не было,…",
-      "lede": "Как запас в 1 ГБ на карту замедлил модель почти вдвое Я запустил модель на 17 ГБ на восьми видеокартах по 3 ГБ и получил 56 токенов в секунду. Та же модель на одной большой карте выдаёт около 134. Ошибок в логе не было, память не кончилась, всё честно работало, только медленно. Сразу признаюсь: восьми карт у меня нет. Есть одна RTX 4090…",
+      "id": "auto-f8e22b1d8ab0",
+      "title": "LZ4 Faces A Deluge Of AI Changes: Big Performance Gains But Big Long-Term Concerns",
+      "excerpt": "Less than two months after the big LZ4 1.11 release, LZ4 1.12 is now available for this widely-used data compression code. There are also many big performance improvements out of this new release, but many of the…",
+      "lede": "Less than two months after the big LZ4 1.11 release, LZ4 1.12 is now available for this widely-used data compression code. There are also many big performance improvements out of this new release, but many of the changes are AI generated. The release notes outline all this AI/LLM activity are leading to some exciting near-term…",
       "points": [],
-      "category": "music",
+      "category": "distro",
+      "source": "Phoronix",
+      "sourceUrl": "https://www.phoronix.com",
+      "url": "https://www.phoronix.com/news/LZ4-1.12-Released",
+      "date": "2026-12-25T00:27:39.000Z",
+      "readTime": 3,
+      "tags": [
+        "Phoronix",
+        "дистрибутивы"
+      ],
+      "curated": false
+    },
+    {
+      "id": "auto-a3691a16b4c0",
+      "title": "Tell HN: Merry Christmas",
+      "excerpt": "Dear the greatest internet community I’ve ever been a part of (and most consistently so, 13 years running!) - wishing you a pleasant and wholesome day today whether you observe it or not. HN has provided me with…",
+      "lede": "Dear the greatest internet community I’ve ever been a part of (and most consistently so, 13 years running!) - wishing you a pleasant and wholesome day today whether you observe it or not. HN has provided me with probably 70% (and that’s being conservative) of all the technology knowledge and opinion that has taken me into my life as an…",
+      "points": [],
+      "category": "gaming",
+      "source": "Hacker News",
+      "sourceUrl": "https://news.ycombinator.com",
+      "url": "https://news.ycombinator.com/item?id=51044577",
+      "date": "2026-12-25T00:18:36.000Z",
+      "readTime": 3,
+      "tags": [
+        "HN",
+        "игры"
+      ],
+      "curated": false
+    },
+    {
+      "id": "auto-94c4ec4b16d6",
+      "title": "Как плоская карта на Flutter стала объёмной, а машинка на ней иногда превращается в истребитель",
+      "excerpt": "Две недели назад я рассказывал здесь про навигатор, который не верит GPS . Под статьёй набралось 67 комментариев, спасибо, я прочитал все. Почти все они были про точность, гироскоп и шины. А мне тем временем не давала…",
+      "lede": "Две недели назад я рассказывал здесь про навигатор, который не верит GPS . Под статьёй набралось 67 комментариев, спасибо, я прочитал все. Почти все они были про точность, гироскоп и шины. А мне тем временем не давала покоя другая вещь. Внутри фильтры, счисление пути, сторож против подмены. А на экране плоская схема и стрелочка. Как…",
+      "points": [],
+      "category": "tech",
       "source": "Habr",
       "sourceUrl": "https://habr.com",
-      "url": "https://habr.com/ru/articles/1124878",
-      "date": "2026-12-24T18:46:27.000Z",
+      "url": "https://habr.com/ru/articles/1124926",
+      "date": "2026-12-25T00:07:17.000Z",
       "readTime": 3,
       "tags": [
         "Habr",
+        "технологии"
+      ],
+      "curated": false
+    },
+    {
+      "id": "auto-687c29b618f8",
+      "title": "Глобальное решение покоординатно монотонных систем нелинейных уравнений",
+      "excerpt": "В работе предлагается алгоритм для нахождения всех корней системы из трех нелинейных алгебраических уравнений с тремя неизвестными , левые части которой являются монотонными по каждой переменной. Алгоритм основан на…",
+      "lede": "В работе предлагается алгоритм для нахождения всех корней системы из трех нелинейных алгебраических уравнений с тремя неизвестными , левые части которой являются монотонными по каждой переменной. Алгоритм основан на решении на каждой итерации систем из двух уравнений с двумя неизвестными с дальнейшим выбором определенного по порядку…",
+      "points": [],
+      "category": "tech",
+      "source": "Habr",
+      "sourceUrl": "https://habr.com",
+      "url": "https://habr.com/ru/articles/1124924",
+      "date": "2026-12-24T23:51:53.000Z",
+      "readTime": 3,
+      "tags": [
+        "Habr",
+        "технологии"
+      ],
+      "curated": false
+    },
+    {
+      "id": "auto-ceb477b9cc17",
+      "title": "Как переезд в Америку может обойтись ещё в $700: история одного АЛМАГ+",
+      "excerpt": "Когда собирался в Америку, среди прочих вещей взял с собой АЛМАГ+. Покупал его не для коллекции и не для того, чтобы любоваться им на полке. У меня периодически болела спина, аппарат помогал справляться с этой…",
+      "lede": "Когда собирался в Америку, среди прочих вещей взял с собой АЛМАГ+. Покупал его не для коллекции и не для того, чтобы любоваться им на полке. У меня периодически болела спина, аппарат помогал справляться с этой проблемой, поэтому решил, что и в новой жизни он пригодится. Наивный подход, как выяснилось. В США в розетке 120 В и 60 Гц, а мой…",
+      "points": [],
+      "category": "tech",
+      "source": "Habr",
+      "sourceUrl": "https://habr.com",
+      "url": "https://habr.com/ru/articles/1124922",
+      "date": "2026-12-24T23:45:18.000Z",
+      "readTime": 3,
+      "tags": [
+        "Habr",
+        "технологии"
+      ],
+      "curated": false
+    },
+    {
+      "id": "auto-9d62f9baf219",
+      "title": "Предновогодний предрелиз: Eel, упрощённый питон для BEAM",
+      "excerpt": "На эту тему я раньше уже писал. Но то были только первые попытки, а сейчас уже получилось нечто более цельное. Eel - это подмножество питона. Хотя, нестрогое - поэтому я и написал, что это упрощённый питон. Из питона…",
+      "lede": "На эту тему я раньше уже писал. Но то были только первые попытки, а сейчас уже получилось нечто более цельное. Eel - это подмножество питона. Хотя, нестрогое - поэтому я и написал, что это упрощённый питон. Из питона убраны все мутирующие операции, классы, оператор with. Есть одно добавление - добавлен паттерн-матчинг через = 1 = x…",
+      "points": [],
+      "category": "tech",
+      "source": "Habr",
+      "sourceUrl": "https://habr.com",
+      "url": "https://habr.com/ru/articles/1124400",
+      "date": "2026-12-24T23:35:31.000Z",
+      "readTime": 3,
+      "tags": [
+        "Habr",
+        "технологии"
+      ],
+      "curated": false
+    },
+    {
+      "id": "auto-4f592ad42f33",
+      "title": "Как в ChatGPT Pro от $100 генерировать изображения без расхода основного лимита и активировать бесплатные API‑кредиты",
+      "excerpt": "У меня ChatGPT Pro за $200 в месяц. Столько же за полный месяц можно получить на вызовы API. Покажу, где включить бонус и как в моем редакторе получить до четырех картинок по одному описанию. Для Codex и Claude Code…",
+      "lede": "У меня ChatGPT Pro за $200 в месяц. Столько же за полный месяц можно получить на вызовы API. Покажу, где включить бонус и как в моем редакторе получить до четырех картинок по одному описанию. Для Codex и Claude Code оставил готовый промпт. Читать далее",
+      "points": [],
+      "category": "tech",
+      "source": "Habr",
+      "sourceUrl": "https://habr.com",
+      "url": "https://habr.com/ru/articles/1124890",
+      "date": "2026-12-24T23:23:16.000Z",
+      "readTime": 3,
+      "tags": [
+        "Habr",
+        "технологии"
+      ],
+      "curated": false
+    },
+    {
+      "id": "auto-5f9e35523c27",
+      "title": "‘Frieren’ Star Ichinose Kana to Lead Viz Media Anime of Julietta Suzuki’s ‘Otaku Vampire’s Love Bite’ (EXCLUSIVE)",
+      "excerpt": "Ichinose Kana, the voice actor known for “Frieren: Beyond Journey’s End,” “Mobile Suit Gundam: The Witch from Mercury” and “Medalist,” has been cast as the lead of “Otaku Vampire’s Love Bite,” the TV anime based on…",
+      "lede": "Ichinose Kana, the voice actor known for “Frieren: Beyond Journey’s End,” “Mobile Suit Gundam: The Witch from Mercury” and “Medalist,” has been cast as the lead of “Otaku Vampire’s Love Bite,” the TV anime based on Julietta Suzuki’s supernatural romantic comedy manga. Viz Media revealed the casting on Dec. 24. Ichinose plays Hina…",
+      "points": [],
+      "category": "cinema",
+      "source": "Variety",
+      "sourceUrl": "https://variety.com",
+      "url": "https://variety.com/2026/tv/news/frieren-star-ichinose-kana-otaku-vampires-love-bite-anime-1236981188",
+      "date": "2026-12-24T23:00:00.000Z",
+      "readTime": 3,
+      "tags": [
+        "Variety",
+        "кино"
+      ],
+      "curated": false
+    },
+    {
+      "id": "auto-292fc5cd6e0b",
+      "title": "Au Revoir, ‘Emily in Paris’: Why Netflix’s Unrepentant Ode to Capitalism Was, Unfortunately, the Show of Our Time",
+      "excerpt": "SPOILER ALERT: This article contains light spoilers for the final season of “Emily in Paris,” now streaming on Netflix. You could find a worse way to track the decline of the American dream than the arc of the Darren…",
+      "lede": "SPOILER ALERT: This article contains light spoilers for the final season of “Emily in Paris,” now streaming on Netflix. You could find a worse way to track the decline of the American dream than the arc of the Darren Star heroine. After cutting his teeth on primetime soaps, the prolific showrunner pivoted to cable with […]",
+      "points": [],
+      "category": "cinema",
+      "source": "Variety",
+      "sourceUrl": "https://variety.com",
+      "url": "https://variety.com/2026/tv/columns/emily-in-paris-series-finale-review-netflix-1236983207",
+      "date": "2026-12-24T23:00:00.000Z",
+      "readTime": 3,
+      "tags": [
+        "Variety",
+        "кино"
+      ],
+      "curated": false
+    },
+    {
+      "id": "auto-201660b07931",
+      "title": "The Blue Nile’s Robert Bell Dies at 74",
+      "excerpt": "The band’s co-founder and multi-instrumentalist met Paul Buchanan and Paul Joseph “PJ” Moore at the University of Glasgow",
+      "lede": "The band’s co-founder and multi-instrumentalist met Paul Buchanan and Paul Joseph “PJ” Moore at the University of Glasgow",
+      "points": [],
+      "category": "music",
+      "source": "Pitchfork",
+      "sourceUrl": "https://pitchfork.com",
+      "url": "https://pitchfork.com/story/the-blue-niles-robert-bell-dies-at-74",
+      "date": "2026-12-24T22:45:07.000Z",
+      "readTime": 2,
+      "tags": [
+        "Pitchfork",
         "музыка"
+      ],
+      "curated": false
+    },
+    {
+      "id": "auto-22ab347e2a32",
+      "title": "Ombrine – a web browser written from scratch in Go",
+      "excerpt": "Article URL: https://github.com/ombrine/ombrine Comments URL: https://news.ycombinator.com/item?id=51043687 Points: 47 # Comments: 34",
+      "lede": "Article URL: https://github.com/ombrine/ombrine Comments URL: https://news.ycombinator.com/item?id=51043687 Points: 47 # Comments: 34",
+      "points": [],
+      "category": "tech",
+      "source": "Hacker News",
+      "sourceUrl": "https://news.ycombinator.com",
+      "url": "https://github.com/ombrine/ombrine",
+      "date": "2026-12-24T22:37:23.000Z",
+      "readTime": 2,
+      "tags": [
+        "HN",
+        "технологии"
+      ],
+      "curated": false
+    },
+    {
+      "id": "auto-53c460ed38db",
+      "title": "Симулятор средневекового врача, экшен о богатырях и визуальная новелла от нарративного директора Atomic Heart: что показали на зимнем шоу «Нашы Игры 2026»",
+      "excerpt": "«„Нашей“ игрой года» назвали Active Matter. <img src=\"https://leonardo.osnova.io/39eacf82-4a20-5aac-bb27-b2eca4951600/-/resize/1300/\" width=\"1280\" height=\"720\" alt />",
+      "lede": "«„Нашей“ игрой года» назвали Active Matter. <img src=\"https://leonardo.osnova.io/39eacf82-4a20-5aac-bb27-b2eca4951600/-/resize/1300/\" width=\"1280\" height=\"720\" alt />",
+      "points": [],
+      "category": "gaming",
+      "source": "DTF",
+      "sourceUrl": "https://dtf.ru",
+      "url": "https://dtf.ru/games/5494760-simulyator-srednevekovogo-vracha-ekshen-o-bogatyryah-i-vizualnaya-novella-ot-narrativnogo-direktora-atomic-heart-chto-pokazali-na-zimnem-shou-nashy-igry-2026?from=rss",
+      "date": "2026-12-24T22:37:02.000Z",
+      "readTime": 2,
+      "tags": [
+        "DTF",
+        "игры"
+      ],
+      "curated": false
+    },
+    {
+      "id": "auto-f35ddadb026b",
+      "title": "67 Lines Of Code Deleted In Linux 7.5 Helps Performance For AMD Zen 4 & Older",
+      "excerpt": "There are only a few patches from the x86/mm Git branch that were submitted for the ongoing Linux 7.5 but there is one that stands out for performance reasons...",
+      "lede": "There are only a few patches from the x86/mm Git branch that were submitted for the ongoing Linux 7.5 but there is one that stands out for performance reasons...",
+      "points": [],
+      "category": "kernel",
+      "source": "Phoronix",
+      "sourceUrl": "https://www.phoronix.com",
+      "url": "https://www.phoronix.com/news/Linux-7.5-x86-mm",
+      "date": "2026-12-24T22:36:25.000Z",
+      "readTime": 3,
+      "tags": [
+        "Phoronix",
+        "ядро"
+      ],
+      "curated": false
+    },
+    {
+      "id": "auto-5bf148197180",
+      "title": "Jungle Brothers’ DJ Sammy B Dies at 59",
+      "excerpt": "The co-founder of the Native Tongues rap trio fused hip-hop, jazz, funk, and house into his unmistakable sound",
+      "lede": "The co-founder of the Native Tongues rap trio fused hip-hop, jazz, funk, and house into his unmistakable sound",
+      "points": [],
+      "category": "music",
+      "source": "Pitchfork",
+      "sourceUrl": "https://pitchfork.com",
+      "url": "https://pitchfork.com/story/jungle-brothers-dj-sammy-b-dies-at-59",
+      "date": "2026-12-24T22:31:32.000Z",
+      "readTime": 2,
+      "tags": [
+        "Pitchfork",
+        "музыка"
+      ],
+      "curated": false
+    },
+    {
+      "id": "auto-5e507017f32e",
+      "title": "On Saturday, Path of Exile 2's Karui faction is set to unleash a 'weapon of mass corruption' on its foes",
+      "excerpt": "What could possibly go wrong?",
+      "lede": "What could possibly go wrong?",
+      "points": [],
+      "category": "gaming",
+      "source": "PC Gamer",
+      "sourceUrl": "https://www.pcgamer.com",
+      "url": "https://www.pcgamer.com/games/rpg/on-saturday-path-of-exile-2s-karui-faction-is-set-to-unleash-a-weapon-of-mass-corruption-on-its-foes",
+      "date": "2026-12-24T22:17:16.000Z",
+      "readTime": 2,
+      "tags": [
+        "PC Gamer",
+        "игры"
+      ],
+      "curated": false
+    },
+    {
+      "id": "auto-3e1dc6e07f7a",
+      "title": "Fable 4 devs support 'players who just want to break shit' because it's 'inherently funny': 'It's like taking away the swimming pool steps from your Sims'",
+      "excerpt": "That sounds like a challenge.",
+      "lede": "That sounds like a challenge.",
+      "points": [],
+      "category": "gaming",
+      "source": "PC Gamer",
+      "sourceUrl": "https://www.pcgamer.com",
+      "url": "https://www.pcgamer.com/games/rpg/fable-4-devs-support-players-who-just-want-to-break-shit-because-its-inherently-funny-its-like-taking-away-the-swimming-pool-steps-from-your-sims",
+      "date": "2026-12-24T22:02:10.000Z",
+      "readTime": 2,
+      "tags": [
+        "PC Gamer",
+        "игры"
+      ],
+      "curated": false
+    },
+    {
+      "id": "auto-2f63042a3b98",
+      "title": "Amazon Makes Its Pregnant Workers Hoist, Haul, and Strain in Violation",
+      "excerpt": "Article URL: https://rewirenewsgroup.com/2026/12/23/amazon-pregnant-workers-lawsuit/ Comments URL: https://news.ycombinator.com/item?id=51043296 Points: 133 # Comments: 41",
+      "lede": "Article URL: https://rewirenewsgroup.com/2026/12/23/amazon-pregnant-workers-lawsuit/ Comments URL: https://news.ycombinator.com/item?id=51043296 Points: 133 # Comments: 41",
+      "points": [],
+      "category": "tech",
+      "source": "Hacker News",
+      "sourceUrl": "https://news.ycombinator.com",
+      "url": "https://rewirenewsgroup.com/2026/12/23/amazon-pregnant-workers-lawsuit",
+      "date": "2026-12-24T21:58:46.000Z",
+      "readTime": 2,
+      "tags": [
+        "HN",
+        "технологии"
+      ],
+      "curated": false
+    },
+    {
+      "id": "auto-a47888a2bc49",
+      "title": "Knights of the Old Republic Remake took 5 years to resurface because it 'was too big' for its original devs, Saber CEO says",
+      "excerpt": "The ambitious remake of the classic RPG might now actually come out within our lifetimes.",
+      "lede": "The ambitious remake of the classic RPG might now actually come out within our lifetimes.",
+      "points": [],
+      "category": "gaming",
+      "source": "PC Gamer",
+      "sourceUrl": "https://www.pcgamer.com",
+      "url": "https://www.pcgamer.com/games/rpg/knights-of-the-old-republic-remake-took-5-years-to-resurface-because-it-was-too-big-for-its-original-devs-saber-ceo-says",
+      "date": "2026-12-24T21:55:31.000Z",
+      "readTime": 2,
+      "tags": [
+        "PC Gamer",
+        "игры"
+      ],
+      "curated": false
+    },
+    {
+      "id": "auto-541b05791ce0",
+      "title": "На какой стадии зрелости ваша компания закончила 2026 год? Новогодний тест",
+      "excerpt": "Коллеги, наверняка у многих из вас в этом году руководство инициировало внедрение искусственного интеллекта. Любопытно узнать, чем всё закончится? Хотя я практически уверен, что большинству из вас хватило пяти секунд,…",
+      "lede": "Коллеги, наверняка у многих из вас в этом году руководство инициировало внедрение искусственного интеллекта. Любопытно узнать, чем всё закончится? Хотя я практически уверен, что большинству из вас хватило пяти секунд, чтобы предсказать судьбу подобных инициатив. :-) А теперь, в конце декабря, уже можно сверить прогноз с реальностью.…",
+      "points": [],
+      "category": "tech",
+      "source": "Habr",
+      "sourceUrl": "https://habr.com",
+      "url": "https://habr.com/ru/articles/1124918",
+      "date": "2026-12-24T21:45:06.000Z",
+      "readTime": 3,
+      "tags": [
+        "Habr",
+        "технологии"
+      ],
+      "curated": false
+    },
+    {
+      "id": "auto-a2c3e55d182c",
+      "title": "A full 0-click AirDrop chain from a TLS bug",
+      "excerpt": "Article URL: https://calif.io/research/airdrop Comments URL: https://news.ycombinator.com/item?id=51043148 Points: 118 # Comments: 26",
+      "lede": "Article URL: https://calif.io/research/airdrop Comments URL: https://news.ycombinator.com/item?id=51043148 Points: 118 # Comments: 26",
+      "points": [],
+      "category": "tech",
+      "source": "Hacker News",
+      "sourceUrl": "https://news.ycombinator.com",
+      "url": "https://calif.io/research/airdrop",
+      "date": "2026-12-24T21:42:31.000Z",
+      "readTime": 2,
+      "tags": [
+        "HN",
+        "технологии"
+      ],
+      "curated": false
+    },
+    {
+      "id": "auto-f5353ef1c346",
+      "title": "New \"Tokamak\" Visual Style Shown For KDE Plasma",
+      "excerpt": "KDE developer and visual designer Niccolò Vé has been working on a completely new visual style for KDE Plasma and the KDE applications. This new complete visual style is called Tokamak. The Italian KDE developer has put…",
+      "lede": "KDE developer and visual designer Niccolò Vé has been working on a completely new visual style for KDE Plasma and the KDE applications. This new complete visual style is called Tokamak. The Italian KDE developer has put a lot of effort into this new design style, including a test ISO, and will be interesting to see how it evolves and…",
+      "points": [],
+      "category": "desktop",
+      "source": "Phoronix",
+      "sourceUrl": "https://www.phoronix.com",
+      "url": "https://www.phoronix.com/news/KDE-Tokamak-Design-Style",
+      "date": "2026-12-24T20:50:00.000Z",
+      "readTime": 3,
+      "tags": [
+        "Phoronix",
+        "рабочий стол"
+      ],
+      "curated": false
+    },
+    {
+      "id": "auto-8647246f05fd",
+      "title": "Roc is sans-io",
+      "excerpt": "Article URL: https://arjunbajaj.com/roc-is-sans-io/ Comments URL: https://news.ycombinator.com/item?id=51042528 Points: 81 # Comments: 14",
+      "lede": "Article URL: https://arjunbajaj.com/roc-is-sans-io/ Comments URL: https://news.ycombinator.com/item?id=51042528 Points: 81 # Comments: 14",
+      "points": [],
+      "category": "tech",
+      "source": "Hacker News",
+      "sourceUrl": "https://news.ycombinator.com",
+      "url": "https://arjunbajaj.com/roc-is-sans-io",
+      "date": "2026-12-24T20:40:16.000Z",
+      "readTime": 2,
+      "tags": [
+        "HN",
+        "технологии"
+      ],
+      "curated": false
+    },
+    {
+      "id": "auto-ce10e0c93aa0",
+      "title": "qBittorrent 5.3.2 Open-Source BitTorrent Client Brings Various Bug Fixes",
+      "excerpt": "qBittorrent 5.3.2 open-source BitTorrent client is now available for download addressing a number of bugs across the application, Web UI, and plugins. The post qBittorrent 5.3.2 Open-Source BitTorrent Client Brings…",
+      "lede": "qBittorrent 5.3.2 open-source BitTorrent client is now available for download addressing a number of bugs across the application, Web UI, and plugins. The post qBittorrent 5.3.2 Open-Source BitTorrent Client Brings Various Bug Fixes appeared first on 9to5Linux - do not reproduce this article without permission. This RSS feed is intended…",
+      "points": [],
+      "category": "distro",
+      "source": "9to5Linux",
+      "sourceUrl": "https://9to5linux.com",
+      "url": "https://9to5linux.com/qbittorrent-5-3-2-open-source-bittorrent-client-brings-various-bug-fixes",
+      "date": "2026-12-24T20:37:48.000Z",
+      "readTime": 3,
+      "tags": [
+        "9to5Linux",
+        "дистрибутивы"
+      ],
+      "curated": false
+    },
+    {
+      "id": "auto-934dffb61c8e",
+      "title": "Coreboot 26.12 Released With Updated AI Rules, New AMD EPYC Motherboards",
+      "excerpt": "As a wonderful Christmas gift for open-source firmware fans, Coreboot 26.12 shipped today with a variety of enhancements to this open-source system firmware code as well as updated rules around AI/LLM usage...",
+      "lede": "As a wonderful Christmas gift for open-source firmware fans, Coreboot 26.12 shipped today with a variety of enhancements to this open-source system firmware code as well as updated rules around AI/LLM usage...",
+      "points": [],
+      "category": "hardware",
+      "source": "Phoronix",
+      "sourceUrl": "https://www.phoronix.com",
+      "url": "https://www.phoronix.com/news/Coreboot-26.12-Released",
+      "date": "2026-12-24T20:35:27.000Z",
+      "readTime": 3,
+      "tags": [
+        "Phoronix",
+        "железо"
+      ],
+      "curated": false
+    },
+    {
+      "id": "auto-1d67f4e55d95",
+      "title": "Team Clout показала кинематографичный тизер survival-хоррора ILL, приуроченный к зимним праздникам",
+      "excerpt": "Мрачно, но с новогодней атмосферой. <img src=\"https://leonardo.osnova.io/117883df-3f2e-5149-9ede-e343a89fa923/-/resize/1300/\" width=\"1280\" height=\"720\" alt />",
+      "lede": "Мрачно, но с новогодней атмосферой. <img src=\"https://leonardo.osnova.io/117883df-3f2e-5149-9ede-e343a89fa923/-/resize/1300/\" width=\"1280\" height=\"720\" alt />",
+      "points": [],
+      "category": "gaming",
+      "source": "DTF",
+      "sourceUrl": "https://dtf.ru",
+      "url": "https://dtf.ru/games/5495020-team-clout-pokazala-kinematografichnyi-tizer-survival-horrora-ill-priurochennyi-k-zimnim-prazdnikam?from=rss",
+      "date": "2026-12-24T20:17:06.000Z",
+      "readTime": 2,
+      "tags": [
+        "DTF",
+        "игры"
+      ],
+      "curated": false
+    },
+    {
+      "id": "auto-de8ea113b797",
+      "title": "‘Harry Potter’ Takes Over the HBO Max App With New Features (EXCLUSIVE)",
+      "excerpt": "Revelio, HBO Max! Ahead of the launch of HBO’s $200 million adaptation of “Harry Potter,” the marketing team have given its streaming platform, HBO Max, a magical update. The app, which is available in 130 territories…",
+      "lede": "Revelio, HBO Max! Ahead of the launch of HBO’s $200 million adaptation of “Harry Potter,” the marketing team have given its streaming platform, HBO Max, a magical update. The app, which is available in 130 territories worldwide, has transitioned into a “Potter’-themed takeover experience. It includes a themed animation along with audio…",
+      "points": [],
+      "category": "cinema",
+      "source": "Variety",
+      "sourceUrl": "https://variety.com",
+      "url": "https://variety.com/2026/tv/global/harry-potter-hbo-max-app-features-profiles-1236984298",
+      "date": "2026-12-24T20:15:00.000Z",
+      "readTime": 3,
+      "tags": [
+        "Variety",
+        "кино"
+      ],
+      "curated": false
+    },
+    {
+      "id": "auto-ed71a8a4f38b",
+      "title": "Backdoor in upstream anacron since Dec 2025",
+      "excerpt": "Article URL: https://www.openwall.com/lists/oss-security/2026/12/24/12 Comments URL: https://news.ycombinator.com/item?id=51041924 Points: 286 # Comments: 62",
+      "lede": "Article URL: https://www.openwall.com/lists/oss-security/2026/12/24/12 Comments URL: https://news.ycombinator.com/item?id=51041924 Points: 286 # Comments: 62",
+      "points": [],
+      "category": "security",
+      "source": "Hacker News",
+      "sourceUrl": "https://news.ycombinator.com",
+      "url": "https://www.openwall.com/lists/oss-security/2026/12/24/12",
+      "date": "2026-12-24T19:48:05.000Z",
+      "readTime": 2,
+      "tags": [
+        "HN",
+        "безопасность"
+      ],
+      "curated": false
+    },
+    {
+      "id": "auto-a3fbd21897b9",
+      "title": "Fortnite players get another $48 million in refunds from the US government",
+      "excerpt": "The payout is the latest round of refunds to emerge from Epic's settlement with the FTC over COPPA violations and \"dark patterns.\"",
+      "lede": "The payout is the latest round of refunds to emerge from Epic's settlement with the FTC over COPPA violations and \"dark patterns.\"",
+      "points": [],
+      "category": "gaming",
+      "source": "PC Gamer",
+      "sourceUrl": "https://www.pcgamer.com",
+      "url": "https://www.pcgamer.com/games/battle-royale/fortnite-players-get-another-usd48-million-in-refunds-from-the-us-government",
+      "date": "2026-12-24T19:33:04.000Z",
+      "readTime": 2,
+      "tags": [
+        "PC Gamer",
+        "игры"
+      ],
+      "curated": false
+    },
+    {
+      "id": "auto-41acfaae570c",
+      "title": "Gabriel Iglesias on His 10th Comedy Special, Staying Out of Politics and His Joke About Being in the Epstein Files",
+      "excerpt": "Gabriel Iglesias wished his fans a merry Christmas with a new Netflix special. His 10th stand-up hour, “Lone Star Fluffy,” brings the animated, affable comedian to San Antonio, which he calls his “home away from home.”…",
+      "lede": "Gabriel Iglesias wished his fans a merry Christmas with a new Netflix special. His 10th stand-up hour, “Lone Star Fluffy,” brings the animated, affable comedian to San Antonio, which he calls his “home away from home.” Iglesias riffs on Californians moving to Texas, fanboying over Eddie Murphy and headlining Los Angeles’ SoFi Stadium…",
+      "points": [],
+      "category": "cinema",
+      "source": "Variety",
+      "sourceUrl": "https://variety.com",
+      "url": "https://variety.com/2026/tv/news/gabriel-iglesias-netflix-special-epstein-files-joke-1236984346",
+      "date": "2026-12-24T19:30:00.000Z",
+      "readTime": 3,
+      "tags": [
+        "Variety",
+        "кино"
+      ],
+      "curated": false
+    },
+    {
+      "id": "auto-d2986d207fd3",
+      "title": "Kali Linux 2026.4 Is Out with Linux Kernel 7.2, GNOME 51, and New Tools",
+      "excerpt": "Kali Linux 2026.4 ethical hacking and penetration testing distribution is now available for download with Linux kernel 7.2, new tools, Kali NetHunter updates, and more. The post Kali Linux 2026.4 Is Out with Linux…",
+      "lede": "Kali Linux 2026.4 ethical hacking and penetration testing distribution is now available for download with Linux kernel 7.2, new tools, Kali NetHunter updates, and more. The post Kali Linux 2026.4 Is Out with Linux Kernel 7.2, GNOME 51, and New Tools appeared first on 9to5Linux - do not reproduce this article without permission. This RSS…",
+      "points": [],
+      "category": "kernel",
+      "source": "9to5Linux",
+      "sourceUrl": "https://9to5linux.com",
+      "url": "https://9to5linux.com/kali-linux-2026-4-is-out-with-linux-kernel-7-2-gnome-51-and-new-tools",
+      "date": "2026-12-24T19:12:11.000Z",
+      "readTime": 3,
+      "tags": [
+        "9to5Linux",
+        "ядро"
+      ],
+      "curated": false
+    },
+    {
+      "id": "auto-9386e4ab24be",
+      "title": "gcc-libs to be replaced by libgcc, libstdc++, etc. by next gcc release",
+      "excerpt": "<p>Check your <code>pacman -Qi gcc-libs</code> \"Required By\" section. If there are still AUR packages depending on them please point their maintainer to this news item.</p> <p>gcc-libs has been replaced by:…",
+      "lede": "<p>Check your <code>pacman -Qi gcc-libs</code> \"Required By\" section. If there are still AUR packages depending on them please point their maintainer to this news item.</p> <p>gcc-libs has been replaced by: <code>libasan libatomic libgfortran libgcc libgomp liblsan libobjc libquadmath libstdc++ libtsan libubsan</code> but kept for some…",
+      "points": [],
+      "category": "distro",
+      "source": "Arch Linux News",
+      "sourceUrl": "https://archlinux.org",
+      "url": "https://archlinux.org/news/gcc-libs-to-be-replaced-by-libgcc-libstdc-etc-by-next-gcc-release",
+      "date": "2026-12-24T19:10:55.000Z",
+      "readTime": 3,
+      "tags": [
+        "Arch",
+        "дистрибутивы"
       ],
       "curated": false
     },
@@ -78,8 +636,8 @@
     {
       "id": "auto-d7e0467025cc",
       "title": "An Ode to Header Files",
-      "excerpt": "Article URL: https://blog.reverberate.org/2025/01/27/an-ode-to-header-files.html Comments URL: https://news.ycombinator.com/item?id=51041097 Points: 5 # Comments: 0",
-      "lede": "Article URL: https://blog.reverberate.org/2025/01/27/an-ode-to-header-files.html Comments URL: https://news.ycombinator.com/item?id=51041097 Points: 5 # Comments: 0",
+      "excerpt": "Article URL: https://blog.reverberate.org/2025/01/27/an-ode-to-header-files.html Comments URL: https://news.ycombinator.com/item?id=51041097 Points: 107 # Comments: 72",
+      "lede": "Article URL: https://blog.reverberate.org/2025/01/27/an-ode-to-header-files.html Comments URL: https://news.ycombinator.com/item?id=51041097 Points: 107 # Comments: 72",
       "points": [],
       "category": "tech",
       "source": "Hacker News",
@@ -90,60 +648,6 @@
       "tags": [
         "HN",
         "технологии"
-      ],
-      "curated": false
-    },
-    {
-      "id": "auto-c58ab1301747",
-      "title": "NitroUI builds native iOS and Android apps with React and TypeScript",
-      "excerpt": "Article URL: https://github.com/margelo/nitro-ui Comments URL: https://news.ycombinator.com/item?id=51041036 Points: 11 # Comments: 3",
-      "lede": "Article URL: https://github.com/margelo/nitro-ui Comments URL: https://news.ycombinator.com/item?id=51041036 Points: 11 # Comments: 3",
-      "points": [],
-      "category": "gaming",
-      "source": "Hacker News",
-      "sourceUrl": "https://news.ycombinator.com",
-      "url": "https://github.com/margelo/nitro-ui",
-      "date": "2026-12-24T18:29:22.000Z",
-      "readTime": 2,
-      "tags": [
-        "HN",
-        "игры"
-      ],
-      "curated": false
-    },
-    {
-      "id": "auto-4512c1aa5ae8",
-      "title": "Закон Стайна",
-      "excerpt": "Герберт Стайн, был известным экономистом и возглавлял Совет экономических советников при президенте Никсоне. Из закона Стайна можно вывести два практических следствия для всего, что не может продолжаться вечно. Читать…",
-      "lede": "Герберт Стайн, был известным экономистом и возглавлял Совет экономических советников при президенте Никсоне. Из закона Стайна можно вывести два практических следствия для всего, что не может продолжаться вечно. Читать дальше &rarr;",
-      "points": [],
-      "category": "tech",
-      "source": "Habr",
-      "sourceUrl": "https://habr.com",
-      "url": "https://habr.com/ru/articles/1098816",
-      "date": "2026-12-24T18:23:57.000Z",
-      "readTime": 3,
-      "tags": [
-        "Habr",
-        "технологии"
-      ],
-      "curated": false
-    },
-    {
-      "id": "auto-26a9facce1c1",
-      "title": "Нейросети: эра Альтрона",
-      "excerpt": "Ну что же, предлагаю вашему вниманию ещё одну статью, но теперь на более актуальную тему: Про нейросети в последнее время было сказано очень много, но это вроде‑как ни к чему не приводит. Нейросети получили громкое…",
-      "lede": "Ну что же, предлагаю вашему вниманию ещё одну статью, но теперь на более актуальную тему: Про нейросети в последнее время было сказано очень много, но это вроде‑как ни к чему не приводит. Нейросети получили громкое звание — «искусственный интеллект», и планомерно внедряются во все сферы жизни человечества. Разумеется первое что приходит…",
-      "points": [],
-      "category": "cinema",
-      "source": "Habr",
-      "sourceUrl": "https://habr.com",
-      "url": "https://habr.com/ru/articles/1124874",
-      "date": "2026-12-24T18:18:45.000Z",
-      "readTime": 3,
-      "tags": [
-        "Habr",
-        "кино"
       ],
       "curated": false
     },
@@ -162,24 +666,6 @@
       "tags": [
         "KDE",
         "игры"
-      ],
-      "curated": false
-    },
-    {
-      "id": "auto-b630b456b7a6",
-      "title": "Модель «кучи песка»",
-      "excerpt": "В 1987 году физик Пер Бак и его коллеги предложили модель «кучи песка». Или формализованная версия старого выражения: «последняя соломинка, сломавшая спину верблюду». Читать далее",
-      "lede": "В 1987 году физик Пер Бак и его коллеги предложили модель «кучи песка». Или формализованная версия старого выражения: «последняя соломинка, сломавшая спину верблюду». Читать далее",
-      "points": [],
-      "category": "tech",
-      "source": "Habr",
-      "sourceUrl": "https://habr.com",
-      "url": "https://habr.com/ru/articles/1119104",
-      "date": "2026-12-24T18:03:55.000Z",
-      "readTime": 3,
-      "tags": [
-        "Habr",
-        "технологии"
       ],
       "curated": false
     },
@@ -274,42 +760,6 @@
       "curated": false
     },
     {
-      "id": "auto-cee5bc5a9a9b",
-      "title": "The App Store and the end of software scarcity",
-      "excerpt": "Article URL: https://www.manton.org/2026/12/24/the-app-store-and-the.html Comments URL: https://news.ycombinator.com/item?id=51040683 Points: 18 # Comments: 2",
-      "lede": "Article URL: https://www.manton.org/2026/12/24/the-app-store-and-the.html Comments URL: https://news.ycombinator.com/item?id=51040683 Points: 18 # Comments: 2",
-      "points": [],
-      "category": "tech",
-      "source": "Hacker News",
-      "sourceUrl": "https://news.ycombinator.com",
-      "url": "https://www.manton.org/2026/12/24/the-app-store-and-the.html",
-      "date": "2026-12-24T17:56:56.000Z",
-      "readTime": 2,
-      "tags": [
-        "HN",
-        "технологии"
-      ],
-      "curated": false
-    },
-    {
-      "id": "auto-9f620448a9f6",
-      "title": "Бесшовная петля, 0,7 мс и 7 нейросетей: сердце города для ИИ-агентов",
-      "excerpt": "Я написал рассказ «Солнечный город нейросетей» — и решил построить этот город по-настоящему: живой сайт на PHP без базы. Под капотом — фильм-сердце, которое должно биться вечно: не «зациклить на глаз», а посчитать и…",
-      "lede": "Я написал рассказ «Солнечный город нейросетей» — и решил построить этот город по-настоящему: живой сайт на PHP без базы. Под капотом — фильм-сердце, которое должно биться вечно: не «зациклить на глаз», а посчитать и измерить, стык вышел в0,703 мс. А потом проверить приглашение на живых нейросетях: семь моделей и ни одной выдуманной фазы.…",
-      "points": [],
-      "category": "cinema",
-      "source": "Habr",
-      "sourceUrl": "https://habr.com",
-      "url": "https://habr.com/ru/articles/1124870",
-      "date": "2026-12-24T17:48:54.000Z",
-      "readTime": 3,
-      "tags": [
-        "Habr",
-        "кино"
-      ],
-      "curated": false
-    },
-    {
       "id": "auto-d70b8418cedc",
       "title": "Deadline: Apple закрыла сериалы «Шугар», «Тёмная материя», «Звёздный городок» и «Братья»",
       "excerpt": "Amazon тем временем отменила «Цитадель», на которую в прошлом были большие планы. <img src=\"https://leonardo.osnova.io/53f827c4-07d2-5617-9bd7-76d641b5c643/-/resize/1300/\" width=\"1280\" height=\"900\" alt />",
@@ -324,24 +774,6 @@
       "tags": [
         "DTF",
         "кино"
-      ],
-      "curated": false
-    },
-    {
-      "id": "auto-713ddaecef5e",
-      "title": "How A Solar Storm Early Warning System Will Alert Earth",
-      "excerpt": "Article URL: https://spectrum.ieee.org/guarding-from-solar-storms Comments URL: https://news.ycombinator.com/item?id=51040449 Points: 5 # Comments: 0",
-      "lede": "Article URL: https://spectrum.ieee.org/guarding-from-solar-storms Comments URL: https://news.ycombinator.com/item?id=51040449 Points: 5 # Comments: 0",
-      "points": [],
-      "category": "tech",
-      "source": "Hacker News",
-      "sourceUrl": "https://news.ycombinator.com",
-      "url": "https://spectrum.ieee.org/guarding-from-solar-storms",
-      "date": "2026-12-24T17:36:43.000Z",
-      "readTime": 2,
-      "tags": [
-        "HN",
-        "технологии"
       ],
       "curated": false
     },
@@ -364,24 +796,6 @@
       "curated": false
     },
     {
-      "id": "auto-6362a1a7dc9a",
-      "title": "Как информационная служба Хабра провела 2026 год",
-      "excerpt": "Добрый тёплый вечер, Хабр! Вот и пролетел ещё один год… ну, почти. На календаре уже двадцатые числа декабря 2026 года, и совсем скоро новогодние праздники. За последние 12 месяцев в мире произошло очень много…",
-      "lede": "Добрый тёплый вечер, Хабр! Вот и пролетел ещё один год… ну, почти. На календаре уже двадцатые числа декабря 2026 года, и совсем скоро новогодние праздники. За последние 12 месяцев в мире произошло очень много технических инфоповодов и IT-событий, обновлений ПО, новых технологий, развитие электроники и уже почти привычные ИИ-сервисы в…",
-      "points": [],
-      "category": "tech",
-      "source": "Habr",
-      "sourceUrl": "https://habr.com",
-      "url": "https://habr.com/ru/articles/1112940",
-      "date": "2026-12-24T17:10:20.000Z",
-      "readTime": 3,
-      "tags": [
-        "Habr",
-        "технологии"
-      ],
-      "curated": false
-    },
-    {
       "id": "auto-01ddb560e775",
       "title": "Listen to DJ Sabrina the Teenage DJ’s New Three-Hour Album",
       "excerpt": "“I have, like, a whole other album of tracks we did this year that need mixing so here’s to more new music in 2027!!”",
@@ -400,42 +814,6 @@
       "curated": false
     },
     {
-      "id": "auto-f723a10a3f87",
-      "title": "The CIA Station in Mexico: The Last JFK Assassination Records Secrets",
-      "excerpt": "Article URL: https://nsarchive.gwu.edu/briefing-book/intelligence-mexico/2026-10-01/cia-station-mexico-last-jfk-assassination-records Comments URL: https://news.ycombinator.com/item?id=51040075 Points: 67 # Comments: 7",
-      "lede": "Article URL: https://nsarchive.gwu.edu/briefing-book/intelligence-mexico/2026-10-01/cia-station-mexico-last-jfk-assassination-records Comments URL: https://news.ycombinator.com/item?id=51040075 Points: 67 # Comments: 7",
-      "points": [],
-      "category": "hardware",
-      "source": "Hacker News",
-      "sourceUrl": "https://news.ycombinator.com",
-      "url": "https://nsarchive.gwu.edu/briefing-book/intelligence-mexico/2026-10-01/cia-station-mexico-last-jfk-assassination-records",
-      "date": "2026-12-24T17:05:01.000Z",
-      "readTime": 2,
-      "tags": [
-        "HN",
-        "железо"
-      ],
-      "curated": false
-    },
-    {
-      "id": "auto-c2198a073fe1",
-      "title": "2026 was the year I got into MOBAs, but only one managed to stick",
-      "excerpt": "Deadlock is overcomplicated and confusing. It's also the only MOBA I've ever enjoyed.",
-      "lede": "Deadlock is overcomplicated and confusing. It's also the only MOBA I've ever enjoyed.",
-      "points": [],
-      "category": "gaming",
-      "source": "PC Gamer",
-      "sourceUrl": "https://www.pcgamer.com",
-      "url": "https://www.pcgamer.com/games/moba/2026-was-the-year-i-got-into-mobas-but-only-one-managed-to-stick",
-      "date": "2026-12-24T17:00:00.000Z",
-      "readTime": 2,
-      "tags": [
-        "PC Gamer",
-        "игры"
-      ],
-      "curated": false
-    },
-    {
       "id": "auto-ddae354e399f",
       "title": "‘King’ Review: Bollywood’s Emperor Shah Rukh Khan Has No Clothes in A.I. Action Slog",
       "excerpt": "Hollywood might survive the one-two punch of Clint Eastwood’s passing and the release of “Avengers: Doomsday,” but its Hindi-language cousin needs to be pulled off life support. With megastar Shah Rukh Khan in the title…",
@@ -450,42 +828,6 @@
       "tags": [
         "Variety",
         "дистрибутивы"
-      ],
-      "curated": false
-    },
-    {
-      "id": "auto-85f2c3b123a2",
-      "title": "Charter Sues L.A. Lakers Over $200 Million Spectrum SportsNet Deal",
-      "excerpt": "The fight between cable giant Charter Communications and the Los Angeles Lakers just got litigious. Charter sued the NBA team Dec. 23 in the U.S. District Court for the Central District of California Western Division,…",
-      "lede": "The fight between cable giant Charter Communications and the Los Angeles Lakers just got litigious. Charter sued the NBA team Dec. 23 in the U.S. District Court for the Central District of California Western Division, preemptively seeking a declaratory ruling that Charter has “no obligation or liability” under the Lakers’ local TV…",
-      "points": [],
-      "category": "cinema",
-      "source": "Variety",
-      "sourceUrl": "https://variety.com",
-      "url": "https://variety.com/2026/tv/news/charter-sues-la-lakers-sportsnet-tv-deal-1236984269",
-      "date": "2026-12-24T16:19:54.000Z",
-      "readTime": 3,
-      "tags": [
-        "Variety",
-        "кино"
-      ],
-      "curated": false
-    },
-    {
-      "id": "auto-6f5fc60c6f1a",
-      "title": "‘Mog’s Bad Thing’ Director Robin Shaw on Swerving CGI for Channel 4 Animated Adaptation: It’s All Hand-Painted and Hand-Drawn’",
-      "excerpt": "While “Harry Potter” may be getting the lion’s share of attention on Christmas Day, there is another adaptation of a beloved children’s book that is also launching on the same day. “Mog’s Bad Thing,” based on by the…",
-      "lede": "While “Harry Potter” may be getting the lion’s share of attention on Christmas Day, there is another adaptation of a beloved children’s book that is also launching on the same day. “Mog’s Bad Thing,” based on by the Judith Kerr picture book of the same name, has been painstakingly animated under the watchful eye of […]",
-      "points": [],
-      "category": "cinema",
-      "source": "Variety",
-      "sourceUrl": "https://variety.com",
-      "url": "https://variety.com/2026/tv/global/mogs-bad-thing-robin-shaw-hand-drawn-painted-1236982753",
-      "date": "2026-12-24T16:15:00.000Z",
-      "readTime": 3,
-      "tags": [
-        "Variety",
-        "кино"
       ],
       "curated": false
     },
@@ -526,60 +868,6 @@
       "curated": false
     },
     {
-      "id": "auto-5f149d3cbbac",
-      "title": "Our GOTY 2026 list is the best one because we included 3 whole strategy games",
-      "excerpt": "Consider this our apology for 2025.",
-      "lede": "Consider this our apology for 2025.",
-      "points": [],
-      "category": "gaming",
-      "source": "PC Gamer",
-      "sourceUrl": "https://www.pcgamer.com",
-      "url": "https://www.pcgamer.com/games/strategy/our-goty-2026-list-is-the-best-one-because-we-included-3-whole-strategy-games",
-      "date": "2026-12-24T16:00:00.000Z",
-      "readTime": 2,
-      "tags": [
-        "PC Gamer",
-        "игры"
-      ],
-      "curated": false
-    },
-    {
-      "id": "auto-e56f7da49492",
-      "title": "Jake Paul vs. Cedric Doumbe: Here’s How to Watch the Pay-Per-View Boxing Match Live Online",
-      "excerpt": "In a pay-per-view fight, American influencer Jake Paul takes on French boxer Cedric Doumbe in a scheduled for eight rounds of boxing on DAZN. On Thursday, Dec. 24, Paul (12-2-0) vs. Doumbe (1-0-0) takes place at…",
-      "lede": "In a pay-per-view fight, American influencer Jake Paul takes on French boxer Cedric Doumbe in a scheduled for eight rounds of boxing on DAZN. On Thursday, Dec. 24, Paul (12-2-0) vs. Doumbe (1-0-0) takes place at Coca-Cola Arena in Dubai, United Arab Emirates, with a start time of 2 p.m. ET/11 a.m. PT. Ringwalk for […]",
-      "points": [],
-      "category": "cinema",
-      "source": "Variety",
-      "sourceUrl": "https://variety.com",
-      "url": "https://variety.com/2026/shopping/news/how-to-watch-jake-paul-vs-cedric-doumbe-ppv-boxing-dazn-online-1236978847",
-      "date": "2026-12-24T16:00:00.000Z",
-      "readTime": 3,
-      "tags": [
-        "Variety",
-        "кино"
-      ],
-      "curated": false
-    },
-    {
-      "id": "auto-9385db998b2e",
-      "title": "Tell HN: Merry Christmas",
-      "excerpt": "Virtual UM66T -- melody ROM dump (reconstruction) Source: Ken Shirriff, 'Reverse-engineering a tiny 1980s chip that plays Christmas tunes' Word = 6 bits: 4-bit pitch code + 2-bit duration (00=8th, 01=quarter, 10=half)…",
-      "lede": "Virtual UM66T -- melody ROM dump (reconstruction) Source: Ken Shirriff, 'Reverse-engineering a tiny 1980s chip that plays Christmas tunes' Word = 6 bits: 4-bit pitch code + 2-bit duration (00=8th, 01=quarter, 10=half) w00: 000100 START/loop code w01: 011100 E5 eighth Jingle Bells w02: 011100 E5 eighth w03: 011101 E5 quarter w04: 011100…",
-      "points": [],
-      "category": "tech",
-      "source": "Hacker News",
-      "sourceUrl": "https://news.ycombinator.com",
-      "url": "https://news.ycombinator.com/item?id=51039205",
-      "date": "2026-12-24T15:58:26.000Z",
-      "readTime": 3,
-      "tags": [
-        "HN",
-        "технологии"
-      ],
-      "curated": false
-    },
-    {
       "id": "auto-d0f7a225bc3d",
       "title": "«Амедиатека» выпустит в РФ ребут «Спасателей Малибу»",
       "excerpt": "Сериал стартует в онлайн-кинотеатре уже 7 января 2027 года. <img src=\"https://leonardo.osnova.io/149ec8b8-373e-57b6-a5fd-9963af010936/-/resize/1300/\" width=\"1280\" height=\"900\" alt />",
@@ -594,24 +882,6 @@
       "tags": [
         "DTF",
         "кино"
-      ],
-      "curated": false
-    },
-    {
-      "id": "auto-c239d2e73714",
-      "title": "An Arm Hackintosh with a Metal driver for AMD RDNA3 GPUs",
-      "excerpt": "Article URL: https://www.jeffgeerling.com/blog/2026/thelio-astra-hackintosh-with-amd-gpu/ Comments URL: https://news.ycombinator.com/item?id=51039008 Points: 250 # Comments: 113",
-      "lede": "Article URL: https://www.jeffgeerling.com/blog/2026/thelio-astra-hackintosh-with-amd-gpu/ Comments URL: https://news.ycombinator.com/item?id=51039008 Points: 250 # Comments: 113",
-      "points": [],
-      "category": "hardware",
-      "source": "Hacker News",
-      "sourceUrl": "https://news.ycombinator.com",
-      "url": "https://www.jeffgeerling.com/blog/2026/thelio-astra-hackintosh-with-amd-gpu",
-      "date": "2026-12-24T15:42:51.000Z",
-      "readTime": 2,
-      "tags": [
-        "HN",
-        "железо"
       ],
       "curated": false
     },
@@ -742,24 +1012,6 @@
       "curated": false
     },
     {
-      "id": "auto-325e0e5425cc",
-      "title": "AMD Explores Upstreaming HIPIFY Into LLVM",
-      "excerpt": "HIPIFY has been around for more than a decade for translating NVIDIA CUDA C++ code into portable AMD HIP C++ code for execution on Instinct/Radeon hardware. After living all this time in downstream ROCm LLVM code, AMD…",
-      "lede": "HIPIFY has been around for more than a decade for translating NVIDIA CUDA C++ code into portable AMD HIP C++ code for execution on Instinct/Radeon hardware. After living all this time in downstream ROCm LLVM code, AMD engineers are looking at potentially contributing HIPIFY into upstream LLVM...",
-      "points": [],
-      "category": "hardware",
-      "source": "Phoronix",
-      "sourceUrl": "https://www.phoronix.com",
-      "url": "https://www.phoronix.com/news/AMD-HIPIFY-Upstream-LLVM-RFC",
-      "date": "2026-12-24T14:11:22.000Z",
-      "readTime": 3,
-      "tags": [
-        "Phoronix",
-        "железо"
-      ],
-      "curated": false
-    },
-    {
       "id": "auto-0346a92072d5",
       "title": "Security updates for Thursday",
       "excerpt": "Security updates have been issued by <b>AlmaLinux</b> (grub2, kernel, net-snmp, nodejs:22, nss, and valkey), <b>Debian</b> (haproxy, spip, sssd, and sudo), <b>Fedora</b> (apptainer, asnmap, chromium, firefox, gopls,…",
@@ -778,78 +1030,6 @@
       "curated": false
     },
     {
-      "id": "auto-9a2d973e1eca",
-      "title": "Hobby World выпустит настольные игры по Atomic Heart и «Космическим рейнджерам»",
-      "excerpt": "Релиз обеих состоится во второй половине 2027 года. <img src=\"https://leonardo.osnova.io/600531bf-a730-5989-a2d6-fcc2fc0fa532/-/resize/1300/\" width=\"1280\" height=\"720\" alt />",
-      "lede": "Релиз обеих состоится во второй половине 2027 года. <img src=\"https://leonardo.osnova.io/600531bf-a730-5989-a2d6-fcc2fc0fa532/-/resize/1300/\" width=\"1280\" height=\"720\" alt />",
-      "points": [],
-      "category": "gaming",
-      "source": "DTF",
-      "sourceUrl": "https://dtf.ru",
-      "url": "https://dtf.ru/boardgames/5494258-hobby-world-anonsirovala-nastolnye-igry-po-atomic-heart-i-kosmicheskim-reyndzheram?from=rss",
-      "date": "2026-12-24T14:02:30.000Z",
-      "readTime": 2,
-      "tags": [
-        "DTF",
-        "игры"
-      ],
-      "curated": false
-    },
-    {
-      "id": "auto-bb2faf25f3fd",
-      "title": "I foolishly thought Valve's full ecosystem might just complete PC gaming this year",
-      "excerpt": "With the software and hardware sewn up it looked like a done deal, but the only pieces of Valve tech you can buy today are the ones you really shouldn't.",
-      "lede": "With the software and hardware sewn up it looked like a done deal, but the only pieces of Valve tech you can buy today are the ones you really shouldn't.",
-      "points": [],
-      "category": "gaming",
-      "source": "PC Gamer",
-      "sourceUrl": "https://www.pcgamer.com",
-      "url": "https://www.pcgamer.com/hardware/i-foolishly-thought-valves-full-ecosystem-might-just-complete-pc-gaming-this-year",
-      "date": "2026-12-24T14:00:00.000Z",
-      "readTime": 3,
-      "tags": [
-        "PC Gamer",
-        "игры"
-      ],
-      "curated": false
-    },
-    {
-      "id": "auto-8d519efd610e",
-      "title": "Linux 7.5 Lands Improvement For File Deduplication Tools",
-      "excerpt": "Merged earlier this week as part of the VFS improvements for Linux 7.5 is a new flag for the FIDEDUPERANGE ioctl used by user-space file deduplication tools...",
-      "lede": "Merged earlier this week as part of the VFS improvements for Linux 7.5 is a new flag for the FIDEDUPERANGE ioctl used by user-space file deduplication tools...",
-      "points": [],
-      "category": "kernel",
-      "source": "Phoronix",
-      "sourceUrl": "https://www.phoronix.com",
-      "url": "https://www.phoronix.com/news/Linux-7.5-File-Dedupe",
-      "date": "2026-12-24T13:50:36.000Z",
-      "readTime": 3,
-      "tags": [
-        "Phoronix",
-        "ядро"
-      ],
-      "curated": false
-    },
-    {
-      "id": "auto-b7eba75c3e76",
-      "title": "«Кинопоиск» запустил персональные итоги 2026 года",
-      "excerpt": "Их оформили в виде путешествия по вселенным с выдачей сувениров. <img src=\"https://leonardo.osnova.io/5dd3e22a-7014-568c-aed7-bda4f0888204/-/resize/1300/\" width=\"1280\" height=\"900\" alt />",
-      "lede": "Их оформили в виде путешествия по вселенным с выдачей сувениров. <img src=\"https://leonardo.osnova.io/5dd3e22a-7014-568c-aed7-bda4f0888204/-/resize/1300/\" width=\"1280\" height=\"900\" alt />",
-      "points": [],
-      "category": "cinema",
-      "source": "DTF",
-      "sourceUrl": "https://dtf.ru",
-      "url": "https://dtf.ru/cinema/5494104-personalnye-itogi-na-kinopoiske-putezhestvie-po-kinovselennym?from=rss",
-      "date": "2026-12-24T13:12:59.000Z",
-      "readTime": 2,
-      "tags": [
-        "DTF",
-        "кино"
-      ],
-      "curated": false
-    },
-    {
       "id": "auto-ef080b5efb91",
       "title": "Meta employees knew AI answers might ‘drive traffic away from publishers’",
       "excerpt": "An unredacted filing in the copyright lawsuit between Entrepreneur magazine and Meta directly quotes Meta employees discussing the risk their AI models posed to the websites they were being trained on. One admitted that…",
@@ -864,42 +1044,6 @@
       "tags": [
         "The Verge",
         "технологии"
-      ],
-      "curated": false
-    },
-    {
-      "id": "auto-18831f4a4682",
-      "title": "Russell Brand’s Production Company Threatened With Closure",
-      "excerpt": "Russell Brand’s production company has been threatened with closure after he failed to file mandatory paperwork with Companies House, the U.K. business registrar. Pablo Diablo’s Legitimate Business Firm Limited, which…",
-      "lede": "Russell Brand’s production company has been threatened with closure after he failed to file mandatory paperwork with Companies House, the U.K. business registrar. Pablo Diablo’s Legitimate Business Firm Limited, which Brand established in 2006 for his television and video production activities, has been served a compulsory strike-off…",
-      "points": [],
-      "category": "cinema",
-      "source": "Variety",
-      "sourceUrl": "https://variety.com",
-      "url": "https://variety.com/2026/tv/global/russell-brand-production-company-closure-1236984214",
-      "date": "2026-12-24T13:04:10.000Z",
-      "readTime": 3,
-      "tags": [
-        "Variety",
-        "кино"
-      ],
-      "curated": false
-    },
-    {
-      "id": "auto-8f1ad513189e",
-      "title": "Mediated vGPU Driver For NVIDIA GSP-Based GPUs Rejected For The Linux Kernel",
-      "excerpt": "Sent to the mailing list this week was a request for comments on introducing a mediated vGPU driver for NVIDIA GPUs with the GPU System Processor (GSP), meaning any NVIDIA Turing or later graphics card. This \"VGSP\"…",
-      "lede": "Sent to the mailing list this week was a request for comments on introducing a mediated vGPU driver for NVIDIA GPUs with the GPU System Processor (GSP), meaning any NVIDIA Turing or later graphics card. This \"VGSP\" driver proposes a VFIO mediated device host driver that would allow multiple Linux and Windows KVM guests to share a single…",
-      "points": [],
-      "category": "kernel",
-      "source": "Phoronix",
-      "sourceUrl": "https://www.phoronix.com",
-      "url": "https://www.phoronix.com/news/Mediated-vGPU-Driver-No",
-      "date": "2026-12-24T13:03:59.000Z",
-      "readTime": 3,
-      "tags": [
-        "Phoronix",
-        "ядро"
       ],
       "curated": false
     },
@@ -994,42 +1138,6 @@
       "curated": false
     },
     {
-      "id": "auto-d2c62b71969a",
-      "title": "Linux 7.5 Adds Ability To Dump Data To SPI Memory During Kernel Panic",
-      "excerpt": "In addition to making Dynamic Debug faster and an option to make kernel stack traces always more useful, the in-development Linux 7.5 kernel is adding another debugging improvement in now supporting dumping data to SPI…",
-      "lede": "In addition to making Dynamic Debug faster and an option to make kernel stack traces always more useful, the in-development Linux 7.5 kernel is adding another debugging improvement in now supporting dumping data to SPI memory during kernel panics...",
-      "points": [],
-      "category": "kernel",
-      "source": "Phoronix",
-      "sourceUrl": "https://www.phoronix.com",
-      "url": "https://www.phoronix.com/news/Linux-7.5-SPI",
-      "date": "2026-12-24T11:12:57.000Z",
-      "readTime": 3,
-      "tags": [
-        "Phoronix",
-        "ядро"
-      ],
-      "curated": false
-    },
-    {
-      "id": "auto-bd317ecbd966",
-      "title": "Valve is terrorising its own MOBA with game-breaking items",
-      "excerpt": "The naughty elves have run amok in Deadlock.",
-      "lede": "The naughty elves have run amok in Deadlock.",
-      "points": [],
-      "category": "gaming",
-      "source": "PC Gamer",
-      "sourceUrl": "https://www.pcgamer.com",
-      "url": "https://www.pcgamer.com/games/moba/valve-is-terrorising-its-own-moba-with-game-breaking-items",
-      "date": "2026-12-24T10:39:11.000Z",
-      "readTime": 2,
-      "tags": [
-        "PC Gamer",
-        "игры"
-      ],
-      "curated": false
-    },
-    {
       "id": "auto-899287fd8f97",
       "title": "[$] LWN.net Weekly Edition for December 24, 2026",
       "excerpt": "Inside this week's LWN.net Weekly Edition: <p> <ul> <li> <a href=\"https://lwn.net/Articles/1114481/\">Front</a>: 2026 retrospective; Git 3.0 is coming; FUSE mounts; 7.4 statistics; OpenTelemetry contributions; Python's…",
@@ -1044,114 +1152,6 @@
       "tags": [
         "LWN",
         "безопасность"
-      ],
-      "curated": false
-    },
-    {
-      "id": "auto-9a920478b04f",
-      "title": "I included zdict.h. Which library do I link?",
-      "excerpt": "<p>I have a table in <a target=\"_blank\" href=\"https://tcanabrava.github.io/projects/easypp/\">easypp</a> called <code>UGLY_KNOWN_PROVIDERS</code>. I would very much like to delete it.</p> <p>Here is a little game you can…",
-      "lede": "<p>I have a table in <a target=\"_blank\" href=\"https://tcanabrava.github.io/projects/easypp/\">easypp</a> called <code>UGLY_KNOWN_PROVIDERS</code>. I would very much like to delete it.</p> <p>Here is a little game you can play with a few entries from that table. Given these includes, what would you pass to the linker?</p> <pre…",
-      "points": [],
-      "category": "gaming",
-      "source": "Planet KDE",
-      "sourceUrl": "https://kde.org",
-      "url": "https://tcanabrava.github.io/which-library-do-i-link",
-      "date": "2026-12-24T00:00:00.000Z",
-      "readTime": 3,
-      "tags": [
-        "KDE",
-        "игры"
-      ],
-      "curated": false
-    },
-    {
-      "id": "auto-c4ba02195df3",
-      "title": "Listen to Dijon’s New Compilation Unfinished Bizness (2023ish-2025)",
-      "excerpt": "Featuring 14 previously unreleased tracks",
-      "lede": "Featuring 14 previously unreleased tracks",
-      "points": [],
-      "category": "distro",
-      "source": "Pitchfork",
-      "sourceUrl": "https://pitchfork.com",
-      "url": "https://pitchfork.com/story/listen-to-dijons-new-compilation-album-unfinished-bizness-2023ish-2025",
-      "date": "2026-12-23T22:44:32.000Z",
-      "readTime": 2,
-      "tags": [
-        "Pitchfork",
-        "дистрибутивы"
-      ],
-      "curated": false
-    },
-    {
-      "id": "auto-c6832c3c1c01",
-      "title": "[$] LWN's 2026 retrospective",
-      "excerpt": "It is nearing the end of December and, despite everything, we would appear to have survived another year. So it must be time to return to <a href=\"https://lwn.net/Articles/1052269/\">the predictions we made</a> at the…",
-      "lede": "It is nearing the end of December and, despite everything, we would appear to have survived another year. So it must be time to return to <a href=\"https://lwn.net/Articles/1052269/\">the predictions we made</a> at the beginning of the year and laugh at just how bad they were. It has been an interesting year in general, with a number of…",
-      "points": [],
-      "category": "kernel",
-      "source": "LWN.net",
-      "sourceUrl": "https://lwn.net",
-      "url": "https://lwn.net/Articles/1113188",
-      "date": "2026-12-23T17:30:02.000Z",
-      "readTime": 3,
-      "tags": [
-        "LWN",
-        "ядро"
-      ],
-      "curated": false
-    },
-    {
-      "id": "auto-8982d3159c39",
-      "title": "Nvidia's political melodrama makes more sense when you look at how it's sold graphics cards for the past 20 years",
-      "excerpt": "Way back around 2010, I was at a roundtable discussion with another six or seven lowly tech hacks and a certain Jensen Huang. Location? A glassy conference centre meeting room in San Francisco. Other details? Pretty…",
-      "lede": "Way back around 2010, I was at a roundtable discussion with another six or seven lowly tech hacks and a certain Jensen Huang. Location? A glassy conference centre meeting room in San Francisco. Other details? Pretty hazy, I shall not claim otherwise. Was Huang clad in his now signature leathers? I don't think so. What did he say? I…",
-      "points": [],
-      "category": "music",
-      "source": "Rock Paper Shotgun",
-      "sourceUrl": "https://www.rockpapershotgun.com",
-      "url": "https://www.rockpapershotgun.com/nvidias-political-melodrama-makes-more-sense-when-you-look-at-how-its-sold-graphics-cards-for-the-past-20-years",
-      "date": "2026-12-23T16:58:10.000Z",
-      "readTime": 3,
-      "tags": [
-        "RPS",
-        "музыка"
-      ],
-      "curated": false
-    },
-    {
-      "id": "auto-adf3c3e309ec",
-      "title": "Giada 1.6.1 Hardcore Loop Machine Released with Faster and More Stable Audio",
-      "excerpt": "Giada 1.6.1 open-source minimalistic and hardcore music production software has been released today as the first point release in the Giada 1.6 series with small improvements and bug fixes. The post Giada 1.6.1 Hardcore…",
-      "lede": "Giada 1.6.1 open-source minimalistic and hardcore music production software has been released today as the first point release in the Giada 1.6 series with small improvements and bug fixes. The post Giada 1.6.1 Hardcore Loop Machine Released with Faster and More Stable Audio appeared first on 9to5Linux - do not reproduce this article…",
-      "points": [],
-      "category": "music",
-      "source": "9to5Linux",
-      "sourceUrl": "https://9to5linux.com",
-      "url": "https://9to5linux.com/giada-1-6-1-hardcore-loop-machine-released-with-faster-and-more-stable-audio",
-      "date": "2026-12-23T16:41:46.000Z",
-      "readTime": 3,
-      "tags": [
-        "9to5Linux",
-        "музыка"
-      ],
-      "curated": false
-    },
-    {
-      "id": "auto-15e44308b9b8",
-      "title": "[$] 25 years of iterables and iterators in Python",
-      "excerpt": "In Python, <tt>for</tt> loops, list comprehensions, tuple unpacking, and <a href=\"https://docs.python.org/3/reference/expressions.html#iterable-unpacking\">iterable unpacking with <tt>*</tt></a> all rely on the iterator…",
-      "lede": "In Python, <tt>for</tt> loops, list comprehensions, tuple unpacking, and <a href=\"https://docs.python.org/3/reference/expressions.html#iterable-unpacking\">iterable unpacking with <tt>*</tt></a> all rely on the iterator protocol. And yet, introductory Python courses rarely teach it. This is a testament to the iterator protocol's success:…",
-      "points": [],
-      "category": "gaming",
-      "source": "LWN.net",
-      "sourceUrl": "https://lwn.net",
-      "url": "https://lwn.net/Articles/1115141",
-      "date": "2026-12-23T14:38:37.000Z",
-      "readTime": 3,
-      "tags": [
-        "LWN",
-        "игры"
       ],
       "curated": false
     },
