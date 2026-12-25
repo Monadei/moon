@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-25T01:28:19.347Z",
+  "updatedAt": "2026-12-25T10:51:06.056Z",
   "generatedBy": "rss",
   "sources": [
     "Phoronix",
@@ -22,6 +22,474 @@
   ],
   "items": [
     {
+      "id": "auto-aea52ba6f9e2",
+      "title": "Пропущенные критические уязвимости и 222 дня задержки: разбираем фид CISA KEV на реальных данных",
+      "excerpt": "Каталог CISA KEV задуман как ориентир для приоритизации уязвимостей. Но насколько быстро туда попадают реальные угрозы и сколько из них проходят мимо? Мы разобрали 909 записей каталога, проверили громкие кейсы 2026 года…",
+      "lede": "Каталог CISA KEV задуман как ориентир для приоритизации уязвимостей. Но насколько быстро туда попадают реальные угрозы и сколько из них проходят мимо? Мы разобрали 909 записей каталога, проверили громкие кейсы 2026 года (LiteLLM и Starlette) и посмотрели, как устроена внутренняя кухня CISA: от правил CNA до «теневого» списка…",
+      "points": [],
+      "category": "tech",
+      "source": "Habr",
+      "sourceUrl": "https://habr.com",
+      "url": "https://habr.com/ru/companies/codescoring/articles/1125076",
+      "date": "2026-12-25T10:47:50.000Z",
+      "readTime": 3,
+      "tags": [
+        "Habr",
+        "технологии"
+      ],
+      "curated": false
+    },
+    {
+      "id": "auto-278b7f850d1a",
+      "title": "Синантропные организмы и эволюционный эксперимент: как город и человек меняют код жизни",
+      "excerpt": "Где заканчиваются границы природы и начинаются границы цивилизации? Если такая черта и есть, то животные об этом не знают. Для них человек и странные бетонные джунгли, которые тот построил, — просто еще один биом,…",
+      "lede": "Где заканчиваются границы природы и начинаются границы цивилизации? Если такая черта и есть, то животные об этом не знают. Для них человек и странные бетонные джунгли, которые тот построил, — просто еще один биом, своеобразный, но крайне богатый пищей и, как говорят у нас, человеков, «жизненными возможностями». Для животных всех размеров…",
+      "points": [],
+      "category": "tech",
+      "source": "Habr",
+      "sourceUrl": "https://habr.com",
+      "url": "https://habr.com/ru/companies/ddosguard/articles/1125074",
+      "date": "2026-12-25T10:46:37.000Z",
+      "readTime": 3,
+      "tags": [
+        "Habr",
+        "технологии"
+      ],
+      "curated": false
+    },
+    {
+      "id": "auto-950c211ff586",
+      "title": "Материнство и работа в IT. 13 советов из личного опыта",
+      "excerpt": "В этой статье я поделюсь своим опытом и расскажу, как совмещать материнство и IT-руководство. На работе я отвечаю за развитие и эксплуатацию и развитие четырех Mission Critical и Business Critical систем Московского…",
+      "lede": "В этой статье я поделюсь своим опытом и расскажу, как совмещать материнство и IT-руководство. На работе я отвечаю за развитие и эксплуатацию и развитие четырех Mission Critical и Business Critical систем Московского Кредитного Банка, контролирую работу почти 20 специалистов. А вне работы у меня один, но самый требовательный контрагент –…",
+      "points": [],
+      "category": "tech",
+      "source": "Habr",
+      "sourceUrl": "https://habr.com",
+      "url": "https://habr.com/ru/articles/1125068",
+      "date": "2026-12-25T10:36:36.000Z",
+      "readTime": 3,
+      "tags": [
+        "Habr",
+        "технологии"
+      ],
+      "curated": false
+    },
+    {
+      "id": "auto-1d81152d13d6",
+      "title": "В России планируют смягчить правила использования Wi‑Fi 6E и Wi‑Fi 7",
+      "excerpt": "В России упростят доступ к Wi‑Fi нового поколения. Это следует из материалов Госкомиссии по радиочастотам (ГКРЧ), с которыми ознакомились «Известия». По словам источника на рынке связи, вероятнее всего, комиссия внесёт…",
+      "lede": "В России упростят доступ к Wi‑Fi нового поколения. Это следует из материалов Госкомиссии по радиочастотам (ГКРЧ), с которыми ознакомились «Известия». По словам источника на рынке связи, вероятнее всего, комиссия внесёт изменения в действующие нормативы. Сейчас в странах ЕС правила использования Wi‑Fi 6E более либеральные, чем в РФ,…",
+      "points": [],
+      "category": "tech",
+      "source": "Habr",
+      "sourceUrl": "https://habr.com",
+      "url": "https://habr.com/ru/articles/1125066",
+      "date": "2026-12-25T10:34:03.000Z",
+      "readTime": 3,
+      "tags": [
+        "Habr",
+        "технологии"
+      ],
+      "curated": false
+    },
+    {
+      "id": "auto-9daff7360e36",
+      "title": "«Дюна 3» стала первым фильмом Warner Bros. за 15 месяцев, собравшим в США больше 100 миллионов долларов",
+      "excerpt": "Общие сборы превысили 250 миллионов. <img src=\"https://leonardo.osnova.io/2f7ba6e8-6df0-52da-a621-da37e5971942/-/resize/1300/\" width=\"1200\" height=\"616\" alt />",
+      "lede": "Общие сборы превысили 250 миллионов. <img src=\"https://leonardo.osnova.io/2f7ba6e8-6df0-52da-a621-da37e5971942/-/resize/1300/\" width=\"1200\" height=\"616\" alt />",
+      "points": [],
+      "category": "cinema",
+      "source": "DTF",
+      "sourceUrl": "https://dtf.ru",
+      "url": "https://dtf.ru/cinema/5495959-dyuna-3-stala-pervym-filmom-warner-bros-za-15-mesyacev-sobravshim-v-ssha-bolshe-100-millionov-dollarov?from=rss",
+      "date": "2026-12-25T10:27:00.000Z",
+      "readTime": 2,
+      "tags": [
+        "DTF",
+        "кино"
+      ],
+      "curated": false
+    },
+    {
+      "id": "auto-8573173a5e9a",
+      "title": "Откуда взялись Бейсики «Радио-86РК»: сравнение с Altair BASIC 3.2",
+      "excerpt": "«Радио-86РК» - советский любительский компьютер на КР580ВМ80А (аналог Intel 8080), схему которого журнал «Радио» опубликовал в 1986 году. Его предшественник - «Микро-80» (1983), а серийный родственник - «Микроша».…",
+      "lede": "«Радио-86РК» - советский любительский компьютер на КР580ВМ80А (аналог Intel 8080), схему которого журнал «Радио» опубликовал в 1986 году. Его предшественник - «Микро-80» (1983), а серийный родственник - «Микроша». Бейсик для них печатали в журнале шестнадцатеричными таблицами, и читатели набирали его вручную. В каталоге rk86.ru лежат 14…",
+      "points": [],
+      "category": "hardware",
+      "source": "Habr",
+      "sourceUrl": "https://habr.com",
+      "url": "https://habr.com/ru/articles/1125026",
+      "date": "2026-12-25T10:26:59.000Z",
+      "readTime": 3,
+      "tags": [
+        "Habr",
+        "железо"
+      ],
+      "curated": false
+    },
+    {
+      "id": "auto-0feed1cfaef5",
+      "title": "Кто поддерживает популярные библиотеки Python и сколько работы приходится на одного человека",
+      "excerpt": "Мы взяли 100 популярных пакетов PyPI и сопоставили их с 96 репозиториями GitHub. В группе из 52 активных репозиториев медианная доля ведущего автора коммитов составила 47.8 процента, а для участников, чаще остальных…",
+      "lede": "Мы взяли 100 популярных пакетов PyPI и сопоставили их с 96 репозиториями GitHub. В группе из 52 активных репозиториев медианная доля ведущего автора коммитов составила 47.8 процента, а для участников, чаще остальных выполнявших слияние изменений, показатель достиг 74.5 процента. Заодно мы проверили, как распределение работы менялось за…",
+      "points": [],
+      "category": "music",
+      "source": "Habr",
+      "sourceUrl": "https://habr.com",
+      "url": "https://habr.com/ru/companies/hostkey/articles/1125050",
+      "date": "2026-12-25T10:20:51.000Z",
+      "readTime": 3,
+      "tags": [
+        "Habr",
+        "музыка"
+      ],
+      "curated": false
+    },
+    {
+      "id": "auto-2f5c7ebd5705",
+      "title": "Как мы ускоряли анализ файлов в песочнице",
+      "excerpt": "Привет, Хабр! Я Шаих Галиев, в Positive Technologies руковожу отделом экспертизы PT Sandbox и PT Email Security. Мы разрабатываем способы выявлять вредоносные файлы по их содержимому и по поведению после запуска. Чем…",
+      "lede": "Привет, Хабр! Я Шаих Галиев, в Positive Technologies руковожу отделом экспертизы PT Sandbox и PT Email Security. Мы разрабатываем способы выявлять вредоносные файлы по их содержимому и по поведению после запуска. Чем глубже мы исследуем файл, тем больше у нас возможностей заметить угрозу, но каждая дополнительная проверка требует времени…",
+      "points": [],
+      "category": "security",
+      "source": "Habr",
+      "sourceUrl": "https://habr.com",
+      "url": "https://habr.com/ru/companies/pt/articles/1124444",
+      "date": "2026-12-25T10:19:41.000Z",
+      "readTime": 3,
+      "tags": [
+        "Habr",
+        "безопасность"
+      ],
+      "curated": false
+    },
+    {
+      "id": "auto-d2bb7bf9ae3a",
+      "title": "Сюжетный шутер Crossfire со звездой «Пацанов» Клаудией Думит на обложке EDGE",
+      "excerpt": "Журнал также поделился своим топом игр 2026 года, который оказался одним из самых необычных. <img src=\"https://leonardo.osnova.io/08338216-65ac-560d-a01f-43d8fdeffcbd/-/resize/1300/\" width=\"1280\" height=\"900\" alt />",
+      "lede": "Журнал также поделился своим топом игр 2026 года, который оказался одним из самых необычных. <img src=\"https://leonardo.osnova.io/08338216-65ac-560d-a01f-43d8fdeffcbd/-/resize/1300/\" width=\"1280\" height=\"900\" alt />",
+      "points": [],
+      "category": "gaming",
+      "source": "DTF",
+      "sourceUrl": "https://dtf.ru",
+      "url": "https://dtf.ru/games/5495942-syuzhetnyi-shuter-crossfire-so-zvezdoi-pacanov-klaudiei-dumit-na-oblozhke-edge?from=rss",
+      "date": "2026-12-25T10:06:59.000Z",
+      "readTime": 2,
+      "tags": [
+        "DTF",
+        "игры"
+      ],
+      "curated": false
+    },
+    {
+      "id": "auto-10fb7c3e972d",
+      "title": "The first RPS Christmas Cracker 2026",
+      "excerpt": "In this strange twilight. 'twixt Yuletide and the next star voyage, the RPS treehouse hurriedly conspires. Quills scratch and parchments spill as its panicked denizens roll up their explosive-laced gambits: Christmas…",
+      "lede": "In this strange twilight. 'twixt Yuletide and the next star voyage, the RPS treehouse hurriedly conspires. Quills scratch and parchments spill as its panicked denizens roll up their explosive-laced gambits: Christmas Crackers. This year's last, desperate chance to be funny. Time to enjoy your lovely joke! Read more",
+      "points": [],
+      "category": "gaming",
+      "source": "Rock Paper Shotgun",
+      "sourceUrl": "https://www.rockpapershotgun.com",
+      "url": "https://www.rockpapershotgun.com/the-first-rps-christmas-cracker-2026",
+      "date": "2026-12-25T10:00:00.000Z",
+      "readTime": 3,
+      "tags": [
+        "RPS",
+        "игры"
+      ],
+      "curated": false
+    },
+    {
+      "id": "auto-45fa0cb56b41",
+      "title": "Игра года, 7 место — Star Wars: Galactic Racer",
+      "excerpt": "Сюрприз неожиданный, но приятный. <img src=\"https://leonardo.osnova.io/871c72d3-1feb-56da-be4b-2dc85ce7629d/-/resize/1300/\" width=\"1280\" height=\"900\" alt />",
+      "lede": "Сюрприз неожиданный, но приятный. <img src=\"https://leonardo.osnova.io/871c72d3-1feb-56da-be4b-2dc85ce7629d/-/resize/1300/\" width=\"1280\" height=\"900\" alt />",
+      "points": [],
+      "category": "gaming",
+      "source": "DTF",
+      "sourceUrl": "https://dtf.ru",
+      "url": "https://dtf.ru/games/5215980-igra-goda-7-mesto-star-wars-galactic-racer?from=rss",
+      "date": "2026-12-25T09:00:47.000Z",
+      "readTime": 2,
+      "tags": [
+        "DTF",
+        "игры"
+      ],
+      "curated": false
+    },
+    {
+      "id": "auto-dec265e4a69e",
+      "title": "‘One-Punch Man’ Season 3 Part 2 Lands at Crunchyroll, Disney+, Hulu and Netflix as Viz Media Unveils International Streaming Plans (EXCLUSIVE)",
+      "excerpt": "“One-Punch Man,” the anime about a hero who can beat anyone with a single blow, has lined up its international streaming homes, with Crunchyroll, Disney+, Hulu and Netflix set to carry the second part of its third…",
+      "lede": "“One-Punch Man,” the anime about a hero who can beat anyone with a single blow, has lined up its international streaming homes, with Crunchyroll, Disney+, Hulu and Netflix set to carry the second part of its third season from Jan. 9, the same day it premieres in Japan. Viz Media announced the rollout. There are […]",
+      "points": [],
+      "category": "cinema",
+      "source": "Variety",
+      "sourceUrl": "https://variety.com",
+      "url": "https://variety.com/2026/tv/news/one-punch-man-season-3-part-2-streaming-homes-outside-japan-1236984228",
+      "date": "2026-12-25T09:00:00.000Z",
+      "readTime": 3,
+      "tags": [
+        "Variety",
+        "кино"
+      ],
+      "curated": false
+    },
+    {
+      "id": "auto-d6da3550a636",
+      "title": "Devolver Digital раскритиковали за сотрудничество с ИИ-платформой для запуска игр в браузере",
+      "excerpt": "Прежде компания высмеивала технологию. <img src=\"https://leonardo.osnova.io/5a11c39f-4925-5c56-be75-f89a93598757/-/resize/1300/\" width=\"1280\" height=\"900\" alt />",
+      "lede": "Прежде компания высмеивала технологию. <img src=\"https://leonardo.osnova.io/5a11c39f-4925-5c56-be75-f89a93598757/-/resize/1300/\" width=\"1280\" height=\"900\" alt />",
+      "points": [],
+      "category": "gaming",
+      "source": "DTF",
+      "sourceUrl": "https://dtf.ru",
+      "url": "https://dtf.ru/gameindustry/5495757-devolver-digital-raskritikovali-za-sotrudnichestvo-s-ii-platformoi-dlya-zapuska-igr-v-brauzere?from=rss",
+      "date": "2026-12-25T08:13:38.000Z",
+      "readTime": 2,
+      "tags": [
+        "DTF",
+        "игры"
+      ],
+      "curated": false
+    },
+    {
+      "id": "auto-5d1ebb57326b",
+      "title": "На HBO Max стартовал сериал «Гарри Поттер»",
+      "excerpt": "Первый сезон будет выходить почти полтора месяца. <img src=\"https://leonardo.osnova.io/cedc6fd4-dba5-59bc-9bb1-69232e3dd969/-/resize/1300/\" width=\"1280\" height=\"900\" alt />",
+      "lede": "Первый сезон будет выходить почти полтора месяца. <img src=\"https://leonardo.osnova.io/cedc6fd4-dba5-59bc-9bb1-69232e3dd969/-/resize/1300/\" width=\"1280\" height=\"900\" alt />",
+      "points": [],
+      "category": "cinema",
+      "source": "DTF",
+      "sourceUrl": "https://dtf.ru",
+      "url": "https://dtf.ru/cinema/5495641-na-hbo-max-startoval-serial-garri-potter?from=rss",
+      "date": "2026-12-25T08:01:48.000Z",
+      "readTime": 2,
+      "tags": [
+        "DTF",
+        "кино"
+      ],
+      "curated": false
+    },
+    {
+      "id": "auto-59136da06a92",
+      "title": "DietPi 10.10 Improves Support for Orange Pi 5, ROCK Pi S, and Radxa ZERO 3 SBCs",
+      "excerpt": "DietPi 10.10 distribution for single-board computers is now available for download with improvements for various SBCs, support for new software, and other changes. The post DietPi 10.10 Improves Support for Orange Pi 5,…",
+      "lede": "DietPi 10.10 distribution for single-board computers is now available for download with improvements for various SBCs, support for new software, and other changes. The post DietPi 10.10 Improves Support for Orange Pi 5, ROCK Pi S, and Radxa ZERO 3 SBCs appeared first on 9to5Linux - do not reproduce this article without permission. This…",
+      "points": [],
+      "category": "distro",
+      "source": "9to5Linux",
+      "sourceUrl": "https://9to5linux.com",
+      "url": "https://9to5linux.com/dietpi-10-10-improves-support-for-orange-pi-5-rock-pi-s-and-radxa-zero-3-sbcs",
+      "date": "2026-12-25T07:44:54.000Z",
+      "readTime": 3,
+      "tags": [
+        "9to5Linux",
+        "дистрибутивы"
+      ],
+      "curated": false
+    },
+    {
+      "id": "auto-8fcd3846b6ab",
+      "title": "CollectWise (YC F24) Is Hiring",
+      "excerpt": "Article URL: https://www.ycombinator.com/companies/collectwise/jobs/uKvLGxS-senior-software-engineer-machine-learning-infrastructure Comments URL: https://news.ycombinator.com/item?id=51046929 Points: 0 # Comments: 0",
+      "lede": "Article URL: https://www.ycombinator.com/companies/collectwise/jobs/uKvLGxS-senior-software-engineer-machine-learning-infrastructure Comments URL: https://news.ycombinator.com/item?id=51046929 Points: 0 # Comments: 0",
+      "points": [],
+      "category": "tech",
+      "source": "Hacker News",
+      "sourceUrl": "https://news.ycombinator.com",
+      "url": "https://www.ycombinator.com/companies/collectwise/jobs/uKvLGxS-senior-software-engineer-machine-learning-infrastructure",
+      "date": "2026-12-25T07:01:20.000Z",
+      "readTime": 2,
+      "tags": [
+        "HN",
+        "технологии"
+      ],
+      "curated": false
+    },
+    {
+      "id": "auto-6d156eaa102c",
+      "title": "SVT-AV2 v0.1 Tagged As First Official Release",
+      "excerpt": "Following the recent open-source availability of SVT-AV2 as a performance-focused, CPU-based encoder for the new AV2 video format, SVT-AV2 v0.1 is now available as the first official version...",
+      "lede": "Following the recent open-source availability of SVT-AV2 as a performance-focused, CPU-based encoder for the new AV2 video format, SVT-AV2 v0.1 is now available as the first official version...",
+      "points": [],
+      "category": "hardware",
+      "source": "Phoronix",
+      "sourceUrl": "https://www.phoronix.com",
+      "url": "https://www.phoronix.com/news/SVT-AV2-0.1",
+      "date": "2026-12-25T07:00:00.000Z",
+      "readTime": 3,
+      "tags": [
+        "Phoronix",
+        "железо"
+      ],
+      "curated": false
+    },
+    {
+      "id": "auto-7e5482181fb7",
+      "title": "Трейлер фильма «Всё, кроме призраков» набрал 45 миллионов просмотров за 24 часа — это лучший старт среди релизов Focus Features",
+      "excerpt": "В 2026 году «Обсессия» стала самым кассовым фильмом студии. <img src=\"https://leonardo.osnova.io/7d9743a1-77c1-59bc-8ab2-a07a9914f7d5/-/resize/1300/\" width=\"1280\" height=\"900\" alt />",
+      "lede": "В 2026 году «Обсессия» стала самым кассовым фильмом студии. <img src=\"https://leonardo.osnova.io/7d9743a1-77c1-59bc-8ab2-a07a9914f7d5/-/resize/1300/\" width=\"1280\" height=\"900\" alt />",
+      "points": [],
+      "category": "cinema",
+      "source": "DTF",
+      "sourceUrl": "https://dtf.ru",
+      "url": "https://dtf.ru/cinema/5495568-treiler-filma-vse-krome-prizrakov-nabral-45-millionov-prosmotrov-za-24-chasa-eto-luchshii-start-sredi-relizov-focus-features?from=rss",
+      "date": "2026-12-25T06:58:39.000Z",
+      "readTime": 2,
+      "tags": [
+        "DTF",
+        "кино"
+      ],
+      "curated": false
+    },
+    {
+      "id": "auto-09ef576f8dfd",
+      "title": "Regolith: Productivity focused desktop environment for Debian and Ubuntu Linux",
+      "excerpt": "Article URL: https://regolith-desktop.com/ Comments URL: https://news.ycombinator.com/item?id=51046821 Points: 40 # Comments: 11",
+      "lede": "Article URL: https://regolith-desktop.com/ Comments URL: https://news.ycombinator.com/item?id=51046821 Points: 40 # Comments: 11",
+      "points": [],
+      "category": "desktop",
+      "source": "Hacker News",
+      "sourceUrl": "https://news.ycombinator.com",
+      "url": "https://regolith-desktop.com",
+      "date": "2026-12-25T06:44:12.000Z",
+      "readTime": 2,
+      "tags": [
+        "HN",
+        "рабочий стол"
+      ],
+      "curated": false
+    },
+    {
+      "id": "auto-c1912720b9ea",
+      "title": "Evenlab, a new color space",
+      "excerpt": "Article URL: https://meetevenlab.vercel.app/ Comments URL: https://news.ycombinator.com/item?id=51046539 Points: 51 # Comments: 12",
+      "lede": "Article URL: https://meetevenlab.vercel.app/ Comments URL: https://news.ycombinator.com/item?id=51046539 Points: 51 # Comments: 12",
+      "points": [],
+      "category": "tech",
+      "source": "Hacker News",
+      "sourceUrl": "https://news.ycombinator.com",
+      "url": "https://meetevenlab.vercel.app",
+      "date": "2026-12-25T05:54:30.000Z",
+      "readTime": 2,
+      "tags": [
+        "HN",
+        "технологии"
+      ],
+      "curated": false
+    },
+    {
+      "id": "auto-30ad5ba73d85",
+      "title": "Opus had silently removed full protein sequences from our mutation SFT data",
+      "excerpt": "Article URL: https://twitter.com/wufang40615703/status/2136311263143874671 Comments URL: https://news.ycombinator.com/item?id=51046440 Points: 648 # Comments: 207",
+      "lede": "Article URL: https://twitter.com/wufang40615703/status/2136311263143874671 Comments URL: https://news.ycombinator.com/item?id=51046440 Points: 648 # Comments: 207",
+      "points": [],
+      "category": "tech",
+      "source": "Hacker News",
+      "sourceUrl": "https://news.ycombinator.com",
+      "url": "https://twitter.com/wufang40615703/status/2136311263143874671",
+      "date": "2026-12-25T05:34:38.000Z",
+      "readTime": 2,
+      "tags": [
+        "HN",
+        "технологии"
+      ],
+      "curated": false
+    },
+    {
+      "id": "auto-7172435f566e",
+      "title": "Happy Holidays 2026",
+      "excerpt": "Happy Holidays, Merry Christmas to those that celebrate, and Happy New Year ahead. It's been an interesting year in the Linux/open-source space and the hardware ecosystem as a whole...",
+      "lede": "Happy Holidays, Merry Christmas to those that celebrate, and Happy New Year ahead. It's been an interesting year in the Linux/open-source space and the hardware ecosystem as a whole...",
+      "points": [],
+      "category": "hardware",
+      "source": "Phoronix",
+      "sourceUrl": "https://www.phoronix.com",
+      "url": "https://www.phoronix.com/news/Happy-Holidays-2026",
+      "date": "2026-12-25T05:00:01.000Z",
+      "readTime": 3,
+      "tags": [
+        "Phoronix",
+        "железо"
+      ],
+      "curated": false
+    },
+    {
+      "id": "auto-b29f424f7a36",
+      "title": "Distrobox 2.0 Released Following Rewrite In Go",
+      "excerpt": "It's been a while since having any news to report on Distrobox for this software that makes it easy to \"use any Linux distribution inside your terminal\" but in time for Christmas is the Distrobox 2.0 release. With…",
+      "lede": "It's been a while since having any news to report on Distrobox for this software that makes it easy to \"use any Linux distribution inside your terminal\" but in time for Christmas is the Distrobox 2.0 release. With Distrobox 2.0 is a rewrite of the software in the Go programming language...",
+      "points": [],
+      "category": "distro",
+      "source": "Phoronix",
+      "sourceUrl": "https://www.phoronix.com",
+      "url": "https://www.phoronix.com/news/Distrobox-2.0-Released",
+      "date": "2026-12-25T05:00:00.000Z",
+      "readTime": 3,
+      "tags": [
+        "Phoronix",
+        "дистрибутивы"
+      ],
+      "curated": false
+    },
+    {
+      "id": "auto-fbfc715a010a",
+      "title": "Windows 3.1 source code from OS/2 leaked",
+      "excerpt": "Article URL: https://archive.org/details/ibm-os2-v2.x-windows-3.1-source-code Comments URL: https://news.ycombinator.com/item?id=51046210 Points: 83 # Comments: 13",
+      "lede": "Article URL: https://archive.org/details/ibm-os2-v2.x-windows-3.1-source-code Comments URL: https://news.ycombinator.com/item?id=51046210 Points: 83 # Comments: 13",
+      "points": [],
+      "category": "tech",
+      "source": "Hacker News",
+      "sourceUrl": "https://news.ycombinator.com",
+      "url": "https://archive.org/details/ibm-os2-v2.x-windows-3.1-source-code",
+      "date": "2026-12-25T04:43:34.000Z",
+      "readTime": 2,
+      "tags": [
+        "HN",
+        "технологии"
+      ],
+      "curated": false
+    },
+    {
+      "id": "auto-50e3a4876cc6",
+      "title": "Anacron was backdoored, what now",
+      "excerpt": "Article URL: https://codon.org.uk/~mjg59/blog/p/anacron-was-backdoored-what-now/ Comments URL: https://news.ycombinator.com/item?id=51045657 Points: 77 # Comments: 45",
+      "lede": "Article URL: https://codon.org.uk/~mjg59/blog/p/anacron-was-backdoored-what-now/ Comments URL: https://news.ycombinator.com/item?id=51045657 Points: 77 # Comments: 45",
+      "points": [],
+      "category": "security",
+      "source": "Hacker News",
+      "sourceUrl": "https://news.ycombinator.com",
+      "url": "https://codon.org.uk/~mjg59/blog/p/anacron-was-backdoored-what-now",
+      "date": "2026-12-25T03:05:17.000Z",
+      "readTime": 2,
+      "tags": [
+        "HN",
+        "безопасность"
+      ],
+      "curated": false
+    },
+    {
+      "id": "auto-be3e9ff74ff1",
+      "title": "What's New in Ruby 4.1",
+      "excerpt": "Article URL: https://nithinbekal.com/posts/ruby-4-1/ Comments URL: https://news.ycombinator.com/item?id=51045612 Points: 169 # Comments: 63",
+      "lede": "Article URL: https://nithinbekal.com/posts/ruby-4-1/ Comments URL: https://news.ycombinator.com/item?id=51045612 Points: 169 # Comments: 63",
+      "points": [],
+      "category": "tech",
+      "source": "Hacker News",
+      "sourceUrl": "https://news.ycombinator.com",
+      "url": "https://nithinbekal.com/posts/ruby-4-1",
+      "date": "2026-12-25T02:58:54.000Z",
+      "readTime": 2,
+      "tags": [
+        "HN",
+        "технологии"
+      ],
+      "curated": false
+    },
+    {
       "id": "auto-ee7d575b52b9",
       "title": "Distrobox 2.0 Released with a Complete Rewrite in Go and a New Migration Tool",
       "excerpt": "Distrobox 2.0 open-source software for running any Linux distribution inside a terminal is now available for download completely rewritten in Go. Here's what's new! The post Distrobox 2.0 Released with a Complete…",
@@ -40,24 +508,6 @@
       "curated": false
     },
     {
-      "id": "auto-c5228109d8f6",
-      "title": "Мониторинг с тремя исходами: почему проверка молчала 48 дней и что показал прогон журнала заново",
-      "excerpt": "12 октября я поставил на сервер маленькую проверку, которая раз в час смотрела, жив ли счёт у платного внешнего API. 23 октября она перестала что-либо видеть и ещё 48 дней исправно запускалась, писала строку в журнал и…",
-      "lede": "12 октября я поставил на сервер маленькую проверку, которая раз в час смотрела, жив ли счёт у платного внешнего API. 23 октября она перестала что-либо видеть и ещё 48 дней исправно запускалась, писала строку в журнал и молчала. Ниже разбор сторожа, которым я её заменил: зачем проверке третий ответ «не вижу», как не завалить себя…",
-      "points": [],
-      "category": "tech",
-      "source": "Habr",
-      "sourceUrl": "https://habr.com",
-      "url": "https://habr.com/ru/articles/1124930",
-      "date": "2026-12-25T00:59:09.000Z",
-      "readTime": 3,
-      "tags": [
-        "Habr",
-        "технологии"
-      ],
-      "curated": false
-    },
-    {
       "id": "auto-f8e22b1d8ab0",
       "title": "LZ4 Faces A Deluge Of AI Changes: Big Performance Gains But Big Long-Term Concerns",
       "excerpt": "Less than two months after the big LZ4 1.11 release, LZ4 1.12 is now available for this widely-used data compression code. There are also many big performance improvements out of this new release, but many of the…",
@@ -72,114 +522,6 @@
       "tags": [
         "Phoronix",
         "дистрибутивы"
-      ],
-      "curated": false
-    },
-    {
-      "id": "auto-a3691a16b4c0",
-      "title": "Tell HN: Merry Christmas",
-      "excerpt": "Dear the greatest internet community I’ve ever been a part of (and most consistently so, 13 years running!) - wishing you a pleasant and wholesome day today whether you observe it or not. HN has provided me with…",
-      "lede": "Dear the greatest internet community I’ve ever been a part of (and most consistently so, 13 years running!) - wishing you a pleasant and wholesome day today whether you observe it or not. HN has provided me with probably 70% (and that’s being conservative) of all the technology knowledge and opinion that has taken me into my life as an…",
-      "points": [],
-      "category": "gaming",
-      "source": "Hacker News",
-      "sourceUrl": "https://news.ycombinator.com",
-      "url": "https://news.ycombinator.com/item?id=51044577",
-      "date": "2026-12-25T00:18:36.000Z",
-      "readTime": 3,
-      "tags": [
-        "HN",
-        "игры"
-      ],
-      "curated": false
-    },
-    {
-      "id": "auto-94c4ec4b16d6",
-      "title": "Как плоская карта на Flutter стала объёмной, а машинка на ней иногда превращается в истребитель",
-      "excerpt": "Две недели назад я рассказывал здесь про навигатор, который не верит GPS . Под статьёй набралось 67 комментариев, спасибо, я прочитал все. Почти все они были про точность, гироскоп и шины. А мне тем временем не давала…",
-      "lede": "Две недели назад я рассказывал здесь про навигатор, который не верит GPS . Под статьёй набралось 67 комментариев, спасибо, я прочитал все. Почти все они были про точность, гироскоп и шины. А мне тем временем не давала покоя другая вещь. Внутри фильтры, счисление пути, сторож против подмены. А на экране плоская схема и стрелочка. Как…",
-      "points": [],
-      "category": "tech",
-      "source": "Habr",
-      "sourceUrl": "https://habr.com",
-      "url": "https://habr.com/ru/articles/1124926",
-      "date": "2026-12-25T00:07:17.000Z",
-      "readTime": 3,
-      "tags": [
-        "Habr",
-        "технологии"
-      ],
-      "curated": false
-    },
-    {
-      "id": "auto-687c29b618f8",
-      "title": "Глобальное решение покоординатно монотонных систем нелинейных уравнений",
-      "excerpt": "В работе предлагается алгоритм для нахождения всех корней системы из трех нелинейных алгебраических уравнений с тремя неизвестными , левые части которой являются монотонными по каждой переменной. Алгоритм основан на…",
-      "lede": "В работе предлагается алгоритм для нахождения всех корней системы из трех нелинейных алгебраических уравнений с тремя неизвестными , левые части которой являются монотонными по каждой переменной. Алгоритм основан на решении на каждой итерации систем из двух уравнений с двумя неизвестными с дальнейшим выбором определенного по порядку…",
-      "points": [],
-      "category": "tech",
-      "source": "Habr",
-      "sourceUrl": "https://habr.com",
-      "url": "https://habr.com/ru/articles/1124924",
-      "date": "2026-12-24T23:51:53.000Z",
-      "readTime": 3,
-      "tags": [
-        "Habr",
-        "технологии"
-      ],
-      "curated": false
-    },
-    {
-      "id": "auto-ceb477b9cc17",
-      "title": "Как переезд в Америку может обойтись ещё в $700: история одного АЛМАГ+",
-      "excerpt": "Когда собирался в Америку, среди прочих вещей взял с собой АЛМАГ+. Покупал его не для коллекции и не для того, чтобы любоваться им на полке. У меня периодически болела спина, аппарат помогал справляться с этой…",
-      "lede": "Когда собирался в Америку, среди прочих вещей взял с собой АЛМАГ+. Покупал его не для коллекции и не для того, чтобы любоваться им на полке. У меня периодически болела спина, аппарат помогал справляться с этой проблемой, поэтому решил, что и в новой жизни он пригодится. Наивный подход, как выяснилось. В США в розетке 120 В и 60 Гц, а мой…",
-      "points": [],
-      "category": "tech",
-      "source": "Habr",
-      "sourceUrl": "https://habr.com",
-      "url": "https://habr.com/ru/articles/1124922",
-      "date": "2026-12-24T23:45:18.000Z",
-      "readTime": 3,
-      "tags": [
-        "Habr",
-        "технологии"
-      ],
-      "curated": false
-    },
-    {
-      "id": "auto-9d62f9baf219",
-      "title": "Предновогодний предрелиз: Eel, упрощённый питон для BEAM",
-      "excerpt": "На эту тему я раньше уже писал. Но то были только первые попытки, а сейчас уже получилось нечто более цельное. Eel - это подмножество питона. Хотя, нестрогое - поэтому я и написал, что это упрощённый питон. Из питона…",
-      "lede": "На эту тему я раньше уже писал. Но то были только первые попытки, а сейчас уже получилось нечто более цельное. Eel - это подмножество питона. Хотя, нестрогое - поэтому я и написал, что это упрощённый питон. Из питона убраны все мутирующие операции, классы, оператор with. Есть одно добавление - добавлен паттерн-матчинг через = 1 = x…",
-      "points": [],
-      "category": "tech",
-      "source": "Habr",
-      "sourceUrl": "https://habr.com",
-      "url": "https://habr.com/ru/articles/1124400",
-      "date": "2026-12-24T23:35:31.000Z",
-      "readTime": 3,
-      "tags": [
-        "Habr",
-        "технологии"
-      ],
-      "curated": false
-    },
-    {
-      "id": "auto-4f592ad42f33",
-      "title": "Как в ChatGPT Pro от $100 генерировать изображения без расхода основного лимита и активировать бесплатные API‑кредиты",
-      "excerpt": "У меня ChatGPT Pro за $200 в месяц. Столько же за полный месяц можно получить на вызовы API. Покажу, где включить бонус и как в моем редакторе получить до четырех картинок по одному описанию. Для Codex и Claude Code…",
-      "lede": "У меня ChatGPT Pro за $200 в месяц. Столько же за полный месяц можно получить на вызовы API. Покажу, где включить бонус и как в моем редакторе получить до четырех картинок по одному описанию. Для Codex и Claude Code оставил готовый промпт. Читать далее",
-      "points": [],
-      "category": "tech",
-      "source": "Habr",
-      "sourceUrl": "https://habr.com",
-      "url": "https://habr.com/ru/articles/1124890",
-      "date": "2026-12-24T23:23:16.000Z",
-      "readTime": 3,
-      "tags": [
-        "Habr",
-        "технологии"
       ],
       "curated": false
     },
@@ -234,24 +576,6 @@
       "tags": [
         "Pitchfork",
         "музыка"
-      ],
-      "curated": false
-    },
-    {
-      "id": "auto-22ab347e2a32",
-      "title": "Ombrine – a web browser written from scratch in Go",
-      "excerpt": "Article URL: https://github.com/ombrine/ombrine Comments URL: https://news.ycombinator.com/item?id=51043687 Points: 47 # Comments: 34",
-      "lede": "Article URL: https://github.com/ombrine/ombrine Comments URL: https://news.ycombinator.com/item?id=51043687 Points: 47 # Comments: 34",
-      "points": [],
-      "category": "tech",
-      "source": "Hacker News",
-      "sourceUrl": "https://news.ycombinator.com",
-      "url": "https://github.com/ombrine/ombrine",
-      "date": "2026-12-24T22:37:23.000Z",
-      "readTime": 2,
-      "tags": [
-        "HN",
-        "технологии"
       ],
       "curated": false
     },
@@ -346,24 +670,6 @@
       "curated": false
     },
     {
-      "id": "auto-2f63042a3b98",
-      "title": "Amazon Makes Its Pregnant Workers Hoist, Haul, and Strain in Violation",
-      "excerpt": "Article URL: https://rewirenewsgroup.com/2026/12/23/amazon-pregnant-workers-lawsuit/ Comments URL: https://news.ycombinator.com/item?id=51043296 Points: 133 # Comments: 41",
-      "lede": "Article URL: https://rewirenewsgroup.com/2026/12/23/amazon-pregnant-workers-lawsuit/ Comments URL: https://news.ycombinator.com/item?id=51043296 Points: 133 # Comments: 41",
-      "points": [],
-      "category": "tech",
-      "source": "Hacker News",
-      "sourceUrl": "https://news.ycombinator.com",
-      "url": "https://rewirenewsgroup.com/2026/12/23/amazon-pregnant-workers-lawsuit",
-      "date": "2026-12-24T21:58:46.000Z",
-      "readTime": 2,
-      "tags": [
-        "HN",
-        "технологии"
-      ],
-      "curated": false
-    },
-    {
       "id": "auto-a47888a2bc49",
       "title": "Knights of the Old Republic Remake took 5 years to resurface because it 'was too big' for its original devs, Saber CEO says",
       "excerpt": "The ambitious remake of the classic RPG might now actually come out within our lifetimes.",
@@ -382,42 +688,6 @@
       "curated": false
     },
     {
-      "id": "auto-541b05791ce0",
-      "title": "На какой стадии зрелости ваша компания закончила 2026 год? Новогодний тест",
-      "excerpt": "Коллеги, наверняка у многих из вас в этом году руководство инициировало внедрение искусственного интеллекта. Любопытно узнать, чем всё закончится? Хотя я практически уверен, что большинству из вас хватило пяти секунд,…",
-      "lede": "Коллеги, наверняка у многих из вас в этом году руководство инициировало внедрение искусственного интеллекта. Любопытно узнать, чем всё закончится? Хотя я практически уверен, что большинству из вас хватило пяти секунд, чтобы предсказать судьбу подобных инициатив. :-) А теперь, в конце декабря, уже можно сверить прогноз с реальностью.…",
-      "points": [],
-      "category": "tech",
-      "source": "Habr",
-      "sourceUrl": "https://habr.com",
-      "url": "https://habr.com/ru/articles/1124918",
-      "date": "2026-12-24T21:45:06.000Z",
-      "readTime": 3,
-      "tags": [
-        "Habr",
-        "технологии"
-      ],
-      "curated": false
-    },
-    {
-      "id": "auto-a2c3e55d182c",
-      "title": "A full 0-click AirDrop chain from a TLS bug",
-      "excerpt": "Article URL: https://calif.io/research/airdrop Comments URL: https://news.ycombinator.com/item?id=51043148 Points: 118 # Comments: 26",
-      "lede": "Article URL: https://calif.io/research/airdrop Comments URL: https://news.ycombinator.com/item?id=51043148 Points: 118 # Comments: 26",
-      "points": [],
-      "category": "tech",
-      "source": "Hacker News",
-      "sourceUrl": "https://news.ycombinator.com",
-      "url": "https://calif.io/research/airdrop",
-      "date": "2026-12-24T21:42:31.000Z",
-      "readTime": 2,
-      "tags": [
-        "HN",
-        "технологии"
-      ],
-      "curated": false
-    },
-    {
       "id": "auto-f5353ef1c346",
       "title": "New \"Tokamak\" Visual Style Shown For KDE Plasma",
       "excerpt": "KDE developer and visual designer Niccolò Vé has been working on a completely new visual style for KDE Plasma and the KDE applications. This new complete visual style is called Tokamak. The Italian KDE developer has put…",
@@ -432,24 +702,6 @@
       "tags": [
         "Phoronix",
         "рабочий стол"
-      ],
-      "curated": false
-    },
-    {
-      "id": "auto-8647246f05fd",
-      "title": "Roc is sans-io",
-      "excerpt": "Article URL: https://arjunbajaj.com/roc-is-sans-io/ Comments URL: https://news.ycombinator.com/item?id=51042528 Points: 81 # Comments: 14",
-      "lede": "Article URL: https://arjunbajaj.com/roc-is-sans-io/ Comments URL: https://news.ycombinator.com/item?id=51042528 Points: 81 # Comments: 14",
-      "points": [],
-      "category": "tech",
-      "source": "Hacker News",
-      "sourceUrl": "https://news.ycombinator.com",
-      "url": "https://arjunbajaj.com/roc-is-sans-io",
-      "date": "2026-12-24T20:40:16.000Z",
-      "readTime": 2,
-      "tags": [
-        "HN",
-        "технологии"
       ],
       "curated": false
     },
@@ -490,24 +742,6 @@
       "curated": false
     },
     {
-      "id": "auto-1d67f4e55d95",
-      "title": "Team Clout показала кинематографичный тизер survival-хоррора ILL, приуроченный к зимним праздникам",
-      "excerpt": "Мрачно, но с новогодней атмосферой. <img src=\"https://leonardo.osnova.io/117883df-3f2e-5149-9ede-e343a89fa923/-/resize/1300/\" width=\"1280\" height=\"720\" alt />",
-      "lede": "Мрачно, но с новогодней атмосферой. <img src=\"https://leonardo.osnova.io/117883df-3f2e-5149-9ede-e343a89fa923/-/resize/1300/\" width=\"1280\" height=\"720\" alt />",
-      "points": [],
-      "category": "gaming",
-      "source": "DTF",
-      "sourceUrl": "https://dtf.ru",
-      "url": "https://dtf.ru/games/5495020-team-clout-pokazala-kinematografichnyi-tizer-survival-horrora-ill-priurochennyi-k-zimnim-prazdnikam?from=rss",
-      "date": "2026-12-24T20:17:06.000Z",
-      "readTime": 2,
-      "tags": [
-        "DTF",
-        "игры"
-      ],
-      "curated": false
-    },
-    {
       "id": "auto-de8ea113b797",
       "title": "‘Harry Potter’ Takes Over the HBO Max App With New Features (EXCLUSIVE)",
       "excerpt": "Revelio, HBO Max! Ahead of the launch of HBO’s $200 million adaptation of “Harry Potter,” the marketing team have given its streaming platform, HBO Max, a magical update. The app, which is available in 130 territories…",
@@ -522,24 +756,6 @@
       "tags": [
         "Variety",
         "кино"
-      ],
-      "curated": false
-    },
-    {
-      "id": "auto-ed71a8a4f38b",
-      "title": "Backdoor in upstream anacron since Dec 2025",
-      "excerpt": "Article URL: https://www.openwall.com/lists/oss-security/2026/12/24/12 Comments URL: https://news.ycombinator.com/item?id=51041924 Points: 286 # Comments: 62",
-      "lede": "Article URL: https://www.openwall.com/lists/oss-security/2026/12/24/12 Comments URL: https://news.ycombinator.com/item?id=51041924 Points: 286 # Comments: 62",
-      "points": [],
-      "category": "security",
-      "source": "Hacker News",
-      "sourceUrl": "https://news.ycombinator.com",
-      "url": "https://www.openwall.com/lists/oss-security/2026/12/24/12",
-      "date": "2026-12-24T19:48:05.000Z",
-      "readTime": 2,
-      "tags": [
-        "HN",
-        "безопасность"
       ],
       "curated": false
     },
@@ -612,42 +828,6 @@
       "tags": [
         "Arch",
         "дистрибутивы"
-      ],
-      "curated": false
-    },
-    {
-      "id": "auto-06a5880b4fd5",
-      "title": "New ARM/ARM64 CRC Optimizations Merged For Linux 7.5",
-      "excerpt": "The CRC updates merged for Linux 7.5 bring some new ARM and ARM64 performance optimizations...",
-      "lede": "The CRC updates merged for Linux 7.5 bring some new ARM and ARM64 performance optimizations...",
-      "points": [],
-      "category": "kernel",
-      "source": "Phoronix",
-      "sourceUrl": "https://www.phoronix.com",
-      "url": "https://www.phoronix.com/news/Linux-7.5-CRC",
-      "date": "2026-12-24T18:41:19.000Z",
-      "readTime": 2,
-      "tags": [
-        "Phoronix",
-        "ядро"
-      ],
-      "curated": false
-    },
-    {
-      "id": "auto-d7e0467025cc",
-      "title": "An Ode to Header Files",
-      "excerpt": "Article URL: https://blog.reverberate.org/2025/01/27/an-ode-to-header-files.html Comments URL: https://news.ycombinator.com/item?id=51041097 Points: 107 # Comments: 72",
-      "lede": "Article URL: https://blog.reverberate.org/2025/01/27/an-ode-to-header-files.html Comments URL: https://news.ycombinator.com/item?id=51041097 Points: 107 # Comments: 72",
-      "points": [],
-      "category": "tech",
-      "source": "Hacker News",
-      "sourceUrl": "https://news.ycombinator.com",
-      "url": "https://blog.reverberate.org/2025/01/27/an-ode-to-header-files.html",
-      "date": "2026-12-24T18:33:57.000Z",
-      "readTime": 2,
-      "tags": [
-        "HN",
-        "технологии"
       ],
       "curated": false
     },
@@ -760,24 +940,6 @@
       "curated": false
     },
     {
-      "id": "auto-d70b8418cedc",
-      "title": "Deadline: Apple закрыла сериалы «Шугар», «Тёмная материя», «Звёздный городок» и «Братья»",
-      "excerpt": "Amazon тем временем отменила «Цитадель», на которую в прошлом были большие планы. <img src=\"https://leonardo.osnova.io/53f827c4-07d2-5617-9bd7-76d641b5c643/-/resize/1300/\" width=\"1280\" height=\"900\" alt />",
-      "lede": "Amazon тем временем отменила «Цитадель», на которую в прошлом были большие планы. <img src=\"https://leonardo.osnova.io/53f827c4-07d2-5617-9bd7-76d641b5c643/-/resize/1300/\" width=\"1280\" height=\"900\" alt />",
-      "points": [],
-      "category": "cinema",
-      "source": "DTF",
-      "sourceUrl": "https://dtf.ru",
-      "url": "https://dtf.ru/cinema/5494705-deadline-apple-zakryla-serialy-shugar-temnaya-materiya-zvezdnyi-gorodok-i-bratya?from=rss",
-      "date": "2026-12-24T17:48:06.000Z",
-      "readTime": 2,
-      "tags": [
-        "DTF",
-        "кино"
-      ],
-      "curated": false
-    },
-    {
       "id": "auto-5178bce831ac",
       "title": "Court bans sale of Meta smart glasses in the Netherlands over 'large-scale and structural' privacy concerns",
       "excerpt": "The ruling also forbids Meta from using recordings of citizens in the country to train AI.",
@@ -814,42 +976,6 @@
       "curated": false
     },
     {
-      "id": "auto-ddae354e399f",
-      "title": "‘King’ Review: Bollywood’s Emperor Shah Rukh Khan Has No Clothes in A.I. Action Slog",
-      "excerpt": "Hollywood might survive the one-two punch of Clint Eastwood’s passing and the release of “Avengers: Doomsday,” but its Hindi-language cousin needs to be pulled off life support. With megastar Shah Rukh Khan in the title…",
-      "lede": "Hollywood might survive the one-two punch of Clint Eastwood’s passing and the release of “Avengers: Doomsday,” but its Hindi-language cousin needs to be pulled off life support. With megastar Shah Rukh Khan in the title role — echoing his real-world nickname, “King Khan” — Siddharth Anand’s unpleasant action outing “King” is more…",
-      "points": [],
-      "category": "distro",
-      "source": "Variety",
-      "sourceUrl": "https://variety.com",
-      "url": "https://variety.com/2026/film/news/king-review-1236984165",
-      "date": "2026-12-24T16:33:50.000Z",
-      "readTime": 3,
-      "tags": [
-        "Variety",
-        "дистрибутивы"
-      ],
-      "curated": false
-    },
-    {
-      "id": "auto-df2f3b99955d",
-      "title": "Valve ограничила загрузку модов в «Мастерскую Steam» для Brotato — из-за большого количества вредоносных расширений",
-      "excerpt": "Теперь авторы игры будут вручную одобрять работы пользователей. <img src=\"https://leonardo.osnova.io/545abb94-d952-581c-b874-4f184dc1d0d0/-/resize/1300/\" width=\"1280\" height=\"720\" alt />",
-      "lede": "Теперь авторы игры будут вручную одобрять работы пользователей. <img src=\"https://leonardo.osnova.io/545abb94-d952-581c-b874-4f184dc1d0d0/-/resize/1300/\" width=\"1280\" height=\"720\" alt />",
-      "points": [],
-      "category": "gaming",
-      "source": "DTF",
-      "sourceUrl": "https://dtf.ru",
-      "url": "https://dtf.ru/gameindustry/5494532-valve-ogranichila-zagruzku-modov-v-masterskuyu-steam-dlya-brotato-iz-za-bolshogo-kolichestva-vredonosnyh-rasshirenii?from=rss",
-      "date": "2026-12-24T16:06:52.000Z",
-      "readTime": 2,
-      "tags": [
-        "DTF",
-        "игры"
-      ],
-      "curated": false
-    },
-    {
       "id": "auto-f147619756f1",
       "title": "Rust version 1.101.0 released",
       "excerpt": "<p> The Rust project has <a href=\"https://blog.rust-lang.org/2026/12/24/Rust-1.101.0/\">announced</a> version 1.101.0 of the language. Notable changes include <a…",
@@ -864,24 +990,6 @@
       "tags": [
         "LWN",
         "музыка"
-      ],
-      "curated": false
-    },
-    {
-      "id": "auto-d0f7a225bc3d",
-      "title": "«Амедиатека» выпустит в РФ ребут «Спасателей Малибу»",
-      "excerpt": "Сериал стартует в онлайн-кинотеатре уже 7 января 2027 года. <img src=\"https://leonardo.osnova.io/149ec8b8-373e-57b6-a5fd-9963af010936/-/resize/1300/\" width=\"1280\" height=\"900\" alt />",
-      "lede": "Сериал стартует в онлайн-кинотеатре уже 7 января 2027 года. <img src=\"https://leonardo.osnova.io/149ec8b8-373e-57b6-a5fd-9963af010936/-/resize/1300/\" width=\"1280\" height=\"900\" alt />",
-      "points": [],
-      "category": "cinema",
-      "source": "DTF",
-      "sourceUrl": "https://dtf.ru",
-      "url": "https://dtf.ru/cinema/5494539-amediateka-vypustit-v-rf-rebut-spasatelei-malibu?from=rss",
-      "date": "2026-12-24T15:49:35.000Z",
-      "readTime": 2,
-      "tags": [
-        "DTF",
-        "кино"
       ],
       "curated": false
     },
@@ -904,60 +1012,6 @@
       "curated": false
     },
     {
-      "id": "auto-477e4c84e9db",
-      "title": "CachyOS Ending 2026 With Some Performance Improvements, Some Regressions",
-      "excerpt": "Arch Linux based CachyOS this week rolled out its new Linux 7.4 based kernel that in addition to re-basing against the newest upstream kernel version now has a new AutoFDO profile, added in the MGLRU-FG patches, EEVDF…",
-      "lede": "Arch Linux based CachyOS this week rolled out its new Linux 7.4 based kernel that in addition to re-basing against the newest upstream kernel version now has a new AutoFDO profile, added in the MGLRU-FG patches, EEVDF optimizations, and other improvements to their distribution's kernel build. Curious about the performance impact, here is…",
-      "points": [],
-      "category": "kernel",
-      "source": "Phoronix",
-      "sourceUrl": "https://www.phoronix.com",
-      "url": "https://www.phoronix.com/review/cachyos-december-2026",
-      "date": "2026-12-24T15:18:15.000Z",
-      "readTime": 3,
-      "tags": [
-        "Phoronix",
-        "ядро"
-      ],
-      "curated": false
-    },
-    {
-      "id": "auto-0d4c9f46f1f4",
-      "title": "Геймдиректор ремейков Final Fantasy VII Наоки Хамагути поделился закулисными историями о создании трилогии",
-      "excerpt": "Разработчик в том числе вспомнил о спорах из-за крови и песни Айрис. <img src=\"https://leonardo.osnova.io/c89b46d0-9888-5b23-87ee-48abe5518d76/-/resize/1300/\" width=\"1280\" height=\"731\" alt />",
-      "lede": "Разработчик в том числе вспомнил о спорах из-за крови и песни Айрис. <img src=\"https://leonardo.osnova.io/c89b46d0-9888-5b23-87ee-48abe5518d76/-/resize/1300/\" width=\"1280\" height=\"731\" alt />",
-      "points": [],
-      "category": "gaming",
-      "source": "DTF",
-      "sourceUrl": "https://dtf.ru",
-      "url": "https://dtf.ru/games/5494287-naoki-hamaguti-o-sozdanii-trilogii-final-fantasy-vii?from=rss",
-      "date": "2026-12-24T14:56:10.000Z",
-      "readTime": 2,
-      "tags": [
-        "DTF",
-        "игры"
-      ],
-      "curated": false
-    },
-    {
-      "id": "auto-3bb0fb824c3d",
-      "title": "Исходный код Thick as Thieves опубликовали в сети — чтобы энтузиасты могли самостоятельно поддерживать игру",
-      "excerpt": "Прежде кооперативный стелс-экшен перевели на P2P-подключение. <img src=\"https://leonardo.osnova.io/07499a1b-fd4b-57c6-86f6-7b2d68b80516/-/resize/1300/\" width=\"1280\" height=\"900\" alt />",
-      "lede": "Прежде кооперативный стелс-экшен перевели на P2P-подключение. <img src=\"https://leonardo.osnova.io/07499a1b-fd4b-57c6-86f6-7b2d68b80516/-/resize/1300/\" width=\"1280\" height=\"900\" alt />",
-      "points": [],
-      "category": "gaming",
-      "source": "DTF",
-      "sourceUrl": "https://dtf.ru",
-      "url": "https://dtf.ru/games/5494324-iskhodnyy-kod-thick-as-thieves?from=rss",
-      "date": "2026-12-24T14:34:59.000Z",
-      "readTime": 2,
-      "tags": [
-        "DTF",
-        "игры"
-      ],
-      "curated": false
-    },
-    {
       "id": "auto-dacad5ffa76b",
       "title": "[$] The beginning of the 7.5 merge window",
       "excerpt": "In the <a href=\"https://lwn.net/Articles/1115195/\">7.4 kernel release announcement</a>, Linus Torvalds said, with regard to the next development cycle: \"<q>I've got about a hundred pull requests already pending in my…",
@@ -972,24 +1026,6 @@
       "tags": [
         "LWN",
         "ядро"
-      ],
-      "curated": false
-    },
-    {
-      "id": "auto-e1fe124a539f",
-      "title": "Rust 1.101 Released With Per-Function Configurable Optimizations",
-      "excerpt": "Rust 1.01 arrived this Christmas Eve as the new stable release for this popular system programming language. Exciting with Rust 1.101 is introducing per-function configurable optimizations...",
-      "lede": "Rust 1.01 arrived this Christmas Eve as the new stable release for this popular system programming language. Exciting with Rust 1.101 is introducing per-function configurable optimizations...",
-      "points": [],
-      "category": "distro",
-      "source": "Phoronix",
-      "sourceUrl": "https://www.phoronix.com",
-      "url": "https://www.phoronix.com/news/Rust-1.101",
-      "date": "2026-12-24T14:25:48.000Z",
-      "readTime": 3,
-      "tags": [
-        "Phoronix",
-        "дистрибутивы"
       ],
       "curated": false
     },
@@ -1116,42 +1152,6 @@
       "tags": [
         "The Verge",
         "технологии"
-      ],
-      "curated": false
-    },
-    {
-      "id": "auto-cf46db0ee3d6",
-      "title": "The FCC is retroactively banning ‘DJI white-label’ products",
-      "excerpt": "The FCC has followed through on this summer's threats to retroactively ban previously approved products from nine different companies it calls \"DJI white-label entities,\" including Xtra cameras and Skyrover drones. The…",
-      "lede": "The FCC has followed through on this summer's threats to retroactively ban previously approved products from nine different companies it calls \"DJI white-label entities,\" including Xtra cameras and Skyrover drones. The companies, and other retailers, have 60 days to comply. Xtra and the other companies on the list produce cameras and…",
-      "points": [],
-      "category": "tech",
-      "source": "The Verge",
-      "sourceUrl": "https://www.theverge.com",
-      "url": "https://www.theverge.com/gadgets/1062644/fcc-dji-white-label-ban",
-      "date": "2026-12-24T11:27:03.000Z",
-      "readTime": 3,
-      "tags": [
-        "The Verge",
-        "технологии"
-      ],
-      "curated": false
-    },
-    {
-      "id": "auto-899287fd8f97",
-      "title": "[$] LWN.net Weekly Edition for December 24, 2026",
-      "excerpt": "Inside this week's LWN.net Weekly Edition: <p> <ul> <li> <a href=\"https://lwn.net/Articles/1114481/\">Front</a>: 2026 retrospective; Git 3.0 is coming; FUSE mounts; 7.4 statistics; OpenTelemetry contributions; Python's…",
-      "lede": "Inside this week's LWN.net Weekly Edition: <p> <ul> <li> <a href=\"https://lwn.net/Articles/1114481/\">Front</a>: 2026 retrospective; Git 3.0 is coming; FUSE mounts; 7.4 statistics; OpenTelemetry contributions; Python's iterables and iterators. <li> <a href=\"https://lwn.net/Articles/1114483/\">Briefs</a>: Forgejo security; CVE timezones;…",
-      "points": [],
-      "category": "security",
-      "source": "LWN.net",
-      "sourceUrl": "https://lwn.net",
-      "url": "https://lwn.net/Articles/1114481",
-      "date": "2026-12-24T02:04:13.000Z",
-      "readTime": 3,
-      "tags": [
-        "LWN",
-        "безопасность"
       ],
       "curated": false
     },
