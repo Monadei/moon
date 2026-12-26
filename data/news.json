@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-26T01:23:44.096Z",
+  "updatedAt": "2026-12-26T10:21:23.723Z",
   "generatedBy": "rss",
   "sources": [
     "Phoronix",
@@ -22,6 +22,330 @@
   ],
   "items": [
     {
+      "id": "auto-50c75bb55380",
+      "title": "Авторы Escape from Tarkov представили трейлер второго сезона — он стартует 26 декабря",
+      "excerpt": "Установка патча уже началась. <img src=\"https://leonardo.osnova.io/bc8fd616-c5cf-522c-9f61-618ca3b805be/-/resize/1300/\" width=\"1280\" height=\"720\" alt />",
+      "lede": "Установка патча уже началась. <img src=\"https://leonardo.osnova.io/bc8fd616-c5cf-522c-9f61-618ca3b805be/-/resize/1300/\" width=\"1280\" height=\"720\" alt />",
+      "points": [],
+      "category": "gaming",
+      "source": "DTF",
+      "sourceUrl": "https://dtf.ru",
+      "url": "https://dtf.ru/games/5497917-novyj-sezon-escape-from-tarkov-untar-control?from=rss",
+      "date": "2026-12-26T10:15:01.000Z",
+      "readTime": 2,
+      "tags": [
+        "DTF",
+        "игры"
+      ],
+      "curated": false
+    },
+    {
+      "id": "auto-7cafafd846fd",
+      "title": "Очередь на PostgreSQL с SKIP LOCKED. Как опоздавший воркер снял чужой резерв",
+      "excerpt": "В таблице одна строка. Первый обработчик взял её в 12:00, второй в 12:02:01. В 12:03:02 строку получил третий, хотя у второго было ещё 59 секунд на работу. У каждого выдающего запроса в конце стояло FOR UPDATE SKIP…",
+      "lede": "В таблице одна строка. Первый обработчик взял её в 12:00, второй в 12:02:01. В 12:03:02 строку получил третий, хотя у второго было ещё 59 секунд на работу. У каждого выдающего запроса в конце стояло FOR UPDATE SKIP LOCKED. Никто не ждал освобождения блокировки. Все три транзакции завершились успешно. На одной строке в PostgreSQL 17.7…",
+      "points": [],
+      "category": "tech",
+      "source": "Habr",
+      "sourceUrl": "https://habr.com",
+      "url": "https://habr.com/ru/articles/1125430",
+      "date": "2026-12-26T10:00:50.000Z",
+      "readTime": 3,
+      "tags": [
+        "Habr",
+        "технологии"
+      ],
+      "curated": false
+    },
+    {
+      "id": "auto-d5717eb097a4",
+      "title": "The second RPS Christmas Cracker 2026",
+      "excerpt": "In this strange twilight. 'twixt Yuletide and the next star voyage, the RPS treehouse hurriedly conspires. Quills scratch and parchments spill as its panicked denizens roll up their explosive-laced gambits: Christmas…",
+      "lede": "In this strange twilight. 'twixt Yuletide and the next star voyage, the RPS treehouse hurriedly conspires. Quills scratch and parchments spill as its panicked denizens roll up their explosive-laced gambits: Christmas Crackers. This year's last, desperate chance to be funny. Time to enjoy your lovely joke! Read more",
+      "points": [],
+      "category": "gaming",
+      "source": "Rock Paper Shotgun",
+      "sourceUrl": "https://www.rockpapershotgun.com",
+      "url": "https://www.rockpapershotgun.com/the-second-rps-christmas-cracker-2026",
+      "date": "2026-12-26T10:00:00.000Z",
+      "readTime": 3,
+      "tags": [
+        "RPS",
+        "игры"
+      ],
+      "curated": false
+    },
+    {
+      "id": "auto-30bfb851e156",
+      "title": "Энтропия и жизнь",
+      "excerpt": "Эта статья является последней в серии статей о использовании термодинамики в биологии. Вначале идут ссылки на предыдущие статьи в виде краткого содержания, после чего следует заключительное обсуждение этого вопроса.…",
+      "lede": "Эта статья является последней в серии статей о использовании термодинамики в биологии. Вначале идут ссылки на предыдущие статьи в виде краткого содержания, после чего следует заключительное обсуждение этого вопроса. Эрвин Шрёдингер в книге ' Что такое жизнь? ' для наглядности ограничился только энтропией, и он не стал вводить понятие…",
+      "points": [],
+      "category": "gaming",
+      "source": "Habr",
+      "sourceUrl": "https://habr.com",
+      "url": "https://habr.com/ru/articles/1125432",
+      "date": "2026-12-26T09:57:47.000Z",
+      "readTime": 3,
+      "tags": [
+        "Habr",
+        "игры"
+      ],
+      "curated": false
+    },
+    {
+      "id": "auto-600ad77aa397",
+      "title": "Приложение «VK Видео» скрытно появилось в AppStore под названием WatchFlow",
+      "excerpt": "В VK вернули «VK Видео» в AppStore, но с помощью замаскированной опции. Новое приложение называется WatchFlow и скрыто из общего поиска. Чтобы найти это приложение, пользователям Apple необходимо ввести в поиске…",
+      "lede": "В VK вернули «VK Видео» в AppStore, но с помощью замаскированной опции. Новое приложение называется WatchFlow и скрыто из общего поиска. Чтобы найти это приложение, пользователям Apple необходимо ввести в поиске AppStore «социальные сети» и выбрать там WatchFlow. Читать далее",
+      "points": [],
+      "category": "tech",
+      "source": "Habr",
+      "sourceUrl": "https://habr.com",
+      "url": "https://habr.com/ru/articles/1125428",
+      "date": "2026-12-26T09:47:08.000Z",
+      "readTime": 3,
+      "tags": [
+        "Habr",
+        "технологии"
+      ],
+      "curated": false
+    },
+    {
+      "id": "auto-e3dfe5e8a6ea",
+      "title": "Я попробовал Claude на Process Forge. Но не распробовал",
+      "excerpt": "Основная цель была получить грамотное ТЗ на драйвер для Клода от самого Клода (я так делал с Kimi K3, а так же просил людей помочь с Antigravity). Для знакомства - вводная статья на Хабре \"Process Forge — фреймворк для…",
+      "lede": "Основная цель была получить грамотное ТЗ на драйвер для Клода от самого Клода (я так делал с Kimi K3, а так же просил людей помочь с Antigravity). Для знакомства - вводная статья на Хабре \"Process Forge — фреймворк для создания AI-процессов\" . Сначала пробовал на Opus, потом понял, что он для оценки и планирования архитектуры не шибко…",
+      "points": [],
+      "category": "music",
+      "source": "Habr",
+      "sourceUrl": "https://habr.com",
+      "url": "https://habr.com/ru/articles/1125426",
+      "date": "2026-12-26T09:35:02.000Z",
+      "readTime": 3,
+      "tags": [
+        "Habr",
+        "музыка"
+      ],
+      "curated": false
+    },
+    {
+      "id": "auto-988c0fe3f880",
+      "title": "Внимание: это сгенерированный текст?",
+      "excerpt": "Простите великодушно, но первую страницу публикации я займу чужим иллюстративным материалом. Михаил Пухов Палиндром в Антимир Сверкороткий научно-фантастический рассказ-загадка, 1971 Звездолет пожирает пространство.…",
+      "lede": "Простите великодушно, но первую страницу публикации я займу чужим иллюстративным материалом. Михаил Пухов Палиндром в Антимир Сверкороткий научно-фантастический рассказ-загадка, 1971 Звездолет пожирает пространство. Ускоряется. Ускоряется. Ускоряется все время. Темнота. Кругом звезды Галактики. Земля далеко позади. Капитан говорит…",
+      "points": [],
+      "category": "music",
+      "source": "Habr",
+      "sourceUrl": "https://habr.com",
+      "url": "https://habr.com/ru/articles/1125424",
+      "date": "2026-12-26T09:30:11.000Z",
+      "readTime": 3,
+      "tags": [
+        "Habr",
+        "музыка"
+      ],
+      "curated": false
+    },
+    {
+      "id": "auto-272365cf60f6",
+      "title": "Итоги российского ИТ‑рынка: софт вырос на 19 %, а железо — только на 2 %",
+      "excerpt": "Привет, Хабр! На связи команда Центра аналитики и исследований MWS, и мы решили подвести итоги года. За 2025 год российский рынок ПО прибавил 196 млрд руб., а рынок железа за тот же период вырос всего на 18,1 млрд руб.…",
+      "lede": "Привет, Хабр! На связи команда Центра аналитики и исследований MWS, и мы решили подвести итоги года. За 2025 год российский рынок ПО прибавил 196 млрд руб., а рынок железа за тот же период вырос всего на 18,1 млрд руб. При этом одни только системы хранения данных (СХД) и оборудование для ИИ в сумме прибавили 30 млрд руб. Если бы оба…",
+      "points": [],
+      "category": "tech",
+      "source": "Habr",
+      "sourceUrl": "https://habr.com",
+      "url": "https://habr.com/ru/companies/ru_mts/articles/1124472",
+      "date": "2026-12-26T09:22:42.000Z",
+      "readTime": 3,
+      "tags": [
+        "Habr",
+        "технологии"
+      ],
+      "curated": false
+    },
+    {
+      "id": "auto-adfdc551528a",
+      "title": "Почему мы не можем просто клонировать человека?",
+      "excerpt": "Весь геном человека помещается на флешку в 2 ГБ, но восстановиться с этого бэкапа не выйдет. Разбираемся, почему на подбородке не вырастает печень, зачем клетке помнить маму и при чём здесь нейроны, играющие в Doom. Про…",
+      "lede": "Весь геном человека помещается на флешку в 2 ГБ, но восстановиться с этого бэкапа не выйдет. Разбираемся, почему на подбородке не вырастает печень, зачем клетке помнить маму и при чём здесь нейроны, играющие в Doom. Про овечку Долли тоже внутри. Читать далее",
+      "points": [],
+      "category": "gaming",
+      "source": "Habr",
+      "sourceUrl": "https://habr.com",
+      "url": "https://habr.com/ru/articles/1125362",
+      "date": "2026-12-26T09:20:01.000Z",
+      "readTime": 3,
+      "tags": [
+        "Habr",
+        "игры"
+      ],
+      "curated": false
+    },
+    {
+      "id": "auto-fc29d028f584",
+      "title": "Игра года, 6 место — The Legend of Zelda: Ocarina of Time",
+      "excerpt": "Просто сказка, а не ремейк. <img src=\"https://leonardo.osnova.io/96a6b289-3a1c-5be7-afd5-c216ed0ddc2b/-/resize/1300/\" width=\"1280\" height=\"900\" alt />",
+      "lede": "Просто сказка, а не ремейк. <img src=\"https://leonardo.osnova.io/96a6b289-3a1c-5be7-afd5-c216ed0ddc2b/-/resize/1300/\" width=\"1280\" height=\"900\" alt />",
+      "points": [],
+      "category": "gaming",
+      "source": "DTF",
+      "sourceUrl": "https://dtf.ru",
+      "url": "https://dtf.ru/games/5495856-remeik-the-legend-of-zelda-ocarina-of-time?from=rss",
+      "date": "2026-12-26T09:13:39.000Z",
+      "readTime": 2,
+      "tags": [
+        "DTF",
+        "игры"
+      ],
+      "curated": false
+    },
+    {
+      "id": "auto-23716f4c1796",
+      "title": "What are we all playing this weekend?",
+      "excerpt": "Will the weather hold as a cold crisp day suitable for a long woodland walk followed by cups of tea and lashings of leftovers or will it be a downpour that forces a day of indoor activities, such as puzzles and lashings…",
+      "lede": "Will the weather hold as a cold crisp day suitable for a long woodland walk followed by cups of tea and lashings of leftovers or will it be a downpour that forces a day of indoor activities, such as puzzles and lashings of leftovers? It is the eternal Boxing Day question. While either outcome is excellent, this year I am leaning towards…",
+      "points": [],
+      "category": "gaming",
+      "source": "Rock Paper Shotgun",
+      "sourceUrl": "https://www.rockpapershotgun.com",
+      "url": "https://www.rockpapershotgun.com/what-are-we-all-playing-this-weekend-414",
+      "date": "2026-12-26T08:00:00.000Z",
+      "readTime": 3,
+      "tags": [
+        "RPS",
+        "игры"
+      ],
+      "curated": false
+    },
+    {
+      "id": "auto-0d44edb5d5e5",
+      "title": "SonicBoom-v0.2.0, Vulkan and compacted SBoM",
+      "excerpt": "Article URL: https://hardenedvault.com/articles/sonicboom-v0-2-0 Comments URL: https://news.ycombinator.com/item?id=51058253 Points: 31 # Comments: 0",
+      "lede": "Article URL: https://hardenedvault.com/articles/sonicboom-v0-2-0 Comments URL: https://news.ycombinator.com/item?id=51058253 Points: 31 # Comments: 0",
+      "points": [],
+      "category": "tech",
+      "source": "Hacker News",
+      "sourceUrl": "https://news.ycombinator.com",
+      "url": "https://hardenedvault.com/articles/sonicboom-v0-2-0",
+      "date": "2026-12-26T07:02:46.000Z",
+      "readTime": 2,
+      "tags": [
+        "HN",
+        "технологии"
+      ],
+      "curated": false
+    },
+    {
+      "id": "auto-d80d60292e46",
+      "title": "Happy Eyeballs v3 in Firefox",
+      "excerpt": "Article URL: https://datatracker.ietf.org/meeting/125/materials/slides-125-happy-hev3-in-firefox-00 Comments URL: https://news.ycombinator.com/item?id=51058181 Points: 41 # Comments: 20",
+      "lede": "Article URL: https://datatracker.ietf.org/meeting/125/materials/slides-125-happy-hev3-in-firefox-00 Comments URL: https://news.ycombinator.com/item?id=51058181 Points: 41 # Comments: 20",
+      "points": [],
+      "category": "tech",
+      "source": "Hacker News",
+      "sourceUrl": "https://news.ycombinator.com",
+      "url": "https://datatracker.ietf.org/meeting/125/materials/slides-125-happy-hev3-in-firefox-00",
+      "date": "2026-12-26T06:49:32.000Z",
+      "readTime": 2,
+      "tags": [
+        "HN",
+        "технологии"
+      ],
+      "curated": false
+    },
+    {
+      "id": "auto-9b2edadbe8ad",
+      "title": "Bookworm is a 3D PDF reader",
+      "excerpt": "Article URL: https://github.com/resarytrew/bookworm Comments URL: https://news.ycombinator.com/item?id=51058093 Points: 24 # Comments: 2",
+      "lede": "Article URL: https://github.com/resarytrew/bookworm Comments URL: https://news.ycombinator.com/item?id=51058093 Points: 24 # Comments: 2",
+      "points": [],
+      "category": "tech",
+      "source": "Hacker News",
+      "sourceUrl": "https://news.ycombinator.com",
+      "url": "https://github.com/resarytrew/bookworm",
+      "date": "2026-12-26T06:32:15.000Z",
+      "readTime": 2,
+      "tags": [
+        "HN",
+        "технологии"
+      ],
+      "curated": false
+    },
+    {
+      "id": "auto-4c240012d94f",
+      "title": "Abandonment of safe medical advice by LLMs under patient resistance",
+      "excerpt": "Article URL: https://www.science.org/doi/10.1126/science.ael6556?referrer=https%3A%2F%2Fvix.ing%2F Comments URL: https://news.ycombinator.com/item?id=51058031 Points: 49 # Comments: 32",
+      "lede": "Article URL: https://www.science.org/doi/10.1126/science.ael6556?referrer=https%3A%2F%2Fvix.ing%2F Comments URL: https://news.ycombinator.com/item?id=51058031 Points: 49 # Comments: 32",
+      "points": [],
+      "category": "music",
+      "source": "Hacker News",
+      "sourceUrl": "https://news.ycombinator.com",
+      "url": "https://www.science.org/doi/10.1126/science.ael6556?referrer=https%3A%2F%2Fvix.ing%2F",
+      "date": "2026-12-26T06:21:09.000Z",
+      "readTime": 2,
+      "tags": [
+        "HN",
+        "музыка"
+      ],
+      "curated": false
+    },
+    {
+      "id": "auto-25462213b012",
+      "title": "In-browser STM32 bare metal Arduino-like IDE",
+      "excerpt": "Article URL: https://www.eevblog.com/forum/microcontrollers/in-browser-stm32-bare-metal-ide/ Comments URL: https://news.ycombinator.com/item?id=51056331 Points: 53 # Comments: 6",
+      "lede": "Article URL: https://www.eevblog.com/forum/microcontrollers/in-browser-stm32-bare-metal-ide/ Comments URL: https://news.ycombinator.com/item?id=51056331 Points: 53 # Comments: 6",
+      "points": [],
+      "category": "tech",
+      "source": "Hacker News",
+      "sourceUrl": "https://news.ycombinator.com",
+      "url": "https://www.eevblog.com/forum/microcontrollers/in-browser-stm32-bare-metal-ide",
+      "date": "2026-12-26T01:53:14.000Z",
+      "readTime": 2,
+      "tags": [
+        "HN",
+        "технологии"
+      ],
+      "curated": false
+    },
+    {
+      "id": "auto-2c5889342068",
+      "title": "Linux 7.5 Hears A Lot Of Sound Driver Activity From AI/LLMs",
+      "excerpt": "The Linux sound subsystem changes were merged this week for the ongoing v7.5 kernel. As with recent kernel versions, the sound subsystem continues seeing a lot of code churn as a result of 2026's AI/LLM activity...",
+      "lede": "The Linux sound subsystem changes were merged this week for the ongoing v7.5 kernel. As with recent kernel versions, the sound subsystem continues seeing a lot of code churn as a result of 2026's AI/LLM activity...",
+      "points": [],
+      "category": "kernel",
+      "source": "Phoronix",
+      "sourceUrl": "https://www.phoronix.com",
+      "url": "https://www.phoronix.com/news/Linux-7.5-Sound",
+      "date": "2026-12-26T01:38:36.000Z",
+      "readTime": 3,
+      "tags": [
+        "Phoronix",
+        "ядро"
+      ],
+      "curated": false
+    },
+    {
+      "id": "auto-a167c4554fe6",
+      "title": "Thin NbP wires outperform copper in computer chips",
+      "excerpt": "Article URL: https://www.asminternational.org/thin-nbp-wires-outperform-copper-in-computer-chips/ Comments URL: https://news.ycombinator.com/item?id=51055742 Points: 85 # Comments: 52",
+      "lede": "Article URL: https://www.asminternational.org/thin-nbp-wires-outperform-copper-in-computer-chips/ Comments URL: https://news.ycombinator.com/item?id=51055742 Points: 85 # Comments: 52",
+      "points": [],
+      "category": "tech",
+      "source": "Hacker News",
+      "sourceUrl": "https://news.ycombinator.com",
+      "url": "https://www.asminternational.org/thin-nbp-wires-outperform-copper-in-computer-chips",
+      "date": "2026-12-26T00:39:14.000Z",
+      "readTime": 2,
+      "tags": [
+        "HN",
+        "технологии"
+      ],
+      "curated": false
+    },
+    {
       "id": "auto-16fc53a67e13",
       "title": "Bash is the only tool a coding agent needs",
       "excerpt": "Article URL: https://ytimesy.com/blog/bash-only Comments URL: https://news.ycombinator.com/item?id=51055600 Points: 10 # Comments: 9",
@@ -36,42 +360,6 @@
       "tags": [
         "HN",
         "технологии"
-      ],
-      "curated": false
-    },
-    {
-      "id": "auto-f73ef7ca4f0b",
-      "title": "462°C, 89 атмосфер и 127 минут жизни: как инженеры «Венеры-13» заставили электронику работать в аду",
-      "excerpt": "Когда мы говорим о сложных космических посадках, обычно вспоминают Марс. Но с точки зрения инженерии и материаловедения Марс — это почти курорт. Там холодно и разреженно, но обычная кремниевая электроника в термобоксе…",
-      "lede": "Когда мы говорим о сложных космических посадках, обычно вспоминают Марс. Но с точки зрения инженерии и материаловедения Марс — это почти курорт. Там холодно и разреженно, но обычная кремниевая электроника в термобоксе способна жить на марсианском грунте годами. На Венере всё иначе. Это буквально плавильная печь под колоссальным прессом.…",
-      "points": [],
-      "category": "music",
-      "source": "Habr",
-      "sourceUrl": "https://habr.com",
-      "url": "https://habr.com/ru/articles/1125394",
-      "date": "2026-12-26T00:23:30.000Z",
-      "readTime": 3,
-      "tags": [
-        "Habr",
-        "музыка"
-      ],
-      "curated": false
-    },
-    {
-      "id": "auto-324d29ff2f86",
-      "title": "Hardening Neural Networks for Space",
-      "excerpt": "Article URL: https://bair.berkeley.edu/blog/2026/12/22/hardening-intelligence/ Comments URL: https://news.ycombinator.com/item?id=51055548 Points: 4 # Comments: 0",
-      "lede": "Article URL: https://bair.berkeley.edu/blog/2026/12/22/hardening-intelligence/ Comments URL: https://news.ycombinator.com/item?id=51055548 Points: 4 # Comments: 0",
-      "points": [],
-      "category": "hardware",
-      "source": "Hacker News",
-      "sourceUrl": "https://news.ycombinator.com",
-      "url": "https://bair.berkeley.edu/blog/2026/12/22/hardening-intelligence",
-      "date": "2026-12-26T00:19:57.000Z",
-      "readTime": 2,
-      "tags": [
-        "HN",
-        "железо"
       ],
       "curated": false
     },
@@ -94,60 +382,6 @@
       "curated": false
     },
     {
-      "id": "auto-d13363fe14f7",
-      "title": "Какие отзывы и вопросы на Wildberries я бы доверил ИИ",
-      "excerpt": "«Купила в подарок, коробка пришла помятая». На такой отзыв я бы поручил ИИ подготовить ответ. Если покупатель добавит «Можно вернуть деньги?», решение я бы оставил продавцу. Я дал ИИ пять обращений и попросил для…",
-      "lede": "«Купила в подарок, коробка пришла помятая». На такой отзыв я бы поручил ИИ подготовить ответ. Если покупатель добавит «Можно вернуть деньги?», решение я бы оставил продавцу. Я дал ИИ пять обращений и попросил для каждого написать ответ покупателю или заметку сотруднику магазина. Читать далее",
-      "points": [],
-      "category": "tech",
-      "source": "Habr",
-      "sourceUrl": "https://habr.com",
-      "url": "https://habr.com/ru/articles/1125392",
-      "date": "2026-12-25T23:33:51.000Z",
-      "readTime": 3,
-      "tags": [
-        "Habr",
-        "технологии"
-      ],
-      "curated": false
-    },
-    {
-      "id": "auto-c64c6b18c0a6",
-      "title": "Искал тренажёр для сетевика, не нашёл и навайбкодил свой",
-      "excerpt": "Искал приложение, чтобы подтягивать сетевую базу по дороге на работу, и подходящего не нашёл. Пришлось навайбкодить своё: уроки, задачи без вариантов ответа, ИИ, которого надо поймать на лжи, и бабушка, у которой не…",
-      "lede": "Искал приложение, чтобы подтягивать сетевую базу по дороге на работу, и подходящего не нашёл. Пришлось навайбкодить своё: уроки, задачи без вариантов ответа, ИИ, которого надо поймать на лжи, и бабушка, у которой не работает телевизор. Без рекламы и регистрации, код открыт. Читать далее",
-      "points": [],
-      "category": "tech",
-      "source": "Habr",
-      "sourceUrl": "https://habr.com",
-      "url": "https://habr.com/ru/articles/1125390",
-      "date": "2026-12-25T23:33:29.000Z",
-      "readTime": 3,
-      "tags": [
-        "Habr",
-        "технологии"
-      ],
-      "curated": false
-    },
-    {
-      "id": "auto-43bbe3d2f124",
-      "title": "Evil Attractor States in LLMs",
-      "excerpt": "Article URL: https://www.lesswrong.com/posts/Ya4d5kYsj4Epxo4W9/evil-attractor-states-in-llms Comments URL: https://news.ycombinator.com/item?id=51054983 Points: 25 # Comments: 4",
-      "lede": "Article URL: https://www.lesswrong.com/posts/Ya4d5kYsj4Epxo4W9/evil-attractor-states-in-llms Comments URL: https://news.ycombinator.com/item?id=51054983 Points: 25 # Comments: 4",
-      "points": [],
-      "category": "cinema",
-      "source": "Hacker News",
-      "sourceUrl": "https://news.ycombinator.com",
-      "url": "https://www.lesswrong.com/posts/Ya4d5kYsj4Epxo4W9/evil-attractor-states-in-llms",
-      "date": "2026-12-25T23:17:07.000Z",
-      "readTime": 2,
-      "tags": [
-        "HN",
-        "кино"
-      ],
-      "curated": false
-    },
-    {
       "id": "auto-b8c6fe6dcb65",
       "title": "Savannah Guthrie Remembers Her Mother in Christmas Eve Message: ‘A Hole in Our Hearts That Will Never Be Filled’",
       "excerpt": "Savannah Guthrie sent a Christmas Eve wish in memory of her mom Nancy. “A hole in our hearts that will never be filled — this day and every day. Bring her home,” she wrote Dec. 24 on Instagram. Guthrie, the longtime…",
@@ -162,60 +396,6 @@
       "tags": [
         "Variety",
         "кино"
-      ],
-      "curated": false
-    },
-    {
-      "id": "auto-1f76b7fe38f6",
-      "title": "150 Years of the Telephone",
-      "excerpt": "Article URL: https://spectrum.ieee.org/ieee-150-years-telephone Comments URL: https://news.ycombinator.com/item?id=51054657 Points: 44 # Comments: 11",
-      "lede": "Article URL: https://spectrum.ieee.org/ieee-150-years-telephone Comments URL: https://news.ycombinator.com/item?id=51054657 Points: 44 # Comments: 11",
-      "points": [],
-      "category": "tech",
-      "source": "Hacker News",
-      "sourceUrl": "https://news.ycombinator.com",
-      "url": "https://spectrum.ieee.org/ieee-150-years-telephone",
-      "date": "2026-12-25T22:34:07.000Z",
-      "readTime": 2,
-      "tags": [
-        "HN",
-        "технологии"
-      ],
-      "curated": false
-    },
-    {
-      "id": "auto-bbb211620c25",
-      "title": "Запускаем Qwen4-35B‑A3B на Tesla V100 с 16 ГБ VRAM под Windows 11 и получаем 100+ токенов/с",
-      "excerpt": "В прошлой статье я подробно описал запуск модели ИИ Muse Glimmer 1.5 на Tesla V100 c помощью NInfer‑all . Теперь я поделюсь способом запуска открытой модели ИИ Qwen4‑35B‑A3B от Alibaba на этом же движке. Читать далее",
-      "lede": "В прошлой статье я подробно описал запуск модели ИИ Muse Glimmer 1.5 на Tesla V100 c помощью NInfer‑all . Теперь я поделюсь способом запуска открытой модели ИИ Qwen4‑35B‑A3B от Alibaba на этом же движке. Читать далее",
-      "points": [],
-      "category": "tech",
-      "source": "Habr",
-      "sourceUrl": "https://habr.com",
-      "url": "https://habr.com/ru/articles/1125384",
-      "date": "2026-12-25T22:24:44.000Z",
-      "readTime": 3,
-      "tags": [
-        "Habr",
-        "технологии"
-      ],
-      "curated": false
-    },
-    {
-      "id": "auto-21ad5e8f1996",
-      "title": "Мои правки выкатили в прод и заплатили 0$. Баунти на UX‑аудит изнутри",
-      "excerpt": "Никита Мищенко Продуктовый и UX/UI дизайнер Рассказываю, как нашел 33 ошибки в криптопротоколе, увидел свои правки в проде и получил за это спасибо. Потом удалили и спасибо. 11 августа Джеско, CEO Zodial, чей интерфейс…",
-      "lede": "Никита Мищенко Продуктовый и UX/UI дизайнер Рассказываю, как нашел 33 ошибки в криптопротоколе, увидел свои правки в проде и получил за это спасибо. Потом удалили и спасибо. 11 августа Джеско, CEO Zodial, чей интерфейс я разбирал в июле, пишет мне в Телеграм про мои правки: Читать далее",
-      "points": [],
-      "category": "tech",
-      "source": "Habr",
-      "sourceUrl": "https://habr.com",
-      "url": "https://habr.com/ru/articles/1125382",
-      "date": "2026-12-25T22:21:29.000Z",
-      "readTime": 3,
-      "tags": [
-        "Habr",
-        "технологии"
       ],
       "curated": false
     },
@@ -306,96 +486,6 @@
       "tags": [
         "Phoronix",
         "железо"
-      ],
-      "curated": false
-    },
-    {
-      "id": "auto-904c38ce189e",
-      "title": "Recreation of the EIM-1 wedding alignment incident",
-      "excerpt": "Article URL: https://heartofthelake.art/ Comments URL: https://news.ycombinator.com/item?id=51053701 Points: 39 # Comments: 34",
-      "lede": "Article URL: https://heartofthelake.art/ Comments URL: https://news.ycombinator.com/item?id=51053701 Points: 39 # Comments: 34",
-      "points": [],
-      "category": "tech",
-      "source": "Hacker News",
-      "sourceUrl": "https://news.ycombinator.com",
-      "url": "https://heartofthelake.art",
-      "date": "2026-12-25T20:44:57.000Z",
-      "readTime": 2,
-      "tags": [
-        "HN",
-        "технологии"
-      ],
-      "curated": false
-    },
-    {
-      "id": "auto-4f36bfeba905",
-      "title": "Как поженить managed K8s и дешевые ноды хостеров, и получить мультиоблачный GPU failover в подарок",
-      "excerpt": "Как-то я задался простым вопросом: а зачем платить облакам за их дорогие ноды, если можно не платить? Например для нагрузок, которым нужны дорогие ноды: с большим количеством CPU/RAM или ноды с GPU. В статье расскажу,…",
-      "lede": "Как-то я задался простым вопросом: а зачем платить облакам за их дорогие ноды, если можно не платить? Например для нагрузок, которым нужны дорогие ноды: с большим количеством CPU/RAM или ноды с GPU. В статье расскажу, как я всё-таки этого добился и что для этого нужно сделать. Читать далее",
-      "points": [],
-      "category": "hardware",
-      "source": "Habr",
-      "sourceUrl": "https://habr.com",
-      "url": "https://habr.com/ru/articles/1125372",
-      "date": "2026-12-25T20:41:23.000Z",
-      "readTime": 3,
-      "tags": [
-        "Habr",
-        "железо"
-      ],
-      "curated": false
-    },
-    {
-      "id": "auto-e06f5204c3ed",
-      "title": "Daedlock/hyperbox: Hyper fast email client. Linux, macOS and Windows",
-      "excerpt": "Article URL: https://github.com/daedlock/hyperbox Comments URL: https://news.ycombinator.com/item?id=51053511 Points: 108 # Comments: 49",
-      "lede": "Article URL: https://github.com/daedlock/hyperbox Comments URL: https://news.ycombinator.com/item?id=51053511 Points: 108 # Comments: 49",
-      "points": [],
-      "category": "tech",
-      "source": "Hacker News",
-      "sourceUrl": "https://news.ycombinator.com",
-      "url": "https://github.com/daedlock/hyperbox",
-      "date": "2026-12-25T20:26:59.000Z",
-      "readTime": 2,
-      "tags": [
-        "HN",
-        "технологии"
-      ],
-      "curated": false
-    },
-    {
-      "id": "auto-2de3892ea868",
-      "title": "Список MCP серверов для подключения к Claude / ChatGPT",
-      "excerpt": "На Reddit наткнулся на интересный пост сооснователя ApyHub, который поделился подборкой из 25 MCP-интеграций, используемых им в повседневной работе. Напомню, MCP (Model Context Protocol) - протокол, позволяющий ИИ…",
-      "lede": "На Reddit наткнулся на интересный пост сооснователя ApyHub, который поделился подборкой из 25 MCP-интеграций, используемых им в повседневной работе. Напомню, MCP (Model Context Protocol) - протокол, позволяющий ИИ взаимодействовать с внешними сервисами, получать данные и выполнять действия в них. Читать далее",
-      "points": [],
-      "category": "tech",
-      "source": "Habr",
-      "sourceUrl": "https://habr.com",
-      "url": "https://habr.com/ru/articles/1125366",
-      "date": "2026-12-25T20:19:56.000Z",
-      "readTime": 3,
-      "tags": [
-        "Habr",
-        "технологии"
-      ],
-      "curated": false
-    },
-    {
-      "id": "auto-f620fcba7fd7",
-      "title": "I Built a Ruby Compiler",
-      "excerpt": "Article URL: https://mpov.timmorgan.org/i-built-a-ruby-compiler-part-2/ Comments URL: https://news.ycombinator.com/item?id=51053272 Points: 89 # Comments: 54",
-      "lede": "Article URL: https://mpov.timmorgan.org/i-built-a-ruby-compiler-part-2/ Comments URL: https://news.ycombinator.com/item?id=51053272 Points: 89 # Comments: 54",
-      "points": [],
-      "category": "tech",
-      "source": "Hacker News",
-      "sourceUrl": "https://news.ycombinator.com",
-      "url": "https://mpov.timmorgan.org/i-built-a-ruby-compiler-part-2",
-      "date": "2026-12-25T20:05:39.000Z",
-      "readTime": 2,
-      "tags": [
-        "HN",
-        "технологии"
       ],
       "curated": false
     },
@@ -688,24 +778,6 @@
       "curated": false
     },
     {
-      "id": "auto-0e0fce3135ef",
-      "title": "I've learned it's never too late to get weirdly into a NAS and spend your evenings and weekends installing Docker containers",
-      "excerpt": "My favorite hardware this year would have to be the Ugreen NASync DXP4800 Pro.",
-      "lede": "My favorite hardware this year would have to be the Ugreen NASync DXP4800 Pro.",
-      "points": [],
-      "category": "hardware",
-      "source": "PC Gamer",
-      "sourceUrl": "https://www.pcgamer.com",
-      "url": "https://www.pcgamer.com/hardware/storage/ive-learned-its-never-too-late-to-get-weirdly-into-a-nas-and-spend-your-evenings-and-weekends-installing-docker-containers",
-      "date": "2026-12-25T16:00:00.000Z",
-      "readTime": 2,
-      "tags": [
-        "PC Gamer",
-        "железо"
-      ],
-      "curated": false
-    },
-    {
       "id": "auto-f6df893f3a84",
       "title": "In 2026 AI reached its no ethical consumption under capitalism moment",
       "excerpt": "Trying to avoid it has become almost impossible, but I ain't giving up.",
@@ -720,6 +792,24 @@
       "tags": [
         "PC Gamer",
         "игры"
+      ],
+      "curated": false
+    },
+    {
+      "id": "auto-0e0fce3135ef",
+      "title": "I've learned it's never too late to get weirdly into a NAS and spend your evenings and weekends installing Docker containers",
+      "excerpt": "My favorite hardware this year would have to be the Ugreen NASync DXP4800 Pro.",
+      "lede": "My favorite hardware this year would have to be the Ugreen NASync DXP4800 Pro.",
+      "points": [],
+      "category": "hardware",
+      "source": "PC Gamer",
+      "sourceUrl": "https://www.pcgamer.com",
+      "url": "https://www.pcgamer.com/hardware/storage/ive-learned-its-never-too-late-to-get-weirdly-into-a-nas-and-spend-your-evenings-and-weekends-installing-docker-containers",
+      "date": "2026-12-25T16:00:00.000Z",
+      "readTime": 2,
+      "tags": [
+        "PC Gamer",
+        "железо"
       ],
       "curated": false
     },
@@ -760,24 +850,6 @@
       "curated": false
     },
     {
-      "id": "auto-00b9445a0fe1",
-      "title": "Netflix подтвердил, что третий сезон «Уэнсдэй» с Дженной Ортегой в главной роли выйдет в 2027 году",
-      "excerpt": "Всего в следующем году вернётся почти два десятка шоу от стримингового сервиса. <img src=\"https://leonardo.osnova.io/40d6a336-9874-51d7-94fe-a735b2b50b4e/-/resize/1300/\" width=\"1280\" height=\"900\" alt />",
-      "lede": "Всего в следующем году вернётся почти два десятка шоу от стримингового сервиса. <img src=\"https://leonardo.osnova.io/40d6a336-9874-51d7-94fe-a735b2b50b4e/-/resize/1300/\" width=\"1280\" height=\"900\" alt />",
-      "points": [],
-      "category": "cinema",
-      "source": "DTF",
-      "sourceUrl": "https://dtf.ru",
-      "url": "https://dtf.ru/cinema/5496629-netflix-anonsiroval-tretij-sezon-uensdjej?from=rss",
-      "date": "2026-12-25T15:43:26.000Z",
-      "readTime": 2,
-      "tags": [
-        "DTF",
-        "кино"
-      ],
-      "curated": false
-    },
-    {
       "id": "auto-fff5e00abfe3",
       "title": "OpenZFS 2.4 vs. Bcachefs 1.40 vs. Linux 7.4's EXT4 / F2FS / Btrfs / XFS Benchmarks",
       "excerpt": "Following the recent Bcachefs 1.40 benchmarks of that new Bcachefs file-system version rewritten entirely in Rust compared to Bcachefs 1.39, I then tested other up-to-date Linux file-system options including fellow…",
@@ -809,24 +881,6 @@
       "readTime": 2,
       "tags": [
         "PC Gamer",
-        "игры"
-      ],
-      "curated": false
-    },
-    {
-      "id": "auto-871a41310a2e",
-      "title": "Тосихиро Нагоси о планах на 2027 год: «Я хочу переосмыслить всё, что успел сделать, чтобы найти новый способ разработки игр»",
-      "excerpt": "2026-й явно не был продуктивным для геймдизайнера. <img src=\"https://leonardo.osnova.io/b0cd04f6-c8a4-59f6-bdbe-54c3802c74ee/-/resize/1300/\" width=\"1280\" height=\"720\" alt />",
-      "lede": "2026-й явно не был продуктивным для геймдизайнера. <img src=\"https://leonardo.osnova.io/b0cd04f6-c8a4-59f6-bdbe-54c3802c74ee/-/resize/1300/\" width=\"1280\" height=\"720\" alt />",
-      "points": [],
-      "category": "gaming",
-      "source": "DTF",
-      "sourceUrl": "https://dtf.ru",
-      "url": "https://dtf.ru/gameindustry/5496458-tosihiro-nagosi-plany-razrabotki-igr?from=rss",
-      "date": "2026-12-25T14:40:14.000Z",
-      "readTime": 2,
-      "tags": [
-        "DTF",
         "игры"
       ],
       "curated": false
@@ -896,24 +950,6 @@
       "sourceUrl": "https://www.phoronix.com",
       "url": "https://www.phoronix.com/news/Linux-7.5-Intel-TDX",
       "date": "2026-12-25T13:29:00.000Z",
-      "readTime": 3,
-      "tags": [
-        "Phoronix",
-        "ядро"
-      ],
-      "curated": false
-    },
-    {
-      "id": "auto-fd8f8debcee7",
-      "title": "Linux 7.5 Finally Makes It Easy To Check RISC-V RVA23 Support",
-      "excerpt": "The RISC-V changes for Linux 7.5 finally make it easy to see if your system/CPU supports the RVA23 profile or future RISC-V profiles...",
-      "lede": "The RISC-V changes for Linux 7.5 finally make it easy to see if your system/CPU supports the RVA23 profile or future RISC-V profiles...",
-      "points": [],
-      "category": "kernel",
-      "source": "Phoronix",
-      "sourceUrl": "https://www.phoronix.com",
-      "url": "https://www.phoronix.com/news/Linux-7.5-RISC-V",
-      "date": "2026-12-25T13:08:00.000Z",
       "readTime": 3,
       "tags": [
         "Phoronix",
@@ -1116,42 +1152,6 @@
       "tags": [
         "Arch",
         "дистрибутивы"
-      ],
-      "curated": false
-    },
-    {
-      "id": "auto-580329bef06d",
-      "title": "A proposal for a new KDE design system",
-      "excerpt": "<img src=\"https://thelibre.news/content/images/2026/12/tokamak-design-mock-2-dark.webp\" alt=\"A proposal for a new KDE design system\"><p>(Warning: I want to remind everyone that this is my personal proposal. The opinions…",
-      "lede": "<img src=\"https://thelibre.news/content/images/2026/12/tokamak-design-mock-2-dark.webp\" alt=\"A proposal for a new KDE design system\"><p>(Warning: I want to remind everyone that this is my personal proposal. The opinions here are mine, and this is not a KDE decision or KDE&apos;s plan.)</p><p>I&apos;ve been designing a complete visual…",
-      "points": [],
-      "category": "gaming",
-      "source": "Planet KDE",
-      "sourceUrl": "https://kde.org",
-      "url": "https://thelibre.news/a-proposal-for-a-new-kde-styling-system",
-      "date": "2026-12-24T18:05:18.000Z",
-      "readTime": 3,
-      "tags": [
-        "KDE",
-        "игры"
-      ],
-      "curated": false
-    },
-    {
-      "id": "auto-dd87d41dc2fa",
-      "title": "Rabbit R1 gets a ‘rebirth’ with OS3 software overhaul",
-      "excerpt": "Rabbit has updated the R1, one of the first dedicated AI gadgets to hit the market, with new software that it calls a \"rebirth\" for the poorly received hardware. OS3 - which it calls an \"agentic operating system\" -…",
-      "lede": "Rabbit has updated the R1, one of the first dedicated AI gadgets to hit the market, with new software that it calls a \"rebirth\" for the poorly received hardware. OS3 - which it calls an \"agentic operating system\" - arrives on the R1 having previously launched on macOS, Windows, and Linux in September. When the […]",
-      "points": [],
-      "category": "hardware",
-      "source": "The Verge",
-      "sourceUrl": "https://www.theverge.com",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1062692/rabbit-r1-rebirth-os3-software-update",
-      "date": "2026-12-24T18:00:00.000Z",
-      "readTime": 3,
-      "tags": [
-        "The Verge",
-        "железо"
       ],
       "curated": false
     },
