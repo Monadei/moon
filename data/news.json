@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-28T22:45:33.976Z",
+  "updatedAt": "2026-12-29T07:26:54.305Z",
   "generatedBy": "rss",
   "sources": [
     "Phoronix",
@@ -22,16 +22,52 @@
   ],
   "items": [
     {
-      "id": "auto-ae91a1aa78ad",
-      "title": "Как продвигать музыку в TikTok без сотни переписок",
-      "excerpt": "Привет, Хабр! 👋 Если ты хоть раз пытался продвинуть свой трек через TikTok, тебе наверняка знаком этот диалог. — Привет! Сколько стоит снять ролик под мой трек? Просмотрено три дня назад. А теперь представь, что таких…",
-      "lede": "Привет, Хабр! 👋 Если ты хоть раз пытался продвинуть свой трек через TikTok, тебе наверняка знаком этот диалог. — Привет! Сколько стоит снять ролик под мой трек? Просмотрено три дня назад. А теперь представь, что таких блогеров тебе нужно двадцать. Читать далее",
+      "id": "auto-c0f333fc3850",
+      "title": "В логе OpenCode везде «cost: 0». Во сколько обошлась замена одного символа?",
+      "excerpt": "В логе OpenCode у всех семи запросов стояло «cost: 0», а со счёта за них списали около 0,44 цента. Я отправила всего два сообщения про баг в Loguru, и вся правка свелась к замене одного символа. Цен в конфиге не было.…",
+      "lede": "В логе OpenCode у всех семи запросов стояло «cost: 0», а со счёта за них списали около 0,44 цента. Я отправила всего два сообщения про баг в Loguru, и вся правка свелась к замене одного символа. Цен в конфиге не было. По расходу токенов из лога и тарифам на момент каждого запроса я восстановила все семь сумм и сверила их со списаниями.…",
+      "points": [],
+      "category": "tech",
+      "source": "Habr",
+      "sourceUrl": "https://habr.com",
+      "url": "https://habr.com/ru/articles/1126448",
+      "date": "2026-12-29T07:13:05.000Z",
+      "readTime": 3,
+      "tags": [
+        "Habr",
+        "технологии"
+      ],
+      "curated": false
+    },
+    {
+      "id": "auto-0cf8981e9ad5",
+      "title": "Кто мешает VACUUM чистить таблицу в PostgreSQL",
+      "excerpt": "Autovacuum исправно запускается, но таблица PostgreSQL продолжает расти, а запросы работают всё медленнее. Поиск зависших транзакций через pg_stat_activity помогает далеко не всегда: виновник может даже не иметь…",
+      "lede": "Autovacuum исправно запускается, но таблица PostgreSQL продолжает расти, а запросы работают всё медленнее. Поиск зависших транзакций через pg_stat_activity помогает далеко не всегда: виновник может даже не иметь активного соединения с базой. На семи экспериментальных сценариях разберём, что на самом деле мешает VACUUM удалять мёртвые…",
+      "points": [],
+      "category": "tech",
+      "source": "Habr",
+      "sourceUrl": "https://habr.com",
+      "url": "https://habr.com/ru/companies/otus/articles/1119640",
+      "date": "2026-12-29T07:10:59.000Z",
+      "readTime": 3,
+      "tags": [
+        "Habr",
+        "технологии"
+      ],
+      "curated": false
+    },
+    {
+      "id": "auto-881833da64c9",
+      "title": "Тестируем INFRASCOPE PAM от NGR Softlab: как организовать защищенный доступ к привилегированным ресурсам",
+      "excerpt": "В R&D-лаборатории мы регулярно проводим тестирование российских ИТ-решений. На этот раз в фокусе — INFRASCOPE PAM от NGR Softlab, система управления привилегированным доступом. Цель пилота — проверить, как INFRASCOPE…",
+      "lede": "В R&D-лаборатории мы регулярно проводим тестирование российских ИТ-решений. На этот раз в фокусе — INFRASCOPE PAM от NGR Softlab, система управления привилегированным доступом. Цель пилота — проверить, как INFRASCOPE обеспечивает безопасный и гранулированный доступ к информационным и автоматизированным системам с минимально необходимыми…",
       "points": [],
       "category": "music",
       "source": "Habr",
       "sourceUrl": "https://habr.com",
-      "url": "https://habr.com/ru/articles/1126404",
-      "date": "2026-12-28T22:26:51.000Z",
+      "url": "https://habr.com/ru/articles/1126456",
+      "date": "2026-12-29T07:10:43.000Z",
       "readTime": 3,
       "tags": [
         "Habr",
@@ -40,34 +76,16 @@
       "curated": false
     },
     {
-      "id": "auto-8ab70bb03a0d",
-      "title": "Breaking AES for the Price of a Kebab: DIY Side-Channel Power Analysis [video]",
-      "excerpt": "Article URL: https://media.ccc.de/v/40c3-2800-breaking-aes-for-the-price-of-a-kebab-diy-side-channel-power-analysis-without-a-chipwhisperer Comments URL: https://news.ycombinator.com/item?id=51095170 Points: 4 #…",
-      "lede": "Article URL: https://media.ccc.de/v/40c3-2800-breaking-aes-for-the-price-of-a-kebab-diy-side-channel-power-analysis-without-a-chipwhisperer Comments URL: https://news.ycombinator.com/item?id=51095170 Points: 4 # Comments: 0",
-      "points": [],
-      "category": "tech",
-      "source": "Hacker News",
-      "sourceUrl": "https://news.ycombinator.com",
-      "url": "https://media.ccc.de/v/40c3-2800-breaking-aes-for-the-price-of-a-kebab-diy-side-channel-power-analysis-without-a-chipwhisperer",
-      "date": "2026-12-28T22:04:21.000Z",
-      "readTime": 2,
-      "tags": [
-        "HN",
-        "технологии"
-      ],
-      "curated": false
-    },
-    {
-      "id": "auto-b00d17fb9a61",
-      "title": "Я ИСПРАВИЛ ГЛАВНЫЙ НЕДОСТАТОК C#",
-      "excerpt": "Я часто спотыкаюсь об статику при написании юнит-тестов на C#. Мне надоело выбирать имя для интерфейса-обёртки с одним методом. Теперь никто не посмеет считать котлин лучше. Так я сделал MoqStatic - либу для мокирования…",
-      "lede": "Я часто спотыкаюсь об статику при написании юнит-тестов на C#. Мне надоело выбирать имя для интерфейса-обёртки с одним методом. Теперь никто не посмеет считать котлин лучше. Так я сделал MoqStatic - либу для мокирования статических методов и методов расширения в C#. Всё на сорс генераторах и интерцепторах, без всяких рефлексий и…",
+      "id": "auto-982f34b82cf5",
+      "title": "С новым 2027 годом, Хабр",
+      "excerpt": "🎄 Уважаемые Хабровцы, коллеги, друзья и партнеры! 🎉 Пусть новый год принесет каждому из вас не только профессиональные успехи, но и удовольствие от того, чем вы занимаетесь. Желаем интересных проектов, амбициозных…",
+      "lede": "🎄 Уважаемые Хабровцы, коллеги, друзья и партнеры! 🎉 Пусть новый год принесет каждому из вас не только профессиональные успехи, но и удовольствие от того, чем вы занимаетесь. Желаем интересных проектов, амбициозных задач и настоящих вызовов, которые заставляют искать нестандартные решения, осваивать новые технологии и расти как…",
       "points": [],
       "category": "tech",
       "source": "Habr",
       "sourceUrl": "https://habr.com",
-      "url": "https://habr.com/ru/articles/1126402",
-      "date": "2026-12-28T21:58:48.000Z",
+      "url": "https://habr.com/ru/companies/ssp-soft/articles/1124558",
+      "date": "2026-12-29T07:09:59.000Z",
       "readTime": 3,
       "tags": [
         "Habr",
@@ -76,16 +94,106 @@
       "curated": false
     },
     {
-      "id": "auto-e12690294bd0",
-      "title": "‘The Wire’ Cast Speaks Out After Woman Calls Police Over Their Season 4 Reunion Photoshoot: ‘The Irony Isn’t Lost On Us’",
-      "excerpt": "“The Wire” actor Julito McCullum said it was “disheartening” that a recent Harlem photoshoot of him and his former co-stars was interrupted by a woman threatening to call the police over their gathering, and that the…",
-      "lede": "“The Wire” actor Julito McCullum said it was “disheartening” that a recent Harlem photoshoot of him and his former co-stars was interrupted by a woman threatening to call the police over their gathering, and that the irony of the situation “isn’t lost on us.” Variety reached out to McCullum, his co-stars and photographer Anthony Prince…",
+      "id": "auto-b142f98b4782",
+      "title": "Изменение политики PlayStation позволяет Sony использовать данные пользователей для обучения ИИ без возможности отказа",
+      "excerpt": "В сентябре Sony Interactive Entertainment обновила политику конфиденциальности PlayStation, позволив себе использовать личные данные пользователей для обучения моделей искусственного интеллекта и машинного обучения без…",
+      "lede": "В сентябре Sony Interactive Entertainment обновила политику конфиденциальности PlayStation, позволив себе использовать личные данные пользователей для обучения моделей искусственного интеллекта и машинного обучения без возможности отказаться. Однако предупреждать об этом пользователей японская компания начала только к концу года. Читать…",
+      "points": [],
+      "category": "gaming",
+      "source": "Habr",
+      "sourceUrl": "https://habr.com",
+      "url": "https://habr.com/ru/articles/1126454",
+      "date": "2026-12-29T07:09:40.000Z",
+      "readTime": 3,
+      "tags": [
+        "Habr",
+        "игры"
+      ],
+      "curated": false
+    },
+    {
+      "id": "auto-4ba69236aaed",
+      "title": "Киберпанк, который нас окружает: как фантастика 80-х стала реальностью",
+      "excerpt": "Почти 45 лет назад вышел в свет фильм режиссера Ридли Скотта «Бегущий по лезвию» – культовая научно-фантастическая франшиза, основанная на романе Филипа Дика «Мечтают ли андроиды об электроовцах?». Эта лента до сих пор…",
+      "lede": "Почти 45 лет назад вышел в свет фильм режиссера Ридли Скотта «Бегущий по лезвию» – культовая научно-фантастическая франшиза, основанная на романе Филипа Дика «Мечтают ли андроиды об электроовцах?». Эта лента до сих пор пользуется огромной любовью среди гиков и поклонников киберпанка. Она заложила визуальные и тематические стандарты для…",
+      "points": [],
+      "category": "cinema",
+      "source": "Habr",
+      "sourceUrl": "https://habr.com",
+      "url": "https://habr.com/ru/companies/lanit/articles/1117852",
+      "date": "2026-12-29T07:01:58.000Z",
+      "readTime": 3,
+      "tags": [
+        "Habr",
+        "кино"
+      ],
+      "curated": false
+    },
+    {
+      "id": "auto-7a2d46b5f28b",
+      "title": "Редакционная политика и ИИ-ассистент для интерфейсных текстов",
+      "excerpt": "Как проверить подпись к кнопке или написать сообщение об ошибке, если в команде нет UX-редактора? Для этого можно использовать редакционную политику. Практика давно знакомая, однако с появлением ИИ-инструментов…",
+      "lede": "Как проверить подпись к кнопке или написать сообщение об ошибке, если в команде нет UX-редактора? Для этого можно использовать редакционную политику. Практика давно знакомая, однако с появлением ИИ-инструментов возникают новые вопросы. На «Платформе генеративного ИИ “ДаВинчи”», созданной продуктовой командой «Северстали», мы описали, как…",
+      "points": [],
+      "category": "tech",
+      "source": "Habr",
+      "sourceUrl": "https://habr.com",
+      "url": "https://habr.com/ru/companies/severstal/articles/1126212",
+      "date": "2026-12-29T07:00:57.000Z",
+      "readTime": 3,
+      "tags": [
+        "Habr",
+        "технологии"
+      ],
+      "curated": false
+    },
+    {
+      "id": "auto-bd0ca6e5702a",
+      "title": "«Скрудж» с Джонни Деппом вышел в «цифре»",
+      "excerpt": "Рождественская картина получила сдержанные отзывы критиков, но зрители приняли её чуть лучше. <img src=\"https://leonardo.osnova.io/2db78965-2196-50b7-88d3-f95776e8082d/-/resize/1300/\" width=\"1280\" height=\"720\" alt />",
+      "lede": "Рождественская картина получила сдержанные отзывы критиков, но зрители приняли её чуть лучше. <img src=\"https://leonardo.osnova.io/2db78965-2196-50b7-88d3-f95776e8082d/-/resize/1300/\" width=\"1280\" height=\"720\" alt />",
+      "points": [],
+      "category": "cinema",
+      "source": "DTF",
+      "sourceUrl": "https://dtf.ru",
+      "url": "https://dtf.ru/cinema/5503662-film-skruzj-s-dzhonni-deppom?from=rss",
+      "date": "2026-12-29T06:50:48.000Z",
+      "readTime": 2,
+      "tags": [
+        "DTF",
+        "кино"
+      ],
+      "curated": false
+    },
+    {
+      "id": "auto-fc4d92cb12a8",
+      "title": "Первая серия «Гарри Поттера» за три дня с релиза привлекла 46,8 миллиона зрителей на HBO — это рекорд для компании",
+      "excerpt": "Авторы шоу также очень рады отзывам аудитории. <img src=\"https://leonardo.osnova.io/62fe84e4-9717-553d-9ae3-ad4ec5319ff3/-/resize/1300/\" width=\"1280\" height=\"900\" alt />",
+      "lede": "Авторы шоу также очень рады отзывам аудитории. <img src=\"https://leonardo.osnova.io/62fe84e4-9717-553d-9ae3-ad4ec5319ff3/-/resize/1300/\" width=\"1280\" height=\"900\" alt />",
+      "points": [],
+      "category": "cinema",
+      "source": "DTF",
+      "sourceUrl": "https://dtf.ru",
+      "url": "https://dtf.ru/cinema/5503652-garri-potter-na-hbo?from=rss",
+      "date": "2026-12-29T06:43:16.000Z",
+      "readTime": 2,
+      "tags": [
+        "DTF",
+        "кино"
+      ],
+      "curated": false
+    },
+    {
+      "id": "auto-f43e62de3f27",
+      "title": "‘XO, Kitty’ Star Anna Cathcart Reacts to Netflix Series Cancellation: ‘A Corner of My Heart Will Always Have an XO Engraved on It’",
+      "excerpt": "Anna Cathcart is reacting to the cancellation of the Netflix series “XO, Kitty” after three seasons. The actress took to social media on Sunday and shared a heartfelt tribute to the show, in which she starred as the…",
+      "lede": "Anna Cathcart is reacting to the cancellation of the Netflix series “XO, Kitty” after three seasons. The actress took to social media on Sunday and shared a heartfelt tribute to the show, in which she starred as the titular Kitty Song Covey. Created as a spin-off series to Jenny Han’s popular book and film franchise […]",
       "points": [],
       "category": "gaming",
       "source": "Variety",
       "sourceUrl": "https://variety.com",
-      "url": "https://variety.com/2026/tv/news/the-wire-cast-white-woman-calls-cops-photoshoot-1236985169",
-      "date": "2026-12-28T21:56:15.000Z",
+      "url": "https://variety.com/2026/tv/news/xo-kitty-anna-cathcart-reacts-netflix-series-cancellation-1236985429",
+      "date": "2026-12-29T05:48:43.000Z",
       "readTime": 3,
       "tags": [
         "Variety",
@@ -94,70 +202,16 @@
       "curated": false
     },
     {
-      "id": "auto-cd3b29de1a5f",
-      "title": "Show HN: Domegle – A decentralized, open-source Omegle alternative",
-      "excerpt": "I built Domegle, a decentralized alternative to Omegle that lets you video chat with random strangers over a peer-to-peer network. After Omegle shut down, many alternatives added accounts, subscriptions or ads. And even…",
-      "lede": "I built Domegle, a decentralized alternative to Omegle that lets you video chat with random strangers over a peer-to-peer network. After Omegle shut down, many alternatives added accounts, subscriptions or ads. And even a perfect one would still depend on one person or company to keep it running. So I decided to build one where even if I…",
-      "points": [],
-      "category": "gaming",
-      "source": "Hacker News",
-      "sourceUrl": "https://news.ycombinator.com",
-      "url": "https://news.ycombinator.com/item?id=51095001",
-      "date": "2026-12-28T21:52:42.000Z",
-      "readTime": 3,
-      "tags": [
-        "HN",
-        "игры"
-      ],
-      "curated": false
-    },
-    {
-      "id": "auto-1836ecf33a78",
-      "title": "Как я искал вакансии на React среди 454 объявлений и разбирал требования к отклику",
-      "excerpt": "В декабрьской выборке Rabgo нашлось 20 вакансий с React в заголовке. Среди доступных описаний ещё 32 вакансии упоминали React только в тексте. На 454 объявлениях показываю, как сузить поиск и учесть разные требования…",
-      "lede": "В декабрьской выборке Rabgo нашлось 20 вакансий с React в заголовке. Среди доступных описаний ещё 32 вакансии упоминали React только в тексте. На 454 объявлениях показываю, как сузить поиск и учесть разные требования работодателей к отклику. Читать далее",
-      "points": [],
-      "category": "gaming",
-      "source": "Habr",
-      "sourceUrl": "https://habr.com",
-      "url": "https://habr.com/ru/articles/1125876",
-      "date": "2026-12-28T21:51:00.000Z",
-      "readTime": 3,
-      "tags": [
-        "Habr",
-        "игры"
-      ],
-      "curated": false
-    },
-    {
-      "id": "auto-5d35d11f3f10",
-      "title": "Я заставил ИИ сделать мое приложение популярным, что я получил за 2 дня",
-      "excerpt": "Меня всегда интересовало, каким образом некоторые разработчики выкладывают свой пет проект на GitHub, а спустя пару дней обнаруживают у себя несколько тысяч звезд. Недавно я закончил разработку собственного Open Source…",
-      "lede": "Меня всегда интересовало, каким образом некоторые разработчики выкладывают свой пет проект на GitHub, а спустя пару дней обнаруживают у себя несколько тысяч звезд. Недавно я закончил разработку собственного Open Source SSH-клиента и решил провести небольшой эксперимент. А что, если заставить ИИ самостоятельно заниматься продвижением…",
-      "points": [],
-      "category": "tech",
-      "source": "Habr",
-      "sourceUrl": "https://habr.com",
-      "url": "https://habr.com/ru/articles/1126400",
-      "date": "2026-12-28T21:49:39.000Z",
-      "readTime": 3,
-      "tags": [
-        "Habr",
-        "технологии"
-      ],
-      "curated": false
-    },
-    {
-      "id": "auto-cdacaf022345",
-      "title": "Hollywood Might Be Doomed",
-      "excerpt": "Article URL: https://moritz.so/thoughts/hollywood-might-be-doomed/ Comments URL: https://news.ycombinator.com/item?id=51094853 Points: 13 # Comments: 12",
-      "lede": "Article URL: https://moritz.so/thoughts/hollywood-might-be-doomed/ Comments URL: https://news.ycombinator.com/item?id=51094853 Points: 13 # Comments: 12",
+      "id": "auto-8618b92c0e47",
+      "title": "AI Is Making Everything Sound the Same",
+      "excerpt": "Article URL: https://thereader.mitpress.mit.edu/ai-is-making-everything-sound-the-same/ Comments URL: https://news.ycombinator.com/item?id=51099528 Points: 65 # Comments: 30",
+      "lede": "Article URL: https://thereader.mitpress.mit.edu/ai-is-making-everything-sound-the-same/ Comments URL: https://news.ycombinator.com/item?id=51099528 Points: 65 # Comments: 30",
       "points": [],
       "category": "tech",
       "source": "Hacker News",
       "sourceUrl": "https://news.ycombinator.com",
-      "url": "https://moritz.so/thoughts/hollywood-might-be-doomed",
-      "date": "2026-12-28T21:43:25.000Z",
+      "url": "https://thereader.mitpress.mit.edu/ai-is-making-everything-sound-the-same",
+      "date": "2026-12-29T05:47:47.000Z",
       "readTime": 2,
       "tags": [
         "HN",
@@ -166,146 +220,272 @@
       "curated": false
     },
     {
-      "id": "auto-77c8666ce07e",
-      "title": "Как ИИ освоил бюрократию: 60 PR и ни одного выката",
-      "excerpt": "Зачем выбирать между Claude Code, Codex и OpenCode, если можно заставить их работать вместе? Я объединил разные агентные среды и подписки в одну систему, где ИИ-агенты сами распределяют задачи, общаются, передают…",
-      "lede": "Зачем выбирать между Claude Code, Codex и OpenCode, если можно заставить их работать вместе? Я объединил разные агентные среды и подписки в одну систему, где ИИ-агенты сами распределяют задачи, общаются, передают контекст и подменяют друг друга при исчерпании лимитов. Рассказываю, как устроен этот workflow, насколько далеко можно зайти в…",
+      "id": "auto-4e1f63eaa5ab",
+      "title": "rm -rf /usr (2011)",
+      "excerpt": "Article URL: https://github.com/MrMEEE/bumblebee-Old-and-abbandoned/issues/123 Comments URL: https://news.ycombinator.com/item?id=51099356 Points: 46 # Comments: 6",
+      "lede": "Article URL: https://github.com/MrMEEE/bumblebee-Old-and-abbandoned/issues/123 Comments URL: https://news.ycombinator.com/item?id=51099356 Points: 46 # Comments: 6",
       "points": [],
-      "category": "tech",
-      "source": "Habr",
-      "sourceUrl": "https://habr.com",
-      "url": "https://habr.com/ru/articles/1126396",
-      "date": "2026-12-28T21:42:53.000Z",
-      "readTime": 3,
-      "tags": [
-        "Habr",
-        "технологии"
-      ],
-      "curated": false
-    },
-    {
-      "id": "auto-98ba6937762a",
-      "title": "От альфа-бета фильтра к ESKF: почему навигация на IMU улетает вбок и как это исправить",
-      "excerpt": "В начале 2023-го я писал здесь про альфа-бета фильтр Калмана — «фильтр Hello, world!» . Тогда в модели было два числа — координата и скорость, а датчик просто добавлял к координате гауссов шум. Для первого знакомства…",
-      "lede": "В начале 2023-го я писал здесь про альфа-бета фильтр Калмана — «фильтр Hello, world!» . Тогда в модели было два числа — координата и скорость, а датчик просто добавлял к координате гауссов шум. Для первого знакомства такая задача идеальна: пара строк обновления, понятный смысл весов, никакой матричной алгебры. Но стоит заменить…",
-      "points": [],
-      "category": "tech",
-      "source": "Habr",
-      "sourceUrl": "https://habr.com",
-      "url": "https://habr.com/ru/articles/1126384",
-      "date": "2026-12-28T21:23:39.000Z",
-      "readTime": 3,
-      "tags": [
-        "Habr",
-        "технологии"
-      ],
-      "curated": false
-    },
-    {
-      "id": "auto-cc5e08077108",
-      "title": "Caldera – Abstract Strategy Game",
-      "excerpt": "Article URL: https://github.com/TheImmortalPython/caldera-game Comments URL: https://news.ycombinator.com/item?id=51094404 Points: 9 # Comments: 1",
-      "lede": "Article URL: https://github.com/TheImmortalPython/caldera-game Comments URL: https://news.ycombinator.com/item?id=51094404 Points: 9 # Comments: 1",
-      "points": [],
-      "category": "gaming",
+      "category": "music",
       "source": "Hacker News",
       "sourceUrl": "https://news.ycombinator.com",
-      "url": "https://github.com/TheImmortalPython/caldera-game",
-      "date": "2026-12-28T21:13:19.000Z",
+      "url": "https://github.com/MrMEEE/bumblebee-Old-and-abbandoned/issues/123",
+      "date": "2026-12-29T05:28:12.000Z",
       "readTime": 2,
       "tags": [
         "HN",
-        "игры"
+        "музыка"
       ],
       "curated": false
     },
     {
-      "id": "auto-92a57b871b5a",
-      "title": "ИИ-стоматолог финал MVP. Часть 4: шесть моделей, реальные снимки Genoray и пределы повторного обучения",
-      "excerpt": "Исследовательский прототип на открытых данных. Это не медицинское изделие, оно не заменяет осмотр стоматолога, прицельный снимок или КЛКТ. Прототип рассчитан только на ОПТГ взрослых пациентов. В третьей части я собрал…",
-      "lede": "Исследовательский прототип на открытых данных. Это не медицинское изделие, оно не заменяет осмотр стоматолога, прицельный снимок или КЛКТ. Прототип рассчитан только на ОПТГ взрослых пациентов. В третьей части я собрал каскад из четырёх моделей с нумерацией FDI и получил от клиники обезличенные снимки с другого рентген-аппарата. Тогда же…",
-      "points": [],
-      "category": "tech",
-      "source": "Habr",
-      "sourceUrl": "https://habr.com",
-      "url": "https://habr.com/ru/articles/1126376",
-      "date": "2026-12-28T21:10:12.000Z",
-      "readTime": 3,
-      "tags": [
-        "Habr",
-        "технологии"
-      ],
-      "curated": false
-    },
-    {
-      "id": "auto-92c771ae9b48",
-      "title": "Fraude – Anthropic Wall of Shame",
-      "excerpt": "Article URL: https://edison-land.github.io/fraude/?lang=en Comments URL: https://news.ycombinator.com/item?id=51093899 Points: 67 # Comments: 7",
-      "lede": "Article URL: https://edison-land.github.io/fraude/?lang=en Comments URL: https://news.ycombinator.com/item?id=51093899 Points: 67 # Comments: 7",
-      "points": [],
-      "category": "distro",
-      "source": "Hacker News",
-      "sourceUrl": "https://news.ycombinator.com",
-      "url": "https://edison-land.github.io/fraude/?lang=en",
-      "date": "2026-12-28T20:39:57.000Z",
-      "readTime": 2,
-      "tags": [
-        "HN",
-        "дистрибутивы"
-      ],
-      "curated": false
-    },
-    {
-      "id": "auto-1ade9793ca89",
-      "title": "Regulators Blamed Brain Injuries Related to Six Flags' Roller Coaster on Riders",
-      "excerpt": "Article URL: https://lamaterial.com/p/x2-six-flags-investigation Comments URL: https://news.ycombinator.com/item?id=51093891 Points: 65 # Comments: 11",
-      "lede": "Article URL: https://lamaterial.com/p/x2-six-flags-investigation Comments URL: https://news.ycombinator.com/item?id=51093891 Points: 65 # Comments: 11",
-      "points": [],
-      "category": "tech",
-      "source": "Hacker News",
-      "sourceUrl": "https://news.ycombinator.com",
-      "url": "https://lamaterial.com/p/x2-six-flags-investigation",
-      "date": "2026-12-28T20:39:24.000Z",
-      "readTime": 2,
-      "tags": [
-        "HN",
-        "технологии"
-      ],
-      "curated": false
-    },
-    {
-      "id": "auto-6d30b833ec75",
-      "title": "Check if Claude's trojan ran on your device",
-      "excerpt": "Article URL: https://github.com/LayoutXML/Umber-Finch-check Comments URL: https://news.ycombinator.com/item?id=51093851 Points: 352 # Comments: 118",
-      "lede": "Article URL: https://github.com/LayoutXML/Umber-Finch-check Comments URL: https://news.ycombinator.com/item?id=51093851 Points: 352 # Comments: 118",
-      "points": [],
-      "category": "tech",
-      "source": "Hacker News",
-      "sourceUrl": "https://news.ycombinator.com",
-      "url": "https://github.com/LayoutXML/Umber-Finch-check",
-      "date": "2026-12-28T20:36:56.000Z",
-      "readTime": 2,
-      "tags": [
-        "HN",
-        "технологии"
-      ],
-      "curated": false
-    },
-    {
-      "id": "auto-a2deb0e5cc13",
-      "title": "Eve Brenner, Voice Actress for ‘The Great Mouse Detective,’ Dies at 101",
-      "excerpt": "Eve Brenner, an actress who voiced the Mouse Queen in “The Great Mouse Detective” and appeared on “Star Trek: Voyager,” died Dec. 13 in Simi Valley, California, Interact Theatre Company confirmed on social media. She…",
-      "lede": "Eve Brenner, an actress who voiced the Mouse Queen in “The Great Mouse Detective” and appeared on “Star Trek: Voyager,” died Dec. 13 in Simi Valley, California, Interact Theatre Company confirmed on social media. She was 101. Born on Sept. 24, 1925, in New York City, Brenner had a decades-spanning career across film, television and […]",
+      "id": "auto-eff1022193ef",
+      "title": "New ‘Star Wars’ Boss Dave Filoni Rejects Claim He’s Recycling Characters, Says He ‘Never Thought’ of ‘Ahsoka’ as ‘Rebels’ Season 5: ‘It’s Just So Separate’",
+      "excerpt": "Dave Filoni, Lucasfilm’s president and chief creative officer, is pushing back on claims that he’s recycling the same “Star Wars” characters across the franchise’s projects. Filoni, who was promoted to the position from…",
+      "lede": "Dave Filoni, Lucasfilm’s president and chief creative officer, is pushing back on claims that he’s recycling the same “Star Wars” characters across the franchise’s projects. Filoni, who was promoted to the position from chief creative officer in January, is deeply involved with “Ahsoka,” “The Mandalorian,” and “The Book of Boba Fett,”…",
       "points": [],
       "category": "cinema",
       "source": "Variety",
       "sourceUrl": "https://variety.com",
-      "url": "https://variety.com/2026/film/people-news/eve-brenner-dead-mouse-detective-1236985227",
-      "date": "2026-12-28T20:15:10.000Z",
+      "url": "https://variety.com/2026/tv/news/star-wars-boss-dave-filoni-characters-ahsoka-rebels-1236985418",
+      "date": "2026-12-29T04:16:15.000Z",
       "readTime": 3,
       "tags": [
         "Variety",
         "кино"
+      ],
+      "curated": false
+    },
+    {
+      "id": "auto-93f2632c36eb",
+      "title": "Every \"rogue AI\" incident was prompted to go rogue",
+      "excerpt": "Article URL: https://emeraldbook.org/news/dec-2526-2/ Comments URL: https://news.ycombinator.com/item?id=51098769 Points: 243 # Comments: 132",
+      "lede": "Article URL: https://emeraldbook.org/news/dec-2526-2/ Comments URL: https://news.ycombinator.com/item?id=51098769 Points: 243 # Comments: 132",
+      "points": [],
+      "category": "tech",
+      "source": "Hacker News",
+      "sourceUrl": "https://news.ycombinator.com",
+      "url": "https://emeraldbook.org/news/dec-2526-2",
+      "date": "2026-12-29T04:13:21.000Z",
+      "readTime": 2,
+      "tags": [
+        "HN",
+        "технологии"
+      ],
+      "curated": false
+    },
+    {
+      "id": "auto-c02e31c0ce0a",
+      "title": "Gratitude in the Time of Private Equity",
+      "excerpt": "Article URL: https://zeldman.com/2026/12/28/gratitude-in-the-time-of-private-equity/ Comments URL: https://news.ycombinator.com/item?id=51098599 Points: 42 # Comments: 7",
+      "lede": "Article URL: https://zeldman.com/2026/12/28/gratitude-in-the-time-of-private-equity/ Comments URL: https://news.ycombinator.com/item?id=51098599 Points: 42 # Comments: 7",
+      "points": [],
+      "category": "tech",
+      "source": "Hacker News",
+      "sourceUrl": "https://news.ycombinator.com",
+      "url": "https://zeldman.com/2026/12/28/gratitude-in-the-time-of-private-equity",
+      "date": "2026-12-29T03:48:08.000Z",
+      "readTime": 2,
+      "tags": [
+        "HN",
+        "технологии"
+      ],
+      "curated": false
+    },
+    {
+      "id": "auto-4d5ac89fc699",
+      "title": "DeFormer: Latent-Based Music Source Separation Beyond Four Stems",
+      "excerpt": "Article URL: https://facebookresearch.github.io/DeFormer/ Comments URL: https://news.ycombinator.com/item?id=51098063 Points: 31 # Comments: 6",
+      "lede": "Article URL: https://facebookresearch.github.io/DeFormer/ Comments URL: https://news.ycombinator.com/item?id=51098063 Points: 31 # Comments: 6",
+      "points": [],
+      "category": "music",
+      "source": "Hacker News",
+      "sourceUrl": "https://news.ycombinator.com",
+      "url": "https://facebookresearch.github.io/DeFormer",
+      "date": "2026-12-29T02:34:20.000Z",
+      "readTime": 2,
+      "tags": [
+        "HN",
+        "музыка"
+      ],
+      "curated": false
+    },
+    {
+      "id": "auto-1d03a7ec9f5b",
+      "title": "USB4STREAM Improvements For Linux 7.5, LLM Bots Dig Into The \"Gadget Driver Mess\"",
+      "excerpt": "Along with the unusual staging pull request for Linux 7.5 given its uncertainty moving forward, Greg Kroah-Hartman also today submitted all of the USB/Thunderbolt updates for this next version of the Linux kernel...",
+      "lede": "Along with the unusual staging pull request for Linux 7.5 given its uncertainty moving forward, Greg Kroah-Hartman also today submitted all of the USB/Thunderbolt updates for this next version of the Linux kernel...",
+      "points": [],
+      "category": "kernel",
+      "source": "Phoronix",
+      "sourceUrl": "https://www.phoronix.com",
+      "url": "https://www.phoronix.com/news/Linux-7.5-USB",
+      "date": "2026-12-29T01:47:58.000Z",
+      "readTime": 3,
+      "tags": [
+        "Phoronix",
+        "ядро"
+      ],
+      "curated": false
+    },
+    {
+      "id": "auto-2c813fdf4819",
+      "title": "David Ellison Praises Record-Breaking ‘Harry Potter’ HBO Premiere: It’s a ‘Testament’ to ‘the Enduring Magic’ of J.K. Rowling’s World",
+      "excerpt": "Skydance Chairman and CEO David Ellison is applauding the record-breaking viewership HBO’s “Harry Potter” series amassed after its first two episodes premiered on Christmas Day. “Congratulations to the @hbo and @hbomax…",
+      "lede": "Skydance Chairman and CEO David Ellison is applauding the record-breaking viewership HBO’s “Harry Potter” series amassed after its first two episodes premiered on Christmas Day. “Congratulations to the @hbo and @hbomax teams on Harry Potter and the Philosopher’s Stone becoming the biggest series premiere in their history! What a…",
+      "points": [],
+      "category": "cinema",
+      "source": "Variety",
+      "sourceUrl": "https://variety.com",
+      "url": "https://variety.com/2026/tv/news/david-ellison-harry-potter-record-breaking-hbo-premiere-1236985405",
+      "date": "2026-12-29T01:33:36.000Z",
+      "readTime": 3,
+      "tags": [
+        "Variety",
+        "кино"
+      ],
+      "curated": false
+    },
+    {
+      "id": "auto-58f657657cdd",
+      "title": "OpenRouter for Uncensored Models",
+      "excerpt": "Article URL: https://openuncensored.com Comments URL: https://news.ycombinator.com/item?id=51097527 Points: 146 # Comments: 69",
+      "lede": "Article URL: https://openuncensored.com Comments URL: https://news.ycombinator.com/item?id=51097527 Points: 146 # Comments: 69",
+      "points": [],
+      "category": "tech",
+      "source": "Hacker News",
+      "sourceUrl": "https://news.ycombinator.com",
+      "url": "https://openuncensored.com",
+      "date": "2026-12-29T01:30:04.000Z",
+      "readTime": 2,
+      "tags": [
+        "HN",
+        "технологии"
+      ],
+      "curated": false
+    },
+    {
+      "id": "auto-02098b1a61cb",
+      "title": "Removing a fraud prevention test from Claude",
+      "excerpt": "Article URL: https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude Comments URL: https://news.ycombinator.com/item?id=51097445 Points: 409 # Comments: 279",
+      "lede": "Article URL: https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude Comments URL: https://news.ycombinator.com/item?id=51097445 Points: 409 # Comments: 279",
+      "points": [],
+      "category": "tech",
+      "source": "Hacker News",
+      "sourceUrl": "https://news.ycombinator.com",
+      "url": "https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude",
+      "date": "2026-12-29T01:18:53.000Z",
+      "readTime": 2,
+      "tags": [
+        "HN",
+        "технологии"
+      ],
+      "curated": false
+    },
+    {
+      "id": "auto-0854437dec5e",
+      "title": "Neon’s Jeff Deutchman to Exit Studio After Nearly a Decade",
+      "excerpt": "Jeff Deutchman, president of acquisition, production and development at Neon, is set to step down from his role at the end of the year after almost a decade at the studio, Variety has confirmed. “After ten remarkable…",
+      "lede": "Jeff Deutchman, president of acquisition, production and development at Neon, is set to step down from his role at the end of the year after almost a decade at the studio, Variety has confirmed. “After ten remarkable years, I’ve decided to leave Neon,” Deutchman revealed in a statement. “Overseeing the company’s acquisitions and…",
+      "points": [],
+      "category": "cinema",
+      "source": "Variety",
+      "sourceUrl": "https://variety.com",
+      "url": "https://variety.com/2026/film/news/neons-jeff-deutchman-exit-president-acquisition-development-1236985393",
+      "date": "2026-12-29T01:18:31.000Z",
+      "readTime": 3,
+      "tags": [
+        "Variety",
+        "кино"
+      ],
+      "curated": false
+    },
+    {
+      "id": "auto-038818db1cad",
+      "title": "Linux music widget CoverGloobus recreated as a GNOME extension",
+      "excerpt": "If you were using Ubuntu in the early 2010s you might remember CoverGloobus, a themeable widget that put album art, player controls and track info on the desktop. Well, now it’s back – kinda. Platter revives it as a…",
+      "lede": "If you were using Ubuntu in the early 2010s you might remember CoverGloobus, a themeable widget that put album art, player controls and track info on the desktop. Well, now it’s back – kinda. Platter revives it as a GNOME Shell extension with 82 classic themes bundled inside (some made by me in 2009, not that I was asked if it was okay…",
+      "points": [],
+      "category": "music",
+      "source": "OMG! Ubuntu",
+      "sourceUrl": "https://www.omgubuntu.co.uk",
+      "url": "https://www.omgubuntu.co.uk/2026/12/platter-covergloobus-gnome-extension",
+      "date": "2026-12-29T01:14:12.000Z",
+      "readTime": 3,
+      "tags": [
+        "OMG! Ubuntu",
+        "музыка"
+      ],
+      "curated": false
+    },
+    {
+      "id": "auto-05548d036b9a",
+      "title": "Portuguese Glam-Rock Comedy ‘Hell’s Ravine’ Boarded by Cappu Films for International Sales (EXCLUSIVE)",
+      "excerpt": "“Hell’s Ravine,” a Portuguese comedy about a glam-rock band betting everything on one big music video, has been boarded for international sales by Hong Kong-based Cappu Films. The film, titled “Barranco do Inferno” in…",
+      "lede": "“Hell’s Ravine,” a Portuguese comedy about a glam-rock band betting everything on one big music video, has been boarded for international sales by Hong Kong-based Cappu Films. The film, titled “Barranco do Inferno” in Portuguese, is the first feature from director Fabio Duque Francisco, who wrote the script with Ricardo Constantino.…",
+      "points": [],
+      "category": "cinema",
+      "source": "Variety",
+      "sourceUrl": "https://variety.com",
+      "url": "https://variety.com/2026/film/news/portuguese-glam-rock-comedy-hells-ravine-cappu-films-1236984922",
+      "date": "2026-12-29T01:00:00.000Z",
+      "readTime": 3,
+      "tags": [
+        "Variety",
+        "кино"
+      ],
+      "curated": false
+    },
+    {
+      "id": "auto-17240917558f",
+      "title": "‘The Further Mis-Adventures of Cliff Booth’ Villain Matt Groove on His ‘Epic’ Brawl With Brad Pitt That Took 3 Weeks to Film: ‘Those Were All Real Reactions’",
+      "excerpt": "SPOILER ALERT: This article contains major spoilers for “The Further Mis-Adventures of Cliff Booth” now streaming on Netflix. If anyone knows how to create a great movie villain, it’s Quentin Tarantino. There’s Colonel…",
+      "lede": "SPOILER ALERT: This article contains major spoilers for “The Further Mis-Adventures of Cliff Booth” now streaming on Netflix. If anyone knows how to create a great movie villain, it’s Quentin Tarantino. There’s Colonel Hans Landa (Christoph Waltz in “Inglourious Basterds”), Bill (David Carradine in “Kill Bill”) and Calvin Candie…",
+      "points": [],
+      "category": "gaming",
+      "source": "Variety",
+      "sourceUrl": "https://variety.com",
+      "url": "https://variety.com/2026/film/news/cliff-booth-matt-groove-brad-pitt-bar-brawl-1236985317",
+      "date": "2026-12-29T00:09:01.000Z",
+      "readTime": 3,
+      "tags": [
+        "Variety",
+        "игры"
+      ],
+      "curated": false
+    },
+    {
+      "id": "auto-f53b295feaef",
+      "title": "Craig Baldwin, Influential Collage and Experimental Filmmaker, Dies at 74",
+      "excerpt": "Craig Baldwin, the influential collage and experimental filmmaker, died Sunday in San Francisco after a battle with throat cancer. He was 74. “Craig Baldwin, our dear friend and comrade, died this morning in San…",
+      "lede": "Craig Baldwin, the influential collage and experimental filmmaker, died Sunday in San Francisco after a battle with throat cancer. He was 74. “Craig Baldwin, our dear friend and comrade, died this morning in San Francisco after a long struggle with cancer,” read a statement shared to Baldwin’s Facebook page. “Craig was a brilliant…",
+      "points": [],
+      "category": "cinema",
+      "source": "Variety",
+      "sourceUrl": "https://variety.com",
+      "url": "https://variety.com/2026/film/people-news/craig-baldwin-dead-collage-and-experimental-filmmaker-1236985376",
+      "date": "2026-12-28T23:40:48.000Z",
+      "readTime": 3,
+      "tags": [
+        "Variety",
+        "кино"
+      ],
+      "curated": false
+    },
+    {
+      "id": "auto-d4812a25246b",
+      "title": "Tabletop Simulator dev uses 'AI-assisted programming' but denies use of AI-generated art following community suspicions",
+      "excerpt": "Berserk Games' AI statement attempts to address the community's biggest concerns about AI.",
+      "lede": "Berserk Games' AI statement attempts to address the community's biggest concerns about AI.",
+      "points": [],
+      "category": "gaming",
+      "source": "PC Gamer",
+      "sourceUrl": "https://www.pcgamer.com",
+      "url": "https://www.pcgamer.com/gaming-industry/game-development/tabletop-simulator-dev-uses-ai-assisted-programming-but-denies-use-of-ai-generated-art-following-community-suspicions",
+      "date": "2026-12-28T22:42:48.000Z",
+      "readTime": 2,
+      "tags": [
+        "PC Gamer",
+        "игры"
       ],
       "curated": false
     },
@@ -346,24 +526,6 @@
       "curated": false
     },
     {
-      "id": "auto-8682b2e6e523",
-      "title": "‘Harry Potter’ HBO Series Hits a Record 46.8 Million Global Viewers in Three Days",
-      "excerpt": "After receiving many positive reviews upon its debut, HBO’s new “Harry Potter and the Philosopher’s Stone” adaptation has scored another big win: The Christmas day premiere reached 46.8 million crossplatform global…",
-      "lede": "After receiving many positive reviews upon its debut, HBO’s new “Harry Potter and the Philosopher’s Stone” adaptation has scored another big win: The Christmas day premiere reached 46.8 million crossplatform global viewers in its first three days of availability — a record for HBO and HBO Max, which also boasted “unprecedented subscriber…",
-      "points": [],
-      "category": "gaming",
-      "source": "Variety",
-      "sourceUrl": "https://variety.com",
-      "url": "https://variety.com/2026/tv/news/harry-potter-hbo-premiere-ratings-1236985154",
-      "date": "2026-12-28T20:03:47.000Z",
-      "readTime": 3,
-      "tags": [
-        "Variety",
-        "игры"
-      ],
-      "curated": false
-    },
-    {
       "id": "auto-cad1e5d30678",
       "title": "Альфа-тест тактического шутера Fragmentary Order стартует во второй половине января",
       "excerpt": "30 декабря пройдёт проверка серверов для обладателей ранга «Основатель». <img src=\"https://leonardo.osnova.io/246696f7-6992-5612-b330-bb44c21f633c/-/resize/1300/\" width=\"1280\" height=\"900\" alt />",
@@ -378,24 +540,6 @@
       "tags": [
         "DTF",
         "игры"
-      ],
-      "curated": false
-    },
-    {
-      "id": "auto-d28c21b0469d",
-      "title": "Sony Takes Down ‘Demon Slayer’ AI-Generated Fan Movie Due to Copyright Infringement",
-      "excerpt": "Sony Music Entertainment Japan pulled down a viral 103-minute AI “Demon Slayer” movie, which the creator said took five days and roughly $2,000 worth of credits to make. The film, which was posted on X on Dec. 26, is a…",
-      "lede": "Sony Music Entertainment Japan pulled down a viral 103-minute AI “Demon Slayer” movie, which the creator said took five days and roughly $2,000 worth of credits to make. The film, which was posted on X on Dec. 26, is a fan-made imagining of the “Sunrise Countdown” arc of the highly popular “Demon Slayer” movie and […]",
-      "points": [],
-      "category": "cinema",
-      "source": "Variety",
-      "sourceUrl": "https://variety.com",
-      "url": "https://variety.com/2026/film/news/sony-takes-down-demon-slayer-ai-fan-movie-1236985222",
-      "date": "2026-12-28T19:34:01.000Z",
-      "readTime": 3,
-      "tags": [
-        "Variety",
-        "кино"
       ],
       "curated": false
     },
@@ -418,24 +562,6 @@
       "curated": false
     },
     {
-      "id": "auto-64121bb6041d",
-      "title": "Mariah Carey’s ‘All I Want for Christmas’ Leads a Record 49 Holiday Songs in the Billboard Hot 100’s Top 50",
-      "excerpt": "If holiday songs seemed more inescapable than ever last week, it’s not your imagination: A record 49 of the Top 50 songs in the Billboard Hot 100 are holiday-themed, led, of course, by Mariah Carey’s inescapable “All I…",
-      "lede": "If holiday songs seemed more inescapable than ever last week, it’s not your imagination: A record 49 of the Top 50 songs in the Billboard Hot 100 are holiday-themed, led, of course, by Mariah Carey’s inescapable “All I Want for Christmas Is You,” which racked up its 26th (non-consecutive) week at No. 1 on the […]",
-      "points": [],
-      "category": "music",
-      "source": "Variety",
-      "sourceUrl": "https://variety.com",
-      "url": "https://variety.com/2026/music/news/mariah-carey-record-billboard-hot-100-holiday-songs-1236985211",
-      "date": "2026-12-28T18:50:12.000Z",
-      "readTime": 3,
-      "tags": [
-        "Variety",
-        "музыка"
-      ],
-      "curated": false
-    },
-    {
       "id": "auto-d85ad75284b9",
       "title": "Сериал «Раскопки» с Эми Полер и Хью Лори продлили на второй сезон",
       "excerpt": "События, вероятно, перенесутся из Греции в другую страну. <img src=\"https://leonardo.osnova.io/02b9b0e9-33bc-550e-a28f-7bddb2d694ec/-/resize/1300/\" width=\"1280\" height=\"900\" alt />",
@@ -450,24 +576,6 @@
       "tags": [
         "DTF",
         "кино"
-      ],
-      "curated": false
-    },
-    {
-      "id": "auto-ff8816cb944a",
-      "title": "Amy Poehler’s Peacock Comedy ‘Dig’ Renewed for Season 2",
-      "excerpt": "Peacock is set to unearth a second season of the Amy Poehler comedy “Dig.” The streamer announced Monday that it had ordered another 10-episode season of the show, which Poehler co-created with her “Parks and…",
-      "lede": "Peacock is set to unearth a second season of the Amy Poehler comedy “Dig.” The streamer announced Monday that it had ordered another 10-episode season of the show, which Poehler co-created with her “Parks and Recreation” pal Mike Schur. Poehler and Hugh Laurie star in the series, which takes place at an archaeological dig in […]",
-      "points": [],
-      "category": "gaming",
-      "source": "Variety",
-      "sourceUrl": "https://variety.com",
-      "url": "https://variety.com/2026/tv/news/amy-poehler-dig-renewed-season-2-peacock-comedy-1236984914",
-      "date": "2026-12-28T18:00:00.000Z",
-      "readTime": 3,
-      "tags": [
-        "Variety",
-        "игры"
       ],
       "curated": false
     },
@@ -634,24 +742,6 @@
       "curated": false
     },
     {
-      "id": "auto-b4a91c9c265f",
-      "title": "‘Avengers: Doomsday’ Directors Added ‘Those Dinosaurs’ to Post-Credits Scene to Make It Clear That ‘Secret Wars’ Will Be ‘Completely Unexpected’",
-      "excerpt": "SPOILER ALERT: This article contains spoilers for “Avengers: Doomsday,” now playing in theaters. “Avengers: Doomsday” co-director Joe Russo is explaining that shocking post-credits scene, in which dinosaurs unexpectedly…",
-      "lede": "SPOILER ALERT: This article contains spoilers for “Avengers: Doomsday,” now playing in theaters. “Avengers: Doomsday” co-director Joe Russo is explaining that shocking post-credits scene, in which dinosaurs unexpectedly show up in the MCU. The scene, in which a Red Hulk is mounted on a ferocious dinosaur with a group of fellow Hulk…",
-      "points": [],
-      "category": "cinema",
-      "source": "Variety",
-      "sourceUrl": "https://variety.com",
-      "url": "https://variety.com/2026/film/news/avengers-doomsday-dinosaurs-post-credits-scene-1236985128",
-      "date": "2026-12-28T16:34:33.000Z",
-      "readTime": 3,
-      "tags": [
-        "Variety",
-        "кино"
-      ],
-      "curated": false
-    },
-    {
       "id": "auto-b5298dc3fac0",
       "title": "[$] File descriptors with strings attached",
       "excerpt": "A process that possesses a file descriptor can normally read from or write to it, depending on how the file was opened. But holding a file descriptor also enables a wide range of other actions, including reopening it…",
@@ -670,24 +760,6 @@
       "curated": false
     },
     {
-      "id": "auto-caeea8e50422",
-      "title": "It might not be the best gaming mouse to launch in 2026, but my heart is with the Logitech G Pro X2 Superstrike and its revolutionary analog click tech",
-      "excerpt": "I'm here for the tech if not fully for the mouse itself.",
-      "lede": "I'm here for the tech if not fully for the mouse itself.",
-      "points": [],
-      "category": "gaming",
-      "source": "PC Gamer",
-      "sourceUrl": "https://www.pcgamer.com",
-      "url": "https://www.pcgamer.com/hardware/gaming-mice/it-might-not-be-the-best-gaming-mouse-to-launch-in-2026-but-my-heart-is-with-the-logitech-g-pro-x2-superstrike-and-its-revolutionary-analog-click-tech",
-      "date": "2026-12-28T16:00:00.000Z",
-      "readTime": 2,
-      "tags": [
-        "PC Gamer",
-        "игры"
-      ],
-      "curated": false
-    },
-    {
       "id": "auto-623ef93dd9a7",
       "title": "Deus Ex 'would have had to think about Marxism' if it was made in the age of AI, says one of its writers, but instead it came at 'the end of history'",
       "excerpt": "A time which now seems quite distant.",
@@ -697,6 +769,24 @@
       "source": "PC Gamer",
       "sourceUrl": "https://www.pcgamer.com",
       "url": "https://www.pcgamer.com/games/rpg/deus-ex-would-have-had-to-think-about-marxism-if-it-was-made-in-the-age-of-ai-says-one-of-its-writers-but-instead-it-came-at-the-end-of-history",
+      "date": "2026-12-28T16:00:00.000Z",
+      "readTime": 2,
+      "tags": [
+        "PC Gamer",
+        "игры"
+      ],
+      "curated": false
+    },
+    {
+      "id": "auto-caeea8e50422",
+      "title": "It might not be the best gaming mouse to launch in 2026, but my heart is with the Logitech G Pro X2 Superstrike and its revolutionary analog click tech",
+      "excerpt": "I'm here for the tech if not fully for the mouse itself.",
+      "lede": "I'm here for the tech if not fully for the mouse itself.",
+      "points": [],
+      "category": "gaming",
+      "source": "PC Gamer",
+      "sourceUrl": "https://www.pcgamer.com",
+      "url": "https://www.pcgamer.com/hardware/gaming-mice/it-might-not-be-the-best-gaming-mouse-to-launch-in-2026-but-my-heart-is-with-the-logitech-g-pro-x2-superstrike-and-its-revolutionary-analog-click-tech",
       "date": "2026-12-28T16:00:00.000Z",
       "readTime": 2,
       "tags": [
@@ -720,24 +810,6 @@
       "tags": [
         "The Verge",
         "технологии"
-      ],
-      "curated": false
-    },
-    {
-      "id": "auto-c8c25d027ee3",
-      "title": "«Подключайся»: постер «Нейроманта» — сериала Apple по киберпанк-роману Уильяма Гибсона",
-      "excerpt": "Шоу стартует уже 22 января. <img src=\"https://leonardo.osnova.io/b3df4d97-987a-5b98-b48e-6860a408dae1/-/resize/1300/\" width=\"1080\" height=\"900\" alt />",
-      "lede": "Шоу стартует уже 22 января. <img src=\"https://leonardo.osnova.io/b3df4d97-987a-5b98-b48e-6860a408dae1/-/resize/1300/\" width=\"1080\" height=\"900\" alt />",
-      "points": [],
-      "category": "cinema",
-      "source": "DTF",
-      "sourceUrl": "https://dtf.ru",
-      "url": "https://dtf.ru/cinema/5502308-poster-seriala-neiromant-ot-apple?from=rss",
-      "date": "2026-12-28T15:19:46.000Z",
-      "readTime": 2,
-      "tags": [
-        "DTF",
-        "кино"
       ],
       "curated": false
     },
@@ -814,24 +886,6 @@
       "curated": false
     },
     {
-      "id": "auto-01cec7881361",
-      "title": "«Голодные игры: Рассвет жатвы» вышли в «цифре»",
-      "excerpt": "Лента собрала 596 миллионов долларов и получила 7,4 балла на IMDb. <img src=\"https://leonardo.osnova.io/62f2536b-b18a-5aa5-8d11-d9a4b40711b8/-/resize/1300/\" width=\"1280\" height=\"720\" alt />",
-      "lede": "Лента собрала 596 миллионов долларов и получила 7,4 балла на IMDb. <img src=\"https://leonardo.osnova.io/62f2536b-b18a-5aa5-8d11-d9a4b40711b8/-/resize/1300/\" width=\"1280\" height=\"720\" alt />",
-      "points": [],
-      "category": "cinema",
-      "source": "DTF",
-      "sourceUrl": "https://dtf.ru",
-      "url": "https://dtf.ru/cinema/5502176-golodnye-igry-rassvet-zhatvy-tsifrovoy-reliz?from=rss",
-      "date": "2026-12-28T14:45:06.000Z",
-      "readTime": 2,
-      "tags": [
-        "DTF",
-        "кино"
-      ],
-      "curated": false
-    },
-    {
       "id": "auto-0111dfb89011",
       "title": "Security updates for Monday",
       "excerpt": "Security updates have been issued by <b>AlmaLinux</b> (valkey), <b>Debian</b> (connman, docker.io, emacs, freeradius, ntfs-3g, and ruby-rack), <b>Fedora</b> (cloud-init, condor, dotnet11.0, erlang, fontforge, forgejo,…",
@@ -864,24 +918,6 @@
       "tags": [
         "Phoronix",
         "безопасность"
-      ],
-      "curated": false
-    },
-    {
-      "id": "auto-db1c62721115",
-      "title": "PC Gamer Hardware Awards: The best gaming monitor of 2026 is… the Alienware AW3426DW",
-      "excerpt": "Alienware's again driving down prices and driving up gaming monitor quality. I know. Alienware.",
-      "lede": "Alienware's again driving down prices and driving up gaming monitor quality. I know. Alienware.",
-      "points": [],
-      "category": "gaming",
-      "source": "PC Gamer",
-      "sourceUrl": "https://www.pcgamer.com",
-      "url": "https://www.pcgamer.com/hardware/gaming-monitors/pc-gamer-hardware-awards-the-best-gaming-monitor-of-2026-is-the-alienware-aw3426dw",
-      "date": "2026-12-28T14:00:00.000Z",
-      "readTime": 2,
-      "tags": [
-        "PC Gamer",
-        "игры"
       ],
       "curated": false
     },
@@ -1030,24 +1066,6 @@
       "curated": false
     },
     {
-      "id": "auto-fe06cc391c6d",
-      "title": "LoongArch Sees New BPF JIT Features & Other Improvements For Linux 7.5",
-      "excerpt": "China's LoongArch CPU architecture support continues being improved upon within the mainline Linux kernel. One of my Linux hardware testing highlights this year was finally being able to try out LoongArch CPUs in the…",
-      "lede": "China's LoongArch CPU architecture support continues being improved upon within the mainline Linux kernel. One of my Linux hardware testing highlights this year was finally being able to try out LoongArch CPUs in the form of the Loongson 3B6000 and that worked out fairly well. Since then the Linux LoongArch support continues to improve…",
-      "points": [],
-      "category": "kernel",
-      "source": "Phoronix",
-      "sourceUrl": "https://www.phoronix.com",
-      "url": "https://www.phoronix.com/news/Linux-7.5-LoongArch",
-      "date": "2026-12-28T11:09:00.000Z",
-      "readTime": 3,
-      "tags": [
-        "Phoronix",
-        "ядро"
-      ],
-      "curated": false
-    },
-    {
       "id": "auto-f91c6ecf134d",
       "title": "The fourth RPS Christmas Cracker 2026",
       "excerpt": "In this strange twilight. 'twixt Yuletide and the next star voyage, the RPS treehouse hurriedly conspires. Quills scratch and parchments spill as its panicked denizens roll up their explosive-laced gambits: Christmas…",
@@ -1134,24 +1152,6 @@
       "tags": [
         "RPS",
         "игры"
-      ],
-      "curated": false
-    },
-    {
-      "id": "auto-d791bd0f8401",
-      "title": "Doja Cat Releases Surprise Mixtape Girljunk",
-      "excerpt": "“enjoy my mixtape or don’t but i hope you do”",
-      "lede": "“enjoy my mixtape or don’t but i hope you do”",
-      "points": [],
-      "category": "distro",
-      "source": "Pitchfork",
-      "sourceUrl": "https://pitchfork.com",
-      "url": "https://pitchfork.com/story/doja-cat-releases-surprise-mixtape-girljunk",
-      "date": "2026-12-27T14:39:56.000Z",
-      "readTime": 2,
-      "tags": [
-        "Pitchfork",
-        "дистрибутивы"
       ],
       "curated": false
     },
