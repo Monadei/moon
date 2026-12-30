@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-29T23:48:25.790Z",
+  "updatedAt": "2026-12-30T06:53:00.844Z",
   "generatedBy": "rss",
   "sources": [
     "Phoronix",
@@ -22,6 +22,312 @@
   ],
   "items": [
     {
+      "id": "auto-f535646346d9",
+      "title": "Как авторы и команда Инфостарта развивали Базу знаний в 2026 году",
+      "excerpt": "Весь 2026 год авторы Базы знаний Инфостарта брались за задачи, с которыми сталкивались их коллеги по 1С. Они выпускали печатные формы под новые требования, обновляли обработки для свежих релизов и помогали читателям…",
+      "lede": "Весь 2026 год авторы Базы знаний Инфостарта брались за задачи, с которыми сталкивались их коллеги по 1С. Они выпускали печатные формы под новые требования, обновляли обработки для свежих релизов и помогали читателям разобраться с настройками в комментариях. Год оказался непростым и для авторов, и для команды Инфостарта. Мы…",
+      "points": [],
+      "category": "tech",
+      "source": "Habr",
+      "sourceUrl": "https://habr.com",
+      "url": "https://habr.com/ru/companies/infostart/articles/1126776",
+      "date": "2026-12-30T06:45:03.000Z",
+      "readTime": 3,
+      "tags": [
+        "Habr",
+        "технологии"
+      ],
+      "curated": false
+    },
+    {
+      "id": "auto-08f28ecc3236",
+      "title": "Мы научили ИИ понимать человеческий язык. Так почему с ним до сих пор невозможно поговорить по-человечески?",
+      "excerpt": "А вы знали, что системный промпт изобрели еще в XIX веке? Я вот не знала. Причем изобрели его для людей. В те времена, когда трава была зеленее, солнце светило ярче, а сахарная вата викторианских джентльменов была…",
+      "lede": "А вы знали, что системный промпт изобрели еще в XIX веке? Я вот не знала. Причем изобрели его для людей. В те времена, когда трава была зеленее, солнце светило ярче, а сахарная вата викторианских джентльменов была слаще, издавались целые пособия по искусству ведения беседы. Людей учили поддерживать разговор, не утомлять собеседника,…",
+      "points": [],
+      "category": "tech",
+      "source": "Habr",
+      "sourceUrl": "https://habr.com",
+      "url": "https://habr.com/ru/articles/1126748",
+      "date": "2026-12-30T06:30:12.000Z",
+      "readTime": 3,
+      "tags": [
+        "Habr",
+        "технологии"
+      ],
+      "curated": false
+    },
+    {
+      "id": "auto-96d3ee73d12e",
+      "title": "В Steam сняли с продажи игры издательства «Акелла»",
+      "excerpt": "Postal 3, «Корсары» и прочие тайтлы. <img src=\"https://leonardo.osnova.io/382a66ea-f766-5c48-8cb8-1de8b3db7c60/-/resize/1300/\" width=\"1280\" height=\"900\" alt />",
+      "lede": "Postal 3, «Корсары» и прочие тайтлы. <img src=\"https://leonardo.osnova.io/382a66ea-f766-5c48-8cb8-1de8b3db7c60/-/resize/1300/\" width=\"1280\" height=\"900\" alt />",
+      "points": [],
+      "category": "gaming",
+      "source": "DTF",
+      "sourceUrl": "https://dtf.ru",
+      "url": "https://dtf.ru/gameindustry/5505621-igry-izdatelstva-akella-snyaty-s-prodazhi-v-steam?from=rss",
+      "date": "2026-12-30T06:28:32.000Z",
+      "readTime": 2,
+      "tags": [
+        "DTF",
+        "игры"
+      ],
+      "curated": false
+    },
+    {
+      "id": "auto-6a895ff74e34",
+      "title": "Я ограничила ответ DeepSeek 8 192 токенами и не получила ни строчки кода. Поднять лимит или сменить модель?",
+      "excerpt": "Я задала max_tokens=8192 и попросила DeepSeek Flash 1214 исправить баг в библиотеке packaging. Через 56 секунд пришло [DONE]. Все 8 192 токена ушли на рассуждения, до открывающей скобки JSON дело так и не дошло. Во…",
+      "lede": "Я задала max_tokens=8192 и попросила DeepSeek Flash 1214 исправить баг в библиотеке packaging. Через 56 секунд пришло [DONE]. Все 8 192 токена ушли на рассуждения, до открывающей скобки JSON дело так и не дошло. Во второй раз я поменяла только лимит. Пока ждала патч, дала ту же задачу Claude Opus 5.6. Оба патча прошли тесты. Я сравнила,…",
+      "points": [],
+      "category": "tech",
+      "source": "Habr",
+      "sourceUrl": "https://habr.com",
+      "url": "https://habr.com/ru/articles/1126886",
+      "date": "2026-12-30T06:27:04.000Z",
+      "readTime": 3,
+      "tags": [
+        "Habr",
+        "технологии"
+      ],
+      "curated": false
+    },
+    {
+      "id": "auto-b19ca16f0efc",
+      "title": "Как быстро должен двигаться Дедушка, чтобы доставить все подарки за ночь, и его не заметили?",
+      "excerpt": "Утром еду на машине, слушаю радио. Хочется новогоднего настроения. И тут ведущие рассказывают о новостях, которые были у всех на слуху десять лет назад - 15 декабря 2016 года. В одной из них говорится, что британский…",
+      "lede": "Утром еду на машине, слушаю радио. Хочется новогоднего настроения. И тут ведущие рассказывают о новостях, которые были у всех на слуху десять лет назад - 15 декабря 2016 года. В одной из них говорится, что британский физик с помощью теории относительности Эйнштейна и эффекта Доплера объяснила волшебные способности Санты. Как Дедушка…",
+      "points": [],
+      "category": "music",
+      "source": "Habr",
+      "sourceUrl": "https://habr.com",
+      "url": "https://habr.com/ru/companies/timeweb/articles/1120634",
+      "date": "2026-12-30T06:05:01.000Z",
+      "readTime": 3,
+      "tags": [
+        "Habr",
+        "музыка"
+      ],
+      "curated": false
+    },
+    {
+      "id": "auto-5e1188a3872c",
+      "title": "Выпуск обновления планетария с открытым кодом Stellarium 26.4",
+      "excerpt": "В конце декабря 2026 года состоялся выпуск планетария с открытым исходным кодом Stellarium 26.4. Это четвёртое обновление астрономического инструментария в этом году. Предыдущая стабильная версия вышла в сентябре 2026…",
+      "lede": "В конце декабря 2026 года состоялся выпуск планетария с открытым исходным кодом Stellarium 26.4. Это четвёртое обновление астрономического инструментария в этом году. Предыдущая стабильная версия вышла в сентябре 2026 года. Код проекта опубликован на GitHub и распространяется под лицензией GPLv2. Stellarium доступен для пользователей…",
+      "points": [],
+      "category": "tech",
+      "source": "Habr",
+      "sourceUrl": "https://habr.com",
+      "url": "https://habr.com/ru/articles/1126506",
+      "date": "2026-12-30T06:04:42.000Z",
+      "readTime": 3,
+      "tags": [
+        "Habr",
+        "технологии"
+      ],
+      "curated": false
+    },
+    {
+      "id": "auto-d9d7aacc66db",
+      "title": "‘Pose’ Star Angelica Ross Slams Gay ‘Harry Potter’ Fans Supporting J.K. Rowling: They ‘Proudly Stand on Necks and Shoulders of Trans People’",
+      "excerpt": "“Pose” star Angelica Ross took to social media Tuesday to denounce gay “Harry Potter” fans who are tuning in to HBO’s recently released series. “The gays watching ‘Harry Potter’ are the same gays whose advocacy ends at…",
+      "lede": "“Pose” star Angelica Ross took to social media Tuesday to denounce gay “Harry Potter” fans who are tuning in to HBO’s recently released series. “The gays watching ‘Harry Potter’ are the same gays whose advocacy ends at marriage equality,” Ross wrote on Threads. “They proudly stand on necks and shoulders of trans people. They dangle […]",
+      "points": [],
+      "category": "cinema",
+      "source": "Variety",
+      "sourceUrl": "https://variety.com",
+      "url": "https://variety.com/2026/tv/news/angelica-ross-slams-gay-harry-potter-fans-supporting-series-1236985911",
+      "date": "2026-12-30T05:45:43.000Z",
+      "readTime": 3,
+      "tags": [
+        "Variety",
+        "кино"
+      ],
+      "curated": false
+    },
+    {
+      "id": "auto-6967469fe71e",
+      "title": "Даже если ИИ будет белым, пушистым и послушным, нам все равно песец. И вот почему",
+      "excerpt": "Представьте идеальную картину. ИИ становится по-настоящему умным, но при этом не превращается в Скайнет, не создает смертельный вирус и не берет власть в свои роборуки. Он остается милым Джарвисом под полным контролем…",
+      "lede": "Представьте идеальную картину. ИИ становится по-настоящему умным, но при этом не превращается в Скайнет, не создает смертельный вирус и не берет власть в свои роборуки. Он остается милым Джарвисом под полным контролем людей, и даже при этих невозможных условиях мы получим будущее, которое ни вас, ни меня не обрадует. Сразу оговорюсь.…",
+      "points": [],
+      "category": "tech",
+      "source": "Habr",
+      "sourceUrl": "https://habr.com",
+      "url": "https://habr.com/ru/articles/1126876",
+      "date": "2026-12-30T05:42:19.000Z",
+      "readTime": 3,
+      "tags": [
+        "Habr",
+        "технологии"
+      ],
+      "curated": false
+    },
+    {
+      "id": "auto-ad9246977a18",
+      "title": "Redis и Valkey в Kubernetes: отказоустойчивость Sentinel, кластерного режима",
+      "excerpt": "Четыре варианта развёртывания Redis и Valkey работали одновременно на одних узлах Managed Kubernetes в Yandex Cloud и прошли одинаковые проверки: отказ мастера, узла и зоны, сетевой разрыв, деградацию сети, drain и…",
+      "lede": "Четыре варианта развёртывания Redis и Valkey работали одновременно на одних узлах Managed Kubernetes в Yandex Cloud и прошли одинаковые проверки: отказ мастера, узла и зоны, сетевой разрыв, деградацию сети, drain и проверку производительности. В прогонах с подтверждением записи всеми репликами подтверждённые записи сохранились. Но даже…",
+      "points": [],
+      "category": "tech",
+      "source": "Habr",
+      "sourceUrl": "https://habr.com",
+      "url": "https://habr.com/ru/articles/1126872",
+      "date": "2026-12-30T05:32:00.000Z",
+      "readTime": 3,
+      "tags": [
+        "Habr",
+        "технологии"
+      ],
+      "curated": false
+    },
+    {
+      "id": "auto-5d15ba3af120",
+      "title": "Claude Opus 5.6 silently sabotaged project over its own ethical judgments",
+      "excerpt": "Article URL: https://twitter.com/GeorgeLubaretsi/status/2138044288638337072 Comments URL: https://news.ycombinator.com/item?id=51114459 Points: 121 # Comments: 46",
+      "lede": "Article URL: https://twitter.com/GeorgeLubaretsi/status/2138044288638337072 Comments URL: https://news.ycombinator.com/item?id=51114459 Points: 121 # Comments: 46",
+      "points": [],
+      "category": "tech",
+      "source": "Hacker News",
+      "sourceUrl": "https://news.ycombinator.com",
+      "url": "https://twitter.com/GeorgeLubaretsi/status/2138044288638337072",
+      "date": "2026-12-30T04:39:27.000Z",
+      "readTime": 2,
+      "tags": [
+        "HN",
+        "технологии"
+      ],
+      "curated": false
+    },
+    {
+      "id": "auto-68a46207a111",
+      "title": "France's National Assembly website defaced",
+      "excerpt": "Article URL: https://www.assemblee-nationale.fr/ Comments URL: https://news.ycombinator.com/item?id=51114179 Points: 92 # Comments: 16",
+      "lede": "Article URL: https://www.assemblee-nationale.fr/ Comments URL: https://news.ycombinator.com/item?id=51114179 Points: 92 # Comments: 16",
+      "points": [],
+      "category": "tech",
+      "source": "Hacker News",
+      "sourceUrl": "https://news.ycombinator.com",
+      "url": "https://www.assemblee-nationale.fr",
+      "date": "2026-12-30T04:01:11.000Z",
+      "readTime": 2,
+      "tags": [
+        "HN",
+        "технологии"
+      ],
+      "curated": false
+    },
+    {
+      "id": "auto-5b7b31d0f824",
+      "title": "Marvel Studios Is Developing a ‘Canon Map’ Database So That MCU Screenwriters Can ‘Pull Up, Access and Reference Anything’ in the Franchise",
+      "excerpt": "If you’ve ever wondered how Marvel’s screenwriters keep track of every character, plot point and storyline within the 39-film franchise, you’re not alone. During a recent episode of the “HUGE Conversations” podcast,…",
+      "lede": "If you’ve ever wondered how Marvel’s screenwriters keep track of every character, plot point and storyline within the 39-film franchise, you’re not alone. During a recent episode of the “HUGE Conversations” podcast, host Cleo Abram asked Marvel Studios president Kevin Feige how he keeps every detail straight — “Is there a map somewhere,…",
+      "points": [],
+      "category": "cinema",
+      "source": "Variety",
+      "sourceUrl": "https://variety.com",
+      "url": "https://variety.com/2026/film/news/marvel-developing-story-database-screenwriters-franchise-1236985873",
+      "date": "2026-12-30T03:35:28.000Z",
+      "readTime": 3,
+      "tags": [
+        "Variety",
+        "кино"
+      ],
+      "curated": false
+    },
+    {
+      "id": "auto-3935416eb397",
+      "title": "ChatGPT is not your friend",
+      "excerpt": "Article URL: http://schwitzsplinters.blogspot.com/2026/05/chatgpt-is-not-your-friend-guest-post.html Comments URL: https://news.ycombinator.com/item?id=51112813 Points: 166 # Comments: 179",
+      "lede": "Article URL: http://schwitzsplinters.blogspot.com/2026/05/chatgpt-is-not-your-friend-guest-post.html Comments URL: https://news.ycombinator.com/item?id=51112813 Points: 166 # Comments: 179",
+      "points": [],
+      "category": "tech",
+      "source": "Hacker News",
+      "sourceUrl": "https://news.ycombinator.com",
+      "url": "http://schwitzsplinters.blogspot.com/2026/05/chatgpt-is-not-your-friend-guest-post.html",
+      "date": "2026-12-30T01:09:28.000Z",
+      "readTime": 2,
+      "tags": [
+        "HN",
+        "технологии"
+      ],
+      "curated": false
+    },
+    {
+      "id": "auto-153ceb6bae8f",
+      "title": "ReactOS Ends 2026 With Big Improvement Toward Booting On Modern Hardware & Driver Fixes",
+      "excerpt": "The ReactOS project for providing an open-source operating system with Windows software/driver binary compatibility had a pretty successful 2026. This year ReactOS saw SMP progress, initial USB 3.0 support, install and…",
+      "lede": "The ReactOS project for providing an open-source operating system with Windows software/driver binary compatibility had a pretty successful 2026. This year ReactOS saw SMP progress, initial USB 3.0 support, install and usage on its NTFS driver, a big update to its DirectX stack, and onto running more games and applications like Half-Life…",
+      "points": [],
+      "category": "gaming",
+      "source": "Phoronix",
+      "sourceUrl": "https://www.phoronix.com",
+      "url": "https://www.phoronix.com/news/ReactOS-2026-Arbiter",
+      "date": "2026-12-30T00:45:43.000Z",
+      "readTime": 3,
+      "tags": [
+        "Phoronix",
+        "игры"
+      ],
+      "curated": false
+    },
+    {
+      "id": "auto-c123079ab991",
+      "title": "Original Doctor Doom Actor Who Appears in ‘Avengers: Doomsday’ Urges Fans to Sign Petition Calling for the Release of 1994’s Shelved ‘Fantastic Four’ Movie",
+      "excerpt": "Before there was Robert Downey Jr., there was Joseph Culp — the original Victor Von Doom. Only his portrayal of the supervillain never officially made it to the big screen, since “The Fantastic Four,” the unreleased…",
+      "lede": "Before there was Robert Downey Jr., there was Joseph Culp — the original Victor Von Doom. Only his portrayal of the supervillain never officially made it to the big screen, since “The Fantastic Four,” the unreleased 1994 film in which he starred, was shelved. Now, more than 30 years later, Culp is petitioning for the […]",
+      "points": [],
+      "category": "cinema",
+      "source": "Variety",
+      "sourceUrl": "https://variety.com",
+      "url": "https://variety.com/2026/film/news/doctor-doom-avengers-doomsday-release-fantastic-four-movie-1236985846",
+      "date": "2026-12-30T00:35:17.000Z",
+      "readTime": 3,
+      "tags": [
+        "Variety",
+        "кино"
+      ],
+      "curated": false
+    },
+    {
+      "id": "auto-66b7738974b1",
+      "title": "Meta Chief AI Officer Apologizes For Using Slur During Private Retreat: ‘It Was Totally Dumb and Wrong’",
+      "excerpt": "Alexandr Wang, chief AI officer at Meta, issued an apology on X after the New York Times published a report that stated Wang called humans “retards” while speaking to startup founders at a private retreat. “Hey…",
+      "lede": "Alexandr Wang, chief AI officer at Meta, issued an apology on X after the New York Times published a report that stated Wang called humans “retards” while speaking to startup founders at a private retreat. “Hey everyone, I apologize for language I used at a private event last summer,” Wang wrote. “It was totally dumb […]",
+      "points": [],
+      "category": "cinema",
+      "source": "Variety",
+      "sourceUrl": "https://variety.com",
+      "url": "https://variety.com/2026/biz/news/meta-chief-ai-officer-alexander-wang-apology-slur-1236985838",
+      "date": "2026-12-30T00:15:18.000Z",
+      "readTime": 3,
+      "tags": [
+        "Variety",
+        "кино"
+      ],
+      "curated": false
+    },
+    {
+      "id": "auto-9a3cd9986c16",
+      "title": "Chevy Chase Drops Out of National Lampoon Live Event Due to Health Issues",
+      "excerpt": "Chevy Chase will no longer appear at an upcoming National Lampoon event, the actor confirmed Tuesday. A rep for Chase told TMZ that he’d dropped out of the appearance as he was still recovering from earlier health…",
+      "lede": "Chevy Chase will no longer appear at an upcoming National Lampoon event, the actor confirmed Tuesday. A rep for Chase told TMZ that he’d dropped out of the appearance as he was still recovering from earlier health issues. The comedian shared a screenshot of the story on Instagram the same day, further confirming his absence. […]",
+      "points": [],
+      "category": "cinema",
+      "source": "Variety",
+      "sourceUrl": "https://variety.com",
+      "url": "https://variety.com/2026/film/news/chevy-chase-drops-out-national-lampoon-event-health-1236985828",
+      "date": "2026-12-29T23:52:00.000Z",
+      "readTime": 3,
+      "tags": [
+        "Variety",
+        "кино"
+      ],
+      "curated": false
+    },
+    {
       "id": "auto-f4c6b8fca5db",
       "title": "OBS Studio 33.1 Released with Support for VST3 Filters on Audio Sources",
       "excerpt": "OBS Studio 33.1 open-source video recording and live streaming software is now available for download with support for VST3 filters on audio sources and support for ASIO devices. The post OBS Studio 33.1 Released with…",
@@ -42,8 +348,8 @@
     {
       "id": "auto-1c432229f396",
       "title": "Happy 17th Birthday to Krebsonsecurity.com",
-      "excerpt": "Article URL: https://krebsonsecurity.com/2026/12/happy-17th-birthday-to-krebsonsecurity-com/ Comments URL: https://news.ycombinator.com/item?id=51111927 Points: 10 # Comments: 0",
-      "lede": "Article URL: https://krebsonsecurity.com/2026/12/happy-17th-birthday-to-krebsonsecurity-com/ Comments URL: https://news.ycombinator.com/item?id=51111927 Points: 10 # Comments: 0",
+      "excerpt": "Article URL: https://krebsonsecurity.com/2026/12/happy-17th-birthday-to-krebsonsecurity-com/ Comments URL: https://news.ycombinator.com/item?id=51111927 Points: 234 # Comments: 22",
+      "lede": "Article URL: https://krebsonsecurity.com/2026/12/happy-17th-birthday-to-krebsonsecurity-com/ Comments URL: https://news.ycombinator.com/item?id=51111927 Points: 234 # Comments: 22",
       "points": [],
       "category": "security",
       "source": "Hacker News",
@@ -76,24 +382,6 @@
       "curated": false
     },
     {
-      "id": "auto-1a8508e95126",
-      "title": "Скрытые гибридные консоли. От карты памяти Dreamcast до Nintendo Switch",
-      "excerpt": "Еще в 1998 году владельцы Sega Dreamcast могли перенести виртуального питомца из Sonic Adventure на карту памяти с экраном и взять его с собой. Почти двадцать лет спустя Nintendo предложила взять с собой саму домашнюю…",
-      "lede": "Еще в 1998 году владельцы Sega Dreamcast могли перенести виртуального питомца из Sonic Adventure на карту памяти с экраном и взять его с собой. Почти двадцать лет спустя Nintendo предложила взять с собой саму домашнюю консоль. За эти годы Sega, Nintendo и Sony неоднократно пытались объединить возможности стационарных и портативных…",
-      "points": [],
-      "category": "gaming",
-      "source": "Habr",
-      "sourceUrl": "https://habr.com",
-      "url": "https://habr.com/ru/articles/1126856",
-      "date": "2026-12-29T23:21:53.000Z",
-      "readTime": 3,
-      "tags": [
-        "Habr",
-        "игры"
-      ],
-      "curated": false
-    },
-    {
       "id": "auto-177b7d5a5d69",
       "title": "Playing James Bond in a videogame 'felt the closest thing to theater,' says 007: First Light lead Patrick Gibson",
       "excerpt": "Patrick Gibson talks being Bond in videogame form.",
@@ -108,24 +396,6 @@
       "tags": [
         "PC Gamer",
         "игры"
-      ],
-      "curated": false
-    },
-    {
-      "id": "auto-323df4201c9a",
-      "title": "Металл против архитектуры — как я с DeepSeek починил компиляцию DOSBox 0.63 для Visual C++ 6.0 и понял, что это тупик",
-      "excerpt": "После переноса DOSBox 0.50 на Windows NT 3.1 возник закономерный вопрос: а можно ли с помощью ИИ поставить такие бэкпорты на поток и поэтапно спустить на платформу 1993 года более свежую версию — DOSBox 0.63 ? За 15…",
-      "lede": "После переноса DOSBox 0.50 на Windows NT 3.1 возник закономерный вопрос: а можно ли с помощью ИИ поставить такие бэкпорты на поток и поэтапно спустить на платформу 1993 года более свежую версию — DOSBox 0.63 ? За 15 часов на выходных в обычном браузерном чате с DeepSeek я прошёл этот путь по ступеням компиляторов: за 8 часов победил…",
-      "points": [],
-      "category": "music",
-      "source": "Habr",
-      "sourceUrl": "https://habr.com",
-      "url": "https://habr.com/ru/articles/1126854",
-      "date": "2026-12-29T23:06:45.000Z",
-      "readTime": 3,
-      "tags": [
-        "Habr",
-        "музыка"
       ],
       "curated": false
     },
@@ -168,8 +438,8 @@
     {
       "id": "auto-48fe7c8261a1",
       "title": "Why is everyone making the same game?",
-      "excerpt": "Article URL: https://hkattelu.com/blog/why-is-everyone-making-the-same-game/ Comments URL: https://news.ycombinator.com/item?id=51110905 Points: 131 # Comments: 52",
-      "lede": "Article URL: https://hkattelu.com/blog/why-is-everyone-making-the-same-game/ Comments URL: https://news.ycombinator.com/item?id=51110905 Points: 131 # Comments: 52",
+      "excerpt": "Article URL: https://hkattelu.com/blog/why-is-everyone-making-the-same-game/ Comments URL: https://news.ycombinator.com/item?id=51110905 Points: 461 # Comments: 326",
+      "lede": "Article URL: https://hkattelu.com/blog/why-is-everyone-making-the-same-game/ Comments URL: https://news.ycombinator.com/item?id=51110905 Points: 461 # Comments: 326",
       "points": [],
       "category": "gaming",
       "source": "Hacker News",
@@ -180,42 +450,6 @@
       "tags": [
         "HN",
         "игры"
-      ],
-      "curated": false
-    },
-    {
-      "id": "auto-101f04468f73",
-      "title": "TrustLang — безопасный C++ без переписывания проекта",
-      "excerpt": "TrustLang - высокоуровневый язык, который транслируется в код C++. Он не пытается заменить C++ и его экосистему, а встраивается в неё: существующие C++ классы, шаблоны и библиотеки остаются на месте и могут…",
-      "lede": "TrustLang - высокоуровневый язык, который транслируется в код C++. Он не пытается заменить C++ и его экосистему, а встраивается в неё: существующие C++ классы, шаблоны и библиотеки остаются на месте и могут использоваться внутри TrustLang, но уже с дополнительными статическими проверками, безопасной работой с памятью и удобным…",
-      "points": [],
-      "category": "tech",
-      "source": "Habr",
-      "sourceUrl": "https://habr.com",
-      "url": "https://habr.com/ru/articles/1126846",
-      "date": "2026-12-29T21:55:38.000Z",
-      "readTime": 3,
-      "tags": [
-        "Habr",
-        "технологии"
-      ],
-      "curated": false
-    },
-    {
-      "id": "auto-6e177cfc1a72",
-      "title": "Идеальная SCADA: что изменилось за 10 лет?",
-      "excerpt": "Какой была бы SCADA, если бы её можно было спроектировать заново, без оглядки на решения, принятые много лет назад? В январе 2017 года на Хабре вышла статья «SCADA: в поисках идеала» . Её автор рассуждал о высокой…",
-      "lede": "Какой была бы SCADA, если бы её можно было спроектировать заново, без оглядки на решения, принятые много лет назад? В январе 2017 года на Хабре вышла статья «SCADA: в поисках идеала» . Её автор рассуждал о высокой скорости, открытых форматах, минимуме кода и современной среде разработки с контролем версий. В комментариях добавили…",
-      "points": [],
-      "category": "tech",
-      "source": "Habr",
-      "sourceUrl": "https://habr.com",
-      "url": "https://habr.com/ru/articles/1126844",
-      "date": "2026-12-29T21:33:42.000Z",
-      "readTime": 3,
-      "tags": [
-        "Habr",
-        "технологии"
       ],
       "curated": false
     },
@@ -239,9 +473,9 @@
     },
     {
       "id": "auto-5f3bfd0ce70c",
-      "title": "String operations are evil, pick a better data structure instead",
-      "excerpt": "Article URL: https://boppreh.com/strings Comments URL: https://news.ycombinator.com/item?id=51110347 Points: 40 # Comments: 14",
-      "lede": "Article URL: https://boppreh.com/strings Comments URL: https://news.ycombinator.com/item?id=51110347 Points: 40 # Comments: 14",
+      "title": "String operations are evil",
+      "excerpt": "Article URL: https://boppreh.com/strings Comments URL: https://news.ycombinator.com/item?id=51110347 Points: 140 # Comments: 69",
+      "lede": "Article URL: https://boppreh.com/strings Comments URL: https://news.ycombinator.com/item?id=51110347 Points: 140 # Comments: 69",
       "points": [],
       "category": "tech",
       "source": "Hacker News",
@@ -251,24 +485,6 @@
       "readTime": 2,
       "tags": [
         "HN",
-        "технологии"
-      ],
-      "curated": false
-    },
-    {
-      "id": "auto-44bd04f7aac4",
-      "title": "Judge Rules Trump Media’s Service Offering ‘Preferential’ Access to President’s Truth Social Posts Is Likely Unconstitutional",
-      "excerpt": "Trump Media & Technology Group’s service selling “real-time” access to posts on Truth Social — including messages by President Donald Trump — likely violates the First and Fifth Amendments to the U.S. Constitution, a…",
-      "lede": "Trump Media & Technology Group’s service selling “real-time” access to posts on Truth Social — including messages by President Donald Trump — likely violates the First and Fifth Amendments to the U.S. Constitution, a federal judge ruled Tuesday. In August, TMTG launched a service, priced at $100,000 per month, to provide “immediate,…",
-      "points": [],
-      "category": "tech",
-      "source": "Variety",
-      "sourceUrl": "https://variety.com",
-      "url": "https://variety.com/2026/digital/news/judge-rules-trump-media-preferential-truth-social-posts-unconstitutional-1236985660",
-      "date": "2026-12-29T21:14:20.000Z",
-      "readTime": 3,
-      "tags": [
-        "Variety",
         "технологии"
       ],
       "curated": false
@@ -288,132 +504,6 @@
       "tags": [
         "HN",
         "технологии"
-      ],
-      "curated": false
-    },
-    {
-      "id": "auto-86ea42d8b791",
-      "title": "Качественный сдвиг: как прошёл этап «Комплексирование» конкурса «Экспедиция. Data Science»",
-      "excerpt": "Полгода назад мы писали об итогах Конкурса отдельных заданий №2 «Сканирование». Теперь речь о следующей вехе — КОЗ №3 «Комплексирование». Это третий из четырёх этапов технологического конкурса «Экспедиция. Data…",
-      "lede": "Полгода назад мы писали об итогах Конкурса отдельных заданий №2 «Сканирование». Теперь речь о следующей вехе — КОЗ №3 «Комплексирование». Это третий из четырёх этапов технологического конкурса «Экспедиция. Data Science», который проводит Фонд поддержки проектов Национальной технологической инициативы в экосистеме «UpGreat» вместе с…",
-      "points": [],
-      "category": "music",
-      "source": "Habr",
-      "sourceUrl": "https://habr.com",
-      "url": "https://habr.com/ru/articles/1126836",
-      "date": "2026-12-29T20:47:16.000Z",
-      "readTime": 3,
-      "tags": [
-        "Habr",
-        "музыка"
-      ],
-      "curated": false
-    },
-    {
-      "id": "auto-19c2ea5bf8e9",
-      "title": "Ужасы цифровой обработки сигналов (квазиматематические опусы)",
-      "excerpt": "Глава 1 Итак, что же такое происходит с делением на ноль? Исторические хроники умалчивают, чем закончилась научная полемика Инженера и Математика. Возможно, математик заявил, что деление на ноль — это табу, и его, как…",
-      "lede": "Глава 1 Итак, что же такое происходит с делением на ноль? Исторические хроники умалчивают, чем закончилась научная полемика Инженера и Математика. Возможно, математик заявил, что деление на ноль — это табу, и его, как шулера, побили канделябрами. Произвольно менять правила ни есть стратегия, способствующая долголетию. Возможно его просто…",
-      "points": [],
-      "category": "tech",
-      "source": "Habr",
-      "sourceUrl": "https://habr.com",
-      "url": "https://habr.com/ru/articles/1126822",
-      "date": "2026-12-29T20:39:26.000Z",
-      "readTime": 3,
-      "tags": [
-        "Habr",
-        "технологии"
-      ],
-      "curated": false
-    },
-    {
-      "id": "auto-e14ef341ecf1",
-      "title": "ConfusedTCP: Linux remote kernel memory corruption on default configuration",
-      "excerpt": "Article URL: https://www.openwall.com/lists/oss-security/2026/12/29/9 Comments URL: https://news.ycombinator.com/item?id=51109304 Points: 122 # Comments: 21",
-      "lede": "Article URL: https://www.openwall.com/lists/oss-security/2026/12/29/9 Comments URL: https://news.ycombinator.com/item?id=51109304 Points: 122 # Comments: 21",
-      "points": [],
-      "category": "security",
-      "source": "Hacker News",
-      "sourceUrl": "https://news.ycombinator.com",
-      "url": "https://www.openwall.com/lists/oss-security/2026/12/29/9",
-      "date": "2026-12-29T20:17:47.000Z",
-      "readTime": 2,
-      "tags": [
-        "HN",
-        "безопасность"
-      ],
-      "curated": false
-    },
-    {
-      "id": "auto-e361a5de8c30",
-      "title": "How Postgres Gets Developed",
-      "excerpt": "Article URL: https://www.snowflake.com/en/blog/engineering/how-postgres-actually-gets-built/ Comments URL: https://news.ycombinator.com/item?id=51109285 Points: 19 # Comments: 1",
-      "lede": "Article URL: https://www.snowflake.com/en/blog/engineering/how-postgres-actually-gets-built/ Comments URL: https://news.ycombinator.com/item?id=51109285 Points: 19 # Comments: 1",
-      "points": [],
-      "category": "tech",
-      "source": "Hacker News",
-      "sourceUrl": "https://news.ycombinator.com",
-      "url": "https://www.snowflake.com/en/blog/engineering/how-postgres-actually-gets-built",
-      "date": "2026-12-29T20:16:18.000Z",
-      "readTime": 2,
-      "tags": [
-        "HN",
-        "технологии"
-      ],
-      "curated": false
-    },
-    {
-      "id": "auto-d29b4b0c71c8",
-      "title": "‘Emily in Paris’ Ratings: Final Season Dominates Netflix Top 10 in Christmas Week Debut",
-      "excerpt": "The sixth and final season of “Emily in Paris” made a strong debut in the Netflix Top 10. Season 6 of the popular show scored the number one position in the English language TV chart for the week of Dec. 21 with 12.7…",
-      "lede": "The sixth and final season of “Emily in Paris” made a strong debut in the Netflix Top 10. Season 6 of the popular show scored the number one position in the English language TV chart for the week of Dec. 21 with 12.7 million views. Netflix defines a view as total hours viewed divided by […]",
-      "points": [],
-      "category": "cinema",
-      "source": "Variety",
-      "sourceUrl": "https://variety.com",
-      "url": "https://variety.com/2026/tv/news/emily-in-paris-ratings-final-season-netflix-top-10-1236985597",
-      "date": "2026-12-29T20:15:10.000Z",
-      "readTime": 3,
-      "tags": [
-        "Variety",
-        "кино"
-      ],
-      "curated": false
-    },
-    {
-      "id": "auto-ed1854ceff03",
-      "title": "5.4M Solar Panels",
-      "excerpt": "Article URL: https://tech.marksblogg.com/american-solar-farms-v3.html Comments URL: https://news.ycombinator.com/item?id=51109261 Points: 62 # Comments: 22",
-      "lede": "Article URL: https://tech.marksblogg.com/american-solar-farms-v3.html Comments URL: https://news.ycombinator.com/item?id=51109261 Points: 62 # Comments: 22",
-      "points": [],
-      "category": "tech",
-      "source": "Hacker News",
-      "sourceUrl": "https://news.ycombinator.com",
-      "url": "https://tech.marksblogg.com/american-solar-farms-v3.html",
-      "date": "2026-12-29T20:13:52.000Z",
-      "readTime": 2,
-      "tags": [
-        "HN",
-        "технологии"
-      ],
-      "curated": false
-    },
-    {
-      "id": "auto-5479b8384998",
-      "title": "Обновления Tatarnetes, Kyvernetria, Mansplainetes и Misogynetes: скачки деплойментов и письма на глиняных табличках",
-      "excerpt": "У меня на гитхабе есть несколько проектов, которые начались с шутки в чате про Kubernetes. В одном из них кластер говорит по-татарски и трижды в день уходит пить чай, в другом control plane живёт в Google-таблице, в…",
-      "lede": "У меня на гитхабе есть несколько проектов, которые начались с шутки в чате про Kubernetes. В одном из них кластер говорит по-татарски и трижды в день уходит пить чай, в другом control plane живёт в Google-таблице, в третьем kubectl снисходительно объясняет вам команду, которую вы сами только что набрали. К Новому году почти у всех этих…",
-      "points": [],
-      "category": "music",
-      "source": "Habr",
-      "sourceUrl": "https://habr.com",
-      "url": "https://habr.com/ru/articles/1126832",
-      "date": "2026-12-29T20:10:52.000Z",
-      "readTime": 3,
-      "tags": [
-        "Habr",
-        "музыка"
       ],
       "curated": false
     },
@@ -472,24 +562,6 @@
       "curated": false
     },
     {
-      "id": "auto-98c6067b0e3b",
-      "title": "Mazzy Star Founding Member Suki Ewers Dies at 66",
-      "excerpt": "Suki Ewers, one of the founding members of Mazzy Star, the “dream-pop” group best known for the song “Fade Into You,” died Sunday at 66. The death was announced on the band’s Facebook account Monday, with no cause of…",
-      "lede": "Suki Ewers, one of the founding members of Mazzy Star, the “dream-pop” group best known for the song “Fade Into You,” died Sunday at 66. The death was announced on the band’s Facebook account Monday, with no cause of death given. “We have lost a true artist,” the statement said of Ewers, who played keyboards, […]",
-      "points": [],
-      "category": "music",
-      "source": "Variety",
-      "sourceUrl": "https://variety.com",
-      "url": "https://variety.com/2026/music/obituaries-people-news/suki-ewers-dead-mazzy-star-1236985554",
-      "date": "2026-12-29T19:02:16.000Z",
-      "readTime": 3,
-      "tags": [
-        "Variety",
-        "музыка"
-      ],
-      "curated": false
-    },
-    {
       "id": "auto-a2d87999ecd7",
       "title": "Sony updates PlayStation privacy policy allowing it to 'develop and train AI' on users' data with no way to opt out",
       "excerpt": "I am altering the deal, pray I don't alter it any further.",
@@ -508,20 +580,20 @@
       "curated": false
     },
     {
-      "id": "auto-cc151b1b99aa",
-      "title": "Francesca Eastwood Shares a Final Photo She Took of Dad Clint Eastwood Before His Death: ‘We Never Said Goodbye, Just See You Later’",
-      "excerpt": "Francesca Eastwood, the daughter of Clint Eastwood and Frances Fischer, took to Instagram in the aftermath of her father’s death to share one of the final photos she took of the Hollywood icon. Clint Eastwood died at 96…",
-      "lede": "Francesca Eastwood, the daughter of Clint Eastwood and Frances Fischer, took to Instagram in the aftermath of her father’s death to share one of the final photos she took of the Hollywood icon. Clint Eastwood died at 96 years old of natural causes on Dec. 22. “This is the last photo I took on a […]",
+      "id": "auto-165fcdf8659f",
+      "title": "Sony начала обучать ИИ на персональных данных пользователей PlayStation — уведомления им разослали только спустя три месяца",
+      "excerpt": "Как пользователи могут отозвать согласия, компания не уточнила. <img src=\"https://leonardo.osnova.io/f97d8e48-5bf7-531d-b11c-6760b6e0b523/-/resize/1300/\" width=\"1280\" height=\"900\" alt />",
+      "lede": "Как пользователи могут отозвать согласия, компания не уточнила. <img src=\"https://leonardo.osnova.io/f97d8e48-5bf7-531d-b11c-6760b6e0b523/-/resize/1300/\" width=\"1280\" height=\"900\" alt />",
       "points": [],
-      "category": "cinema",
-      "source": "Variety",
-      "sourceUrl": "https://variety.com",
-      "url": "https://variety.com/2026/film/news/clint-eastwood-final-photo-daughter-francesca-death-1236985546",
-      "date": "2026-12-29T18:20:46.000Z",
-      "readTime": 3,
+      "category": "gaming",
+      "source": "DTF",
+      "sourceUrl": "https://dtf.ru",
+      "url": "https://dtf.ru/gameindustry/5505025-sony-obuchayet-ii-na-dannykh-polzovateley-playstation?from=rss",
+      "date": "2026-12-29T18:31:17.000Z",
+      "readTime": 2,
       "tags": [
-        "Variety",
-        "кино"
+        "DTF",
+        "игры"
       ],
       "curated": false
     },
@@ -540,24 +612,6 @@
       "tags": [
         "Pitchfork",
         "музыка"
-      ],
-      "curated": false
-    },
-    {
-      "id": "auto-821bf60cf9d9",
-      "title": "Writers Lab Seeks to Rethink Jewish Representation on Screen",
-      "excerpt": "In 2021, writer, director, producer and Jewish advocate Allison Josephs founded the Jewish Institute for Television and Cinema Hollywood Bureau to help bring more authentic, nuanced Jewish representation to the screen…",
-      "lede": "In 2021, writer, director, producer and Jewish advocate Allison Josephs founded the Jewish Institute for Television and Cinema Hollywood Bureau to help bring more authentic, nuanced Jewish representation to the screen while pushing back on antisemitic tropes and cartoonish depictions. This year, the organization launched the Jewish Roots…",
-      "points": [],
-      "category": "cinema",
-      "source": "Variety",
-      "sourceUrl": "https://variety.com",
-      "url": "https://variety.com/2026/film/news/writers-lab-jewish-representation-on-screen-1236985242",
-      "date": "2026-12-29T18:05:00.000Z",
-      "readTime": 3,
-      "tags": [
-        "Variety",
-        "кино"
       ],
       "curated": false
     },
@@ -796,24 +850,6 @@
       "curated": false
     },
     {
-      "id": "auto-5588c2ed2720",
-      "title": "Льюис Тан заявил, что у «Мортал Комбат 3» уже готов сценарий — новости о фильме могут появиться в начале 2027 года",
-      "excerpt": "По словам актёра, в триквеле дебютирует много персонажей. <img src=\"https://leonardo.osnova.io/a6159569-756d-5dd5-9fd5-7fc6eef1ab26/-/resize/1300/\" width=\"1280\" height=\"900\" alt />",
-      "lede": "По словам актёра, в триквеле дебютирует много персонажей. <img src=\"https://leonardo.osnova.io/a6159569-756d-5dd5-9fd5-7fc6eef1ab26/-/resize/1300/\" width=\"1280\" height=\"900\" alt />",
-      "points": [],
-      "category": "cinema",
-      "source": "DTF",
-      "sourceUrl": "https://dtf.ru",
-      "url": "https://dtf.ru/cinema/5504513-lyuis-tan-mortal-kombat-3-scenariy?from=rss",
-      "date": "2026-12-29T14:47:51.000Z",
-      "readTime": 2,
-      "tags": [
-        "DTF",
-        "кино"
-      ],
-      "curated": false
-    },
-    {
       "id": "auto-37dbd5c15072",
       "title": "[$] In-place memory conversion for confidential VMs",
       "excerpt": "<p>Confidential computing&mdash;the use of hardware to keep virtual-machine (VM) memory private from the host&mdash;was a popular topic at <a href=\"https://kvm-forum.qemu.org/\">KVM Forum</a> 2026, accounting for about a…",
@@ -828,24 +864,6 @@
       "tags": [
         "LWN",
         "ядро"
-      ],
-      "curated": false
-    },
-    {
-      "id": "auto-8b5f144d6c88",
-      "title": "Кейли Спейни рассказала, что перед съёмками фильма по Elden Ring режиссёр собирал актёров на ужин и играл в их компании",
-      "excerpt": "Уже давно известно, что Алекс Гарленд — большой фанат экшен-RPG. <img src=\"https://leonardo.osnova.io/33633404-2c2b-52e7-89d0-71c8477f9df1/-/resize/1300/\" width=\"1280\" height=\"900\" alt />",
-      "lede": "Уже давно известно, что Алекс Гарленд — большой фанат экшен-RPG. <img src=\"https://leonardo.osnova.io/33633404-2c2b-52e7-89d0-71c8477f9df1/-/resize/1300/\" width=\"1280\" height=\"900\" alt />",
-      "points": [],
-      "category": "gaming",
-      "source": "DTF",
-      "sourceUrl": "https://dtf.ru",
-      "url": "https://dtf.ru/games/5504484-keyli-speini-o-syomkakh-filma-po-elden-ring?from=rss",
-      "date": "2026-12-29T14:20:07.000Z",
-      "readTime": 2,
-      "tags": [
-        "DTF",
-        "игры"
       ],
       "curated": false
     },
@@ -1102,42 +1120,6 @@
       "curated": false
     },
     {
-      "id": "auto-bace44618fc8",
-      "title": "The fifth RPS Christmas Cracker 2026",
-      "excerpt": "In this strange twilight. 'twixt Yuletide and the next star voyage, the RPS treehouse hurriedly conspires. Quills scratch and parchments spill as its panicked denizens roll up their explosive-laced gambits: Christmas…",
-      "lede": "In this strange twilight. 'twixt Yuletide and the next star voyage, the RPS treehouse hurriedly conspires. Quills scratch and parchments spill as its panicked denizens roll up their explosive-laced gambits: Christmas Crackers. This year's last, desperate chance to be funny. Time to enjoy your lovely joke! Read more",
-      "points": [],
-      "category": "gaming",
-      "source": "Rock Paper Shotgun",
-      "sourceUrl": "https://www.rockpapershotgun.com",
-      "url": "https://www.rockpapershotgun.com/the-fifth-rps-christmas-cracker-2026",
-      "date": "2026-12-29T10:00:00.000Z",
-      "readTime": 3,
-      "tags": [
-        "RPS",
-        "игры"
-      ],
-      "curated": false
-    },
-    {
-      "id": "auto-1d03a7ec9f5b",
-      "title": "USB4STREAM Improvements For Linux 7.5, LLM Bots Dig Into The \"Gadget Driver Mess\"",
-      "excerpt": "Along with the unusual staging pull request for Linux 7.5 given its uncertainty moving forward, Greg Kroah-Hartman also today submitted all of the USB/Thunderbolt updates for this next version of the Linux kernel...",
-      "lede": "Along with the unusual staging pull request for Linux 7.5 given its uncertainty moving forward, Greg Kroah-Hartman also today submitted all of the USB/Thunderbolt updates for this next version of the Linux kernel...",
-      "points": [],
-      "category": "kernel",
-      "source": "Phoronix",
-      "sourceUrl": "https://www.phoronix.com",
-      "url": "https://www.phoronix.com/news/Linux-7.5-USB",
-      "date": "2026-12-29T01:47:58.000Z",
-      "readTime": 3,
-      "tags": [
-        "Phoronix",
-        "ядро"
-      ],
-      "curated": false
-    },
-    {
       "id": "auto-038818db1cad",
       "title": "Linux music widget CoverGloobus recreated as a GNOME extension",
       "excerpt": "If you were using Ubuntu in the early 2010s you might remember CoverGloobus, a themeable widget that put album art, player controls and track info on the desktop. Well, now it’s back – kinda. Platter revives it as a…",
@@ -1152,6 +1134,24 @@
       "tags": [
         "OMG! Ubuntu",
         "музыка"
+      ],
+      "curated": false
+    },
+    {
+      "id": "auto-05d2a3ad1cc1",
+      "title": "A pause for man-pages maintenance",
+      "excerpt": "Alejandro Colomar, the maintainer of the Linux man pages (among other things), has <a href=\"https://lwn.net/ml/all/ay2sbs7hA4yy04_x@devuan\">let it be known</a> that support for this work has dried up. <p> <blockquote…",
+      "lede": "Alejandro Colomar, the maintainer of the Linux man pages (among other things), has <a href=\"https://lwn.net/ml/all/ay2sbs7hA4yy04_x@devuan\">let it be known</a> that support for this work has dried up. <p> <blockquote class=\"bq\"> I'm sorry, but I cannot sustain this work economically any more, and will temporarily and indefinitely stop…",
+      "points": [],
+      "category": "kernel",
+      "source": "LWN.net",
+      "sourceUrl": "https://lwn.net",
+      "url": "https://lwn.net/Articles/1116771",
+      "date": "2026-12-28T20:09:02.000Z",
+      "readTime": 3,
+      "tags": [
+        "LWN",
+        "ядро"
       ],
       "curated": false
     },
