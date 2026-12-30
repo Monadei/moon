@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-30T17:10:16.441Z",
+  "updatedAt": "2026-12-30T23:48:53.887Z",
   "generatedBy": "rss",
   "sources": [
     "Phoronix",
@@ -22,6 +22,600 @@
   ],
   "items": [
     {
+      "id": "auto-51a85aca3197",
+      "title": "‘Wallace & Gromit’ Creator Nick Park Knighted in U.K.’s New Year Honors List",
+      "excerpt": "Oscar-winning animator Nick Park — best known as the creator of beloved stop-motion duo Wallace & Gromit — has been knighted in King Charles’ 2027 New Year Honors list. Park, who was awarded a CBE in 1997, was one of…",
+      "lede": "Oscar-winning animator Nick Park — best known as the creator of beloved stop-motion duo Wallace & Gromit — has been knighted in King Charles’ 2027 New Year Honors list. Park, who was awarded a CBE in 1997, was one of 1,171 people recognized in the list — and among several from the entertainment industry. The filmmaker said the […]",
+      "points": [],
+      "category": "cinema",
+      "source": "Variety",
+      "sourceUrl": "https://variety.com",
+      "url": "https://variety.com/2026/film/global/nick-park-knighted-in-uk-new-year-honors-list-1236986581",
+      "date": "2026-12-30T23:42:12.000Z",
+      "readTime": 3,
+      "tags": [
+        "Variety",
+        "кино"
+      ],
+      "curated": false
+    },
+    {
+      "id": "auto-4507e9d42148",
+      "title": "Variety’s 10 Directors to Watch for 2027: Curry Barker, Stephanie Ahn, Sophy Romvari, Kane Parsons Among Honorees",
+      "excerpt": "Hollywood is a cyclical town. Genres, formats and distribution engines rage into fashion and disappear just as quickly. But, in 2026, the pendulum swung fiercely in favor of directors. Thanks to a trend of rabid…",
+      "lede": "Hollywood is a cyclical town. Genres, formats and distribution engines rage into fashion and disappear just as quickly. But, in 2026, the pendulum swung fiercely in favor of directors. Thanks to a trend of rabid moviegoing in younger demographics, the film director has once again become a star. Names like Nolan, Villeneuve, Coogler and…",
+      "points": [],
+      "category": "cinema",
+      "source": "Variety",
+      "sourceUrl": "https://variety.com",
+      "url": "https://variety.com/2026/film/news/variety-10-directors-to-watch-curry-barker-sophy-romvari-27-1236986550",
+      "date": "2026-12-30T23:37:30.000Z",
+      "readTime": 3,
+      "tags": [
+        "Variety",
+        "кино"
+      ],
+      "curated": false
+    },
+    {
+      "id": "auto-203e8cca85d7",
+      "title": "Law Roach Hasn’t Charged Zendaya in 10 Years, Thinks Studios Should Pay Him Because He Can ‘Convert Red Carpet Dress Into Ticket Sales’",
+      "excerpt": "Celebrity stylist Law Roach is opening up about his long-running relationship with Zendaya. During an interview on Complex’s “360 With Jillian,” Roach said that he gets paid $350 for each of her looks, but he hasn’t…",
+      "lede": "Celebrity stylist Law Roach is opening up about his long-running relationship with Zendaya. During an interview on Complex’s “360 With Jillian,” Roach said that he gets paid $350 for each of her looks, but he hasn’t invoiced the Emmy winner in about a decade. They first worked together in 2011. “I’ve never raised that rate, […]",
+      "points": [],
+      "category": "gaming",
+      "source": "Variety",
+      "sourceUrl": "https://variety.com",
+      "url": "https://variety.com/2026/film/fashion/law-roach-zendaya-studios-should-pay-red-carpet-ticket-sales-1236986559",
+      "date": "2026-12-30T23:35:51.000Z",
+      "readTime": 3,
+      "tags": [
+        "Variety",
+        "игры"
+      ],
+      "curated": false
+    },
+    {
+      "id": "auto-340d4981ccba",
+      "title": "WoW: Forever Uber-style taxi mod caught giving advantages to real money supporters",
+      "excerpt": "The mod recreates gig work in Azeroth.",
+      "lede": "The mod recreates gig work in Azeroth.",
+      "points": [],
+      "category": "gaming",
+      "source": "PC Gamer",
+      "sourceUrl": "https://www.pcgamer.com",
+      "url": "https://www.pcgamer.com/games/world-of-warcraft/wow-forever-uber-style-taxi-mod-caught-giving-advantages-to-real-money-supporters",
+      "date": "2026-12-30T23:15:21.000Z",
+      "readTime": 2,
+      "tags": [
+        "PC Gamer",
+        "игры"
+      ],
+      "curated": false
+    },
+    {
+      "id": "auto-d674c6ddb831",
+      "title": "How to Install Anubis on SteamOS",
+      "excerpt": "Article URL: https://xeiaso.net/blog/2026/anubis-steam-deck/ Comments URL: https://news.ycombinator.com/item?id=51125868 Points: 22 # Comments: 8",
+      "lede": "Article URL: https://xeiaso.net/blog/2026/anubis-steam-deck/ Comments URL: https://news.ycombinator.com/item?id=51125868 Points: 22 # Comments: 8",
+      "points": [],
+      "category": "gaming",
+      "source": "Hacker News",
+      "sourceUrl": "https://news.ycombinator.com",
+      "url": "https://xeiaso.net/blog/2026/anubis-steam-deck",
+      "date": "2026-12-30T23:00:52.000Z",
+      "readTime": 2,
+      "tags": [
+        "HN",
+        "игры"
+      ],
+      "curated": false
+    },
+    {
+      "id": "auto-96841d53f4b5",
+      "title": "The EPA won’t pull the plug on its online archive just yet",
+      "excerpt": "After initially setting a December 31st deadline to shutter its searchable web archive , the Environmental Protection Agency (EPA) now says it's going to keep the repository of tens of thousands of historical records…",
+      "lede": "After initially setting a December 31st deadline to shutter its searchable web archive , the Environmental Protection Agency (EPA) now says it's going to keep the repository of tens of thousands of historical records alive for now. Dozens of health and environmental groups opposed plans to retire the archive, which scientists and…",
+      "points": [],
+      "category": "tech",
+      "source": "The Verge",
+      "sourceUrl": "https://www.theverge.com",
+      "url": "https://www.theverge.com/policy/1063798/epa-web-archive-delay",
+      "date": "2026-12-30T22:59:07.000Z",
+      "readTime": 3,
+      "tags": [
+        "The Verge",
+        "технологии"
+      ],
+      "curated": false
+    },
+    {
+      "id": "auto-4b5698cbcecc",
+      "title": "A Forge for Fossil Repositories",
+      "excerpt": "Article URL: https://zeitforge.app/r/dmestas/quarry Comments URL: https://news.ycombinator.com/item?id=51125759 Points: 6 # Comments: 0",
+      "lede": "Article URL: https://zeitforge.app/r/dmestas/quarry Comments URL: https://news.ycombinator.com/item?id=51125759 Points: 6 # Comments: 0",
+      "points": [],
+      "category": "tech",
+      "source": "Hacker News",
+      "sourceUrl": "https://news.ycombinator.com",
+      "url": "https://zeitforge.app/r/dmestas/quarry",
+      "date": "2026-12-30T22:50:20.000Z",
+      "readTime": 2,
+      "tags": [
+        "HN",
+        "технологии"
+      ],
+      "curated": false
+    },
+    {
+      "id": "auto-b3d738b4e099",
+      "title": "NIST – Cryptographic Algorithm Transitions",
+      "excerpt": "Article URL: https://csrc.nist.gov/projects/crypto-transitions Comments URL: https://news.ycombinator.com/item?id=51125724 Points: 118 # Comments: 26",
+      "lede": "Article URL: https://csrc.nist.gov/projects/crypto-transitions Comments URL: https://news.ycombinator.com/item?id=51125724 Points: 118 # Comments: 26",
+      "points": [],
+      "category": "tech",
+      "source": "Hacker News",
+      "sourceUrl": "https://news.ycombinator.com",
+      "url": "https://csrc.nist.gov/projects/crypto-transitions",
+      "date": "2026-12-30T22:47:32.000Z",
+      "readTime": 2,
+      "tags": [
+        "HN",
+        "технологии"
+      ],
+      "curated": false
+    },
+    {
+      "id": "auto-fb2df5a7efb7",
+      "title": "Netflix’s Bills-Broncos Christmas Day Game Scores Record 36 Million U.S. Viewers",
+      "excerpt": "The Netflix broadcast of the Buffalo Bills’ victory over the Denver Broncos on Christmas Day is officially the most-watched NFL game ever on streaming. According to Netflix, the Bills’ 24-20 comeback victory averaged 36…",
+      "lede": "The Netflix broadcast of the Buffalo Bills’ victory over the Denver Broncos on Christmas Day is officially the most-watched NFL game ever on streaming. According to Netflix, the Bills’ 24-20 comeback victory averaged 36 million US viewers, rising to 40 million viewers when factoring in worldwide streaming. That surpasses the record set…",
+      "points": [],
+      "category": "gaming",
+      "source": "Variety",
+      "sourceUrl": "https://variety.com",
+      "url": "https://variety.com/2026/tv/news/bills-broncos-christmas-game-netflix-viewership-record-1236986544",
+      "date": "2026-12-30T22:40:00.000Z",
+      "readTime": 3,
+      "tags": [
+        "Variety",
+        "игры"
+      ],
+      "curated": false
+    },
+    {
+      "id": "auto-23389019f2c5",
+      "title": "SlopBench: Model judges prefer revised essays 69-100%, human raters only 8%",
+      "excerpt": "Article URL: https://arxiv.org/abs/2612.40127 Comments URL: https://news.ycombinator.com/item?id=51125566 Points: 44 # Comments: 10",
+      "lede": "Article URL: https://arxiv.org/abs/2612.40127 Comments URL: https://news.ycombinator.com/item?id=51125566 Points: 44 # Comments: 10",
+      "points": [],
+      "category": "tech",
+      "source": "Hacker News",
+      "sourceUrl": "https://news.ycombinator.com",
+      "url": "https://arxiv.org/abs/2612.40127",
+      "date": "2026-12-30T22:34:47.000Z",
+      "readTime": 2,
+      "tags": [
+        "HN",
+        "технологии"
+      ],
+      "curated": false
+    },
+    {
+      "id": "auto-ecf1f51a0653",
+      "title": "Как Silero научила Supertonic 3 говорить по-русски",
+      "excerpt": "Привет, Хабр! Сегодня хочу рассказать о развитии нашего приложения SayFable. Мы уже опубликовали сборку 24 (бета в TestFlight), а в текущей статье хочу описать, что в приложении нового и почему вам это может быть…",
+      "lede": "Привет, Хабр! Сегодня хочу рассказать о развитии нашего приложения SayFable. Мы уже опубликовали сборку 24 (бета в TestFlight), а в текущей статье хочу описать, что в приложении нового и почему вам это может быть интересно. Читать далее",
+      "points": [],
+      "category": "tech",
+      "source": "Habr",
+      "sourceUrl": "https://habr.com",
+      "url": "https://habr.com/ru/articles/1127224",
+      "date": "2026-12-30T22:31:10.000Z",
+      "readTime": 3,
+      "tags": [
+        "Habr",
+        "технологии"
+      ],
+      "curated": false
+    },
+    {
+      "id": "auto-dc141feb4c09",
+      "title": "Variety’s 121 Most Powerful Executives in Entertainment",
+      "excerpt": "What a difference 12 months makes. Here, as 2026 draws to a close, we present our best case for the 121 most powerful executives in the business of entertainment. We launched this ranked roster last year as part of our…",
+      "lede": "What a difference 12 months makes. Here, as 2026 draws to a close, we present our best case for the 121 most powerful executives in the business of entertainment. We launched this ranked roster last year as part of our celebration of Variety’s 120th anniversary. We publish a great many industry-centric lists every year at […]",
+      "points": [],
+      "category": "cinema",
+      "source": "Variety",
+      "sourceUrl": "https://variety.com",
+      "url": "https://variety.com/lists/most-powerful-executives-entertainment-variety-121",
+      "date": "2026-12-30T22:25:54.000Z",
+      "readTime": 3,
+      "tags": [
+        "Variety",
+        "кино"
+      ],
+      "curated": false
+    },
+    {
+      "id": "auto-28cf78d8474b",
+      "title": "USG Follow-Up Joint Statement on Post Quantum Cryptography",
+      "excerpt": "Article URL: https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4687735/usg-follow-up-joint-statement-on-post-quantum-cryptography/ Comments URL:…",
+      "lede": "Article URL: https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4687735/usg-follow-up-joint-statement-on-post-quantum-cryptography/ Comments URL: https://news.ycombinator.com/item?id=51125217 Points: 100 # Comments: 28",
+      "points": [],
+      "category": "distro",
+      "source": "Hacker News",
+      "sourceUrl": "https://news.ycombinator.com",
+      "url": "https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4687735/usg-follow-up-joint-statement-on-post-quantum-cryptography",
+      "date": "2026-12-30T22:10:02.000Z",
+      "readTime": 2,
+      "tags": [
+        "HN",
+        "дистрибутивы"
+      ],
+      "curated": false
+    },
+    {
+      "id": "auto-b1d5a0958d9b",
+      "title": "Best Movies of 2026 Now Streaming: ‘Spider-Man: Brand New Day,’ ‘The Drama,’ ‘Obsession,’ ‘Project Hail Mary’ and More",
+      "excerpt": "With only a few days left before the start of a new year, now is the perfect time to catch up on the best, biggest and buzziest movies of 2026. Fortunately for movie fans, dozens of films that fit into one or more of…",
+      "lede": "With only a few days left before the start of a new year, now is the perfect time to catch up on the best, biggest and buzziest movies of 2026. Fortunately for movie fans, dozens of films that fit into one or more of those categories are now available to stream on the likes of […]",
+      "points": [],
+      "category": "cinema",
+      "source": "Variety",
+      "sourceUrl": "https://variety.com",
+      "url": "https://variety.com/lists/best-movies-of-2026-streaming",
+      "date": "2026-12-30T22:10:00.000Z",
+      "readTime": 3,
+      "tags": [
+        "Variety",
+        "кино"
+      ],
+      "curated": false
+    },
+    {
+      "id": "auto-babbf24b7bcf",
+      "title": "BBB(3, 3) > 10 ↑↑↑ 3",
+      "excerpt": "Article URL: https://nickdrozd.github.io/2026/12/08/beeping-busy-beaver-record.html Comments URL: https://news.ycombinator.com/item?id=51125212 Points: 57 # Comments: 9",
+      "lede": "Article URL: https://nickdrozd.github.io/2026/12/08/beeping-busy-beaver-record.html Comments URL: https://news.ycombinator.com/item?id=51125212 Points: 57 # Comments: 9",
+      "points": [],
+      "category": "tech",
+      "source": "Hacker News",
+      "sourceUrl": "https://news.ycombinator.com",
+      "url": "https://nickdrozd.github.io/2026/12/08/beeping-busy-beaver-record.html",
+      "date": "2026-12-30T22:09:49.000Z",
+      "readTime": 2,
+      "tags": [
+        "HN",
+        "технологии"
+      ],
+      "curated": false
+    },
+    {
+      "id": "auto-2735c4f2d80e",
+      "title": "James Cameron Beats Lawsuit Claiming ‘Avatar’ Ripped Off Actor’s Likeness to Create Neytiri",
+      "excerpt": "James Cameron prevailed over a federal claim from Indigenous actress Q’orianka Kilcher, who alleged last summer that the three-time Oscar winner illegally used her likeness for the character of Neytiri in his sprawling…",
+      "lede": "James Cameron prevailed over a federal claim from Indigenous actress Q’orianka Kilcher, who alleged last summer that the three-time Oscar winner illegally used her likeness for the character of Neytiri in his sprawling “Avatar” franchise. U.S. District Judge Wesley Hsu dismissed Kilcher’s claim of false endorsement under the Lanham Act…",
+      "points": [],
+      "category": "cinema",
+      "source": "Variety",
+      "sourceUrl": "https://variety.com",
+      "url": "https://variety.com/2026/film/news/james-cameron-beats-lawsuit-avatar-likeness-neytiri-1236986527",
+      "date": "2026-12-30T22:05:15.000Z",
+      "readTime": 3,
+      "tags": [
+        "Variety",
+        "кино"
+      ],
+      "curated": false
+    },
+    {
+      "id": "auto-04b9351eb2ce",
+      "title": "Юбилейный новогодний Хабрачат 2027",
+      "excerpt": "Уважаемые граждане Мира! Дорогие друзья! Вот и настало 31 декабря и мы, по привычной традиции, перезапускаем наш хабрачат . Да, многое поменялось и люди стали чаще общаться с роботами ( а может и этот текст написал ИИ?…",
+      "lede": "Уважаемые граждане Мира! Дорогие друзья! Вот и настало 31 декабря и мы, по привычной традиции, перезапускаем наш хабрачат . Да, многое поменялось и люди стали чаще общаться с роботами ( а может и этот текст написал ИИ? Да не, бред какой-то ). Но мы считаем, что живое общение - главное в нашей жизни и в этом году его особенно не хватает.…",
+      "points": [],
+      "category": "tech",
+      "source": "Habr",
+      "sourceUrl": "https://habr.com",
+      "url": "https://habr.com/ru/articles/1127158",
+      "date": "2026-12-30T22:03:36.000Z",
+      "readTime": 3,
+      "tags": [
+        "Habr",
+        "технологии"
+      ],
+      "curated": false
+    },
+    {
+      "id": "auto-7cf1e042a0e8",
+      "title": "Cryptography's Main-Character-Syndrome Problem",
+      "excerpt": "Article URL: https://www.metzdowd.com/pipermail/cryptography/2026-December/039869.html Comments URL: https://news.ycombinator.com/item?id=51125003 Points: 90 # Comments: 19",
+      "lede": "Article URL: https://www.metzdowd.com/pipermail/cryptography/2026-December/039869.html Comments URL: https://news.ycombinator.com/item?id=51125003 Points: 90 # Comments: 19",
+      "points": [],
+      "category": "tech",
+      "source": "Hacker News",
+      "sourceUrl": "https://news.ycombinator.com",
+      "url": "https://www.metzdowd.com/pipermail/cryptography/2026-December/039869.html",
+      "date": "2026-12-30T21:55:29.000Z",
+      "readTime": 2,
+      "tags": [
+        "HN",
+        "технологии"
+      ],
+      "curated": false
+    },
+    {
+      "id": "auto-4d4332b506f3",
+      "title": "Как я сходил в бангкокскую IKEA и принёс оттуда UX‑разбор",
+      "excerpt": "Я зашёл в IKEA на Сукхумвите поесть и выбрать кресло для компьютера. По дороге набралось четыре места, где покупатель застревает: оплата в ресторане, регистрация IKEA Family, касса самообслуживания и выставка кресел.…",
+      "lede": "Я зашёл в IKEA на Сукхумвите поесть и выбрать кресло для компьютера. По дороге набралось четыре места, где покупатель застревает: оплата в ресторане, регистрация IKEA Family, касса самообслуживания и выставка кресел. Ниже разбираю каждое и показываю, что бы я изменил, включая варианты, которые отбросил Читать далее",
+      "points": [],
+      "category": "tech",
+      "source": "Habr",
+      "sourceUrl": "https://habr.com",
+      "url": "https://habr.com/ru/articles/1127220",
+      "date": "2026-12-30T21:47:38.000Z",
+      "readTime": 3,
+      "tags": [
+        "Habr",
+        "технологии"
+      ],
+      "curated": false
+    },
+    {
+      "id": "auto-7bf41c6861fe",
+      "title": "Watch Tinashe Make Popstar in New Mini-Documentary",
+      "excerpt": "“The longer you’re in the game, the more the pressure builds to compete with what you’ve done, to beat your old shit, to do something new”",
+      "lede": "“The longer you’re in the game, the more the pressure builds to compete with what you’ve done, to beat your old shit, to do something new”",
+      "points": [],
+      "category": "gaming",
+      "source": "Pitchfork",
+      "sourceUrl": "https://pitchfork.com",
+      "url": "https://pitchfork.com/story/watch-tinashe-make-popstar-in-new-mini-documentary",
+      "date": "2026-12-30T21:27:25.000Z",
+      "readTime": 3,
+      "tags": [
+        "Pitchfork",
+        "игры"
+      ],
+      "curated": false
+    },
+    {
+      "id": "auto-de7fdf30a091",
+      "title": "EndeavourOS Triton Released With KDE Plasma Wayland Live Session, COSMIC Option",
+      "excerpt": "Before closing out the year, EndeavourOS is out with its new \"Triton\" release that brings a variety of improvements to this Arch Linux based distribution...",
+      "lede": "Before closing out the year, EndeavourOS is out with its new \"Triton\" release that brings a variety of improvements to this Arch Linux based distribution...",
+      "points": [],
+      "category": "desktop",
+      "source": "Phoronix",
+      "sourceUrl": "https://www.phoronix.com",
+      "url": "https://www.phoronix.com/news/EndeavourOS-Triton",
+      "date": "2026-12-30T21:08:16.000Z",
+      "readTime": 3,
+      "tags": [
+        "Phoronix",
+        "рабочий стол"
+      ],
+      "curated": false
+    },
+    {
+      "id": "auto-d17ea2dd9090",
+      "title": "Календарная сезонность доходности BTC и ETH",
+      "excerpt": "Исследуем, зависит ли движение цены криптовалют от дня недели, часа входа и срока экспирации, и что это может дать для исследования стратегии продажи опционов. Читать далее",
+      "lede": "Исследуем, зависит ли движение цены криптовалют от дня недели, часа входа и срока экспирации, и что это может дать для исследования стратегии продажи опционов. Читать далее",
+      "points": [],
+      "category": "tech",
+      "source": "Habr",
+      "sourceUrl": "https://habr.com",
+      "url": "https://habr.com/ru/articles/1127216",
+      "date": "2026-12-30T20:50:57.000Z",
+      "readTime": 3,
+      "tags": [
+        "Habr",
+        "технологии"
+      ],
+      "curated": false
+    },
+    {
+      "id": "auto-c8f65113102e",
+      "title": "Я разобрал стримы xQc про вайбкодинг глазами маркетолога. Как компании подхватили хайп и получили миллионные охваты",
+      "excerpt": "Есть у меня подозрение, что если бы Феликсу Ленгьелу удалось на словах объяснить нейросети, как должен кувыркаться рыцарь, я бы сейчас про него не писал. Феликса вы, возможно, знаете как xQc. Раньше он профессионально…",
+      "lede": "Есть у меня подозрение, что если бы Феликсу Ленгьелу удалось на словах объяснить нейросети, как должен кувыркаться рыцарь, я бы сейчас про него не писал. Феликса вы, возможно, знаете как xQc. Раньше он профессионально играл в Overwatch, сейчас стримит всё подряд. Вот он выбирает лучшее аниме каждого года, вот смотрит, как глава Nvidia…",
+      "points": [],
+      "category": "gaming",
+      "source": "Habr",
+      "sourceUrl": "https://habr.com",
+      "url": "https://habr.com/ru/articles/1127214",
+      "date": "2026-12-30T20:43:55.000Z",
+      "readTime": 3,
+      "tags": [
+        "Habr",
+        "игры"
+      ],
+      "curated": false
+    },
+    {
+      "id": "auto-33df2e6572b2",
+      "title": "LinuxConsole 2026 Is Out with Flatpak Support, Opkg Manager, and MATE 1.29",
+      "excerpt": "LinuxConsole 2026 independent distribution is now available for download powered by Linux kernel 6.18 LTS and featuring the latest MATE 1.29 desktop environment by default. The post LinuxConsole 2026 Is Out with Flatpak…",
+      "lede": "LinuxConsole 2026 independent distribution is now available for download powered by Linux kernel 6.18 LTS and featuring the latest MATE 1.29 desktop environment by default. The post LinuxConsole 2026 Is Out with Flatpak Support, Opkg Manager, and MATE 1.29 appeared first on 9to5Linux - do not reproduce this article without permission.…",
+      "points": [],
+      "category": "kernel",
+      "source": "9to5Linux",
+      "sourceUrl": "https://9to5linux.com",
+      "url": "https://9to5linux.com/linuxconsole-2026-is-out-with-flatpak-support-opkg-manager-and-mate-1-29",
+      "date": "2026-12-30T20:16:27.000Z",
+      "readTime": 3,
+      "tags": [
+        "9to5Linux",
+        "ядро"
+      ],
+      "curated": false
+    },
+    {
+      "id": "auto-3b88497dc4d3",
+      "title": "Stamp, a new GTK4 e-mail client, sees its first official release",
+      "excerpt": "The metaphorical Linux doormat was piled high with e-mail clients in 2026, from AI-assisted Geary clones like Hylki and Postcard to the terminal-based Tidemail and an ever-improving Thunderbird. And just before…",
+      "lede": "The metaphorical Linux doormat was piled high with e-mail clients in 2026, from AI-assisted Geary clones like Hylki and Postcard to the terminal-based Tidemail and an ever-improving Thunderbird. And just before Christmas another one slipped through the letterbox: Stamp. Stamp is a desktop mail client for GNOME that’s been in development…",
+      "points": [],
+      "category": "desktop",
+      "source": "OMG! Ubuntu",
+      "sourceUrl": "https://www.omgubuntu.co.uk",
+      "url": "https://www.omgubuntu.co.uk/2026/12/stamp-mail-client-linux-flathub",
+      "date": "2026-12-30T20:11:06.000Z",
+      "readTime": 3,
+      "tags": [
+        "OMG! Ubuntu",
+        "рабочий стол"
+      ],
+      "curated": false
+    },
+    {
+      "id": "auto-30188864a767",
+      "title": "[Перевод] Паттерны проектирования API, о которых вам никто не расскажет",
+      "excerpt": "На самом деле, никто не учит вас по‑настоящему важным паттернам проектирования API — версионированию, идемпотентности, пагинации, контрактам ошибок. Именно в этих секретах заключается разница между теми API, что…",
+      "lede": "На самом деле, никто не учит вас по‑настоящему важным паттернам проектирования API — версионированию, идемпотентности, пагинации, контрактам ошибок. Именно в этих секретах заключается разница между теми API, что спокойно масштабируются, и теми, что падают в три часа утра. Позвольте обрисую. Уже поздно, бэкендер пушит небольшое изменение…",
+      "points": [],
+      "category": "tech",
+      "source": "Habr",
+      "sourceUrl": "https://habr.com",
+      "url": "https://habr.com/ru/articles/1127206",
+      "date": "2026-12-30T19:48:55.000Z",
+      "readTime": 3,
+      "tags": [
+        "Habr",
+        "технологии"
+      ],
+      "curated": false
+    },
+    {
+      "id": "auto-f9e599bb8e86",
+      "title": "40 сломанных сканер‑колец за год: как, решая проблему учёта, я создал ТСД за 3000 ₽",
+      "excerpt": "Я работал на большом РЦ и видел, как склад теряет около 400 тысяч рублей в год — и не из-за краж, а потому что сканер-кольца невозможно было отследить: маленькие, круглосуточно в работе, ходят по рукам. Батарея садится…",
+      "lede": "Я работал на большом РЦ и видел, как склад теряет около 400 тысяч рублей в год — и не из-за краж, а потому что сканер-кольца невозможно было отследить: маленькие, круглосуточно в работе, ходят по рукам. Батарея садится — сотрудник меняет кольцо, и кто держал его до него, уже не спросишь. Мне нужен был учёт не ради галочки, а чтобы понять…",
+      "points": [],
+      "category": "tech",
+      "source": "Habr",
+      "sourceUrl": "https://habr.com",
+      "url": "https://habr.com/ru/articles/1127204",
+      "date": "2026-12-30T19:22:38.000Z",
+      "readTime": 3,
+      "tags": [
+        "Habr",
+        "технологии"
+      ],
+      "curated": false
+    },
+    {
+      "id": "auto-c81f8f89ffa8",
+      "title": "СМИ: Джонни Депп ведёт переговоры о возвращении к роли Джека Воробья в следующих «Пиратах Карибского моря»",
+      "excerpt": "Персонаж станет второстепенным, а на передний план выйдет героиня Марго Робби. <img src=\"https://leonardo.osnova.io/1030cd95-6ad5-5c71-9de0-9ae42c137076/-/resize/1300/\" width=\"1280\" height=\"720\" alt />",
+      "lede": "Персонаж станет второстепенным, а на передний план выйдет героиня Марго Робби. <img src=\"https://leonardo.osnova.io/1030cd95-6ad5-5c71-9de0-9ae42c137076/-/resize/1300/\" width=\"1280\" height=\"720\" alt />",
+      "points": [],
+      "category": "cinema",
+      "source": "DTF",
+      "sourceUrl": "https://dtf.ru",
+      "url": "https://dtf.ru/cinema/5507026-dzhonni-depp-vozvrashchenie-dzheka-vorobya?from=rss",
+      "date": "2026-12-30T18:50:16.000Z",
+      "readTime": 2,
+      "tags": [
+        "DTF",
+        "кино"
+      ],
+      "curated": false
+    },
+    {
+      "id": "auto-44202b2c567b",
+      "title": "Open-Source Nouveau + NVK Around 60% The Performance Of NVIDIA's Driver For 2026",
+      "excerpt": "As part of my year-end benchmarking rituals tend to be a fresh look at open-source Nouveau graphics driver stack compared to the official NVIDIA Linux driver stack. Here is the 2026 edition at how the latest Nouveau and…",
+      "lede": "As part of my year-end benchmarking rituals tend to be a fresh look at open-source Nouveau graphics driver stack compared to the official NVIDIA Linux driver stack. Here is the 2026 edition at how the latest Nouveau and Mesa NVK driver performance is looking relative to the NVIDIA R620 driver both on RTX 50 Blackwell and RTX 40 Ada…",
+      "points": [],
+      "category": "hardware",
+      "source": "Phoronix",
+      "sourceUrl": "https://www.phoronix.com",
+      "url": "https://www.phoronix.com/review/nvidia-nouveau-eoy2026",
+      "date": "2026-12-30T18:45:55.000Z",
+      "readTime": 3,
+      "tags": [
+        "Phoronix",
+        "железо"
+      ],
+      "curated": false
+    },
+    {
+      "id": "auto-164853be5ad4",
+      "title": "EndeavourOS Triton Rolls Out with Linux 7.3 LTS, KDE Plasma 6.8, and More",
+      "excerpt": "EndeavourOS Triton distribution is now available for download with Linux kernel 7.3 LTS, KDE Plasma 6.8, and other changes. Here’s what’s new! The post EndeavourOS Triton Rolls Out with Linux 7.3 LTS, KDE Plasma 6.8,…",
+      "lede": "EndeavourOS Triton distribution is now available for download with Linux kernel 7.3 LTS, KDE Plasma 6.8, and other changes. Here’s what’s new! The post EndeavourOS Triton Rolls Out with Linux 7.3 LTS, KDE Plasma 6.8, and More appeared first on 9to5Linux - do not reproduce this article without permission. This RSS feed is intended for…",
+      "points": [],
+      "category": "kernel",
+      "source": "9to5Linux",
+      "sourceUrl": "https://9to5linux.com",
+      "url": "https://9to5linux.com/endeavouros-triton-rolls-out-with-linux-7-3-lts-kde-plasma-6-8-and-more",
+      "date": "2026-12-30T18:43:23.000Z",
+      "readTime": 3,
+      "tags": [
+        "9to5Linux",
+        "ядро"
+      ],
+      "curated": false
+    },
+    {
+      "id": "auto-bc25b8d46514",
+      "title": "Trump signs ban on prediction market gambling involving war and death",
+      "excerpt": "On Tuesday night, the White House announced that the president has signed new legislation widening the bans on what contracts Commodity Futures Trading Commission (CFTC)-registered prediction markets like Kalshi and…",
+      "lede": "On Tuesday night, the White House announced that the president has signed new legislation widening the bans on what contracts Commodity Futures Trading Commission (CFTC)-registered prediction markets like Kalshi and Polymarket can offer. The CFTC had the power to block wagers on activities determined to be against the public interest,…",
+      "points": [],
+      "category": "tech",
+      "source": "The Verge",
+      "sourceUrl": "https://www.theverge.com",
+      "url": "https://www.theverge.com/news/1063637/death-bets-prediction-market-law",
+      "date": "2026-12-30T18:25:25.000Z",
+      "readTime": 3,
+      "tags": [
+        "The Verge",
+        "технологии"
+      ],
+      "curated": false
+    },
+    {
+      "id": "auto-42b7df18adf8",
+      "title": "Мировые сборы «Дюны 3» превысили 400 миллионов долларов — быстрее сиквела за аналогичный период",
+      "excerpt": "Но вот по оценкам зрителей третья часть уступает второй. <img src=\"https://leonardo.osnova.io/8c73f744-5789-54c8-86b3-a1c2a32a2265/-/resize/1300/\" width=\"1280\" height=\"900\" alt />",
+      "lede": "Но вот по оценкам зрителей третья часть уступает второй. <img src=\"https://leonardo.osnova.io/8c73f744-5789-54c8-86b3-a1c2a32a2265/-/resize/1300/\" width=\"1280\" height=\"900\" alt />",
+      "points": [],
+      "category": "cinema",
+      "source": "DTF",
+      "sourceUrl": "https://dtf.ru",
+      "url": "https://dtf.ru/cinema/5507002-duna-3-sbory-mirovye?from=rss",
+      "date": "2026-12-30T18:03:46.000Z",
+      "readTime": 2,
+      "tags": [
+        "DTF",
+        "кино"
+      ],
+      "curated": false
+    },
+    {
+      "id": "auto-e6786c43bcf3",
+      "title": "Here's the most played SteamVR games of 2026",
+      "excerpt": "With Valve's Best of 2026 page up (but not all of it finalised yet), we can see what was popular for VR gamers on Steam.<p><img src=\"https://www.gamingonlinux.com/uploads/articles/tagline_images/1430750568id30494gol.webp…",
+      "lede": "With Valve's Best of 2026 page up (but not all of it finalised yet), we can see what was popular for VR gamers on Steam.<p><img src=\"https://www.gamingonlinux.com/uploads/articles/tagline_images/1430750568id30494gol.webp\" alt /></p><p>Read the full article on <a…",
+      "points": [],
+      "category": "gaming",
+      "source": "GamingOnLinux",
+      "sourceUrl": "https://www.gamingonlinux.com",
+      "url": "https://www.gamingonlinux.com/2026/12/heres-the-most-played-steamvr-games-of-2026",
+      "date": "2026-12-30T17:31:01.000Z",
+      "readTime": 3,
+      "tags": [
+        "GamingOnLinux",
+        "игры"
+      ],
+      "curated": false
+    },
+    {
       "id": "auto-31f1e43c1b35",
       "title": "Mark's most anticipated PC games for 2027",
       "excerpt": "2026 had video games. 2027 will have video games. Possibly not as many video games which are up my alley as this year did, at least judging by the currently announced releases, but there’ll no doubt be ones which I end…",
@@ -40,96 +634,6 @@
       "curated": false
     },
     {
-      "id": "auto-394f73196b6d",
-      "title": "The 100 Most-Watched Primetime Telecasts of 2026: Football, World Cup, Oscars — Plus So Many ‘Tracker’ and ‘Marshals’ Episodes",
-      "excerpt": "Sorry to sound like a broken record year after year, but once again it’s clear: Football rules primetime. And in 2026, even with big rival events like the Winter Olympics and FIFA World Cup, the NFL grabbed more than…",
-      "lede": "Sorry to sound like a broken record year after year, but once again it’s clear: Football rules primetime. And in 2026, even with big rival events like the Winter Olympics and FIFA World Cup, the NFL grabbed more than half of this year’s 100 most-watched primetime telecasts. That’s 51 games, to be exact, as well […]",
-      "points": [],
-      "category": "gaming",
-      "source": "Variety",
-      "sourceUrl": "https://variety.com",
-      "url": "https://variety.com/2026/tv/news/most-watched-tv-2026-marshals-super-bowl-oscars-world-cup-1236984065",
-      "date": "2026-12-30T17:00:00.000Z",
-      "readTime": 3,
-      "tags": [
-        "Variety",
-        "игры"
-      ],
-      "curated": false
-    },
-    {
-      "id": "auto-1e1adabc3016",
-      "title": "French Box Office Bounces Back in 2026 With 18.9% Rise, Led by ‘Spider-Man: Brand New Day’",
-      "excerpt": "The French box office saw a strong recovery this year with 189.8 million admissions, which represents an 18.9% rise on last year, when the total was 159.6 million. According to CNC, based on data from Rentrak running up…",
-      "lede": "The French box office saw a strong recovery this year with 189.8 million admissions, which represents an 18.9% rise on last year, when the total was 159.6 million. According to CNC, based on data from Rentrak running up to Dec. 28, this year’s admissions are 2.5% higher than 2024, and the best performance since the […]",
-      "points": [],
-      "category": "cinema",
-      "source": "Variety",
-      "sourceUrl": "https://variety.com",
-      "url": "https://variety.com/2026/film/global/french-box-office-2026-1236986030",
-      "date": "2026-12-30T16:54:59.000Z",
-      "readTime": 3,
-      "tags": [
-        "Variety",
-        "кино"
-      ],
-      "curated": false
-    },
-    {
-      "id": "auto-b612e2aaf432",
-      "title": "Ladybird is now available for Windows",
-      "excerpt": "Article URL: https://ladybird.org/posts/windows-alpha/ Comments URL: https://news.ycombinator.com/item?id=51120999 Points: 98 # Comments: 15",
-      "lede": "Article URL: https://ladybird.org/posts/windows-alpha/ Comments URL: https://news.ycombinator.com/item?id=51120999 Points: 98 # Comments: 15",
-      "points": [],
-      "category": "tech",
-      "source": "Hacker News",
-      "sourceUrl": "https://news.ycombinator.com",
-      "url": "https://ladybird.org/posts/windows-alpha",
-      "date": "2026-12-30T16:50:14.000Z",
-      "readTime": 2,
-      "tags": [
-        "HN",
-        "технологии"
-      ],
-      "curated": false
-    },
-    {
-      "id": "auto-adf0abd003ca",
-      "title": "Локальная LLM Qwen4 35B-A3B управляет Blender: тестирую MCP, автоматизацию 3D и безопасность окружения",
-      "excerpt": "Я проверил, сможет ли локальная языковая модель через MCP самостоятельно работать в Blender как технический артист: строить сцены, делать процедурную геометрию, анимацию и риги. В статье я разбираю шесть экспериментов:…",
-      "lede": "Я проверил, сможет ли локальная языковая модель через MCP самостоятельно работать в Blender как технический артист: строить сцены, делать процедурную геометрию, анимацию и риги. В статье я разбираю шесть экспериментов: 1) Моделирование интерьера по изображению и текстовому описанию; 2) Создание 10-секундного аниматика драки Нео и Агента…",
-      "points": [],
-      "category": "tech",
-      "source": "Habr",
-      "sourceUrl": "https://habr.com",
-      "url": "https://habr.com/ru/articles/1126816",
-      "date": "2026-12-30T16:46:22.000Z",
-      "readTime": 3,
-      "tags": [
-        "Habr",
-        "технологии"
-      ],
-      "curated": false
-    },
-    {
-      "id": "auto-fb6702b55d09",
-      "title": "СУЩЕСТВОВАНИЕ УСЛОВНОСТЕЙ, ГДЕ ОНО ПРОИСХОДИТ? НЕБОЛЬШОЙ СЕМАНТИЧЕСКИЙ РАЗБОР ДЛЯ ПРОДВИНУТЫХ",
-      "excerpt": "НЕМНОГО ФИЛОСОФИИ Публикуя на днях текст о том, где существует сознание, никак не предполагал, что само понятие «существование» может быть не понято в рассматриваемом контексте. Поскольку мысли невозможно переложить в…",
-      "lede": "НЕМНОГО ФИЛОСОФИИ Публикуя на днях текст о том, где существует сознание, никак не предполагал, что само понятие «существование» может быть не понято в рассматриваемом контексте. Поскольку мысли невозможно переложить в виде готовых к употреблению впечатлений непосредственно из одной головы в другую, приходится их формулировать словами, и…",
-      "points": [],
-      "category": "tech",
-      "source": "Habr",
-      "sourceUrl": "https://habr.com",
-      "url": "https://habr.com/ru/articles/1127178",
-      "date": "2026-12-30T16:45:10.000Z",
-      "readTime": 3,
-      "tags": [
-        "Habr",
-        "технологии"
-      ],
-      "curated": false
-    },
-    {
       "id": "auto-005370cb7f55",
       "title": "GNU Hurd Begins Seeing AI Contributions, Hurd Now Runs On Three Different Init Systems",
       "excerpt": "While Q4 is drawing to a close tomorrow, the Q3 status report was published today for the GNU Hurd open-source project...",
@@ -144,114 +648,6 @@
       "tags": [
         "Phoronix",
         "ядро"
-      ],
-      "curated": false
-    },
-    {
-      "id": "auto-0b300c489c09",
-      "title": "How LLMs work, an intuitive and visual guide",
-      "excerpt": "Article URL: https://www.jonathanlhuang.com/llms/ Comments URL: https://news.ycombinator.com/item?id=51120884 Points: 18 # Comments: 1",
-      "lede": "Article URL: https://www.jonathanlhuang.com/llms/ Comments URL: https://news.ycombinator.com/item?id=51120884 Points: 18 # Comments: 1",
-      "points": [],
-      "category": "tech",
-      "source": "Hacker News",
-      "sourceUrl": "https://news.ycombinator.com",
-      "url": "https://www.jonathanlhuang.com/llms",
-      "date": "2026-12-30T16:38:29.000Z",
-      "readTime": 2,
-      "tags": [
-        "HN",
-        "технологии"
-      ],
-      "curated": false
-    },
-    {
-      "id": "auto-38f5c8e40042",
-      "title": "Криптомайнер-кампания «85QgKs»: дроппер, этика и две руки (27–30 декабря 2026)",
-      "excerpt": "На днях разобрал серию свежих файлов с Malware Bazaar. Это — классический «чанковый» дроппер майнера. Файл ELF, разрезанный на части, каждая в отдельном TAR, склейка по номеру — осознанный обход сканирования: цельные…",
-      "lede": "На днях разобрал серию свежих файлов с Malware Bazaar. Это — классический «чанковый» дроппер майнера. Файл ELF, разрезанный на части, каждая в отдельном TAR, склейка по номеру — осознанный обход сканирования: цельные файлы в очереди доставки отсутствуют. В каждом куске — несвязанные байты без семантики исполнения. И вот тут для меня, как…",
-      "points": [],
-      "category": "music",
-      "source": "Habr",
-      "sourceUrl": "https://habr.com",
-      "url": "https://habr.com/ru/articles/1127172",
-      "date": "2026-12-30T16:32:48.000Z",
-      "readTime": 3,
-      "tags": [
-        "Habr",
-        "музыка"
-      ],
-      "curated": false
-    },
-    {
-      "id": "auto-ee4741fd766e",
-      "title": "Задача из интервью Deutsche Bank интереснее, чем кажется",
-      "excerpt": "Давеча наткнулся я на занимательную задачу из (предположительно) собеса в некий немецкий банк. Задачка затянула, Остапа понесло, и вот мы здесь! Всё оказалось намного интереснее, даже если изначально и не планировалось…",
-      "lede": "Давеча наткнулся я на занимательную задачу из (предположительно) собеса в некий немецкий банк. Задачка затянула, Остапа понесло, и вот мы здесь! Всё оказалось намного интереснее, даже если изначально и не планировалось таковым самими интервьюерами! И что же там интересного?",
-      "points": [],
-      "category": "tech",
-      "source": "Habr",
-      "sourceUrl": "https://habr.com",
-      "url": "https://habr.com/ru/articles/1127168",
-      "date": "2026-12-30T16:29:14.000Z",
-      "readTime": 3,
-      "tags": [
-        "Habr",
-        "технологии"
-      ],
-      "curated": false
-    },
-    {
-      "id": "auto-a9fe9ccfbaa7",
-      "title": "Obsidian для руководителя стройки: поставки, изменения и приёмка",
-      "excerpt": "Руководитель стройки получает письмо: вентиляционную установку привезут на неделю позже. До звонка подрядчику нужно выяснить, когда начинается монтаж, какие работы зависят от него и кому согласовывать перенос. А перед…",
-      "lede": "Руководитель стройки получает письмо: вентиляционную установку привезут на неделю позже. До звонка подрядчику нужно выяснить, когда начинается монтаж, какие работы зависят от него и кому согласовывать перенос. А перед сдачей объекта придётся вспомнить, что решили по этому письму и какие испытания и акты ещё ждут. Читать далее",
-      "points": [],
-      "category": "tech",
-      "source": "Habr",
-      "sourceUrl": "https://habr.com",
-      "url": "https://habr.com/ru/articles/1127166",
-      "date": "2026-12-30T16:27:20.000Z",
-      "readTime": 3,
-      "tags": [
-        "Habr",
-        "технологии"
-      ],
-      "curated": false
-    },
-    {
-      "id": "auto-dfda97a6991c",
-      "title": "LinFix — Linux-панель настройки и диагностики сетевого доступа",
-      "excerpt": "TL;DR . LinFix — Open Source панель для Linux (GTK3 + CLI), которая сама устанавливает и настраивает «запчасти»: zapret2 / nfqws2, TgWsProxy, DNS, списки доменов и автозапуск. С ней можно смотреть YouTube, пользоваться…",
-      "lede": "TL;DR . LinFix — Open Source панель для Linux (GTK3 + CLI), которая сама устанавливает и настраивает «запчасти»: zapret2 / nfqws2, TgWsProxy, DNS, списки доменов и автозапуск. С ней можно смотреть YouTube, пользоваться Instagram, Discord и RuTracker, а Telegram держать через собственный TgWsProxy — без сторонних VPN и платных…",
-      "points": [],
-      "category": "tech",
-      "source": "Habr",
-      "sourceUrl": "https://habr.com",
-      "url": "https://habr.com/ru/articles/1126358",
-      "date": "2026-12-30T16:26:54.000Z",
-      "readTime": 3,
-      "tags": [
-        "Habr",
-        "технологии"
-      ],
-      "curated": false
-    },
-    {
-      "id": "auto-e9ed084c645c",
-      "title": "Цифровой рубль. Где заканчивается автоматизация платежей и начинается программирование экономики?",
-      "excerpt": "Когда я перечитываю новости о цифровом рубле, вспоминаю старый анекдот про человека, который искал потерянный кошелек не там, где потерял, а под фонарём, потому что там светлее. Так и мы спорим о том, ускорит ли…",
-      "lede": "Когда я перечитываю новости о цифровом рубле, вспоминаю старый анекдот про человека, который искал потерянный кошелек не там, где потерял, а под фонарём, потому что там светлее. Так и мы спорим о том, ускорит ли цифровой рубль платежи, снизит ли комиссии, заменит ли Систему быстрых платежей, а самые-то важные вопросы остаются в темноте.…",
-      "points": [],
-      "category": "music",
-      "source": "Habr",
-      "sourceUrl": "https://habr.com",
-      "url": "https://habr.com/ru/companies/cinimex/articles/1127162",
-      "date": "2026-12-30T16:26:28.000Z",
-      "readTime": 3,
-      "tags": [
-        "Habr",
-        "музыка"
       ],
       "curated": false
     },
@@ -328,24 +724,6 @@
       "curated": false
     },
     {
-      "id": "auto-fa30804d0c1a",
-      "title": "‘La Bola Negra’ Becomes the Second Highest-Grossing Spanish Movie of All Time in Spain",
-      "excerpt": "Sustained by momentum at the Oscars, Golden Globes and Spain’s Goyas, Javier Calvo and Javier Ambrossi’s queer epic “La Bola Negra” has edged past J.A. Bayona’s “The Impossible” to become the second highest grossing…",
-      "lede": "Sustained by momentum at the Oscars, Golden Globes and Spain’s Goyas, Javier Calvo and Javier Ambrossi’s queer epic “La Bola Negra” has edged past J.A. Bayona’s “The Impossible” to become the second highest grossing local film of all time in its native Spain, according to Rentrak Spain. Admissions in Spain for “La Bola Negra,” which […]",
-      "points": [],
-      "category": "cinema",
-      "source": "Variety",
-      "sourceUrl": "https://variety.com",
-      "url": "https://variety.com/2026/film/global/la-bola-negra-second-biggest-spanish-hit-ever-in-spain-1236986018",
-      "date": "2026-12-30T16:11:06.000Z",
-      "readTime": 3,
-      "tags": [
-        "Variety",
-        "кино"
-      ],
-      "curated": false
-    },
-    {
       "id": "auto-e9ed78ee4a73",
       "title": "Thick As Thieves from OtherSide Entertainment goes open source",
       "excerpt": "OtherSide Entertainment have release the source code for Thick As Thieves, a stealth-action heist game made in Unreal Engine.<p><img src=\"https://www.gamingonlinux.com/uploads/articles/tagline_images/192006400id30492gol.…",
@@ -418,42 +796,6 @@
       "curated": false
     },
     {
-      "id": "auto-4e49f3d80f33",
-      "title": "Spain arrests man suspected of AI-powered cyberattack on traffic authority",
-      "excerpt": "Article URL: https://www.reuters.com/technology/spain-arrests-man-suspected-ai-powered-cyberattack-traffic-authority-2026-12-30/ Comments URL: https://news.ycombinator.com/item?id=51120164 Points: 29 # Comments: 14",
-      "lede": "Article URL: https://www.reuters.com/technology/spain-arrests-man-suspected-ai-powered-cyberattack-traffic-authority-2026-12-30/ Comments URL: https://news.ycombinator.com/item?id=51120164 Points: 29 # Comments: 14",
-      "points": [],
-      "category": "tech",
-      "source": "Hacker News",
-      "sourceUrl": "https://news.ycombinator.com",
-      "url": "https://www.reuters.com/technology/spain-arrests-man-suspected-ai-powered-cyberattack-traffic-authority-2026-12-30",
-      "date": "2026-12-30T15:42:51.000Z",
-      "readTime": 2,
-      "tags": [
-        "HN",
-        "технологии"
-      ],
-      "curated": false
-    },
-    {
-      "id": "auto-2f14fc655651",
-      "title": "‘Harry Potter’ Series Is Prioritizing ‘Kindness and Anti-Bullying’ Messages for ‘Obvious Reasons,’ Producer Says Amid J.K. Rowling Controversy",
-      "excerpt": "In a telling new discussion, a producer of the new “Harry Potter” series said the creative team hoped to bring two key values back to the franchise. Andy Greenwald, who is a consulting producer on the first two seasons…",
-      "lede": "In a telling new discussion, a producer of the new “Harry Potter” series said the creative team hoped to bring two key values back to the franchise. Andy Greenwald, who is a consulting producer on the first two seasons of the series and co-wrote an episode, was speaking on the Dec. 28 episode of his […]",
-      "points": [],
-      "category": "distro",
-      "source": "Variety",
-      "sourceUrl": "https://variety.com",
-      "url": "https://variety.com/2026/tv/news/harry-potter-anti-bullying-j-k-rowling-series-1236986002",
-      "date": "2026-12-30T15:41:42.000Z",
-      "readTime": 3,
-      "tags": [
-        "Variety",
-        "дистрибутивы"
-      ],
-      "curated": false
-    },
-    {
       "id": "auto-1a8b72131997",
       "title": "Electronic Arts and Sony both now use user data to help train AI",
       "excerpt": "For those of you who care about how companies are using your data, you may want to know about what Sony and Electronic Arts are up to with AI.<p><img…",
@@ -468,24 +810,6 @@
       "tags": [
         "GamingOnLinux",
         "игры"
-      ],
-      "curated": false
-    },
-    {
-      "id": "auto-81743ca3b36a",
-      "title": "‘Bloodhounds’ Star Rain Under Pressure to Scrap Myanmar New Year’s Eve Concert Over Organizer’s Alleged Military Ties",
-      "excerpt": "K-pop star Rain is facing pressure from a United Nations human rights expert and Myanmar pro-democracy campaigners to pull out of a New Year’s Eve concert in Yangon, the largest city in a country where civil war has…",
-      "lede": "K-pop star Rain is facing pressure from a United Nations human rights expert and Myanmar pro-democracy campaigners to pull out of a New Year’s Eve concert in Yangon, the largest city in a country where civil war has raged since the military seized power in 2021. Kelley Currie, the U.N. special rapporteur on human rights […]",
-      "points": [],
-      "category": "music",
-      "source": "Variety",
-      "sourceUrl": "https://variety.com",
-      "url": "https://variety.com/2026/music/news/bloodhounds-star-rain-under-pressure-scrap-myanmar-concert-1236986016",
-      "date": "2026-12-30T15:33:32.000Z",
-      "readTime": 3,
-      "tags": [
-        "Variety",
-        "музыка"
       ],
       "curated": false
     },
@@ -540,60 +864,6 @@
       "tags": [
         "DTF",
         "игры"
-      ],
-      "curated": false
-    },
-    {
-      "id": "auto-22d883547dd5",
-      "title": "Who Gets the Moon's Radio Spectrum?",
-      "excerpt": "Article URL: https://spectrum.ieee.org/moon-radio-spectrum Comments URL: https://news.ycombinator.com/item?id=51119713 Points: 34 # Comments: 2",
-      "lede": "Article URL: https://spectrum.ieee.org/moon-radio-spectrum Comments URL: https://news.ycombinator.com/item?id=51119713 Points: 34 # Comments: 2",
-      "points": [],
-      "category": "tech",
-      "source": "Hacker News",
-      "sourceUrl": "https://news.ycombinator.com",
-      "url": "https://spectrum.ieee.org/moon-radio-spectrum",
-      "date": "2026-12-30T15:06:49.000Z",
-      "readTime": 2,
-      "tags": [
-        "HN",
-        "технологии"
-      ],
-      "curated": false
-    },
-    {
-      "id": "auto-cf282927294b",
-      "title": "Anthropic is building a program to get right wing medias on board",
-      "excerpt": "Article URL: https://www.reddit.com/r/Anthropic/comments/1yx9zvt/anthropic_is_building_a_program_to_get_rightwing/ Comments URL: https://news.ycombinator.com/item?id=51119693 Points: 34 # Comments: 10",
-      "lede": "Article URL: https://www.reddit.com/r/Anthropic/comments/1yx9zvt/anthropic_is_building_a_program_to_get_rightwing/ Comments URL: https://news.ycombinator.com/item?id=51119693 Points: 34 # Comments: 10",
-      "points": [],
-      "category": "tech",
-      "source": "Hacker News",
-      "sourceUrl": "https://news.ycombinator.com",
-      "url": "https://www.reddit.com/r/Anthropic/comments/1yx9zvt/anthropic_is_building_a_program_to_get_rightwing",
-      "date": "2026-12-30T15:05:26.000Z",
-      "readTime": 2,
-      "tags": [
-        "HN",
-        "технологии"
-      ],
-      "curated": false
-    },
-    {
-      "id": "auto-1675db6ac55a",
-      "title": "Clint Eastwood’s Oldest Daughter, Who Was Adopted at Birth, Shares Photos After His Death: ‘Lucky to Be Loved by a Wonderful Father’",
-      "excerpt": "Clint Eastwood’s oldest child Laurie Murray, who was adopted at birth and later reconnected with her movie star father, has shared photos of the two of them a week after his death at age 96. Murray was born February 11,…",
-      "lede": "Clint Eastwood’s oldest child Laurie Murray, who was adopted at birth and later reconnected with her movie star father, has shared photos of the two of them a week after his death at age 96. Murray was born February 11, 1954, and put up for adoption by her mother without Eastwood’s knowledge after they separated, […]",
-      "points": [],
-      "category": "cinema",
-      "source": "Variety",
-      "sourceUrl": "https://variety.com",
-      "url": "https://variety.com/2026/film/news/clint-eastwood-daughter-adopted-photos-death-1236986007",
-      "date": "2026-12-30T15:00:42.000Z",
-      "readTime": 3,
-      "tags": [
-        "Variety",
-        "кино"
       ],
       "curated": false
     },
@@ -670,42 +940,6 @@
       "curated": false
     },
     {
-      "id": "auto-2deade6f941b",
-      "title": "Snap to Pay up to $500 Million to Settle States’ Claims Regarding Children’s Use of Snapchat, Will Update App to Automatically Blur Out Nude Photos for Teen Users",
-      "excerpt": "Snap, parent company of Snapchat, will pay up to $500 million under an agreement with more than three dozen state attorneys general to settle claims relating to U.S. child and teen use of the social app. It has also…",
-      "lede": "Snap, parent company of Snapchat, will pay up to $500 million under an agreement with more than three dozen state attorneys general to settle claims relating to U.S. child and teen use of the social app. It has also agreed to make certain changes to Snapchat with regard to teenage users. The settlement agreement, which […]",
-      "points": [],
-      "category": "cinema",
-      "source": "Variety",
-      "sourceUrl": "https://variety.com",
-      "url": "https://variety.com/2026/digital/news/snapchat-settlement-500-million-states-claims-child-safety-1236986003",
-      "date": "2026-12-30T14:46:52.000Z",
-      "readTime": 3,
-      "tags": [
-        "Variety",
-        "кино"
-      ],
-      "curated": false
-    },
-    {
-      "id": "auto-7033fcfc9766",
-      "title": "Debunking the cats vs. snakes response time myth",
-      "excerpt": "Article URL: https://reptilis.net/2026/12/29/debunking-the-cats-vs-snakes-response-time-myth/ Comments URL: https://news.ycombinator.com/item?id=51119282 Points: 57 # Comments: 38",
-      "lede": "Article URL: https://reptilis.net/2026/12/29/debunking-the-cats-vs-snakes-response-time-myth/ Comments URL: https://news.ycombinator.com/item?id=51119282 Points: 57 # Comments: 38",
-      "points": [],
-      "category": "tech",
-      "source": "Hacker News",
-      "sourceUrl": "https://news.ycombinator.com",
-      "url": "https://reptilis.net/2026/12/29/debunking-the-cats-vs-snakes-response-time-myth",
-      "date": "2026-12-30T14:28:52.000Z",
-      "readTime": 2,
-      "tags": [
-        "HN",
-        "технологии"
-      ],
-      "curated": false
-    },
-    {
       "id": "auto-cbb9f8e25f6f",
       "title": "Google’s Gemini AI code breach is being investigated by the FBI",
       "excerpt": "The FBI is reportedly investigating the cyberattack against Google that enabled hackers to steal code from two recently released Gemini AI models. Citing \"a person familiar with the matter,\" the Financial Times reports…",
@@ -720,42 +954,6 @@
       "tags": [
         "The Verge",
         "технологии"
-      ],
-      "curated": false
-    },
-    {
-      "id": "auto-4507f02488c9",
-      "title": "'I'd like to speak to a human.' In California, that will soon be a right",
-      "excerpt": "Article URL: https://www.washingtonpost.com/nation/2026/12/30/california-is-giving-customers-right-speak-human/ Comments URL: https://news.ycombinator.com/item?id=51119124 Points: 163 # Comments: 90",
-      "lede": "Article URL: https://www.washingtonpost.com/nation/2026/12/30/california-is-giving-customers-right-speak-human/ Comments URL: https://news.ycombinator.com/item?id=51119124 Points: 163 # Comments: 90",
-      "points": [],
-      "category": "tech",
-      "source": "Hacker News",
-      "sourceUrl": "https://news.ycombinator.com",
-      "url": "https://www.washingtonpost.com/nation/2026/12/30/california-is-giving-customers-right-speak-human",
-      "date": "2026-12-30T14:15:09.000Z",
-      "readTime": 2,
-      "tags": [
-        "HN",
-        "технологии"
-      ],
-      "curated": false
-    },
-    {
-      "id": "auto-fe1eabf3ef12",
-      "title": "PC Gamer Hardware Awards: The best PC case of 2026 is... the Corsair Air 5400",
-      "excerpt": "A classic reborn and better than ever.",
-      "lede": "A classic reborn and better than ever.",
-      "points": [],
-      "category": "gaming",
-      "source": "PC Gamer",
-      "sourceUrl": "https://www.pcgamer.com",
-      "url": "https://www.pcgamer.com/hardware/pc-cases/pc-gamer-hardware-awards-the-best-pc-case-of-2026-is-the-corsair-air-5400",
-      "date": "2026-12-30T14:00:00.000Z",
-      "readTime": 2,
-      "tags": [
-        "PC Gamer",
-        "игры"
       ],
       "curated": false
     },
@@ -832,24 +1030,6 @@
       "curated": false
     },
     {
-      "id": "auto-1dd72f4c8459",
-      "title": "Автор Marbles on Stream отказался прекращать использование ИИ в разработке — даже после обвала рейтинга игры в Steam",
-      "excerpt": "По его словам, технология очень помогает команде из шести человек. <img src=\"https://leonardo.osnova.io/8bcfbc7e-673e-51e1-afda-4151e9a5ca61/-/resize/1300/\" width=\"1280\" height=\"900\" alt />",
-      "lede": "По его словам, технология очень помогает команде из шести человек. <img src=\"https://leonardo.osnova.io/8bcfbc7e-673e-51e1-afda-4151e9a5ca61/-/resize/1300/\" width=\"1280\" height=\"900\" alt />",
-      "points": [],
-      "category": "gaming",
-      "source": "DTF",
-      "sourceUrl": "https://dtf.ru",
-      "url": "https://dtf.ru/games/5506344-razrabotchik-marbles-on-stream-prodolzhaet-ispolzovat-ii?from=rss",
-      "date": "2026-12-30T13:20:08.000Z",
-      "readTime": 2,
-      "tags": [
-        "DTF",
-        "игры"
-      ],
-      "curated": false
-    },
-    {
       "id": "auto-14b2d5809146",
       "title": "Nvidia funded an explosion of AI companies — now it might leave them hanging",
       "excerpt": "Neoclouds, the companies that buy Nvidia chips and rent the compute to companies developing and running AI models, are poised for a tumultuous 2027. The industry was built with a great deal of support from Nvidia. The…",
@@ -864,42 +1044,6 @@
       "tags": [
         "The Verge",
         "железо"
-      ],
-      "curated": false
-    },
-    {
-      "id": "auto-908e6d354e5e",
-      "title": "Лучшие игры 2026 года — карточки для читателей",
-      "excerpt": "Рассказывайте, что запомнилось вам. <img src=\"https://leonardo.osnova.io/857b0d01-b516-5e02-98bb-99c740b1cc25/-/resize/1300/\" width=\"1280\" height=\"900\" alt />",
-      "lede": "Рассказывайте, что запомнилось вам. <img src=\"https://leonardo.osnova.io/857b0d01-b516-5e02-98bb-99c740b1cc25/-/resize/1300/\" width=\"1280\" height=\"900\" alt />",
-      "points": [],
-      "category": "gaming",
-      "source": "DTF",
-      "sourceUrl": "https://dtf.ru",
-      "url": "https://dtf.ru/games/5506334-luchshie-igry-goda-obsuzhdenie-i-top-ot-polzovateley?from=rss",
-      "date": "2026-12-30T12:51:10.000Z",
-      "readTime": 2,
-      "tags": [
-        "DTF",
-        "игры"
-      ],
-      "curated": false
-    },
-    {
-      "id": "auto-8133299cacdb",
-      "title": "PC Gamer Hardware Awards: The best webcam of 2026 is... the Yololiv Yolocam S3",
-      "excerpt": "A webcam you could easily shoot a video on.",
-      "lede": "A webcam you could easily shoot a video on.",
-      "points": [],
-      "category": "gaming",
-      "source": "PC Gamer",
-      "sourceUrl": "https://www.pcgamer.com",
-      "url": "https://www.pcgamer.com/hardware/webcams/pc-gamer-hardware-awards-the-best-webcam-of-2026-is-the-yololiv-yolocam-s3",
-      "date": "2026-12-30T12:00:00.000Z",
-      "readTime": 2,
-      "tags": [
-        "PC Gamer",
-        "игры"
       ],
       "curated": false
     },
@@ -940,24 +1084,6 @@
       "curated": false
     },
     {
-      "id": "auto-8e13699268bd",
-      "title": "Here's the most played games on Steam Deck for all of 2026",
-      "excerpt": "2026 is about to come to an end, so here's a look over what games have been the most popular for gamers on the Steam Deck.<p><img src=\"https://www.gamingonlinux.com/uploads/articles/tagline_images/726907906id30490gol.web…",
-      "lede": "2026 is about to come to an end, so here's a look over what games have been the most popular for gamers on the Steam Deck.<p><img src=\"https://www.gamingonlinux.com/uploads/articles/tagline_images/726907906id30490gol.webp\" alt /></p><p>Read the full article on <a…",
-      "points": [],
-      "category": "gaming",
-      "source": "GamingOnLinux",
-      "sourceUrl": "https://www.gamingonlinux.com",
-      "url": "https://www.gamingonlinux.com/2026/12/heres-the-most-played-games-on-steam-deck-for-2026",
-      "date": "2026-12-30T11:37:36.000Z",
-      "readTime": 3,
-      "tags": [
-        "GamingOnLinux",
-        "игры"
-      ],
-      "curated": false
-    },
-    {
       "id": "auto-92846db961dd",
       "title": "Niri 26.12 Scrollable-Tiling Wayland Compositor Ships Latest Features",
       "excerpt": "Niri 26.12 released on Tuesday as the newest feature release for this scrollable-tiling Wayland compositor with its newest features for capping off 2026...",
@@ -994,78 +1120,6 @@
       "curated": false
     },
     {
-      "id": "auto-86c24deff0a5",
-      "title": "NVIDIA Develops Open-Source VA-API Driver Built Atop Vulkan Video",
-      "excerpt": "As an interesting open-source holiday present from NVIDIA, they developed a Video Acceleration API (VA-API) implementation built atop the Vulkan Video interfaces...",
-      "lede": "As an interesting open-source holiday present from NVIDIA, they developed a Video Acceleration API (VA-API) implementation built atop the Vulkan Video interfaces...",
-      "points": [],
-      "category": "hardware",
-      "source": "Phoronix",
-      "sourceUrl": "https://www.phoronix.com",
-      "url": "https://www.phoronix.com/news/NVIDIA-VA-API-On-Vulkan",
-      "date": "2026-12-30T11:11:44.000Z",
-      "readTime": 2,
-      "tags": [
-        "Phoronix",
-        "железо"
-      ],
-      "curated": false
-    },
-    {
-      "id": "auto-b0383381971f",
-      "title": "Google pulls yet another Pixel AI feature that it hyped at launch",
-      "excerpt": "After making its debut on the Pixel 10 last year, Google is now scrapping the Camera Coach feature that's designed to help you take better photos. In an email sent to Pixel users, Google says Camera Coach will be…",
-      "lede": "After making its debut on the Pixel 10 last year, Google is now scrapping the Camera Coach feature that's designed to help you take better photos. In an email sent to Pixel users, Google says Camera Coach will be automatically removed from the Camera app on Pixel 10 and Pixel 11 devices on January 31st, […]",
-      "points": [],
-      "category": "tech",
-      "source": "The Verge",
-      "sourceUrl": "https://www.theverge.com",
-      "url": "https://www.theverge.com/tech/1063485/google-pixel-ai-removes-camera-coach-feature",
-      "date": "2026-12-30T11:00:48.000Z",
-      "readTime": 3,
-      "tags": [
-        "The Verge",
-        "технологии"
-      ],
-      "curated": false
-    },
-    {
-      "id": "auto-67bfe19af261",
-      "title": "Stonegate is an immersive, first-person sword-and-sorcery RPG in the spirit of the early 2000s classics",
-      "excerpt": "Missing chickens, rising undead and some good old-fashioned dungeon crawling. Stonegate looks like a lovely throwback to early 2000s RPGs.<p><img…",
-      "lede": "Missing chickens, rising undead and some good old-fashioned dungeon crawling. Stonegate looks like a lovely throwback to early 2000s RPGs.<p><img src=\"https://www.gamingonlinux.com/uploads/articles/tagline_images/718689310id30489gol.webp\" alt /></p><p>Read the full article on <a…",
-      "points": [],
-      "category": "gaming",
-      "source": "GamingOnLinux",
-      "sourceUrl": "https://www.gamingonlinux.com",
-      "url": "https://www.gamingonlinux.com/2026/12/stonegate-is-an-immersive-first-person-sword-and-sorcery-rpg-in-the-spirit-of-the-early-2000s-classics",
-      "date": "2026-12-30T11:00:12.000Z",
-      "readTime": 3,
-      "tags": [
-        "GamingOnLinux",
-        "игры"
-      ],
-      "curated": false
-    },
-    {
-      "id": "auto-8963001c9035",
-      "title": "Ceph Seeing As Much As 5x Read Bandwidth Improvement In Linux 7.5",
-      "excerpt": "Ceph is seeing some nice improvements in the performance department to round out 2026 with code now merged for Linux 7.5...",
-      "lede": "Ceph is seeing some nice improvements in the performance department to round out 2026 with code now merged for Linux 7.5...",
-      "points": [],
-      "category": "music",
-      "source": "Phoronix",
-      "sourceUrl": "https://www.phoronix.com",
-      "url": "https://www.phoronix.com/news/Linux-7.5-Ceph",
-      "date": "2026-12-30T10:57:32.000Z",
-      "readTime": 2,
-      "tags": [
-        "Phoronix",
-        "музыка"
-      ],
-      "curated": false
-    },
-    {
       "id": "auto-0ade3342b33d",
       "title": "«Дюна 3» всё же выйдет в китайский прокат — несмотря на скандал из-за слов художницы по костюмам",
       "excerpt": "Ранее в стране отменили премьеру с участием Дени Вильнёва. <img src=\"https://leonardo.osnova.io/30fd842b-d533-5d06-93e4-cdbddcf3148d/-/resize/1300/\" width=\"1280\" height=\"900\" alt />",
@@ -1098,60 +1152,6 @@
       "tags": [
         "9to5Linux",
         "дистрибутивы"
-      ],
-      "curated": false
-    },
-    {
-      "id": "auto-5138f338ef81",
-      "title": "Trump’s strikes on Cuba put key energy shipping routes at risk",
-      "excerpt": "The Trump administration's attacks on Cuban military facilities this week suddenly thrust the security of major oil and gas shipping lanes into question. The US is the world's biggest exporter of liquefied natural gas…",
-      "lede": "The Trump administration's attacks on Cuban military facilities this week suddenly thrust the security of major oil and gas shipping lanes into question. The US is the world's biggest exporter of liquefied natural gas (LNG) used for electricity and heating, and nearly all of it leaves from the Gulf Coast and passes near Cuba. The […]",
-      "points": [],
-      "category": "security",
-      "source": "The Verge",
-      "sourceUrl": "https://www.theverge.com",
-      "url": "https://www.theverge.com/news/1063453/cuba-us-strikes-energy-gas-shipping-costs",
-      "date": "2026-12-29T23:24:45.000Z",
-      "readTime": 3,
-      "tags": [
-        "The Verge",
-        "безопасность"
-      ],
-      "curated": false
-    },
-    {
-      "id": "auto-9e6dec5c8cfb",
-      "title": "Mazzy Star’s Suki Ewers Dies at 66",
-      "excerpt": "The multi-instrumentalist’s death leaves Hope Sandoval as the dream-pop greats’ last surviving member",
-      "lede": "The multi-instrumentalist’s death leaves Hope Sandoval as the dream-pop greats’ last surviving member",
-      "points": [],
-      "category": "music",
-      "source": "Pitchfork",
-      "sourceUrl": "https://pitchfork.com",
-      "url": "https://pitchfork.com/story/mazzy-stars-suki-ewers-dies-at-66",
-      "date": "2026-12-29T20:09:29.000Z",
-      "readTime": 2,
-      "tags": [
-        "Pitchfork",
-        "музыка"
-      ],
-      "curated": false
-    },
-    {
-      "id": "auto-60f65f5b09b2",
-      "title": "Watch SZA and Travis Scott Drag Race Through a New “Low” Video",
-      "excerpt": "The SOS track has a new visual to close out 2026",
-      "lede": "The SOS track has a new visual to close out 2026",
-      "points": [],
-      "category": "music",
-      "source": "Pitchfork",
-      "sourceUrl": "https://pitchfork.com",
-      "url": "https://pitchfork.com/story/watch-sza-drag-race-through-a-new-low-video",
-      "date": "2026-12-29T18:08:57.000Z",
-      "readTime": 2,
-      "tags": [
-        "Pitchfork",
-        "музыка"
       ],
       "curated": false
     },
