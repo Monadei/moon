@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-30T23:48:53.887Z",
+  "updatedAt": "2026-12-31T06:55:00.598Z",
   "generatedBy": "rss",
   "sources": [
     "Phoronix",
@@ -21,6 +21,384 @@
     "Variety"
   ],
   "items": [
+    {
+      "id": "auto-8c87052cd9c7",
+      "title": "Бесплатная синхронизации 1С и Wordpress: как устроен плагин на PHP, XMLReader и Action Scheduler",
+      "excerpt": ". Магазину на WooCommerce от 1С часто нужны всего два числа: сколько товара осталось и сколько он стоит. За этими числами стоят протокол обмена, XML на десятки мегабайт, склады, размеры, цвета и фоновая очередь. Я…",
+      "lede": ". Магазину на WooCommerce от 1С часто нужны всего два числа: сколько товара осталось и сколько он стоит. За этими числами стоят протокол обмена, XML на десятки мегабайт, склады, размеры, цвета и фоновая очередь. Я написал для этой задачи открытый плагин и расскажу, из каких технологий он собран и как шла разработка. Статья пригодится…",
+      "points": [],
+      "category": "tech",
+      "source": "Habr",
+      "sourceUrl": "https://habr.com",
+      "url": "https://habr.com/ru/articles/1127242",
+      "date": "2026-12-31T06:21:56.000Z",
+      "readTime": 3,
+      "tags": [
+        "Habr",
+        "технологии"
+      ],
+      "curated": false
+    },
+    {
+      "id": "auto-4a9ee96a83cc",
+      "title": "Speech-to-Speech: как я НЕ создал ИИ-Деда Мороза",
+      "excerpt": "В последнее время в ленте TikTok мне попадались ролики с голосовыми ИИ-агентами, которые в реальном времени общаются с людьми по телефону как настоящие люди. Например, парень просил ИИ притвориться его машиной на…",
+      "lede": "В последнее время в ленте TikTok мне попадались ролики с голосовыми ИИ-агентами, которые в реальном времени общаются с людьми по телефону как настоящие люди. Например, парень просил ИИ притвориться его машиной на свидании с девушкой, потому что собственной у него не было, а в других роликах агент торговался на рынке, спорил с продавцом…",
+      "points": [],
+      "category": "hardware",
+      "source": "Habr",
+      "sourceUrl": "https://habr.com",
+      "url": "https://habr.com/ru/companies/timeweb/articles/1117590",
+      "date": "2026-12-31T06:06:24.000Z",
+      "readTime": 3,
+      "tags": [
+        "Habr",
+        "железо"
+      ],
+      "curated": false
+    },
+    {
+      "id": "auto-a2693a048e43",
+      "title": "04. Переносим GEAR на OpenZeppelin и подписываем разрешение",
+      "excerpt": "В первых трёх главах мы сами написали код для балансов GEAR, переводов, разрешений, выпуска и ограничения эмиссии. Теперь большую часть этой работы возьмёт на себя OpenZeppelin Contracts. Сохраним предел в 10 миллионов…",
+      "lede": "В первых трёх главах мы сами написали код для балансов GEAR, переводов, разрешений, выпуска и ограничения эмиссии. Теперь большую часть этой работы возьмёт на себя OpenZeppelin Contracts. Сохраним предел в 10 миллионов GEAR и право владельца контракта на выпуск токенов. Добавим permit : механизм выдачи разрешения на расходование токенов…",
+      "points": [],
+      "category": "tech",
+      "source": "Habr",
+      "sourceUrl": "https://habr.com",
+      "url": "https://habr.com/ru/articles/1117310",
+      "date": "2026-12-31T06:00:23.000Z",
+      "readTime": 3,
+      "tags": [
+        "Habr",
+        "технологии"
+      ],
+      "curated": false
+    },
+    {
+      "id": "auto-68973fd72d45",
+      "title": "Русские — инженеры",
+      "excerpt": "В 1938 году Советский Союз отправил в заключение Сергея Королёва. Человека, которому предстояло стать одним из главных архитекторов космической эры человечества. Государство, мечтавшее о технологическом могуществе,…",
+      "lede": "В 1938 году Советский Союз отправил в заключение Сергея Королёва. Человека, которому предстояло стать одним из главных архитекторов космической эры человечества. Государство, мечтавшее о технологическом могуществе, уничтожало и калечило собственных инженеров. В 1945 году Советский Союз представлял собой страну с разрушенными городами,…",
+      "points": [],
+      "category": "tech",
+      "source": "Habr",
+      "sourceUrl": "https://habr.com",
+      "url": "https://habr.com/ru/articles/1127240",
+      "date": "2026-12-31T05:59:44.000Z",
+      "readTime": 3,
+      "tags": [
+        "Habr",
+        "технологии"
+      ],
+      "curated": false
+    },
+    {
+      "id": "auto-489bf7d77d5f",
+      "title": "Anthropic Claude Desktop Privacy Class Action Complaint",
+      "excerpt": "Article URL: https://www.hallattorneys.com/dockets/anthropic Comments URL: https://news.ycombinator.com/item?id=51129158 Points: 141 # Comments: 27",
+      "lede": "Article URL: https://www.hallattorneys.com/dockets/anthropic Comments URL: https://news.ycombinator.com/item?id=51129158 Points: 141 # Comments: 27",
+      "points": [],
+      "category": "tech",
+      "source": "Hacker News",
+      "sourceUrl": "https://news.ycombinator.com",
+      "url": "https://www.hallattorneys.com/dockets/anthropic",
+      "date": "2026-12-31T05:56:02.000Z",
+      "readTime": 2,
+      "tags": [
+        "HN",
+        "технологии"
+      ],
+      "curated": false
+    },
+    {
+      "id": "auto-e5d847339dee",
+      "title": "Netflix Launches Chinese Sci-Fi Drama ‘We Live in Nanjing’ Day-and-Date With Youku Premiere",
+      "excerpt": "Netflix has launched Chinese sci-fi drama “We Live in Nanjing” worldwide on the same day as its premiere in China on Youku, the Alibaba-owned streaming platform. All three of the show’s platforms – Netflix, Youku and…",
+      "lede": "Netflix has launched Chinese sci-fi drama “We Live in Nanjing” worldwide on the same day as its premiere in China on Youku, the Alibaba-owned streaming platform. All three of the show’s platforms – Netflix, Youku and Viki – began carrying the 12-part series on Dec. 31. Ma Jiaqi plays Bai Yang, a Nanjing high schooler […]",
+      "points": [],
+      "category": "cinema",
+      "source": "Variety",
+      "sourceUrl": "https://variety.com",
+      "url": "https://variety.com/2026/tv/news/netflix-chinese-sci-fi-drama-we-live-in-nanjing-youku-1236985991",
+      "date": "2026-12-31T05:00:00.000Z",
+      "readTime": 3,
+      "tags": [
+        "Variety",
+        "кино"
+      ],
+      "curated": false
+    },
+    {
+      "id": "auto-a96486581954",
+      "title": "Обновление системы потокового видеовещания OBS Studio 33.1",
+      "excerpt": "В конце декабря 2026 года состоялся релиз открытой системы потокового видеовещания, композитинга и записи видео OBS Studio 33.1 . Исходный код проекта написан на языках программирования C и C++ и опубликован на GitHub…",
+      "lede": "В конце декабря 2026 года состоялся релиз открытой системы потокового видеовещания, композитинга и записи видео OBS Studio 33.1 . Исходный код проекта написан на языках программирования C и C++ и опубликован на GitHub под лицензией GPLv2. Сборки решения доступны для Linux (flatpak), Windows и macOS. Читать далее",
+      "points": [],
+      "category": "tech",
+      "source": "Habr",
+      "sourceUrl": "https://habr.com",
+      "url": "https://habr.com/ru/articles/1127002",
+      "date": "2026-12-31T04:50:10.000Z",
+      "readTime": 3,
+      "tags": [
+        "Habr",
+        "технологии"
+      ],
+      "curated": false
+    },
+    {
+      "id": "auto-c9994b9250a6",
+      "title": "Request Your Claude Data",
+      "excerpt": "Article URL: https://declauding.org/ Comments URL: https://news.ycombinator.com/item?id=51128612 Points: 208 # Comments: 22",
+      "lede": "Article URL: https://declauding.org/ Comments URL: https://news.ycombinator.com/item?id=51128612 Points: 208 # Comments: 22",
+      "points": [],
+      "category": "tech",
+      "source": "Hacker News",
+      "sourceUrl": "https://news.ycombinator.com",
+      "url": "https://declauding.org",
+      "date": "2026-12-31T04:22:03.000Z",
+      "readTime": 2,
+      "tags": [
+        "HN",
+        "технологии"
+      ],
+      "curated": false
+    },
+    {
+      "id": "auto-fd300681f36a",
+      "title": "We live in a poorly written sci-fi movie",
+      "excerpt": "Article URL: https://galshaya.com/sci-fi Comments URL: https://news.ycombinator.com/item?id=51128534 Points: 93 # Comments: 36",
+      "lede": "Article URL: https://galshaya.com/sci-fi Comments URL: https://news.ycombinator.com/item?id=51128534 Points: 93 # Comments: 36",
+      "points": [],
+      "category": "cinema",
+      "source": "Hacker News",
+      "sourceUrl": "https://news.ycombinator.com",
+      "url": "https://galshaya.com/sci-fi",
+      "date": "2026-12-31T04:10:11.000Z",
+      "readTime": 2,
+      "tags": [
+        "HN",
+        "кино"
+      ],
+      "curated": false
+    },
+    {
+      "id": "auto-d6e52826e9d4",
+      "title": "Margaret Cho Says She Turned Down a $1 Million Offer From a ‘Very Famous’ Producer to ‘Have Sex With Them’",
+      "excerpt": "Comedian Margaret Cho says she once received a $1 million offer from a producer — but it wasn’t part of a typical business deal. “One time, a very famous producer guy offered me $1 million to have sex with them,” said…",
+      "lede": "Comedian Margaret Cho says she once received a $1 million offer from a producer — but it wasn’t part of a typical business deal. “One time, a very famous producer guy offered me $1 million to have sex with them,” said Cho during Season 2 of Netflix’s “The Later Daters.” “And I said no.” Cho […]",
+      "points": [],
+      "category": "cinema",
+      "source": "Variety",
+      "sourceUrl": "https://variety.com",
+      "url": "https://variety.com/2026/film/news/margaret-cho-turned-down-1-million-from-producer-for-sex-1236986738",
+      "date": "2026-12-31T04:06:03.000Z",
+      "readTime": 3,
+      "tags": [
+        "Variety",
+        "кино"
+      ],
+      "curated": false
+    },
+    {
+      "id": "auto-dd3ce3a8a56a",
+      "title": "'This is a call to arms,' says Game UI Database creator after AI-generated copycat website crops up",
+      "excerpt": "A beloved game development resource is in conflict with a vibecoded \"alternative\" made for AI users.",
+      "lede": "A beloved game development resource is in conflict with a vibecoded \"alternative\" made for AI users.",
+      "points": [],
+      "category": "gaming",
+      "source": "PC Gamer",
+      "sourceUrl": "https://www.pcgamer.com",
+      "url": "https://www.pcgamer.com/software/ai/this-is-a-call-to-arms-says-game-ui-database-creator-after-ai-generated-copycat-website-crops-up",
+      "date": "2026-12-31T03:06:04.000Z",
+      "readTime": 2,
+      "tags": [
+        "PC Gamer",
+        "игры"
+      ],
+      "curated": false
+    },
+    {
+      "id": "auto-6b308c80eac3",
+      "title": "Процессор ЭВМ ЕС-1022. Общие сведения, элементная база, структура",
+      "excerpt": "ЕС-1022 была самой массовой ЭВМ Единой Системы, выпускавшейся с середины 1970-х годов. Хотя она была довольно медленной — это, всё-таки, модель начального уровня, — по соотношению «цена/производительность», если под…",
+      "lede": "ЕС-1022 была самой массовой ЭВМ Единой Системы, выпускавшейся с середины 1970-х годов. Хотя она была довольно медленной — это, всё-таки, модель начального уровня, — по соотношению «цена/производительность», если под ценой понимать число логических элементов (или, если угодно, транзисторов), она была одной из лучших, если не лучшей…",
+      "points": [],
+      "category": "music",
+      "source": "Habr",
+      "sourceUrl": "https://habr.com",
+      "url": "https://habr.com/ru/articles/1127236",
+      "date": "2026-12-31T02:59:18.000Z",
+      "readTime": 3,
+      "tags": [
+        "Habr",
+        "музыка"
+      ],
+      "curated": false
+    },
+    {
+      "id": "auto-7c1a9b098e2a",
+      "title": "Разметка ударений без учителя. Определение стихотворного размера на корпусе поэзии",
+      "excerpt": "Стихотворный текст за счёт своей особой организации хранит в себе ритмическую информацию. Недавно мне удалось обнаружить несколько зацепок, позволивших разглядеть силлабо-тонику в сыром неразмеченном тексте. В этой…",
+      "lede": "Стихотворный текст за счёт своей особой организации хранит в себе ритмическую информацию. Недавно мне удалось обнаружить несколько зацепок, позволивших разглядеть силлабо-тонику в сыром неразмеченном тексте. В этой статье я продемонстрирую, как удалось верно расставить ударения более чем в 125 тысячах русских словоформ, не опираясь при…",
+      "points": [],
+      "category": "tech",
+      "source": "Habr",
+      "sourceUrl": "https://habr.com",
+      "url": "https://habr.com/ru/articles/1122552",
+      "date": "2026-12-31T02:45:42.000Z",
+      "readTime": 3,
+      "tags": [
+        "Habr",
+        "технологии"
+      ],
+      "curated": false
+    },
+    {
+      "id": "auto-f5d9d365d69d",
+      "title": "GNU Hurd Achieves Booting In UEFI - Early Support Too For Booting From An NVMe SSD",
+      "excerpt": "While it was only earlier today that the GNU Hurd Q3-2026 status report was published, hours later the Q4-2026 status report was publishes ahead of New Year's Eve. The major milestone this quarter is GNU Hurd finally…",
+      "lede": "While it was only earlier today that the GNU Hurd Q3-2026 status report was published, hours later the Q4-2026 status report was publishes ahead of New Year's Eve. The major milestone this quarter is GNU Hurd finally booting on UEFI and also achieving a successful boot from an NVMe SSD although the overall hardware support remains poor...",
+      "points": [],
+      "category": "hardware",
+      "source": "Phoronix",
+      "sourceUrl": "https://www.phoronix.com",
+      "url": "https://www.phoronix.com/news/GNU-Hurd-NVMe-SSD-UEFI",
+      "date": "2026-12-31T02:36:00.000Z",
+      "readTime": 3,
+      "tags": [
+        "Phoronix",
+        "железо"
+      ],
+      "curated": false
+    },
+    {
+      "id": "auto-1a7b4b8cac0c",
+      "title": "Flathub delivered over 1 BILLION app updates in 2026",
+      "excerpt": "Flathub broke the 1 billion barrier for app updates in 2026, up from 728 million the year before, according to stats in the software store’s annual year in review. New downloads rose too, passing 520 million, a 19…",
+      "lede": "Flathub broke the 1 billion barrier for app updates in 2026, up from 728 million the year before, according to stats in the software store’s annual year in review. New downloads rose too, passing 520 million, a 19 percent increase on 2025. Updates grew at an even faster rate (45 percent), but it was an update-heavy year, likely because…",
+      "points": [],
+      "category": "security",
+      "source": "OMG! Ubuntu",
+      "sourceUrl": "https://www.omgubuntu.co.uk",
+      "url": "https://www.omgubuntu.co.uk/2026/12/flathub-1-billion-app-updates-2026",
+      "date": "2026-12-31T01:52:54.000Z",
+      "readTime": 3,
+      "tags": [
+        "OMG! Ubuntu",
+        "безопасность"
+      ],
+      "curated": false
+    },
+    {
+      "id": "auto-19a91976fcee",
+      "title": "Intel Graphics, NVIDIA Vera & Ryzen 9 9950X3D2 Topped 2026 For Linux Fans",
+      "excerpt": "So far this year on Phoronix were 229 original Linux hardware reviews / multi-page featured benchmark articles (a 230th still should be out tomorrow...) with a wide range of CPU, GPU, and other hardware testing plus…",
+      "lede": "So far this year on Phoronix were 229 original Linux hardware reviews / multi-page featured benchmark articles (a 230th still should be out tomorrow...) with a wide range of CPU, GPU, and other hardware testing plus kernel performance benchmarks, Linux distribution performance tests, and more. Here is what attracted the most reader…",
+      "points": [],
+      "category": "kernel",
+      "source": "Phoronix",
+      "sourceUrl": "https://www.phoronix.com",
+      "url": "https://www.phoronix.com/news/Top-Phoronix-Articles-2026",
+      "date": "2026-12-31T01:46:46.000Z",
+      "readTime": 3,
+      "tags": [
+        "Phoronix",
+        "ядро"
+      ],
+      "curated": false
+    },
+    {
+      "id": "auto-21ba0896b407",
+      "title": "Marvel Posts Black Widow Tribute Video After ‘Avengers: Doomsday,’ Igniting Fan Demand to Bring Scarlett Johansson Back After Disney Lawsuit",
+      "excerpt": "Scarlett Johansson’s Black Widow may be dead in the MCU, but as was evidenced in “Avengers: Doomsday,” her memory is still alive and well. In the recently released “Avengers: Doomsday,” Chris Evans’ Steve Rogers…",
+      "lede": "Scarlett Johansson’s Black Widow may be dead in the MCU, but as was evidenced in “Avengers: Doomsday,” her memory is still alive and well. In the recently released “Avengers: Doomsday,” Chris Evans’ Steve Rogers references Natasha Romanoff’s death when he asks Yelena Belova, played by Florence Pugh, if she’s her sister, then tells the…",
+      "points": [],
+      "category": "cinema",
+      "source": "Variety",
+      "sourceUrl": "https://variety.com",
+      "url": "https://variety.com/2026/film/news/marvel-black-widow-avengers-doomsday-scarlett-johansson-1236986668",
+      "date": "2026-12-31T01:35:00.000Z",
+      "readTime": 3,
+      "tags": [
+        "Variety",
+        "кино"
+      ],
+      "curated": false
+    },
+    {
+      "id": "auto-33f483510b3a",
+      "title": "Computer, Please",
+      "excerpt": "Article URL: https://computerplease.dev/ Comments URL: https://news.ycombinator.com/item?id=51127216 Points: 132 # Comments: 43",
+      "lede": "Article URL: https://computerplease.dev/ Comments URL: https://news.ycombinator.com/item?id=51127216 Points: 132 # Comments: 43",
+      "points": [],
+      "category": "tech",
+      "source": "Hacker News",
+      "sourceUrl": "https://news.ycombinator.com",
+      "url": "https://computerplease.dev",
+      "date": "2026-12-31T01:19:32.000Z",
+      "readTime": 2,
+      "tags": [
+        "HN",
+        "технологии"
+      ],
+      "curated": false
+    },
+    {
+      "id": "auto-e65bed38376c",
+      "title": "Anthropic replaced the spyware Umber Finch with another: Glistening Summit",
+      "excerpt": "Article URL: https://www.reddit.com/r/Anthropic/comments/1yxbzbi/they_just_replaced_the_spyware_with_another/ Comments URL: https://news.ycombinator.com/item?id=51127182 Points: 409 # Comments: 100",
+      "lede": "Article URL: https://www.reddit.com/r/Anthropic/comments/1yxbzbi/they_just_replaced_the_spyware_with_another/ Comments URL: https://news.ycombinator.com/item?id=51127182 Points: 409 # Comments: 100",
+      "points": [],
+      "category": "tech",
+      "source": "Hacker News",
+      "sourceUrl": "https://news.ycombinator.com",
+      "url": "https://www.reddit.com/r/Anthropic/comments/1yxbzbi/they_just_replaced_the_spyware_with_another",
+      "date": "2026-12-31T01:14:32.000Z",
+      "readTime": 2,
+      "tags": [
+        "HN",
+        "технологии"
+      ],
+      "curated": false
+    },
+    {
+      "id": "auto-a320e1eff3ea",
+      "title": "Box64 0.4.6 Released With Scalability Fixes, Better Non-4K Pagesize Handling",
+      "excerpt": "Box64 is out with a year-end release for this user-space x86_64 emulator that works across ARM64, RISC-V 64-bit, and LoongArch Linux systems. Box64 is one of the leading options for those wanting to run x86_64 binaries…",
+      "lede": "Box64 is out with a year-end release for this user-space x86_64 emulator that works across ARM64, RISC-V 64-bit, and LoongArch Linux systems. Box64 is one of the leading options for those wanting to run x86_64 binaries likes games on ARM64 Linux platforms...",
+      "points": [],
+      "category": "gaming",
+      "source": "Phoronix",
+      "sourceUrl": "https://www.phoronix.com",
+      "url": "https://www.phoronix.com/news/Box64-0.4.6-Released",
+      "date": "2026-12-31T00:05:06.000Z",
+      "readTime": 3,
+      "tags": [
+        "Phoronix",
+        "игры"
+      ],
+      "curated": false
+    },
+    {
+      "id": "auto-42b851b4db5c",
+      "title": "Rose Parade Postponed Due to Severe Incoming Storms",
+      "excerpt": "There’s always room for an exception in a “rain or shine” policy, and that exception has come up with the annual Rose Parade, which is expected to be postponed to Jan. 2 due to the unusual severity of rainstorms that…",
+      "lede": "There’s always room for an exception in a “rain or shine” policy, and that exception has come up with the annual Rose Parade, which is expected to be postponed to Jan. 2 due to the unusual severity of rainstorms that are headed right toward Pasadena on New Year’s Eve and New Year’s Day. The Tournament […]",
+      "points": [],
+      "category": "music",
+      "source": "Variety",
+      "sourceUrl": "https://variety.com",
+      "url": "https://variety.com/2026/tv/news/rose-parade-postponed-rain-pasadena-1236986155",
+      "date": "2026-12-30T23:54:56.000Z",
+      "readTime": 3,
+      "tags": [
+        "Variety",
+        "музыка"
+      ],
+      "curated": false
+    },
     {
       "id": "auto-51a85aca3197",
       "title": "‘Wallace & Gromit’ Creator Nick Park Knighted in U.K.’s New Year Honors List",
@@ -95,9 +473,9 @@
     },
     {
       "id": "auto-d674c6ddb831",
-      "title": "How to Install Anubis on SteamOS",
-      "excerpt": "Article URL: https://xeiaso.net/blog/2026/anubis-steam-deck/ Comments URL: https://news.ycombinator.com/item?id=51125868 Points: 22 # Comments: 8",
-      "lede": "Article URL: https://xeiaso.net/blog/2026/anubis-steam-deck/ Comments URL: https://news.ycombinator.com/item?id=51125868 Points: 22 # Comments: 8",
+      "title": "How to install Anubis on SteamOS",
+      "excerpt": "Article URL: https://xeiaso.net/blog/2026/anubis-steam-deck/ Comments URL: https://news.ycombinator.com/item?id=51125868 Points: 81 # Comments: 35",
+      "lede": "Article URL: https://xeiaso.net/blog/2026/anubis-steam-deck/ Comments URL: https://news.ycombinator.com/item?id=51125868 Points: 81 # Comments: 35",
       "points": [],
       "category": "gaming",
       "source": "Hacker News",
@@ -148,222 +526,6 @@
       "curated": false
     },
     {
-      "id": "auto-b3d738b4e099",
-      "title": "NIST – Cryptographic Algorithm Transitions",
-      "excerpt": "Article URL: https://csrc.nist.gov/projects/crypto-transitions Comments URL: https://news.ycombinator.com/item?id=51125724 Points: 118 # Comments: 26",
-      "lede": "Article URL: https://csrc.nist.gov/projects/crypto-transitions Comments URL: https://news.ycombinator.com/item?id=51125724 Points: 118 # Comments: 26",
-      "points": [],
-      "category": "tech",
-      "source": "Hacker News",
-      "sourceUrl": "https://news.ycombinator.com",
-      "url": "https://csrc.nist.gov/projects/crypto-transitions",
-      "date": "2026-12-30T22:47:32.000Z",
-      "readTime": 2,
-      "tags": [
-        "HN",
-        "технологии"
-      ],
-      "curated": false
-    },
-    {
-      "id": "auto-fb2df5a7efb7",
-      "title": "Netflix’s Bills-Broncos Christmas Day Game Scores Record 36 Million U.S. Viewers",
-      "excerpt": "The Netflix broadcast of the Buffalo Bills’ victory over the Denver Broncos on Christmas Day is officially the most-watched NFL game ever on streaming. According to Netflix, the Bills’ 24-20 comeback victory averaged 36…",
-      "lede": "The Netflix broadcast of the Buffalo Bills’ victory over the Denver Broncos on Christmas Day is officially the most-watched NFL game ever on streaming. According to Netflix, the Bills’ 24-20 comeback victory averaged 36 million US viewers, rising to 40 million viewers when factoring in worldwide streaming. That surpasses the record set…",
-      "points": [],
-      "category": "gaming",
-      "source": "Variety",
-      "sourceUrl": "https://variety.com",
-      "url": "https://variety.com/2026/tv/news/bills-broncos-christmas-game-netflix-viewership-record-1236986544",
-      "date": "2026-12-30T22:40:00.000Z",
-      "readTime": 3,
-      "tags": [
-        "Variety",
-        "игры"
-      ],
-      "curated": false
-    },
-    {
-      "id": "auto-23389019f2c5",
-      "title": "SlopBench: Model judges prefer revised essays 69-100%, human raters only 8%",
-      "excerpt": "Article URL: https://arxiv.org/abs/2612.40127 Comments URL: https://news.ycombinator.com/item?id=51125566 Points: 44 # Comments: 10",
-      "lede": "Article URL: https://arxiv.org/abs/2612.40127 Comments URL: https://news.ycombinator.com/item?id=51125566 Points: 44 # Comments: 10",
-      "points": [],
-      "category": "tech",
-      "source": "Hacker News",
-      "sourceUrl": "https://news.ycombinator.com",
-      "url": "https://arxiv.org/abs/2612.40127",
-      "date": "2026-12-30T22:34:47.000Z",
-      "readTime": 2,
-      "tags": [
-        "HN",
-        "технологии"
-      ],
-      "curated": false
-    },
-    {
-      "id": "auto-ecf1f51a0653",
-      "title": "Как Silero научила Supertonic 3 говорить по-русски",
-      "excerpt": "Привет, Хабр! Сегодня хочу рассказать о развитии нашего приложения SayFable. Мы уже опубликовали сборку 24 (бета в TestFlight), а в текущей статье хочу описать, что в приложении нового и почему вам это может быть…",
-      "lede": "Привет, Хабр! Сегодня хочу рассказать о развитии нашего приложения SayFable. Мы уже опубликовали сборку 24 (бета в TestFlight), а в текущей статье хочу описать, что в приложении нового и почему вам это может быть интересно. Читать далее",
-      "points": [],
-      "category": "tech",
-      "source": "Habr",
-      "sourceUrl": "https://habr.com",
-      "url": "https://habr.com/ru/articles/1127224",
-      "date": "2026-12-30T22:31:10.000Z",
-      "readTime": 3,
-      "tags": [
-        "Habr",
-        "технологии"
-      ],
-      "curated": false
-    },
-    {
-      "id": "auto-dc141feb4c09",
-      "title": "Variety’s 121 Most Powerful Executives in Entertainment",
-      "excerpt": "What a difference 12 months makes. Here, as 2026 draws to a close, we present our best case for the 121 most powerful executives in the business of entertainment. We launched this ranked roster last year as part of our…",
-      "lede": "What a difference 12 months makes. Here, as 2026 draws to a close, we present our best case for the 121 most powerful executives in the business of entertainment. We launched this ranked roster last year as part of our celebration of Variety’s 120th anniversary. We publish a great many industry-centric lists every year at […]",
-      "points": [],
-      "category": "cinema",
-      "source": "Variety",
-      "sourceUrl": "https://variety.com",
-      "url": "https://variety.com/lists/most-powerful-executives-entertainment-variety-121",
-      "date": "2026-12-30T22:25:54.000Z",
-      "readTime": 3,
-      "tags": [
-        "Variety",
-        "кино"
-      ],
-      "curated": false
-    },
-    {
-      "id": "auto-28cf78d8474b",
-      "title": "USG Follow-Up Joint Statement on Post Quantum Cryptography",
-      "excerpt": "Article URL: https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4687735/usg-follow-up-joint-statement-on-post-quantum-cryptography/ Comments URL:…",
-      "lede": "Article URL: https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4687735/usg-follow-up-joint-statement-on-post-quantum-cryptography/ Comments URL: https://news.ycombinator.com/item?id=51125217 Points: 100 # Comments: 28",
-      "points": [],
-      "category": "distro",
-      "source": "Hacker News",
-      "sourceUrl": "https://news.ycombinator.com",
-      "url": "https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4687735/usg-follow-up-joint-statement-on-post-quantum-cryptography",
-      "date": "2026-12-30T22:10:02.000Z",
-      "readTime": 2,
-      "tags": [
-        "HN",
-        "дистрибутивы"
-      ],
-      "curated": false
-    },
-    {
-      "id": "auto-b1d5a0958d9b",
-      "title": "Best Movies of 2026 Now Streaming: ‘Spider-Man: Brand New Day,’ ‘The Drama,’ ‘Obsession,’ ‘Project Hail Mary’ and More",
-      "excerpt": "With only a few days left before the start of a new year, now is the perfect time to catch up on the best, biggest and buzziest movies of 2026. Fortunately for movie fans, dozens of films that fit into one or more of…",
-      "lede": "With only a few days left before the start of a new year, now is the perfect time to catch up on the best, biggest and buzziest movies of 2026. Fortunately for movie fans, dozens of films that fit into one or more of those categories are now available to stream on the likes of […]",
-      "points": [],
-      "category": "cinema",
-      "source": "Variety",
-      "sourceUrl": "https://variety.com",
-      "url": "https://variety.com/lists/best-movies-of-2026-streaming",
-      "date": "2026-12-30T22:10:00.000Z",
-      "readTime": 3,
-      "tags": [
-        "Variety",
-        "кино"
-      ],
-      "curated": false
-    },
-    {
-      "id": "auto-babbf24b7bcf",
-      "title": "BBB(3, 3) > 10 ↑↑↑ 3",
-      "excerpt": "Article URL: https://nickdrozd.github.io/2026/12/08/beeping-busy-beaver-record.html Comments URL: https://news.ycombinator.com/item?id=51125212 Points: 57 # Comments: 9",
-      "lede": "Article URL: https://nickdrozd.github.io/2026/12/08/beeping-busy-beaver-record.html Comments URL: https://news.ycombinator.com/item?id=51125212 Points: 57 # Comments: 9",
-      "points": [],
-      "category": "tech",
-      "source": "Hacker News",
-      "sourceUrl": "https://news.ycombinator.com",
-      "url": "https://nickdrozd.github.io/2026/12/08/beeping-busy-beaver-record.html",
-      "date": "2026-12-30T22:09:49.000Z",
-      "readTime": 2,
-      "tags": [
-        "HN",
-        "технологии"
-      ],
-      "curated": false
-    },
-    {
-      "id": "auto-2735c4f2d80e",
-      "title": "James Cameron Beats Lawsuit Claiming ‘Avatar’ Ripped Off Actor’s Likeness to Create Neytiri",
-      "excerpt": "James Cameron prevailed over a federal claim from Indigenous actress Q’orianka Kilcher, who alleged last summer that the three-time Oscar winner illegally used her likeness for the character of Neytiri in his sprawling…",
-      "lede": "James Cameron prevailed over a federal claim from Indigenous actress Q’orianka Kilcher, who alleged last summer that the three-time Oscar winner illegally used her likeness for the character of Neytiri in his sprawling “Avatar” franchise. U.S. District Judge Wesley Hsu dismissed Kilcher’s claim of false endorsement under the Lanham Act…",
-      "points": [],
-      "category": "cinema",
-      "source": "Variety",
-      "sourceUrl": "https://variety.com",
-      "url": "https://variety.com/2026/film/news/james-cameron-beats-lawsuit-avatar-likeness-neytiri-1236986527",
-      "date": "2026-12-30T22:05:15.000Z",
-      "readTime": 3,
-      "tags": [
-        "Variety",
-        "кино"
-      ],
-      "curated": false
-    },
-    {
-      "id": "auto-04b9351eb2ce",
-      "title": "Юбилейный новогодний Хабрачат 2027",
-      "excerpt": "Уважаемые граждане Мира! Дорогие друзья! Вот и настало 31 декабря и мы, по привычной традиции, перезапускаем наш хабрачат . Да, многое поменялось и люди стали чаще общаться с роботами ( а может и этот текст написал ИИ?…",
-      "lede": "Уважаемые граждане Мира! Дорогие друзья! Вот и настало 31 декабря и мы, по привычной традиции, перезапускаем наш хабрачат . Да, многое поменялось и люди стали чаще общаться с роботами ( а может и этот текст написал ИИ? Да не, бред какой-то ). Но мы считаем, что живое общение - главное в нашей жизни и в этом году его особенно не хватает.…",
-      "points": [],
-      "category": "tech",
-      "source": "Habr",
-      "sourceUrl": "https://habr.com",
-      "url": "https://habr.com/ru/articles/1127158",
-      "date": "2026-12-30T22:03:36.000Z",
-      "readTime": 3,
-      "tags": [
-        "Habr",
-        "технологии"
-      ],
-      "curated": false
-    },
-    {
-      "id": "auto-7cf1e042a0e8",
-      "title": "Cryptography's Main-Character-Syndrome Problem",
-      "excerpt": "Article URL: https://www.metzdowd.com/pipermail/cryptography/2026-December/039869.html Comments URL: https://news.ycombinator.com/item?id=51125003 Points: 90 # Comments: 19",
-      "lede": "Article URL: https://www.metzdowd.com/pipermail/cryptography/2026-December/039869.html Comments URL: https://news.ycombinator.com/item?id=51125003 Points: 90 # Comments: 19",
-      "points": [],
-      "category": "tech",
-      "source": "Hacker News",
-      "sourceUrl": "https://news.ycombinator.com",
-      "url": "https://www.metzdowd.com/pipermail/cryptography/2026-December/039869.html",
-      "date": "2026-12-30T21:55:29.000Z",
-      "readTime": 2,
-      "tags": [
-        "HN",
-        "технологии"
-      ],
-      "curated": false
-    },
-    {
-      "id": "auto-4d4332b506f3",
-      "title": "Как я сходил в бангкокскую IKEA и принёс оттуда UX‑разбор",
-      "excerpt": "Я зашёл в IKEA на Сукхумвите поесть и выбрать кресло для компьютера. По дороге набралось четыре места, где покупатель застревает: оплата в ресторане, регистрация IKEA Family, касса самообслуживания и выставка кресел.…",
-      "lede": "Я зашёл в IKEA на Сукхумвите поесть и выбрать кресло для компьютера. По дороге набралось четыре места, где покупатель застревает: оплата в ресторане, регистрация IKEA Family, касса самообслуживания и выставка кресел. Ниже разбираю каждое и показываю, что бы я изменил, включая варианты, которые отбросил Читать далее",
-      "points": [],
-      "category": "tech",
-      "source": "Habr",
-      "sourceUrl": "https://habr.com",
-      "url": "https://habr.com/ru/articles/1127220",
-      "date": "2026-12-30T21:47:38.000Z",
-      "readTime": 3,
-      "tags": [
-        "Habr",
-        "технологии"
-      ],
-      "curated": false
-    },
-    {
       "id": "auto-7bf41c6861fe",
       "title": "Watch Tinashe Make Popstar in New Mini-Documentary",
       "excerpt": "“The longer you’re in the game, the more the pressure builds to compete with what you’ve done, to beat your old shit, to do something new”",
@@ -400,42 +562,6 @@
       "curated": false
     },
     {
-      "id": "auto-d17ea2dd9090",
-      "title": "Календарная сезонность доходности BTC и ETH",
-      "excerpt": "Исследуем, зависит ли движение цены криптовалют от дня недели, часа входа и срока экспирации, и что это может дать для исследования стратегии продажи опционов. Читать далее",
-      "lede": "Исследуем, зависит ли движение цены криптовалют от дня недели, часа входа и срока экспирации, и что это может дать для исследования стратегии продажи опционов. Читать далее",
-      "points": [],
-      "category": "tech",
-      "source": "Habr",
-      "sourceUrl": "https://habr.com",
-      "url": "https://habr.com/ru/articles/1127216",
-      "date": "2026-12-30T20:50:57.000Z",
-      "readTime": 3,
-      "tags": [
-        "Habr",
-        "технологии"
-      ],
-      "curated": false
-    },
-    {
-      "id": "auto-c8f65113102e",
-      "title": "Я разобрал стримы xQc про вайбкодинг глазами маркетолога. Как компании подхватили хайп и получили миллионные охваты",
-      "excerpt": "Есть у меня подозрение, что если бы Феликсу Ленгьелу удалось на словах объяснить нейросети, как должен кувыркаться рыцарь, я бы сейчас про него не писал. Феликса вы, возможно, знаете как xQc. Раньше он профессионально…",
-      "lede": "Есть у меня подозрение, что если бы Феликсу Ленгьелу удалось на словах объяснить нейросети, как должен кувыркаться рыцарь, я бы сейчас про него не писал. Феликса вы, возможно, знаете как xQc. Раньше он профессионально играл в Overwatch, сейчас стримит всё подряд. Вот он выбирает лучшее аниме каждого года, вот смотрит, как глава Nvidia…",
-      "points": [],
-      "category": "gaming",
-      "source": "Habr",
-      "sourceUrl": "https://habr.com",
-      "url": "https://habr.com/ru/articles/1127214",
-      "date": "2026-12-30T20:43:55.000Z",
-      "readTime": 3,
-      "tags": [
-        "Habr",
-        "игры"
-      ],
-      "curated": false
-    },
-    {
       "id": "auto-33df2e6572b2",
       "title": "LinuxConsole 2026 Is Out with Flatpak Support, Opkg Manager, and MATE 1.29",
       "excerpt": "LinuxConsole 2026 independent distribution is now available for download powered by Linux kernel 6.18 LTS and featuring the latest MATE 1.29 desktop environment by default. The post LinuxConsole 2026 Is Out with Flatpak…",
@@ -468,42 +594,6 @@
       "tags": [
         "OMG! Ubuntu",
         "рабочий стол"
-      ],
-      "curated": false
-    },
-    {
-      "id": "auto-30188864a767",
-      "title": "[Перевод] Паттерны проектирования API, о которых вам никто не расскажет",
-      "excerpt": "На самом деле, никто не учит вас по‑настоящему важным паттернам проектирования API — версионированию, идемпотентности, пагинации, контрактам ошибок. Именно в этих секретах заключается разница между теми API, что…",
-      "lede": "На самом деле, никто не учит вас по‑настоящему важным паттернам проектирования API — версионированию, идемпотентности, пагинации, контрактам ошибок. Именно в этих секретах заключается разница между теми API, что спокойно масштабируются, и теми, что падают в три часа утра. Позвольте обрисую. Уже поздно, бэкендер пушит небольшое изменение…",
-      "points": [],
-      "category": "tech",
-      "source": "Habr",
-      "sourceUrl": "https://habr.com",
-      "url": "https://habr.com/ru/articles/1127206",
-      "date": "2026-12-30T19:48:55.000Z",
-      "readTime": 3,
-      "tags": [
-        "Habr",
-        "технологии"
-      ],
-      "curated": false
-    },
-    {
-      "id": "auto-f9e599bb8e86",
-      "title": "40 сломанных сканер‑колец за год: как, решая проблему учёта, я создал ТСД за 3000 ₽",
-      "excerpt": "Я работал на большом РЦ и видел, как склад теряет около 400 тысяч рублей в год — и не из-за краж, а потому что сканер-кольца невозможно было отследить: маленькие, круглосуточно в работе, ходят по рукам. Батарея садится…",
-      "lede": "Я работал на большом РЦ и видел, как склад теряет около 400 тысяч рублей в год — и не из-за краж, а потому что сканер-кольца невозможно было отследить: маленькие, круглосуточно в работе, ходят по рукам. Батарея садится — сотрудник меняет кольцо, и кто держал его до него, уже не спросишь. Мне нужен был учёт не ради галочки, а чтобы понять…",
-      "points": [],
-      "category": "tech",
-      "source": "Habr",
-      "sourceUrl": "https://habr.com",
-      "url": "https://habr.com/ru/articles/1127204",
-      "date": "2026-12-30T19:22:38.000Z",
-      "readTime": 3,
-      "tags": [
-        "Habr",
-        "технологии"
       ],
       "curated": false
     },
@@ -778,24 +868,6 @@
       "curated": false
     },
     {
-      "id": "auto-3a14dc70199c",
-      "title": "Old Input Keypads & Mid-2000s Skype/VoIP Headset Drivers Retired In Linux 7.5",
-      "excerpt": "Linux 7.5 input subsystem updates include the removals of some old device drivers...",
-      "lede": "Linux 7.5 input subsystem updates include the removals of some old device drivers...",
-      "points": [],
-      "category": "kernel",
-      "source": "Phoronix",
-      "sourceUrl": "https://www.phoronix.com",
-      "url": "https://www.phoronix.com/news/Linux-7.5-Input",
-      "date": "2026-12-30T15:53:04.000Z",
-      "readTime": 2,
-      "tags": [
-        "Phoronix",
-        "ядро"
-      ],
-      "curated": false
-    },
-    {
       "id": "auto-1a8b72131997",
       "title": "Electronic Arts and Sony both now use user data to help train AI",
       "excerpt": "For those of you who care about how companies are using your data, you may want to know about what Sony and Electronic Arts are up to with AI.<p><img…",
@@ -958,17 +1030,17 @@
       "curated": false
     },
     {
-      "id": "auto-86c47ef91078",
-      "title": "PC Gamer's most-read news stories of 2026: Fallout, layoffs, crime, and more Fallout",
-      "excerpt": "With another year behind us, we're rounding up the biggest news stories of the year—and boy, you sure did read a lot about Fallout.",
-      "lede": "With another year behind us, we're rounding up the biggest news stories of the year—and boy, you sure did read a lot about Fallout.",
+      "id": "auto-fe1eabf3ef12",
+      "title": "PC Gamer Hardware Awards: The best PC case of 2026 is... the Corsair Air 5400",
+      "excerpt": "A classic reborn and better than ever.",
+      "lede": "A classic reborn and better than ever.",
       "points": [],
       "category": "gaming",
       "source": "PC Gamer",
       "sourceUrl": "https://www.pcgamer.com",
-      "url": "https://www.pcgamer.com/games/pc-gamers-most-read-news-stories-of-2026-fallout-layoffs-crime-and-more-fallout",
+      "url": "https://www.pcgamer.com/hardware/pc-cases/pc-gamer-hardware-awards-the-best-pc-case-of-2026-is-the-corsair-air-5400",
       "date": "2026-12-30T14:00:00.000Z",
-      "readTime": 3,
+      "readTime": 2,
       "tags": [
         "PC Gamer",
         "игры"
@@ -1066,42 +1138,6 @@
       "curated": false
     },
     {
-      "id": "auto-ce7d8b054616",
-      "title": "Linux 7.5 Shows Up To 4.2x Improvement From Scalability Enhancements For Dentry Refcounts",
-      "excerpt": "Merged on Tuesday were some late patches for the Linux 7.5 merge window but were still honored by Linus Torvalds as they contain a nice improvement to some core kernel code. As Torvalds noted, \"I really like these…",
-      "lede": "Merged on Tuesday were some late patches for the Linux 7.5 merge window but were still honored by Linus Torvalds as they contain a nice improvement to some core kernel code. As Torvalds noted, \"I really like these patches, so I'm merging it asap.\" I like them too as another nice performance win for Linux 7.5...",
-      "points": [],
-      "category": "kernel",
-      "source": "Phoronix",
-      "sourceUrl": "https://www.phoronix.com",
-      "url": "https://www.phoronix.com/news/Linux-7.5-Dentry-Refcounts",
-      "date": "2026-12-30T11:56:18.000Z",
-      "readTime": 3,
-      "tags": [
-        "Phoronix",
-        "ядро"
-      ],
-      "curated": false
-    },
-    {
-      "id": "auto-92846db961dd",
-      "title": "Niri 26.12 Scrollable-Tiling Wayland Compositor Ships Latest Features",
-      "excerpt": "Niri 26.12 released on Tuesday as the newest feature release for this scrollable-tiling Wayland compositor with its newest features for capping off 2026...",
-      "lede": "Niri 26.12 released on Tuesday as the newest feature release for this scrollable-tiling Wayland compositor with its newest features for capping off 2026...",
-      "points": [],
-      "category": "desktop",
-      "source": "Phoronix",
-      "sourceUrl": "https://www.phoronix.com",
-      "url": "https://www.phoronix.com/news/Niri-26.12-Released",
-      "date": "2026-12-30T11:37:08.000Z",
-      "readTime": 3,
-      "tags": [
-        "Phoronix",
-        "рабочий стол"
-      ],
-      "curated": false
-    },
-    {
       "id": "auto-c8482422de4a",
       "title": "«Новые похождения Клиффа Бута» возглавили рейтинг Netflix по просмотрам в 28 странах",
       "excerpt": "Среди сериалов лидером стал финальный сезон «Эмили в Париже». <img src=\"https://leonardo.osnova.io/18736d55-cc1b-5175-8758-f3dd09d3f673/-/resize/1300/\" width=\"1280\" height=\"720\" alt />",
@@ -1116,42 +1152,6 @@
       "tags": [
         "DTF",
         "кино"
-      ],
-      "curated": false
-    },
-    {
-      "id": "auto-0ade3342b33d",
-      "title": "«Дюна 3» всё же выйдет в китайский прокат — несмотря на скандал из-за слов художницы по костюмам",
-      "excerpt": "Ранее в стране отменили премьеру с участием Дени Вильнёва. <img src=\"https://leonardo.osnova.io/30fd842b-d533-5d06-93e4-cdbddcf3148d/-/resize/1300/\" width=\"1280\" height=\"900\" alt />",
-      "lede": "Ранее в стране отменили премьеру с участием Дени Вильнёва. <img src=\"https://leonardo.osnova.io/30fd842b-d533-5d06-93e4-cdbddcf3148d/-/resize/1300/\" width=\"1280\" height=\"900\" alt />",
-      "points": [],
-      "category": "cinema",
-      "source": "DTF",
-      "sourceUrl": "https://dtf.ru",
-      "url": "https://dtf.ru/cinema/5505949-duna-3-vyydet-v-kitayskiy-prokat?from=rss",
-      "date": "2026-12-30T09:50:48.000Z",
-      "readTime": 2,
-      "tags": [
-        "DTF",
-        "кино"
-      ],
-      "curated": false
-    },
-    {
-      "id": "auto-f4c6b8fca5db",
-      "title": "OBS Studio 33.1 Released with Support for VST3 Filters on Audio Sources",
-      "excerpt": "OBS Studio 33.1 open-source video recording and live streaming software is now available for download with support for VST3 filters on audio sources and support for ASIO devices. The post OBS Studio 33.1 Released with…",
-      "lede": "OBS Studio 33.1 open-source video recording and live streaming software is now available for download with support for VST3 filters on audio sources and support for ASIO devices. The post OBS Studio 33.1 Released with Support for VST3 Filters on Audio Sources appeared first on 9to5Linux - do not reproduce this article without permission.…",
-      "points": [],
-      "category": "distro",
-      "source": "9to5Linux",
-      "sourceUrl": "https://9to5linux.com",
-      "url": "https://9to5linux.com/obs-studio-33-1-released-with-support-for-vst3-filters-on-audio-sources",
-      "date": "2026-12-29T23:43:59.000Z",
-      "readTime": 3,
-      "tags": [
-        "9to5Linux",
-        "дистрибутивы"
       ],
       "curated": false
     },
