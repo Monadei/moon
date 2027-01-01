@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-01T17:36:46.819Z",
+  "updatedAt": "2027-01-01T23:53:15.088Z",
   "generatedBy": "rss",
   "sources": [
     "Phoronix",
@@ -21,6 +21,456 @@
     "Variety"
   ],
   "items": [
+    {
+      "id": "auto-110bf3bba476",
+      "title": "Is there anything left in the dream of cold fusion?",
+      "excerpt": "Article URL: https://www.quantamagazine.org/is-there-anything-left-in-the-dream-of-cold-fusion-20261102/ Comments URL: https://news.ycombinator.com/item?id=51153027 Points: 34 # Comments: 31",
+      "lede": "Article URL: https://www.quantamagazine.org/is-there-anything-left-in-the-dream-of-cold-fusion-20261102/ Comments URL: https://news.ycombinator.com/item?id=51153027 Points: 34 # Comments: 31",
+      "points": [],
+      "category": "tech",
+      "source": "Hacker News",
+      "sourceUrl": "https://news.ycombinator.com",
+      "url": "https://www.quantamagazine.org/is-there-anything-left-in-the-dream-of-cold-fusion-20261102",
+      "date": "2027-01-01T22:25:11.000Z",
+      "readTime": 2,
+      "tags": [
+        "HN",
+        "технологии"
+      ],
+      "curated": false
+    },
+    {
+      "id": "auto-e99064fda1a1",
+      "title": "Weirdstuff Warehouse Reopens",
+      "excerpt": "Article URL: https://weirdstuff.com/ Comments URL: https://news.ycombinator.com/item?id=51152947 Points: 25 # Comments: 5",
+      "lede": "Article URL: https://weirdstuff.com/ Comments URL: https://news.ycombinator.com/item?id=51152947 Points: 25 # Comments: 5",
+      "points": [],
+      "category": "tech",
+      "source": "Hacker News",
+      "sourceUrl": "https://news.ycombinator.com",
+      "url": "https://weirdstuff.com",
+      "date": "2027-01-01T22:17:40.000Z",
+      "readTime": 2,
+      "tags": [
+        "HN",
+        "технологии"
+      ],
+      "curated": false
+    },
+    {
+      "id": "auto-56d368e9516d",
+      "title": "20 Best Movies New to Streaming in January: ‘Primetime,’ ‘Fjord,’ ‘Hope,’ ‘Buddy,’ ‘Frankenstein: The Reborn Cut’ and More",
+      "excerpt": "The new year in streaming kicks off with a double dose of Robert Pattinson. What could be better? HBO Max will be the streaming home for “Primetime,” Pattinson’s buzzy A24 drama about “To Catch a Predator” host Chris…",
+      "lede": "The new year in streaming kicks off with a double dose of Robert Pattinson. What could be better? HBO Max will be the streaming home for “Primetime,” Pattinson’s buzzy A24 drama about “To Catch a Predator” host Chris Hansen. The movie was a box office hit in the fall with $65 million grossed at the […]",
+      "points": [],
+      "category": "cinema",
+      "source": "Variety",
+      "sourceUrl": "https://variety.com",
+      "url": "https://variety.com/lists/best-movies-streaming-january-2027",
+      "date": "2027-01-01T22:10:00.000Z",
+      "readTime": 3,
+      "tags": [
+        "Variety",
+        "кино"
+      ],
+      "curated": false
+    },
+    {
+      "id": "auto-8ad00c17b7e4",
+      "title": "Новости и курьёзы ИИ, поиска и маркетинга, 1 января 2027",
+      "excerpt": "Новости и курьёзы ИИ, поиска и маркетинга: 1 января 2027 Как убрать с сайта 100 тысяч ИИ-страниц, Grok 5, цены Gemini, продажи через Алису, реклама в MAX и GEO-инструменты с ценами. Выпуск 1 января 2027. Читать далее",
+      "lede": "Новости и курьёзы ИИ, поиска и маркетинга: 1 января 2027 Как убрать с сайта 100 тысяч ИИ-страниц, Grok 5, цены Gemini, продажи через Алису, реклама в MAX и GEO-инструменты с ценами. Выпуск 1 января 2027. Читать далее",
+      "points": [],
+      "category": "tech",
+      "source": "Habr",
+      "sourceUrl": "https://habr.com",
+      "url": "https://habr.com/ru/articles/1127502",
+      "date": "2027-01-01T21:40:05.000Z",
+      "readTime": 3,
+      "tags": [
+        "Habr",
+        "технологии"
+      ],
+      "curated": false
+    },
+    {
+      "id": "auto-51d23a277cd2",
+      "title": "Plaud says a hacker may have accessed your private recordings and conversations",
+      "excerpt": "Has someone ever recorded you with a Plaud AI voice recorder? It's possible that a hacker now has a complete recording, transcription, and / or AI summary of things you said. Plaud just announced a data breach, one…",
+      "lede": "Has someone ever recorded you with a Plaud AI voice recorder? It's possible that a hacker now has a complete recording, transcription, and / or AI summary of things you said. Plaud just announced a data breach, one where a hacker actually accessed the data. Plaud is one of the most popular brands of standalone […]",
+      "points": [],
+      "category": "tech",
+      "source": "The Verge",
+      "sourceUrl": "https://www.theverge.com",
+      "url": "https://www.theverge.com/tech/1064085/plaud-data-breach-december-2026-ai-recorder",
+      "date": "2027-01-01T21:08:31.000Z",
+      "readTime": 3,
+      "tags": [
+        "The Verge",
+        "технологии"
+      ],
+      "curated": false
+    },
+    {
+      "id": "auto-42bdcfd11a33",
+      "title": "Helios (YC F26) Is Hiring a Founding Engineer in Boston",
+      "excerpt": "Article URL: https://www.heliosinc.ai/engineer Comments URL: https://news.ycombinator.com/item?id=51152127 Points: 0 # Comments: 0",
+      "lede": "Article URL: https://www.heliosinc.ai/engineer Comments URL: https://news.ycombinator.com/item?id=51152127 Points: 0 # Comments: 0",
+      "points": [],
+      "category": "tech",
+      "source": "Hacker News",
+      "sourceUrl": "https://news.ycombinator.com",
+      "url": "https://www.heliosinc.ai/engineer",
+      "date": "2027-01-01T21:00:50.000Z",
+      "readTime": 2,
+      "tags": [
+        "HN",
+        "технологии"
+      ],
+      "curated": false
+    },
+    {
+      "id": "auto-f76ff443223b",
+      "title": "Велосипедостроение: Игрушечная Физика: несколько слов о терминологии",
+      "excerpt": "После первой статьи я собирался заняться частицами. Но, вникая в материал, понял, что с существующей сегодня терминологией далеко не уедешь. Часть терминологии несет в себе ненужные антропоморфные ассоциации, часть -…",
+      "lede": "После первой статьи я собирался заняться частицами. Но, вникая в материал, понял, что с существующей сегодня терминологией далеко не уедешь. Часть терминологии несет в себе ненужные антропоморфные ассоциации, часть - тяжелый груз устаревших представлений. Пожалуй, придется определить некоторые базовые термины самому, о чем-то…",
+      "points": [],
+      "category": "gaming",
+      "source": "Habr",
+      "sourceUrl": "https://habr.com",
+      "url": "https://habr.com/ru/articles/1127496",
+      "date": "2027-01-01T20:57:58.000Z",
+      "readTime": 3,
+      "tags": [
+        "Habr",
+        "игры"
+      ],
+      "curated": false
+    },
+    {
+      "id": "auto-16424d3f7c68",
+      "title": "Detecting speech without AI in just 18 KiB of C",
+      "excerpt": "Article URL: https://arxiv.org/abs/2612.49265 Comments URL: https://news.ycombinator.com/item?id=51152038 Points: 96 # Comments: 23",
+      "lede": "Article URL: https://arxiv.org/abs/2612.49265 Comments URL: https://news.ycombinator.com/item?id=51152038 Points: 96 # Comments: 23",
+      "points": [],
+      "category": "tech",
+      "source": "Hacker News",
+      "sourceUrl": "https://news.ycombinator.com",
+      "url": "https://arxiv.org/abs/2612.49265",
+      "date": "2027-01-01T20:54:03.000Z",
+      "readTime": 2,
+      "tags": [
+        "HN",
+        "технологии"
+      ],
+      "curated": false
+    },
+    {
+      "id": "auto-7736c9ca632b",
+      "title": "Jetpack Compose. Почему фильтр пережил поворот экрана, но сбросился после возврата",
+      "excerpt": "Открываем список товаров. Телефон и наушники в наличии, ноутбук распродан. Включаем «Только в наличии» — ноутбук исчезает. Нажимаем Home и открываем браузер. Когда возвращаемся в приложение через недавние, переключатель…",
+      "lede": "Открываем список товаров. Телефон и наушники в наличии, ноутбук распродан. Включаем «Только в наличии» — ноутбук исчезает. Нажимаем Home и открываем браузер. Когда возвращаемся в приложение через недавние, переключатель выключен и ноутбук снова в списке. При обычном повороте экрана такого не было. Читать далее",
+      "points": [],
+      "category": "tech",
+      "source": "Habr",
+      "sourceUrl": "https://habr.com",
+      "url": "https://habr.com/ru/articles/1127498",
+      "date": "2027-01-01T20:48:46.000Z",
+      "readTime": 3,
+      "tags": [
+        "Habr",
+        "технологии"
+      ],
+      "curated": false
+    },
+    {
+      "id": "auto-94095956c67d",
+      "title": "Microsoft Triples The Size Of Their Hyper-V / Azure Linux Maintainer Team",
+      "excerpt": "Don't expect Microsoft to slow down their open-source/Linux contributions in 2027, especially as it pertains to Hyper-V and in turn their Azure infrastructure where Linux continues to dominate among their customers. In…",
+      "lede": "Don't expect Microsoft to slow down their open-source/Linux contributions in 2027, especially as it pertains to Hyper-V and in turn their Azure infrastructure where Linux continues to dominate among their customers. In newly-merged changes for Linux 7.5, the Microsoft Hyper-V/Azure maintainership team has been nearly tripled...",
+      "points": [],
+      "category": "kernel",
+      "source": "Phoronix",
+      "sourceUrl": "https://www.phoronix.com",
+      "url": "https://www.phoronix.com/news/Microsoft-More-Hyper-V-Linux",
+      "date": "2027-01-01T20:48:16.000Z",
+      "readTime": 3,
+      "tags": [
+        "Phoronix",
+        "ядро"
+      ],
+      "curated": false
+    },
+    {
+      "id": "auto-72ae3dd8e13c",
+      "title": "The 1931 Joy of Cooking’s ePub is ready for your phone or e-reader",
+      "excerpt": "Article URL: https://blog.archive.org/2027/01/01/the-1931-joy-of-cookings-epub-is-ready-for-your-phone-or-e-reader/ Comments URL: https://news.ycombinator.com/item?id=51151577 Points: 121 # Comments: 32",
+      "lede": "Article URL: https://blog.archive.org/2027/01/01/the-1931-joy-of-cookings-epub-is-ready-for-your-phone-or-e-reader/ Comments URL: https://news.ycombinator.com/item?id=51151577 Points: 121 # Comments: 32",
+      "points": [],
+      "category": "tech",
+      "source": "Hacker News",
+      "sourceUrl": "https://news.ycombinator.com",
+      "url": "https://blog.archive.org/2027/01/01/the-1931-joy-of-cookings-epub-is-ready-for-your-phone-or-e-reader",
+      "date": "2027-01-01T20:14:16.000Z",
+      "readTime": 2,
+      "tags": [
+        "HN",
+        "технологии"
+      ],
+      "curated": false
+    },
+    {
+      "id": "auto-62847ff438bd",
+      "title": "Fil-C's Legacy Capability Models",
+      "excerpt": "Article URL: https://fil-c.org/legacy_capability_models Comments URL: https://news.ycombinator.com/item?id=51151467 Points: 53 # Comments: 2",
+      "lede": "Article URL: https://fil-c.org/legacy_capability_models Comments URL: https://news.ycombinator.com/item?id=51151467 Points: 53 # Comments: 2",
+      "points": [],
+      "category": "tech",
+      "source": "Hacker News",
+      "sourceUrl": "https://news.ycombinator.com",
+      "url": "https://fil-c.org/legacy_capability_models",
+      "date": "2027-01-01T20:03:12.000Z",
+      "readTime": 2,
+      "tags": [
+        "HN",
+        "технологии"
+      ],
+      "curated": false
+    },
+    {
+      "id": "auto-66a7fae7d0fd",
+      "title": "MMORPG в Telegram: как я создал игру, в которой есть куда расти",
+      "excerpt": "В первом бою Nightmare Spire (далее - NMS) у игрока всего три действия: атаковать, защищаться или пропустить ход. Спустя некоторое время он уже собирает собственный билд, добывает редкие предметы, развивает способности…",
+      "lede": "В первом бою Nightmare Spire (далее - NMS) у игрока всего три действия: атаковать, защищаться или пропустить ход. Спустя некоторое время он уже собирает собственный билд, добывает редкие предметы, развивает способности своей стихии и объединяется с другими игроками в отряд, чтобы сражаться с боссами, где важны роли, подготовка и взаимная…",
+      "points": [],
+      "category": "gaming",
+      "source": "Habr",
+      "sourceUrl": "https://habr.com",
+      "url": "https://habr.com/ru/articles/1127490",
+      "date": "2027-01-01T20:01:38.000Z",
+      "readTime": 3,
+      "tags": [
+        "Habr",
+        "игры"
+      ],
+      "curated": false
+    },
+    {
+      "id": "auto-5c30c7e948a8",
+      "title": "Tainy Releasing New Album Bestia Next Week",
+      "excerpt": "Penélope Cruz narrates a trailer for the Data follow-up",
+      "lede": "Penélope Cruz narrates a trailer for the Data follow-up",
+      "points": [],
+      "category": "cinema",
+      "source": "Pitchfork",
+      "sourceUrl": "https://pitchfork.com",
+      "url": "https://pitchfork.com/story/tainy-releasing-new-album-bestia-next-week",
+      "date": "2027-01-01T19:42:22.000Z",
+      "readTime": 2,
+      "tags": [
+        "Pitchfork",
+        "кино"
+      ],
+      "curated": false
+    },
+    {
+      "id": "auto-69d5a0e44e7a",
+      "title": "Mark Rober on Hiring Jimmy Kimmel as a ‘Fart Sommelier’ in New Netflix Series ‘Schooled!’ and Keeping His Shows Authentic: ‘I’ll Never Run Out of Ideas’",
+      "excerpt": "Mark Rober is one of the most famous people on the planet, at least for those under the age of 30. Dubbed the Willy Wonka of engineering, Rober, a former NASA scientist, launched his eponymous YouTube channel in 2011.…",
+      "lede": "Mark Rober is one of the most famous people on the planet, at least for those under the age of 30. Dubbed the Willy Wonka of engineering, Rober, a former NASA scientist, launched his eponymous YouTube channel in 2011. Fifteen years on, it boasts around 90 million subscribers, who tune in to watch videos titled […]",
+      "points": [],
+      "category": "cinema",
+      "source": "Variety",
+      "sourceUrl": "https://variety.com",
+      "url": "https://variety.com/2027/tv/global/mark-rober-schooled-jimmy-kimmel-netflix-interview-1236982744",
+      "date": "2027-01-01T19:29:00.000Z",
+      "readTime": 3,
+      "tags": [
+        "Variety",
+        "кино"
+      ],
+      "curated": false
+    },
+    {
+      "id": "auto-07404a2dc79a",
+      "title": "KaraAj 1.0.0: как я написал язык программирования на карачаево‑балкарском с лексером, парсером Пратта и горутинами",
+      "excerpt": "KaraAj 1.0.0: как я написал язык программирования на карачаево-балкарском с лексером, парсером Пратта и горутинами Но при этом это не игрушечный калькулятор на 100 строк. Движок умеет поднимать HTTP-серверы, работать с…",
+      "lede": "KaraAj 1.0.0: как я написал язык программирования на карачаево-балкарском с лексером, парсером Пратта и горутинами Но при этом это не игрушечный калькулятор на 100 строк. Движок умеет поднимать HTTP-серверы, работать с Telegram Bot API, парсить HTML регулярными выражениями, запускать функции в параллельных потоках и собираться в один…",
+      "points": [],
+      "category": "gaming",
+      "source": "Habr",
+      "sourceUrl": "https://habr.com",
+      "url": "https://habr.com/ru/articles/1127484",
+      "date": "2027-01-01T19:00:23.000Z",
+      "readTime": 3,
+      "tags": [
+        "Habr",
+        "игры"
+      ],
+      "curated": false
+    },
+    {
+      "id": "auto-d303a7652b2c",
+      "title": "Так ли важен порядок полей в таблице в MS SQL и PostgreSQL?",
+      "excerpt": "С точки зрения стандарта, порядок полей в таблице имеет значение только в случае SELECT *. И даже тут редко кто уделяет этому внимание. По крайней мере я почти всегда вижу, что при необходимости добавления нового поля в…",
+      "lede": "С точки зрения стандарта, порядок полей в таблице имеет значение только в случае SELECT *. И даже тут редко кто уделяет этому внимание. По крайней мере я почти всегда вижу, что при необходимости добавления нового поля в таблицу, его добавляют по умолчанию в конец через ALTER TABLE, а не перестраивают всю таблицу для того, чтобы это поле…",
+      "points": [],
+      "category": "tech",
+      "source": "Habr",
+      "sourceUrl": "https://habr.com",
+      "url": "https://habr.com/ru/articles/1127482",
+      "date": "2027-01-01T18:54:40.000Z",
+      "readTime": 3,
+      "tags": [
+        "Habr",
+        "технологии"
+      ],
+      "curated": false
+    },
+    {
+      "id": "auto-4faf8e3c7a43",
+      "title": "Louie Pérez, Guitarist and Lyricist of Los Lobos, Dies at 73",
+      "excerpt": "Initially a percussionist, Pérez co-founded the titanic Mexican American group alongside David Hidalgo",
+      "lede": "Initially a percussionist, Pérez co-founded the titanic Mexican American group alongside David Hidalgo",
+      "points": [],
+      "category": "music",
+      "source": "Pitchfork",
+      "sourceUrl": "https://pitchfork.com",
+      "url": "https://pitchfork.com/story/louie-perez-guitarist-and-lyricist-of-los-lobos-dies-at-73",
+      "date": "2027-01-01T18:54:16.000Z",
+      "readTime": 2,
+      "tags": [
+        "Pitchfork",
+        "музыка"
+      ],
+      "curated": false
+    },
+    {
+      "id": "auto-3e94f05c6dc5",
+      "title": "Rose Bowl Game Delayed to Jan. 2 Due to Heavy Rain",
+      "excerpt": "The 2026 Rose Bowl Game has officially been delayed due to the heavy rain that is pelting Southern California. The game will now take place on Saturday, Jan. 2, per an official statement posted online, with kickoff…",
+      "lede": "The 2026 Rose Bowl Game has officially been delayed due to the heavy rain that is pelting Southern California. The game will now take place on Saturday, Jan. 2, per an official statement posted online, with kickoff scheduled for 1 p.m. PT/4 p.m. ET. It will also still be broadcast on ABC. Per the statement, […]",
+      "points": [],
+      "category": "gaming",
+      "source": "Variety",
+      "sourceUrl": "https://variety.com",
+      "url": "https://variety.com/2027/tv/news/rose-bowl-game-delayed-jan-2-heavy-rain-1236987547",
+      "date": "2027-01-01T18:53:21.000Z",
+      "readTime": 3,
+      "tags": [
+        "Variety",
+        "игры"
+      ],
+      "curated": false
+    },
+    {
+      "id": "auto-cf0de158900a",
+      "title": "Tell HN: Travis CI shutting down by July 2027",
+      "excerpt": "I've been using Travis CI for a while now. Yesterday I got this notification: Dear Customer, First, thank you for your continued support over the years. The Travis CI team has cherished the opportunity to work with our…",
+      "lede": "I've been using Travis CI for a while now. Yesterday I got this notification: Dear Customer, First, thank you for your continued support over the years. The Travis CI team has cherished the opportunity to work with our developer community and deliver innovative CI/CD solutions. The competitive landscape has changed significantly, and we…",
+      "points": [],
+      "category": "tech",
+      "source": "Hacker News",
+      "sourceUrl": "https://news.ycombinator.com",
+      "url": "https://news.ycombinator.com/item?id=51150413",
+      "date": "2027-01-01T18:48:35.000Z",
+      "readTime": 3,
+      "tags": [
+        "HN",
+        "технологии"
+      ],
+      "curated": false
+    },
+    {
+      "id": "auto-e4c9071fb43e",
+      "title": "‘Small Town Trouble: Texas’ Mysteriously Pulled From Bravo and Removed From Peacock",
+      "excerpt": "In an unusual move, the freshman Bravo show “Small Town Trouble: Texas” has mysteriously been pulled from both the streaming service Peacock and from Bravo on Demand, not even appearing in search. Generally, Peacock…",
+      "lede": "In an unusual move, the freshman Bravo show “Small Town Trouble: Texas” has mysteriously been pulled from both the streaming service Peacock and from Bravo on Demand, not even appearing in search. Generally, Peacock viewers are able to watch even shows that have been canceled or, to use the Bravo term of art, “paused,” in […]",
+      "points": [],
+      "category": "gaming",
+      "source": "Variety",
+      "sourceUrl": "https://variety.com",
+      "url": "https://variety.com/2027/tv/news/small-town-trouble-texas-pulled-from-bravo-removed-from-peacock-1236987515",
+      "date": "2027-01-01T18:46:00.000Z",
+      "readTime": 3,
+      "tags": [
+        "Variety",
+        "игры"
+      ],
+      "curated": false
+    },
+    {
+      "id": "auto-401cd02f8e9e",
+      "title": "С Новым годом! Ваши разговоры, возможно, теперь слушаем не только мы. Утечка данных Plaud AI",
+      "excerpt": "Первого января 2027 года в 02:37 по Москве меня поздравил Plaud. Компания сообщила, что посторонний получил доступ к её облачному хранилищу в AWS. Среди пострадавших оказались и мои файлы. Мне предложили 90 дней…",
+      "lede": "Первого января 2027 года в 02:37 по Москве меня поздравил Plaud. Компания сообщила, что посторонний получил доступ к её облачному хранилищу в AWS. Среди пострадавших оказались и мои файлы. Мне предложили 90 дней бесплатной подписки. Хе Хе. Стиснув зубы после отборного мата, я начал считать импакт… Стиснуть зубы",
+      "points": [],
+      "category": "tech",
+      "source": "Habr",
+      "sourceUrl": "https://habr.com",
+      "url": "https://habr.com/ru/articles/1127480",
+      "date": "2027-01-01T18:15:49.000Z",
+      "readTime": 3,
+      "tags": [
+        "Habr",
+        "технологии"
+      ],
+      "curated": false
+    },
+    {
+      "id": "auto-4db02d5414d5",
+      "title": "Google raises Pixel 11 prices by up to $350",
+      "excerpt": "Google has raised prices across its Pixel 11 lineup, with the 512GB model going from $1,019 to $1,099, as spotted earlier by Tom's Guide and Droid Life. The price increases impact the Pixel 11 Pro models the most, as…",
+      "lede": "Google has raised prices across its Pixel 11 lineup, with the 512GB model going from $1,019 to $1,099, as spotted earlier by Tom's Guide and Droid Life. The price increases impact the Pixel 11 Pro models the most, as the price of the base Pixel 11 Pro with 256GB of storage has jumped from $1,099 […]",
+      "points": [],
+      "category": "tech",
+      "source": "The Verge",
+      "sourceUrl": "https://www.theverge.com",
+      "url": "https://www.theverge.com/tech/1063999/google-pixel-11-price-hike",
+      "date": "2027-01-01T18:03:32.000Z",
+      "readTime": 3,
+      "tags": [
+        "The Verge",
+        "технологии"
+      ],
+      "curated": false
+    },
+    {
+      "id": "auto-4319531f1143",
+      "title": "What we expect to see at CES 2027 – from next-gen Intel and AMD CPUs to stunning new OLED gaming monitors, I'm off to Vegas to cover the lot",
+      "excerpt": "Place your bets.",
+      "lede": "Place your bets.",
+      "points": [],
+      "category": "gaming",
+      "source": "PC Gamer",
+      "sourceUrl": "https://www.pcgamer.com",
+      "url": "https://www.pcgamer.com/hardware/what-we-expect-to-see-at-ces-2027-from-next-gen-intel-and-amd-cpus-to-stunning-new-oled-gaming-monitors-im-off-to-vegas-to-cover-the-lot",
+      "date": "2027-01-01T18:00:00.000Z",
+      "readTime": 2,
+      "tags": [
+        "PC Gamer",
+        "игры"
+      ],
+      "curated": false
+    },
+    {
+      "id": "auto-05e1d4af6e5e",
+      "title": "It's happening! Skyblivion finally has a release date",
+      "excerpt": "And since it's Skyblivion, there's also over 30 minutes of new footage to gawk at.",
+      "lede": "And since it's Skyblivion, there's also over 30 minutes of new footage to gawk at.",
+      "points": [],
+      "category": "gaming",
+      "source": "PC Gamer",
+      "sourceUrl": "https://www.pcgamer.com",
+      "url": "https://www.pcgamer.com/games/the-elder-scrolls/its-happening-skyblivion-finally-has-a-release-date",
+      "date": "2027-01-01T17:50:25.000Z",
+      "readTime": 2,
+      "tags": [
+        "PC Gamer",
+        "игры"
+      ],
+      "curated": false
+    },
     {
       "id": "auto-9c2327657d55",
       "title": "K-Pop Star Rain Plays Yangon on New Year’s Eve, Agency Insists Myanmar Concert Had No Political Aim",
@@ -54,78 +504,6 @@
       "tags": [
         "Variety",
         "игры"
-      ],
-      "curated": false
-    },
-    {
-      "id": "auto-ff67a9d60763",
-      "title": "I Built an Image Forensics Tool. Then It Lost a Boat",
-      "excerpt": "Article URL: https://www.argeliuslabs.com/i-built-an-image-forensics-tool-then-it-lost-a-boat/ Comments URL: https://news.ycombinator.com/item?id=51149053 Points: 3 # Comments: 1",
-      "lede": "Article URL: https://www.argeliuslabs.com/i-built-an-image-forensics-tool-then-it-lost-a-boat/ Comments URL: https://news.ycombinator.com/item?id=51149053 Points: 3 # Comments: 1",
-      "points": [],
-      "category": "tech",
-      "source": "Hacker News",
-      "sourceUrl": "https://news.ycombinator.com",
-      "url": "https://www.argeliuslabs.com/i-built-an-image-forensics-tool-then-it-lost-a-boat",
-      "date": "2027-01-01T17:17:01.000Z",
-      "readTime": 2,
-      "tags": [
-        "HN",
-        "технологии"
-      ],
-      "curated": false
-    },
-    {
-      "id": "auto-618fa30baeff",
-      "title": "Повесил три нейросети на один движок в Android и поймал трёхкратное замедление от «правильной» настройки потоков",
-      "excerpt": "Когда я добавлял в своё офлайн-приложение для Android русскую пунктуацию, разделение спикеров и детектор конца фразы, рядом с распознаванием уже лежала готовая библиотека libonnxruntime.so внутри sherpa-onnx . Тащить…",
-      "lede": "Когда я добавлял в своё офлайн-приложение для Android русскую пунктуацию, разделение спикеров и детектор конца фразы, рядом с распознаванием уже лежала готовая библиотека libonnxruntime.so внутри sherpa-onnx . Тащить ради трёх небольших моделей второй рантайм не хотелось, поэтому я подключил их через dlopen к той же самой библиотеке и…",
-      "points": [],
-      "category": "hardware",
-      "source": "Habr",
-      "sourceUrl": "https://habr.com",
-      "url": "https://habr.com/ru/articles/1127436",
-      "date": "2027-01-01T17:08:06.000Z",
-      "readTime": 3,
-      "tags": [
-        "Habr",
-        "железо"
-      ],
-      "curated": false
-    },
-    {
-      "id": "auto-403b9436eb8c",
-      "title": "A list of disposable email domains",
-      "excerpt": "Article URL: https://github.com/disposable-email-domains/disposable-email-domains Comments URL: https://news.ycombinator.com/item?id=51148908 Points: 8 # Comments: 4",
-      "lede": "Article URL: https://github.com/disposable-email-domains/disposable-email-domains Comments URL: https://news.ycombinator.com/item?id=51148908 Points: 8 # Comments: 4",
-      "points": [],
-      "category": "tech",
-      "source": "Hacker News",
-      "sourceUrl": "https://news.ycombinator.com",
-      "url": "https://github.com/disposable-email-domains/disposable-email-domains",
-      "date": "2027-01-01T17:06:39.000Z",
-      "readTime": 2,
-      "tags": [
-        "HN",
-        "технологии"
-      ],
-      "curated": false
-    },
-    {
-      "id": "auto-61dd7c092648",
-      "title": "Statular (YC S23) Is Hiring a Founding Legal Engineer",
-      "excerpt": "Article URL: https://www.workatastartup.com/jobs/130666 Comments URL: https://news.ycombinator.com/item?id=51148842 Points: 0 # Comments: 0",
-      "lede": "Article URL: https://www.workatastartup.com/jobs/130666 Comments URL: https://news.ycombinator.com/item?id=51148842 Points: 0 # Comments: 0",
-      "points": [],
-      "category": "tech",
-      "source": "Hacker News",
-      "sourceUrl": "https://news.ycombinator.com",
-      "url": "https://www.workatastartup.com/jobs/130666",
-      "date": "2027-01-01T17:00:54.000Z",
-      "readTime": 2,
-      "tags": [
-        "HN",
-        "технологии"
       ],
       "curated": false
     },
@@ -166,24 +544,6 @@
       "curated": false
     },
     {
-      "id": "auto-daf83a7cf28f",
-      "title": "Rambling About Solar Flux Cycles",
-      "excerpt": "Article URL: https://doctorsensei.com/rambling-about-solar-flux-cycles.html Comments URL: https://news.ycombinator.com/item?id=51148597 Points: 3 # Comments: 0",
-      "lede": "Article URL: https://doctorsensei.com/rambling-about-solar-flux-cycles.html Comments URL: https://news.ycombinator.com/item?id=51148597 Points: 3 # Comments: 0",
-      "points": [],
-      "category": "tech",
-      "source": "Hacker News",
-      "sourceUrl": "https://news.ycombinator.com",
-      "url": "https://doctorsensei.com/rambling-about-solar-flux-cycles.html",
-      "date": "2027-01-01T16:41:43.000Z",
-      "readTime": 2,
-      "tags": [
-        "HN",
-        "технологии"
-      ],
-      "curated": false
-    },
-    {
       "id": "auto-01cc923cd7e3",
       "title": "Proton Drive’s Linux client is in testing (for a lucky few)",
       "excerpt": "Proton Drive’s long-awaited Linux client, which you some have feared was an urban legend, is now being tested by a select group of users. Some subscribers to Proton Visionary, a premium plan available to the company’s…",
@@ -202,150 +562,6 @@
       "curated": false
     },
     {
-      "id": "auto-511a81fa11bc",
-      "title": "Newer Claude seems more willing to implement user tracking",
-      "excerpt": "Article URL: https://www.lesswrong.com/posts/3YpwxujY8wJmrtRgo/newer-claude-seems-more-willing-to-implement-user-tracking Comments URL: https://news.ycombinator.com/item?id=51148557 Points: 9 # Comments: 4",
-      "lede": "Article URL: https://www.lesswrong.com/posts/3YpwxujY8wJmrtRgo/newer-claude-seems-more-willing-to-implement-user-tracking Comments URL: https://news.ycombinator.com/item?id=51148557 Points: 9 # Comments: 4",
-      "points": [],
-      "category": "tech",
-      "source": "Hacker News",
-      "sourceUrl": "https://news.ycombinator.com",
-      "url": "https://www.lesswrong.com/posts/3YpwxujY8wJmrtRgo/newer-claude-seems-more-willing-to-implement-user-tracking",
-      "date": "2027-01-01T16:38:30.000Z",
-      "readTime": 2,
-      "tags": [
-        "HN",
-        "технологии"
-      ],
-      "curated": false
-    },
-    {
-      "id": "auto-c283b20fc883",
-      "title": "Можно ли записать факт прямо в состояние RWKV-7?",
-      "excerpt": "https://github.com/RafaelUI/rwkv-state-write_ARTICLE Аннотация RWKV-7 — рекуррентная модель: всё, что она помнит о прочитанном, лежит в состоянии фиксированного размера. Отсюда вопрос: можно ли вписать факт прямо в это…",
-      "lede": "https://github.com/RafaelUI/rwkv-state-write_ARTICLE Аннотация RWKV-7 — рекуррентная модель: всё, что она помнит о прочитанном, лежит в состоянии фиксированного размера. Отсюда вопрос: можно ли вписать факт прямо в это состояние — вычислить k и v проекциями слоя, добавить v·kᵀ — и достанет ли его модель? Я проверяю это на квантованной…",
-      "points": [],
-      "category": "tech",
-      "source": "Habr",
-      "sourceUrl": "https://habr.com",
-      "url": "https://habr.com/ru/articles/1127468",
-      "date": "2027-01-01T16:37:44.000Z",
-      "readTime": 3,
-      "tags": [
-        "Habr",
-        "технологии"
-      ],
-      "curated": false
-    },
-    {
-      "id": "auto-a3aed7191461",
-      "title": "Chongqing on Cyberpunk 35mm",
-      "excerpt": "Article URL: https://shellzine.net/chongqing-on-cyberpunk-35mm/ Comments URL: https://news.ycombinator.com/item?id=51148479 Points: 40 # Comments: 11",
-      "lede": "Article URL: https://shellzine.net/chongqing-on-cyberpunk-35mm/ Comments URL: https://news.ycombinator.com/item?id=51148479 Points: 40 # Comments: 11",
-      "points": [],
-      "category": "tech",
-      "source": "Hacker News",
-      "sourceUrl": "https://news.ycombinator.com",
-      "url": "https://shellzine.net/chongqing-on-cyberpunk-35mm",
-      "date": "2027-01-01T16:32:13.000Z",
-      "readTime": 2,
-      "tags": [
-        "HN",
-        "технологии"
-      ],
-      "curated": false
-    },
-    {
-      "id": "auto-bf144c40343e",
-      "title": "Crusader Kings III and AI Use",
-      "excerpt": "Article URL: https://forum.paradoxplaza.com/forum/threads/crusader-kings-iii-and-ai-use.1954809/ Comments URL: https://news.ycombinator.com/item?id=51148392 Points: 32 # Comments: 7",
-      "lede": "Article URL: https://forum.paradoxplaza.com/forum/threads/crusader-kings-iii-and-ai-use.1954809/ Comments URL: https://news.ycombinator.com/item?id=51148392 Points: 32 # Comments: 7",
-      "points": [],
-      "category": "tech",
-      "source": "Hacker News",
-      "sourceUrl": "https://news.ycombinator.com",
-      "url": "https://forum.paradoxplaza.com/forum/threads/crusader-kings-iii-and-ai-use.1954809",
-      "date": "2027-01-01T16:24:32.000Z",
-      "readTime": 2,
-      "tags": [
-        "HN",
-        "технологии"
-      ],
-      "curated": false
-    },
-    {
-      "id": "auto-868dda77e783",
-      "title": "Банальнейшие ошибки в приложениях заказа продуктов",
-      "excerpt": "Уверен, что все неоднократно применяли промокоды на сайтах или в приложениях магазинов. И почти все сталкивались с сообщением: условия промокода не выполнены. Какие, блин, условия?? Недавно позвонил в поддержку Купера,…",
-      "lede": "Уверен, что все неоднократно применяли промокоды на сайтах или в приложениях магазинов. И почти все сталкивались с сообщением: условия промокода не выполнены. Какие, блин, условия?? Недавно позвонил в поддержку Купера, так даже там не смогли выяснить, какие условия не были выполнены! Уже смахивает на бред. Я понимаю, что в сервисе,…",
-      "points": [],
-      "category": "tech",
-      "source": "Habr",
-      "sourceUrl": "https://habr.com",
-      "url": "https://habr.com/ru/articles/1127466",
-      "date": "2027-01-01T16:22:59.000Z",
-      "readTime": 3,
-      "tags": [
-        "Habr",
-        "технологии"
-      ],
-      "curated": false
-    },
-    {
-      "id": "auto-13681d66d0fe",
-      "title": "The Most Anticipated Films of 2027",
-      "excerpt": "After the domestic box office rebounded and hit $10 billion for the first time since the pandemic, the bar is set high for 2027. Luckily, there are some major movies on the horizon that should please just about…",
-      "lede": "After the domestic box office rebounded and hit $10 billion for the first time since the pandemic, the bar is set high for 2027. Luckily, there are some major movies on the horizon that should please just about everyone. For many fans, the biggest movie to watch is “Avengers: Secret Wars,” arriving a year after […]",
-      "points": [],
-      "category": "cinema",
-      "source": "Variety",
-      "sourceUrl": "https://variety.com",
-      "url": "https://variety.com/lists/biggest-movies-2027-most-anticipated",
-      "date": "2027-01-01T16:15:00.000Z",
-      "readTime": 3,
-      "tags": [
-        "Variety",
-        "кино"
-      ],
-      "curated": false
-    },
-    {
-      "id": "auto-305ce12d59b3",
-      "title": "Гимн велосипедостроителя",
-      "excerpt": "Нашёл у себя стих, который родился как воплощение крика души после многодневной борьбы с одним популярным фреймворком. Пытался заставить его работать в нестандартном для него, но очень нужном мне сценарии — и в какой-то…",
-      "lede": "Нашёл у себя стих, который родился как воплощение крика души после многодневной борьбы с одним популярным фреймворком. Пытался заставить его работать в нестандартном для него, но очень нужном мне сценарии — и в какой-то момент накипело настолько, что я написал это, чтобы вернуть себе душевное равновесие. Подумал, что многие здесь узнают…",
-      "points": [],
-      "category": "tech",
-      "source": "Habr",
-      "sourceUrl": "https://habr.com",
-      "url": "https://habr.com/ru/articles/1127460",
-      "date": "2027-01-01T16:13:47.000Z",
-      "readTime": 3,
-      "tags": [
-        "Habr",
-        "технологии"
-      ],
-      "curated": false
-    },
-    {
-      "id": "auto-bcc64f908709",
-      "title": "C/C++ Support получил обновление тестов: doctest и Catch2 теперь в OpenIDE. Поддержка Conan и отладка тестов",
-      "excerpt": "C/C++ Support для OpenIDE получил обновление. В нем появилась поддержка тестов на doctest и Catch2, а также интеграция с менеджером пакетов Conan. Расскажем как попробовать эти нововведения и немного расскажем как оно…",
-      "lede": "C/C++ Support для OpenIDE получил обновление. В нем появилась поддержка тестов на doctest и Catch2, а также интеграция с менеджером пакетов Conan. Расскажем как попробовать эти нововведения и немного расскажем как оно работает изнутри. Напомню что плагин доступен в обеих редакциях OpenIDE. Напомню, что OpenIDE — бесплатная среда…",
-      "points": [],
-      "category": "tech",
-      "source": "Habr",
-      "sourceUrl": "https://habr.com",
-      "url": "https://habr.com/ru/articles/1127458",
-      "date": "2027-01-01T16:05:38.000Z",
-      "readTime": 3,
-      "tags": [
-        "Habr",
-        "технологии"
-      ],
-      "curated": false
-    },
-    {
       "id": "auto-b2013b42cc37",
       "title": "PC Gamer crusty RPG obsessive Ted Litchfield's top 10 games of the year",
       "excerpt": "Number six will ASTONISH you. Just kidding, it's Bloodborne.",
@@ -360,42 +576,6 @@
       "tags": [
         "PC Gamer",
         "игры"
-      ],
-      "curated": false
-    },
-    {
-      "id": "auto-5008e0453af7",
-      "title": "Dvij: монохромный игровой движок для микроконтроллеров",
-      "excerpt": "Dvij — лёгкий игровой движок для микроконтроллеров. Внутри: тайловая карта, спрайты, коллизии и пример игры Читать далее",
-      "lede": "Dvij — лёгкий игровой движок для микроконтроллеров. Внутри: тайловая карта, спрайты, коллизии и пример игры Читать далее",
-      "points": [],
-      "category": "gaming",
-      "source": "Habr",
-      "sourceUrl": "https://habr.com",
-      "url": "https://habr.com/ru/articles/1127456",
-      "date": "2027-01-01T15:51:23.000Z",
-      "readTime": 2,
-      "tags": [
-        "Habr",
-        "игры"
-      ],
-      "curated": false
-    },
-    {
-      "id": "auto-f3c257a5b85e",
-      "title": "[Перевод] Маленькие модели, большие результаты: как извлекать намерения пользователя с помощью декомпозиции",
-      "excerpt": "Представлен новый подход к пониманию намерений пользователя по траекториям его действий в интерфейсе. Он работает на малых моделях и показывает лучшие результаты, чем значительно более крупные модели. По мере развития…",
-      "lede": "Представлен новый подход к пониманию намерений пользователя по траекториям его действий в интерфейсе. Он работает на малых моделях и показывает лучшие результаты, чем значительно более крупные модели. По мере развития ИИ по-настоящему полезные агенты научатся лучше предугадывать потребности пользователя. Чтобы мобильные устройства…",
-      "points": [],
-      "category": "music",
-      "source": "Habr",
-      "sourceUrl": "https://habr.com",
-      "url": "https://habr.com/ru/articles/1127452",
-      "date": "2027-01-01T15:43:39.000Z",
-      "readTime": 3,
-      "tags": [
-        "Habr",
-        "музыка"
       ],
       "curated": false
     },
@@ -634,24 +814,6 @@
       "curated": false
     },
     {
-      "id": "auto-5317d325c962",
-      "title": "Wyclef Jean, Madeline Nelson Board Haiti-Shot Tribeca Film ‘The Tropic Sun and His Eyes’ as Executive Producers (EXCLUSIVE)",
-      "excerpt": "Fugees co-founder Wyclef Jean and music executive Madeline Nelson have joined “The Tropic Sun and His Eyes,” a Haiti-shot film that premiered at the 2026 Tribeca Festival, as executive producers. The film is the…",
-      "lede": "Fugees co-founder Wyclef Jean and music executive Madeline Nelson have joined “The Tropic Sun and His Eyes,” a Haiti-shot film that premiered at the 2026 Tribeca Festival, as executive producers. The film is the directorial debut of Haitian American filmmaker Elisee Junior St Preux, who also wrote and produced it. At Tribeca, the jury…",
-      "points": [],
-      "category": "cinema",
-      "source": "Variety",
-      "sourceUrl": "https://variety.com",
-      "url": "https://variety.com/2027/film/news/wyclef-jean-haiti-film-tropic-sun-and-his-eyes-1236986827",
-      "date": "2027-01-01T13:00:00.000Z",
-      "readTime": 3,
-      "tags": [
-        "Variety",
-        "кино"
-      ],
-      "curated": false
-    },
-    {
       "id": "auto-a8fe6c1f7956",
       "title": "systemd's Security Model Documented With What Constitutes A Security Vulnerability",
       "excerpt": "Lennart Poettering has kicked off the New Year with some new documentation for systemd...",
@@ -796,42 +958,6 @@
       "curated": false
     },
     {
-      "id": "auto-1f9b47f24f07",
-      "title": "Dave Chappelle Makes Homophobic Joke About Andy Cohen’s Engagement During ‘New Year’s Eve Live’: ‘I Thought You Was a Wife!’",
-      "excerpt": "Andy Cohen and Anderson Cooper were interviewing comedian Dave Chappelle during the Dec. 31 “New Year’s Eve Live” on CNN when the comedian hit a sour note while asking Cohen about his recent engagement. “Andy, I heard…",
-      "lede": "Andy Cohen and Anderson Cooper were interviewing comedian Dave Chappelle during the Dec. 31 “New Year’s Eve Live” on CNN when the comedian hit a sour note while asking Cohen about his recent engagement. “Andy, I heard some fella took the knee and is about to marry you. Is that true, Andy?” Chappelle asked. “It’s […]",
-      "points": [],
-      "category": "cinema",
-      "source": "Variety",
-      "sourceUrl": "https://variety.com",
-      "url": "https://variety.com/2026/tv/news/dave-chappelle-homophobic-joke-andy-cohen-engagement-1236987354",
-      "date": "2027-01-01T05:55:27.000Z",
-      "readTime": 3,
-      "tags": [
-        "Variety",
-        "кино"
-      ],
-      "curated": false
-    },
-    {
-      "id": "auto-67e800dcb4de",
-      "title": "Alicia Keys Set to Return as Grammys Host for First Time Since 2020",
-      "excerpt": "Alicia Keys, who hosted the Grammys twice previously, will return for a third stint as host for the 2027 ceremony, as the show makes its return to ABC for the first time in decades. Keys’ prior hosting gigs were in 2019…",
-      "lede": "Alicia Keys, who hosted the Grammys twice previously, will return for a third stint as host for the 2027 ceremony, as the show makes its return to ABC for the first time in decades. Keys’ prior hosting gigs were in 2019 and 2020. The announcement came shortly into the new year on the east coast, […]",
-      "points": [],
-      "category": "music",
-      "source": "Variety",
-      "sourceUrl": "https://variety.com",
-      "url": "https://variety.com/2026/music/news/alicia-keys-grammys-host-2027-return-1236987254",
-      "date": "2027-01-01T05:20:00.000Z",
-      "readTime": 3,
-      "tags": [
-        "Variety",
-        "музыка"
-      ],
-      "curated": false
-    },
-    {
       "id": "auto-480037dd82a5",
       "title": "Linux 7.5 Finally Enables HDR Support For Pre-Icelake Intel Laptops",
       "excerpt": "While Intel has been supporting High Dynamic Range (HDR) with their newer generations of iGPUs/dGPUs, a limitation not widely published was that it hasn't worked for older Intel laptops with pre-Icelake hardware. But…",
@@ -882,42 +1008,6 @@
       "tags": [
         "9to5Linux",
         "ядро"
-      ],
-      "curated": false
-    },
-    {
-      "id": "auto-eec411c86589",
-      "title": "Warren Spector's cancelled stealth game goes open source as fate of studio remains unknown",
-      "excerpt": "Thick as Thieves will live on through the community.",
-      "lede": "Thick as Thieves will live on through the community.",
-      "points": [],
-      "category": "gaming",
-      "source": "PC Gamer",
-      "sourceUrl": "https://www.pcgamer.com",
-      "url": "https://www.pcgamer.com/games/sim/warren-spectors-cancelled-stealth-game-goes-open-source-as-fate-of-studio-remains-unknown",
-      "date": "2026-12-31T22:00:00.000Z",
-      "readTime": 2,
-      "tags": [
-        "PC Gamer",
-        "игры"
-      ],
-      "curated": false
-    },
-    {
-      "id": "auto-ee36323ee79f",
-      "title": "Queen's Domain devs agreed on no sequels, but want to make a Resident Evil-style game next",
-      "excerpt": "Eric Berger thinks the world needs more survival action games and he's not wrong.",
-      "lede": "Eric Berger thinks the world needs more survival action games and he's not wrong.",
-      "points": [],
-      "category": "gaming",
-      "source": "PC Gamer",
-      "sourceUrl": "https://www.pcgamer.com",
-      "url": "https://www.pcgamer.com/games/rpg/queens-domain-devs-agreed-on-no-sequels-but-want-to-make-a-resident-evil-style-game-next",
-      "date": "2026-12-31T20:43:37.000Z",
-      "readTime": 2,
-      "tags": [
-        "PC Gamer",
-        "игры"
       ],
       "curated": false
     },
@@ -994,24 +1084,6 @@
       "curated": false
     },
     {
-      "id": "auto-4692712a11e9",
-      "title": "Grouper’s Liz Harris Surprise Releases New Album Engine",
-      "excerpt": "Operating as Nivhek, the ambient musician puts on an auto mechanic’s jumpsuit for a collection of revs, vrooms, and clangs",
-      "lede": "Operating as Nivhek, the ambient musician puts on an auto mechanic’s jumpsuit for a collection of revs, vrooms, and clangs",
-      "points": [],
-      "category": "music",
-      "source": "Pitchfork",
-      "sourceUrl": "https://pitchfork.com",
-      "url": "https://pitchfork.com/story/groupers-liz-harris-surprise-releases-new-album-engine",
-      "date": "2026-12-31T17:07:08.000Z",
-      "readTime": 2,
-      "tags": [
-        "Pitchfork",
-        "музыка"
-      ],
-      "curated": false
-    },
-    {
       "id": "auto-5655d78d013a",
       "title": "2026 was meant to be the year of Linux, but I reckon 2027 will be the year Windows gets its mojo back",
       "excerpt": "We haven't seen the mass migration to Linux that many expected.",
@@ -1026,96 +1098,6 @@
       "tags": [
         "PC Gamer",
         "технологии"
-      ],
-      "curated": false
-    },
-    {
-      "id": "auto-048b2b3614b8",
-      "title": "Jeremy's most anticipated PC games for 2027",
-      "excerpt": "2027 has a lot that I'm looking forward to, both in terms of big-name drops and lesser-known indies. I'll hopefully be able to cover at least some of these for my work, as I have no idea how I'll find the extra hours to…",
-      "lede": "2027 has a lot that I'm looking forward to, both in terms of big-name drops and lesser-known indies. I'll hopefully be able to cover at least some of these for my work, as I have no idea how I'll find the extra hours to play all of them otherwise. (If only half of 'em would work on the Steam Deck - then I could lie awake in bed like the…",
-      "points": [],
-      "category": "gaming",
-      "source": "Rock Paper Shotgun",
-      "sourceUrl": "https://www.rockpapershotgun.com",
-      "url": "https://www.rockpapershotgun.com/jeremys-most-anticipated-pc-games-for-2027",
-      "date": "2026-12-31T17:00:00.000Z",
-      "readTime": 4,
-      "tags": [
-        "RPS",
-        "игры"
-      ],
-      "curated": false
-    },
-    {
-      "id": "auto-537eb6aed1de",
-      "title": "The RPS Selection Box: Edwin's bonus games of the year 2026",
-      "excerpt": "Dear reader: please find enclosed a box containing no fewer than three cool videogames, together with an infernal mechanism. The infernal mechanism is a Geiger counter with a morsel of radioactive material that has an…",
-      "lede": "Dear reader: please find enclosed a box containing no fewer than three cool videogames, together with an infernal mechanism. The infernal mechanism is a Geiger counter with a morsel of radioactive material that has an equal possibility of experiencing or not experiencing atomic decay, over the hour to come. If an atom does decay, the…",
-      "points": [],
-      "category": "gaming",
-      "source": "Rock Paper Shotgun",
-      "sourceUrl": "https://www.rockpapershotgun.com",
-      "url": "https://www.rockpapershotgun.com/the-rps-selection-box-edwins-bonus-games-of-the-year-2026",
-      "date": "2026-12-31T16:00:00.000Z",
-      "readTime": 3,
-      "tags": [
-        "RPS",
-        "игры"
-      ],
-      "curated": false
-    },
-    {
-      "id": "auto-c79e2722de9c",
-      "title": "FNA dev Ethan Lee gets a whole bunch of Linux games ready for Steam Frame",
-      "excerpt": "As a little holiday treat, FNA developer and game porter Ethan Lee (flibitijibibo) upgraded quite a lot of ports, and plenty with AArch64 for Steam Frame.<p><img…",
-      "lede": "As a little holiday treat, FNA developer and game porter Ethan Lee (flibitijibibo) upgraded quite a lot of ports, and plenty with AArch64 for Steam Frame.<p><img src=\"https://www.gamingonlinux.com/uploads/articles/tagline_images/956176017id30501gol.webp\" alt /></p><p>Read the full article on <a…",
-      "points": [],
-      "category": "gaming",
-      "source": "GamingOnLinux",
-      "sourceUrl": "https://www.gamingonlinux.com",
-      "url": "https://www.gamingonlinux.com/2026/12/fna-dev-ethan-lee-gets-a-whole-bunch-of-linux-games-ready-for-steam-frame",
-      "date": "2026-12-31T15:55:48.000Z",
-      "readTime": 3,
-      "tags": [
-        "GamingOnLinux",
-        "игры"
-      ],
-      "curated": false
-    },
-    {
-      "id": "auto-d122007f533f",
-      "title": "Atlanta Rapper Lil Tony Arrested on Murder Charge",
-      "excerpt": "Police have linked the rapper to a 2025 shooting in his hometown",
-      "lede": "Police have linked the rapper to a 2025 shooting in his hometown",
-      "points": [],
-      "category": "music",
-      "source": "Pitchfork",
-      "sourceUrl": "https://pitchfork.com",
-      "url": "https://pitchfork.com/story/atlanta-rapper-lil-tony-arrested-on-murder-charge",
-      "date": "2026-12-31T15:44:06.000Z",
-      "readTime": 2,
-      "tags": [
-        "Pitchfork",
-        "музыка"
-      ],
-      "curated": false
-    },
-    {
-      "id": "auto-2997bb7e2a55",
-      "title": "Intel Arc B580 Battlemage Performance Up 55% On Linux Over Last Year",
-      "excerpt": "Motivated by the recent, impressive performance gains for Intel's Jay compiler by default in Mesa 26.3, I ran some comparison benchmarks to see how far Intel Arc B-Series Battlemage performance has evolved on Linux over…",
-      "lede": "Motivated by the recent, impressive performance gains for Intel's Jay compiler by default in Mesa 26.3, I ran some comparison benchmarks to see how far Intel Arc B-Series Battlemage performance has evolved on Linux over the past year. In this year-end article is showing how the Intel Arc B580 Linux gaming and graphics performance has…",
-      "points": [],
-      "category": "gaming",
-      "source": "Phoronix",
-      "sourceUrl": "https://www.phoronix.com",
-      "url": "https://www.phoronix.com/review/intel-arc-battlemage-linux-2026",
-      "date": "2026-12-31T15:23:33.000Z",
-      "readTime": 3,
-      "tags": [
-        "Phoronix",
-        "игры"
       ],
       "curated": false
     },
@@ -1152,6 +1134,24 @@
       "tags": [
         "LWN",
         "безопасность"
+      ],
+      "curated": false
+    },
+    {
+      "id": "auto-a9175c09c771",
+      "title": "Enlightenment 0.28.1 Released with Networking, Audio, and Bluetooth Fixes",
+      "excerpt": "Enlightenment 0.28.1 desktop environment is now available for download with various fixes and improvements to networking, audio, Bluetooth, display configuration, power management, and desktop stability. The post…",
+      "lede": "Enlightenment 0.28.1 desktop environment is now available for download with various fixes and improvements to networking, audio, Bluetooth, display configuration, power management, and desktop stability. The post Enlightenment 0.28.1 Released with Networking, Audio, and Bluetooth Fixes appeared first on 9to5Linux - do not reproduce this…",
+      "points": [],
+      "category": "desktop",
+      "source": "9to5Linux",
+      "sourceUrl": "https://9to5linux.com",
+      "url": "https://9to5linux.com/enlightenment-0-28-1-released-with-networking-audio-and-bluetooth-fixes",
+      "date": "2026-12-31T13:46:27.000Z",
+      "readTime": 3,
+      "tags": [
+        "9to5Linux",
+        "рабочий стол"
       ],
       "curated": false
     },
