@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-01T23:53:15.088Z",
+  "updatedAt": "2027-01-02T06:49:18.398Z",
   "generatedBy": "rss",
   "sources": [
     "Phoronix",
@@ -22,16 +22,70 @@
   ],
   "items": [
     {
-      "id": "auto-110bf3bba476",
-      "title": "Is there anything left in the dream of cold fusion?",
-      "excerpt": "Article URL: https://www.quantamagazine.org/is-there-anything-left-in-the-dream-of-cold-fusion-20261102/ Comments URL: https://news.ycombinator.com/item?id=51153027 Points: 34 # Comments: 31",
-      "lede": "Article URL: https://www.quantamagazine.org/is-there-anything-left-in-the-dream-of-cold-fusion-20261102/ Comments URL: https://news.ycombinator.com/item?id=51153027 Points: 34 # Comments: 31",
+      "id": "auto-22ab5d358fa5",
+      "title": "Unbihex 0.2.17: свой WireGuard, торренты через туннель и почему клиент вдруг съел 80 МБ",
+      "excerpt": "Прошлая статья была про 0.2.16, это начало декабря. С тех пор прошёл месяц, и за этот месяц в клиенте поменялось, кажется, больше, чем за два предыдущих: свой WireGuard и AmneziaWG, проброс портов для торрентов,…",
+      "lede": "Прошлая статья была про 0.2.16, это начало декабря. С тех пор прошёл месяц, и за этот месяц в клиенте поменялось, кажется, больше, чем за два предыдущих: свой WireGuard и AmneziaWG, проброс портов для торрентов, собственный протокол, новый интерфейс, виджеты, подписанные обновления, Windows на ARM и пакеты для OpenWrt. Ядро доехало до…",
+      "points": [],
+      "category": "music",
+      "source": "Habr",
+      "sourceUrl": "https://habr.com",
+      "url": "https://habr.com/ru/articles/1127526",
+      "date": "2027-01-02T06:43:30.000Z",
+      "readTime": 3,
+      "tags": [
+        "Habr",
+        "музыка"
+      ],
+      "curated": false
+    },
+    {
+      "id": "auto-680d10708e77",
+      "title": "Представлен открытый проект Neo98 для запуска программ и ретро-игр для Windows 98 на Mac и Linux",
+      "excerpt": "Разработчик под ником horvath456 представил открытый проект под названием Neo98 . Это решения для запуска старых программ и ретро-игр для Windows 98 на Mac (macOS 15 или старше) и Linux. Исходный код проекта написан на…",
+      "lede": "Разработчик под ником horvath456 представил открытый проект под названием Neo98 . Это решения для запуска старых программ и ретро-игр для Windows 98 на Mac (macOS 15 или старше) и Linux. Исходный код проекта написан на С++ и Python. Читать далее",
+      "points": [],
+      "category": "gaming",
+      "source": "Habr",
+      "sourceUrl": "https://habr.com",
+      "url": "https://habr.com/ru/articles/1127394",
+      "date": "2027-01-02T06:23:45.000Z",
+      "readTime": 3,
+      "tags": [
+        "Habr",
+        "игры"
+      ],
+      "curated": false
+    },
+    {
+      "id": "auto-c04ba9b688a7",
+      "title": "Процессор ЭВМ ЕС-1022. Арифметико-логический блок",
+      "excerpt": "Арифметико-логический блок (БА) процессора ЭВМ ЕС-1022 по сравнению с предшествующей моделью стал вдвое более широким, но сохранил те же принципы работы, оказавшиеся вполне удачными для машины малой производительности.…",
+      "lede": "Арифметико-логический блок (БА) процессора ЭВМ ЕС-1022 по сравнению с предшествующей моделью стал вдвое более широким, но сохранил те же принципы работы, оказавшиеся вполне удачными для машины малой производительности. Читать далее",
+      "points": [],
+      "category": "tech",
+      "source": "Habr",
+      "sourceUrl": "https://habr.com",
+      "url": "https://habr.com/ru/articles/1127522",
+      "date": "2027-01-02T06:13:58.000Z",
+      "readTime": 3,
+      "tags": [
+        "Habr",
+        "технологии"
+      ],
+      "curated": false
+    },
+    {
+      "id": "auto-020ae5a193fc",
+      "title": "Blood language: More sweat and tears than proper benchmarking",
+      "excerpt": "Article URL: https://gist.github.com/fschutt/f5004ca49686f72116dcb2ee999c2fb1 Comments URL: https://news.ycombinator.com/item?id=51156787 Points: 3 # Comments: 2",
+      "lede": "Article URL: https://gist.github.com/fschutt/f5004ca49686f72116dcb2ee999c2fb1 Comments URL: https://news.ycombinator.com/item?id=51156787 Points: 3 # Comments: 2",
       "points": [],
       "category": "tech",
       "source": "Hacker News",
       "sourceUrl": "https://news.ycombinator.com",
-      "url": "https://www.quantamagazine.org/is-there-anything-left-in-the-dream-of-cold-fusion-20261102",
-      "date": "2027-01-01T22:25:11.000Z",
+      "url": "https://gist.github.com/fschutt/f5004ca49686f72116dcb2ee999c2fb1",
+      "date": "2027-01-02T05:49:21.000Z",
       "readTime": 2,
       "tags": [
         "HN",
@@ -40,20 +94,254 @@
       "curated": false
     },
     {
-      "id": "auto-e99064fda1a1",
-      "title": "Weirdstuff Warehouse Reopens",
-      "excerpt": "Article URL: https://weirdstuff.com/ Comments URL: https://news.ycombinator.com/item?id=51152947 Points: 25 # Comments: 5",
-      "lede": "Article URL: https://weirdstuff.com/ Comments URL: https://news.ycombinator.com/item?id=51152947 Points: 25 # Comments: 5",
+      "id": "auto-155edc5fd653",
+      "title": "Красные буквы в чужом окне: как устроена проверка орфографии для любых программ Windows на C#",
+      "excerpt": "Проверка орфографии в Windows есть не везде. Браузер и офис подчёркивают ошибки сами, а в соседнем окне можно спокойно отправить «пожалуста». Я хотел, чтобы проверка работала поверх любой программы и показывала не…",
+      "lede": "Проверка орфографии в Windows есть не везде. Браузер и офис подчёркивают ошибки сами, а в соседнем окне можно спокойно отправить «пожалуста». Я хотел, чтобы проверка работала поверх любой программы и показывала не просто слово с волнистой чертой, а конкретные неверные буквы, как это делает поиск Яндекса. Получилась «Красная буква»: C#…",
+      "points": [],
+      "category": "tech",
+      "source": "Habr",
+      "sourceUrl": "https://habr.com",
+      "url": "https://habr.com/ru/articles/1127520",
+      "date": "2027-01-02T05:39:06.000Z",
+      "readTime": 3,
+      "tags": [
+        "Habr",
+        "технологии"
+      ],
+      "curated": false
+    },
+    {
+      "id": "auto-6b170e836fb3",
+      "title": "Синтез русской речи на ESP32-S3 без интернета. Что внутри прошивки «Авроры»",
+      "excerpt": "После статьи про Kanti Tiny меня спросили, как озвучить метеостанцию по-русски. Нашел «Аврору» на ESP32-S3, скачал прошивку и посчитал, сколько места в ней занимают голос и словари. Два файла для работы с ударениями…",
+      "lede": "После статьи про Kanti Tiny меня спросили, как озвучить метеостанцию по-русски. Нашел «Аврору» на ESP32-S3, скачал прошивку и посчитал, сколько места в ней занимают голос и словари. Два файла для работы с ударениями оказались больше самого приложения. Покажу, как повторить подсчет без платы и как дать «Авроре» свой текст. Читать далее",
+      "points": [],
+      "category": "tech",
+      "source": "Habr",
+      "sourceUrl": "https://habr.com",
+      "url": "https://habr.com/ru/articles/1127516",
+      "date": "2027-01-02T05:34:15.000Z",
+      "readTime": 3,
+      "tags": [
+        "Habr",
+        "технологии"
+      ],
+      "curated": false
+    },
+    {
+      "id": "auto-aac6f989452b",
+      "title": "Вышла версия Glow 27.1 — инструмента для системного анализа аппаратных и программных возможностей ПК на Windows 10/11",
+      "excerpt": "В конце декабря 2026 года состоялся выпуск обновления проекта Glow 27.1. Это открытый инструмент для системного анализа и тестирования аппаратных и программных возможностей ПК на Windows 10/11. Исходный код решения…",
+      "lede": "В конце декабря 2026 года состоялся выпуск обновления проекта Glow 27.1. Это открытый инструмент для системного анализа и тестирования аппаратных и программных возможностей ПК на Windows 10/11. Исходный код решения написан на C# и опубликован на GitHub под лицензией MIT. Читать далее",
+      "points": [],
+      "category": "tech",
+      "source": "Habr",
+      "sourceUrl": "https://habr.com",
+      "url": "https://habr.com/ru/articles/1127278",
+      "date": "2027-01-02T05:13:11.000Z",
+      "readTime": 3,
+      "tags": [
+        "Habr",
+        "технологии"
+      ],
+      "curated": false
+    },
+    {
+      "id": "auto-91c4c80043ba",
+      "title": "Fatal Runaway Reaction and Explosion at Givaudan Sense Colour [pdf]",
+      "excerpt": "Article URL: https://www.csb.gov/assets/1/20/givaudan_investigation_report_publication.pdf Comments URL: https://news.ycombinator.com/item?id=51156396 Points: 21 # Comments: 10",
+      "lede": "Article URL: https://www.csb.gov/assets/1/20/givaudan_investigation_report_publication.pdf Comments URL: https://news.ycombinator.com/item?id=51156396 Points: 21 # Comments: 10",
+      "points": [],
+      "category": "gaming",
+      "source": "Hacker News",
+      "sourceUrl": "https://news.ycombinator.com",
+      "url": "https://www.csb.gov/assets/1/20/givaudan_investigation_report_publication.pdf",
+      "date": "2027-01-02T04:43:15.000Z",
+      "readTime": 2,
+      "tags": [
+        "HN",
+        "игры"
+      ],
+      "curated": false
+    },
+    {
+      "id": "auto-a798991e9cd5",
+      "title": "Пять ловушек RLS в Postgres, которые пропустит зелёный набор тестов",
+      "excerpt": "Возьмём таблицу счетов, где лежат строки разных клиентов сервиса — арендаторов. Чужие строки закрывает построчная защита Postgres (row-level security, RLS): политика на таблице оставляет в каждом запросе только строки…",
+      "lede": "Возьмём таблицу счетов, где лежат строки разных клиентов сервиса — арендаторов. Чужие строки закрывает построчная защита Postgres (row-level security, RLS): политика на таблице оставляет в каждом запросе только строки текущего арендатора, а кто он, приложение сообщает настройкой app.tenant_id . Набор тестов изоляции — три проверки:…",
+      "points": [],
+      "category": "security",
+      "source": "Habr",
+      "sourceUrl": "https://habr.com",
+      "url": "https://habr.com/ru/articles/1123688",
+      "date": "2027-01-02T04:15:38.000Z",
+      "readTime": 3,
+      "tags": [
+        "Habr",
+        "безопасность"
+      ],
+      "curated": false
+    },
+    {
+      "id": "auto-62f44b8fb6c2",
+      "title": "StarCraft Ghost Full Game Restored (Mostly)",
+      "excerpt": "Article URL: https://ghost.hack.build Comments URL: https://news.ycombinator.com/item?id=51156201 Points: 82 # Comments: 24",
+      "lede": "Article URL: https://ghost.hack.build Comments URL: https://news.ycombinator.com/item?id=51156201 Points: 82 # Comments: 24",
+      "points": [],
+      "category": "gaming",
+      "source": "Hacker News",
+      "sourceUrl": "https://news.ycombinator.com",
+      "url": "https://ghost.hack.build",
+      "date": "2027-01-02T04:13:42.000Z",
+      "readTime": 2,
+      "tags": [
+        "HN",
+        "игры"
+      ],
+      "curated": false
+    },
+    {
+      "id": "auto-abbfb570ef66",
+      "title": "Stewart Brand has died",
+      "excerpt": "https://unwall.app/www.nytimes.com/2027/01/01/us/stewart-bra... , https://archive.ph/U14RQ Comments URL: https://news.ycombinator.com/item?id=51155532 Points: 344 # Comments: 55",
+      "lede": "https://unwall.app/www.nytimes.com/2027/01/01/us/stewart-bra... , https://archive.ph/U14RQ Comments URL: https://news.ycombinator.com/item?id=51155532 Points: 344 # Comments: 55",
       "points": [],
       "category": "tech",
       "source": "Hacker News",
       "sourceUrl": "https://news.ycombinator.com",
-      "url": "https://weirdstuff.com",
-      "date": "2027-01-01T22:17:40.000Z",
+      "url": "https://www.nytimes.com/2027/01/01/us/stewart-brand-dead.html",
+      "date": "2027-01-02T02:42:33.000Z",
       "readTime": 2,
       "tags": [
         "HN",
         "технологии"
+      ],
+      "curated": false
+    },
+    {
+      "id": "auto-6b04c2a6c0f7",
+      "title": "Ninajirachi Cancels U.S. Tour Due to Visa Issues",
+      "excerpt": "“This has been completely out of my control and I have literally tried everything within my power,” she wrote online",
+      "lede": "“This has been completely out of my control and I have literally tried everything within my power,” she wrote online",
+      "points": [],
+      "category": "music",
+      "source": "Pitchfork",
+      "sourceUrl": "https://pitchfork.com",
+      "url": "https://pitchfork.com/story/ninajirachi-cancels-us-tour-due-to-visa-issues",
+      "date": "2027-01-02T02:21:22.000Z",
+      "readTime": 2,
+      "tags": [
+        "Pitchfork",
+        "музыка"
+      ],
+      "curated": false
+    },
+    {
+      "id": "auto-064c146d85dc",
+      "title": "174 new Polymarket accounts bet 18.6x normal before the Iran strike",
+      "excerpt": "Article URL: https://www.petervijeh.com/projects/iran-strike Comments URL: https://news.ycombinator.com/item?id=51155182 Points: 227 # Comments: 130",
+      "lede": "Article URL: https://www.petervijeh.com/projects/iran-strike Comments URL: https://news.ycombinator.com/item?id=51155182 Points: 227 # Comments: 130",
+      "points": [],
+      "category": "tech",
+      "source": "Hacker News",
+      "sourceUrl": "https://news.ycombinator.com",
+      "url": "https://www.petervijeh.com/projects/iran-strike",
+      "date": "2027-01-02T01:59:26.000Z",
+      "readTime": 2,
+      "tags": [
+        "HN",
+        "технологии"
+      ],
+      "curated": false
+    },
+    {
+      "id": "auto-ca07ed9e350d",
+      "title": "2026 in LLMs: The year of tools in a loop",
+      "excerpt": "Article URL: https://simonwillison.net/2027/Jan/1/2026-in-llms/ Comments URL: https://news.ycombinator.com/item?id=51154827 Points: 166 # Comments: 78",
+      "lede": "Article URL: https://simonwillison.net/2027/Jan/1/2026-in-llms/ Comments URL: https://news.ycombinator.com/item?id=51154827 Points: 166 # Comments: 78",
+      "points": [],
+      "category": "distro",
+      "source": "Hacker News",
+      "sourceUrl": "https://news.ycombinator.com",
+      "url": "https://simonwillison.net/2027/Jan/1/2026-in-llms",
+      "date": "2027-01-02T01:14:47.000Z",
+      "readTime": 2,
+      "tags": [
+        "HN",
+        "дистрибутивы"
+      ],
+      "curated": false
+    },
+    {
+      "id": "auto-de9dfa89373a",
+      "title": "OpenAudible has been discontinued",
+      "excerpt": "Article URL: https://openaudible.org/ Comments URL: https://news.ycombinator.com/item?id=51154626 Points: 65 # Comments: 34",
+      "lede": "Article URL: https://openaudible.org/ Comments URL: https://news.ycombinator.com/item?id=51154626 Points: 65 # Comments: 34",
+      "points": [],
+      "category": "tech",
+      "source": "Hacker News",
+      "sourceUrl": "https://news.ycombinator.com",
+      "url": "https://openaudible.org",
+      "date": "2027-01-02T00:52:42.000Z",
+      "readTime": 2,
+      "tags": [
+        "HN",
+        "технологии"
+      ],
+      "curated": false
+    },
+    {
+      "id": "auto-c2092c69a05b",
+      "title": "Steam On Linux Ends 2026 With 4.4% Marketshare",
+      "excerpt": "Valve today updated the Steam Survey with the results for December 2026. Steam on Linux ended the year with a nice bump to its userbase...",
+      "lede": "Valve today updated the Steam Survey with the results for December 2026. Steam on Linux ended the year with a nice bump to its userbase...",
+      "points": [],
+      "category": "gaming",
+      "source": "Phoronix",
+      "sourceUrl": "https://www.phoronix.com",
+      "url": "https://www.phoronix.com/news/Steam-Survey-December-2026",
+      "date": "2027-01-02T00:25:26.000Z",
+      "readTime": 3,
+      "tags": [
+        "Phoronix",
+        "игры"
+      ],
+      "curated": false
+    },
+    {
+      "id": "auto-98a8555574c4",
+      "title": "Ocean Design System – January Update",
+      "excerpt": "<figure class=\"wp-block-embed is-type-rich is-provider-embed-handler wp-block-embed-embed-handler wp-embed-aspect-16-9 wp-has-aspect-ratio\"><div class=\"wp-block-embed__wrapper\"> <iframe class=\"youtube-player\"…",
+      "lede": "<figure class=\"wp-block-embed is-type-rich is-provider-embed-handler wp-block-embed-embed-handler wp-embed-aspect-16-9 wp-has-aspect-ratio\"><div class=\"wp-block-embed__wrapper\"> <iframe class=\"youtube-player\" title=\"YouTube video player\" width=\"1100\" height=\"619\"…",
+      "points": [],
+      "category": "music",
+      "source": "Planet KDE",
+      "sourceUrl": "https://kde.org",
+      "url": "https://anditosan.wordpress.com/2027/01/02/ocean-design-system-january-update",
+      "date": "2027-01-02T00:16:29.000Z",
+      "readTime": 2,
+      "tags": [
+        "KDE",
+        "музыка"
+      ],
+      "curated": false
+    },
+    {
+      "id": "auto-5e1979d68e17",
+      "title": "This Fortnight in Plasma: Many Performance and UI Improvements",
+      "excerpt": "<p>Welcome to a new issue of <em>This <del>Week</del> Fortnight in Plasma!</em></p> <p>Happy new years, everyone! Your editors were relaxing over the holiday period, so this issue will cover the previous <em>two</em>…",
+      "lede": "<p>Welcome to a new issue of <em>This <del>Week</del> Fortnight in Plasma!</em></p> <p>Happy new years, everyone! Your editors were relaxing over the holiday period, so this issue will cover the previous <em>two</em> weeks of development.</p> <p>Speaking of editors, please welcome David Vardanyan who helped with this issue. Thanks,…",
+      "points": [],
+      "category": "gaming",
+      "source": "Planet KDE",
+      "sourceUrl": "https://kde.org",
+      "url": "https://blogs.kde.org/2027/01/02/this-fortnight-in-plasma-many-performance-and-ui-improvements",
+      "date": "2027-01-02T00:00:00.000Z",
+      "readTime": 3,
+      "tags": [
+        "KDE",
+        "игры"
       ],
       "curated": false
     },
@@ -76,24 +364,6 @@
       "curated": false
     },
     {
-      "id": "auto-8ad00c17b7e4",
-      "title": "Новости и курьёзы ИИ, поиска и маркетинга, 1 января 2027",
-      "excerpt": "Новости и курьёзы ИИ, поиска и маркетинга: 1 января 2027 Как убрать с сайта 100 тысяч ИИ-страниц, Grok 5, цены Gemini, продажи через Алису, реклама в MAX и GEO-инструменты с ценами. Выпуск 1 января 2027. Читать далее",
-      "lede": "Новости и курьёзы ИИ, поиска и маркетинга: 1 января 2027 Как убрать с сайта 100 тысяч ИИ-страниц, Grok 5, цены Gemini, продажи через Алису, реклама в MAX и GEO-инструменты с ценами. Выпуск 1 января 2027. Читать далее",
-      "points": [],
-      "category": "tech",
-      "source": "Habr",
-      "sourceUrl": "https://habr.com",
-      "url": "https://habr.com/ru/articles/1127502",
-      "date": "2027-01-01T21:40:05.000Z",
-      "readTime": 3,
-      "tags": [
-        "Habr",
-        "технологии"
-      ],
-      "curated": false
-    },
-    {
       "id": "auto-51d23a277cd2",
       "title": "Plaud says a hacker may have accessed your private recordings and conversations",
       "excerpt": "Has someone ever recorded you with a Plaud AI voice recorder? It's possible that a hacker now has a complete recording, transcription, and / or AI summary of things you said. Plaud just announced a data breach, one…",
@@ -107,78 +377,6 @@
       "readTime": 3,
       "tags": [
         "The Verge",
-        "технологии"
-      ],
-      "curated": false
-    },
-    {
-      "id": "auto-42bdcfd11a33",
-      "title": "Helios (YC F26) Is Hiring a Founding Engineer in Boston",
-      "excerpt": "Article URL: https://www.heliosinc.ai/engineer Comments URL: https://news.ycombinator.com/item?id=51152127 Points: 0 # Comments: 0",
-      "lede": "Article URL: https://www.heliosinc.ai/engineer Comments URL: https://news.ycombinator.com/item?id=51152127 Points: 0 # Comments: 0",
-      "points": [],
-      "category": "tech",
-      "source": "Hacker News",
-      "sourceUrl": "https://news.ycombinator.com",
-      "url": "https://www.heliosinc.ai/engineer",
-      "date": "2027-01-01T21:00:50.000Z",
-      "readTime": 2,
-      "tags": [
-        "HN",
-        "технологии"
-      ],
-      "curated": false
-    },
-    {
-      "id": "auto-f76ff443223b",
-      "title": "Велосипедостроение: Игрушечная Физика: несколько слов о терминологии",
-      "excerpt": "После первой статьи я собирался заняться частицами. Но, вникая в материал, понял, что с существующей сегодня терминологией далеко не уедешь. Часть терминологии несет в себе ненужные антропоморфные ассоциации, часть -…",
-      "lede": "После первой статьи я собирался заняться частицами. Но, вникая в материал, понял, что с существующей сегодня терминологией далеко не уедешь. Часть терминологии несет в себе ненужные антропоморфные ассоциации, часть - тяжелый груз устаревших представлений. Пожалуй, придется определить некоторые базовые термины самому, о чем-то…",
-      "points": [],
-      "category": "gaming",
-      "source": "Habr",
-      "sourceUrl": "https://habr.com",
-      "url": "https://habr.com/ru/articles/1127496",
-      "date": "2027-01-01T20:57:58.000Z",
-      "readTime": 3,
-      "tags": [
-        "Habr",
-        "игры"
-      ],
-      "curated": false
-    },
-    {
-      "id": "auto-16424d3f7c68",
-      "title": "Detecting speech without AI in just 18 KiB of C",
-      "excerpt": "Article URL: https://arxiv.org/abs/2612.49265 Comments URL: https://news.ycombinator.com/item?id=51152038 Points: 96 # Comments: 23",
-      "lede": "Article URL: https://arxiv.org/abs/2612.49265 Comments URL: https://news.ycombinator.com/item?id=51152038 Points: 96 # Comments: 23",
-      "points": [],
-      "category": "tech",
-      "source": "Hacker News",
-      "sourceUrl": "https://news.ycombinator.com",
-      "url": "https://arxiv.org/abs/2612.49265",
-      "date": "2027-01-01T20:54:03.000Z",
-      "readTime": 2,
-      "tags": [
-        "HN",
-        "технологии"
-      ],
-      "curated": false
-    },
-    {
-      "id": "auto-7736c9ca632b",
-      "title": "Jetpack Compose. Почему фильтр пережил поворот экрана, но сбросился после возврата",
-      "excerpt": "Открываем список товаров. Телефон и наушники в наличии, ноутбук распродан. Включаем «Только в наличии» — ноутбук исчезает. Нажимаем Home и открываем браузер. Когда возвращаемся в приложение через недавние, переключатель…",
-      "lede": "Открываем список товаров. Телефон и наушники в наличии, ноутбук распродан. Включаем «Только в наличии» — ноутбук исчезает. Нажимаем Home и открываем браузер. Когда возвращаемся в приложение через недавние, переключатель выключен и ноутбук снова в списке. При обычном повороте экрана такого не было. Читать далее",
-      "points": [],
-      "category": "tech",
-      "source": "Habr",
-      "sourceUrl": "https://habr.com",
-      "url": "https://habr.com/ru/articles/1127498",
-      "date": "2027-01-01T20:48:46.000Z",
-      "readTime": 3,
-      "tags": [
-        "Habr",
         "технологии"
       ],
       "curated": false
@@ -198,60 +396,6 @@
       "tags": [
         "Phoronix",
         "ядро"
-      ],
-      "curated": false
-    },
-    {
-      "id": "auto-72ae3dd8e13c",
-      "title": "The 1931 Joy of Cooking’s ePub is ready for your phone or e-reader",
-      "excerpt": "Article URL: https://blog.archive.org/2027/01/01/the-1931-joy-of-cookings-epub-is-ready-for-your-phone-or-e-reader/ Comments URL: https://news.ycombinator.com/item?id=51151577 Points: 121 # Comments: 32",
-      "lede": "Article URL: https://blog.archive.org/2027/01/01/the-1931-joy-of-cookings-epub-is-ready-for-your-phone-or-e-reader/ Comments URL: https://news.ycombinator.com/item?id=51151577 Points: 121 # Comments: 32",
-      "points": [],
-      "category": "tech",
-      "source": "Hacker News",
-      "sourceUrl": "https://news.ycombinator.com",
-      "url": "https://blog.archive.org/2027/01/01/the-1931-joy-of-cookings-epub-is-ready-for-your-phone-or-e-reader",
-      "date": "2027-01-01T20:14:16.000Z",
-      "readTime": 2,
-      "tags": [
-        "HN",
-        "технологии"
-      ],
-      "curated": false
-    },
-    {
-      "id": "auto-62847ff438bd",
-      "title": "Fil-C's Legacy Capability Models",
-      "excerpt": "Article URL: https://fil-c.org/legacy_capability_models Comments URL: https://news.ycombinator.com/item?id=51151467 Points: 53 # Comments: 2",
-      "lede": "Article URL: https://fil-c.org/legacy_capability_models Comments URL: https://news.ycombinator.com/item?id=51151467 Points: 53 # Comments: 2",
-      "points": [],
-      "category": "tech",
-      "source": "Hacker News",
-      "sourceUrl": "https://news.ycombinator.com",
-      "url": "https://fil-c.org/legacy_capability_models",
-      "date": "2027-01-01T20:03:12.000Z",
-      "readTime": 2,
-      "tags": [
-        "HN",
-        "технологии"
-      ],
-      "curated": false
-    },
-    {
-      "id": "auto-66a7fae7d0fd",
-      "title": "MMORPG в Telegram: как я создал игру, в которой есть куда расти",
-      "excerpt": "В первом бою Nightmare Spire (далее - NMS) у игрока всего три действия: атаковать, защищаться или пропустить ход. Спустя некоторое время он уже собирает собственный билд, добывает редкие предметы, развивает способности…",
-      "lede": "В первом бою Nightmare Spire (далее - NMS) у игрока всего три действия: атаковать, защищаться или пропустить ход. Спустя некоторое время он уже собирает собственный билд, добывает редкие предметы, развивает способности своей стихии и объединяется с другими игроками в отряд, чтобы сражаться с боссами, где важны роли, подготовка и взаимная…",
-      "points": [],
-      "category": "gaming",
-      "source": "Habr",
-      "sourceUrl": "https://habr.com",
-      "url": "https://habr.com/ru/articles/1127490",
-      "date": "2027-01-01T20:01:38.000Z",
-      "readTime": 3,
-      "tags": [
-        "Habr",
-        "игры"
       ],
       "curated": false
     },
@@ -292,42 +436,6 @@
       "curated": false
     },
     {
-      "id": "auto-07404a2dc79a",
-      "title": "KaraAj 1.0.0: как я написал язык программирования на карачаево‑балкарском с лексером, парсером Пратта и горутинами",
-      "excerpt": "KaraAj 1.0.0: как я написал язык программирования на карачаево-балкарском с лексером, парсером Пратта и горутинами Но при этом это не игрушечный калькулятор на 100 строк. Движок умеет поднимать HTTP-серверы, работать с…",
-      "lede": "KaraAj 1.0.0: как я написал язык программирования на карачаево-балкарском с лексером, парсером Пратта и горутинами Но при этом это не игрушечный калькулятор на 100 строк. Движок умеет поднимать HTTP-серверы, работать с Telegram Bot API, парсить HTML регулярными выражениями, запускать функции в параллельных потоках и собираться в один…",
-      "points": [],
-      "category": "gaming",
-      "source": "Habr",
-      "sourceUrl": "https://habr.com",
-      "url": "https://habr.com/ru/articles/1127484",
-      "date": "2027-01-01T19:00:23.000Z",
-      "readTime": 3,
-      "tags": [
-        "Habr",
-        "игры"
-      ],
-      "curated": false
-    },
-    {
-      "id": "auto-d303a7652b2c",
-      "title": "Так ли важен порядок полей в таблице в MS SQL и PostgreSQL?",
-      "excerpt": "С точки зрения стандарта, порядок полей в таблице имеет значение только в случае SELECT *. И даже тут редко кто уделяет этому внимание. По крайней мере я почти всегда вижу, что при необходимости добавления нового поля в…",
-      "lede": "С точки зрения стандарта, порядок полей в таблице имеет значение только в случае SELECT *. И даже тут редко кто уделяет этому внимание. По крайней мере я почти всегда вижу, что при необходимости добавления нового поля в таблицу, его добавляют по умолчанию в конец через ALTER TABLE, а не перестраивают всю таблицу для того, чтобы это поле…",
-      "points": [],
-      "category": "tech",
-      "source": "Habr",
-      "sourceUrl": "https://habr.com",
-      "url": "https://habr.com/ru/articles/1127482",
-      "date": "2027-01-01T18:54:40.000Z",
-      "readTime": 3,
-      "tags": [
-        "Habr",
-        "технологии"
-      ],
-      "curated": false
-    },
-    {
       "id": "auto-4faf8e3c7a43",
       "title": "Louie Pérez, Guitarist and Lyricist of Los Lobos, Dies at 73",
       "excerpt": "Initially a percussionist, Pérez co-founded the titanic Mexican American group alongside David Hidalgo",
@@ -364,24 +472,6 @@
       "curated": false
     },
     {
-      "id": "auto-cf0de158900a",
-      "title": "Tell HN: Travis CI shutting down by July 2027",
-      "excerpt": "I've been using Travis CI for a while now. Yesterday I got this notification: Dear Customer, First, thank you for your continued support over the years. The Travis CI team has cherished the opportunity to work with our…",
-      "lede": "I've been using Travis CI for a while now. Yesterday I got this notification: Dear Customer, First, thank you for your continued support over the years. The Travis CI team has cherished the opportunity to work with our developer community and deliver innovative CI/CD solutions. The competitive landscape has changed significantly, and we…",
-      "points": [],
-      "category": "tech",
-      "source": "Hacker News",
-      "sourceUrl": "https://news.ycombinator.com",
-      "url": "https://news.ycombinator.com/item?id=51150413",
-      "date": "2027-01-01T18:48:35.000Z",
-      "readTime": 3,
-      "tags": [
-        "HN",
-        "технологии"
-      ],
-      "curated": false
-    },
-    {
       "id": "auto-e4c9071fb43e",
       "title": "‘Small Town Trouble: Texas’ Mysteriously Pulled From Bravo and Removed From Peacock",
       "excerpt": "In an unusual move, the freshman Bravo show “Small Town Trouble: Texas” has mysteriously been pulled from both the streaming service Peacock and from Bravo on Demand, not even appearing in search. Generally, Peacock…",
@@ -396,24 +486,6 @@
       "tags": [
         "Variety",
         "игры"
-      ],
-      "curated": false
-    },
-    {
-      "id": "auto-401cd02f8e9e",
-      "title": "С Новым годом! Ваши разговоры, возможно, теперь слушаем не только мы. Утечка данных Plaud AI",
-      "excerpt": "Первого января 2027 года в 02:37 по Москве меня поздравил Plaud. Компания сообщила, что посторонний получил доступ к её облачному хранилищу в AWS. Среди пострадавших оказались и мои файлы. Мне предложили 90 дней…",
-      "lede": "Первого января 2027 года в 02:37 по Москве меня поздравил Plaud. Компания сообщила, что посторонний получил доступ к её облачному хранилищу в AWS. Среди пострадавших оказались и мои файлы. Мне предложили 90 дней бесплатной подписки. Хе Хе. Стиснув зубы после отборного мата, я начал считать импакт… Стиснуть зубы",
-      "points": [],
-      "category": "tech",
-      "source": "Habr",
-      "sourceUrl": "https://habr.com",
-      "url": "https://habr.com/ru/articles/1127480",
-      "date": "2027-01-01T18:15:49.000Z",
-      "readTime": 3,
-      "tags": [
-        "Habr",
-        "технологии"
       ],
       "curated": false
     },
@@ -706,24 +778,6 @@
       "curated": false
     },
     {
-      "id": "auto-300ed550e5c6",
-      "title": "EverQuest Legends and WoW: Forever won over this MMO hater by recalling the best parts of MUDs",
-      "excerpt": "Josh is going off on one about MUDs again, lads.",
-      "lede": "Josh is going off on one about MUDs again, lads.",
-      "points": [],
-      "category": "gaming",
-      "source": "PC Gamer",
-      "sourceUrl": "https://www.pcgamer.com",
-      "url": "https://www.pcgamer.com/games/mmo/everquest-legends-and-wow-forever-won-over-this-mmo-hater-by-recalling-the-best-parts-of-muds",
-      "date": "2027-01-01T14:00:00.000Z",
-      "readTime": 2,
-      "tags": [
-        "PC Gamer",
-        "игры"
-      ],
-      "curated": false
-    },
-    {
       "id": "auto-fcdf0c056f72",
       "title": "Does gaming finally have its own D.B. Cooper? After 4 months and numerous brazen leaks, Cyberleek remains anonymous and at large",
       "excerpt": "I didn't think Cyberleek would elude capture this long, and now I'm wondering if they're actually going to get away with it.",
@@ -733,6 +787,24 @@
       "source": "PC Gamer",
       "sourceUrl": "https://www.pcgamer.com",
       "url": "https://www.pcgamer.com/games/grand-theft-auto/does-gaming-finally-have-its-own-d-b-cooper-after-4-months-and-numerous-brazen-leaks-cyberleek-remains-anonymous-and-at-large",
+      "date": "2027-01-01T14:00:00.000Z",
+      "readTime": 2,
+      "tags": [
+        "PC Gamer",
+        "игры"
+      ],
+      "curated": false
+    },
+    {
+      "id": "auto-300ed550e5c6",
+      "title": "EverQuest Legends and WoW: Forever won over this MMO hater by recalling the best parts of MUDs",
+      "excerpt": "Josh is going off on one about MUDs again, lads.",
+      "lede": "Josh is going off on one about MUDs again, lads.",
+      "points": [],
+      "category": "gaming",
+      "source": "PC Gamer",
+      "sourceUrl": "https://www.pcgamer.com",
+      "url": "https://www.pcgamer.com/games/mmo/everquest-legends-and-wow-forever-won-over-this-mmo-hater-by-recalling-the-best-parts-of-muds",
       "date": "2027-01-01T14:00:00.000Z",
       "readTime": 2,
       "tags": [
@@ -886,24 +958,6 @@
       "curated": false
     },
     {
-      "id": "auto-8c59a0453d4d",
-      "title": "The final RPS Christmas Cracker 2026",
-      "excerpt": "In this strange twilight. 'twixt Yuletide and the next star voyage, the RPS treehouse hurriedly conspires. Quills scratch and parchments spill as its panicked denizens roll up their explosive-laced gambits: Christmas…",
-      "lede": "In this strange twilight. 'twixt Yuletide and the next star voyage, the RPS treehouse hurriedly conspires. Quills scratch and parchments spill as its panicked denizens roll up their explosive-laced gambits: Christmas Crackers. This year's last, desperate chance to be funny. Time to enjoy your lovely joke! Read more",
-      "points": [],
-      "category": "gaming",
-      "source": "Rock Paper Shotgun",
-      "sourceUrl": "https://www.rockpapershotgun.com",
-      "url": "https://www.rockpapershotgun.com/the-final-rps-christmas-cracker-2026",
-      "date": "2027-01-01T10:00:00.000Z",
-      "readTime": 3,
-      "tags": [
-        "RPS",
-        "игры"
-      ],
-      "curated": false
-    },
-    {
       "id": "auto-1fd665f534bc",
       "title": "«Сила богов теперь твоя»: трейлер второго сезона «Асоки»",
       "excerpt": "Дата старта не изменилась — 20 января. <img src=\"https://leonardo.osnova.io/4ecdb6ae-b962-5a2c-b662-f319d040c348/-/resize/1300/\" width=\"1280\" height=\"802\" alt />",
@@ -922,24 +976,6 @@
       "curated": false
     },
     {
-      "id": "auto-5e38fb11eebe",
-      "title": "Skyblivion выйдет 20 марта",
-      "excerpt": "Анонс сопроводили большой демонстрацией мода. <img src=\"https://leonardo.osnova.io/b44690cc-860f-5447-bb73-430289fbe71a/-/resize/1300/\" width=\"1280\" height=\"900\" alt />",
-      "lede": "Анонс сопроводили большой демонстрацией мода. <img src=\"https://leonardo.osnova.io/b44690cc-860f-5447-bb73-430289fbe71a/-/resize/1300/\" width=\"1280\" height=\"900\" alt />",
-      "points": [],
-      "category": "gaming",
-      "source": "DTF",
-      "sourceUrl": "https://dtf.ru",
-      "url": "https://dtf.ru/games/5510262-skyblivion-anonsirovan-novyy-uroven-oblivion-na-dvizhke-skyrim?from=rss",
-      "date": "2027-01-01T08:22:07.000Z",
-      "readTime": 2,
-      "tags": [
-        "DTF",
-        "игры"
-      ],
-      "curated": false
-    },
-    {
       "id": "auto-495c3401c8e2",
       "title": "Calibre 9.22 Open-Source E-Book Manager Adds Support for Vivlio Light E-Reader",
       "excerpt": "Calibre 9.22 open-source e-book manager is now available for download with various new features, improvements, and numerous bug fixes. Here's what's new! The post Calibre 9.22 Open-Source E-Book Manager Adds Support for…",
@@ -954,24 +990,6 @@
       "tags": [
         "9to5Linux",
         "дистрибутивы"
-      ],
-      "curated": false
-    },
-    {
-      "id": "auto-480037dd82a5",
-      "title": "Linux 7.5 Finally Enables HDR Support For Pre-Icelake Intel Laptops",
-      "excerpt": "While Intel has been supporting High Dynamic Range (HDR) with their newer generations of iGPUs/dGPUs, a limitation not widely published was that it hasn't worked for older Intel laptops with pre-Icelake hardware. But…",
-      "lede": "While Intel has been supporting High Dynamic Range (HDR) with their newer generations of iGPUs/dGPUs, a limitation not widely published was that it hasn't worked for older Intel laptops with pre-Icelake hardware. But should you have one of those early eDP laptop panels with HDR capabilities prior to Icelake, Linux 7.5 should hopefully…",
-      "points": [],
-      "category": "kernel",
-      "source": "Phoronix",
-      "sourceUrl": "https://www.phoronix.com",
-      "url": "https://www.phoronix.com/news/Linux-7.5-Older-Laptops-HDR",
-      "date": "2027-01-01T00:48:02.000Z",
-      "readTime": 3,
-      "tags": [
-        "Phoronix",
-        "ядро"
       ],
       "curated": false
     },
@@ -1058,24 +1076,6 @@
       "sourceUrl": "https://pitchfork.com",
       "url": "https://pitchfork.com/story/watch-underscores-dance-in-a-hotel-lobby-in-new-innuendo-i-get-u-video",
       "date": "2026-12-31T18:50:35.000Z",
-      "readTime": 2,
-      "tags": [
-        "Pitchfork",
-        "музыка"
-      ],
-      "curated": false
-    },
-    {
-      "id": "auto-89f91b41b630",
-      "title": "Lana Del Rey Announces New Albums Stove and You’ve Got a Friend",
-      "excerpt": "Ring in the new year by marking your calendars for April 16",
-      "lede": "Ring in the new year by marking your calendars for April 16",
-      "points": [],
-      "category": "music",
-      "source": "Pitchfork",
-      "sourceUrl": "https://pitchfork.com",
-      "url": "https://pitchfork.com/story/lana-del-rey-announces-new-albums-stove-and-youve-got-a-friend",
-      "date": "2026-12-31T18:17:27.000Z",
       "readTime": 2,
       "tags": [
         "Pitchfork",
