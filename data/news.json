@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-02T06:49:18.398Z",
+  "updatedAt": "2027-01-02T16:27:36.990Z",
   "generatedBy": "rss",
   "sources": [
     "Phoronix",
@@ -22,16 +22,142 @@
   ],
   "items": [
     {
-      "id": "auto-22ab5d358fa5",
-      "title": "Unbihex 0.2.17: свой WireGuard, торренты через туннель и почему клиент вдруг съел 80 МБ",
-      "excerpt": "Прошлая статья была про 0.2.16, это начало декабря. С тех пор прошёл месяц, и за этот месяц в клиенте поменялось, кажется, больше, чем за два предыдущих: свой WireGuard и AmneziaWG, проброс портов для торрентов,…",
-      "lede": "Прошлая статья была про 0.2.16, это начало декабря. С тех пор прошёл месяц, и за этот месяц в клиенте поменялось, кажется, больше, чем за два предыдущих: свой WireGuard и AmneziaWG, проброс портов для торрентов, собственный протокол, новый интерфейс, виджеты, подписанные обновления, Windows на ARM и пакеты для OpenWrt. Ядро доехало до…",
+      "id": "auto-abf063f57dab",
+      "title": "[Перевод] Найди свой путь через 2600 лет западной философии…",
+      "excerpt": "В философии сложно определиться, с чего начать. Более того, сложно определиться, начинать ли изучение философии вообще в наше время? Большинство из нас знает несколько имен и названий философских школ, но не…",
+      "lede": "В философии сложно определиться, с чего начать. Более того, сложно определиться, начинать ли изучение философии вообще в наше время? Большинство из нас знает несколько имен и названий философских школ, но не представляет, как они связаны между собой. Представляю вам перевод «Карты западной философии», опубликованной недавно, где собраны…",
+      "points": [],
+      "category": "tech",
+      "source": "Habr",
+      "sourceUrl": "https://habr.com",
+      "url": "https://habr.com/ru/articles/1107296",
+      "date": "2027-01-02T16:24:13.000Z",
+      "readTime": 3,
+      "tags": [
+        "Habr",
+        "технологии"
+      ],
+      "curated": false
+    },
+    {
+      "id": "auto-1ab928c25382",
+      "title": "Налоговая слежка за переводами, ограничение интернета и штрафы за рекламу в Telegram и YouTube: главные новости",
+      "excerpt": "Налоговая усиливает контроль за переводами россиян, Минцифры предлагает ограничить трафик на зарубежные сайты, ФАС начнет штрафовать за рекламу в Telegram и Youtube, увеличиваются налоговые штрафы, а товары из-за рубежа…",
+      "lede": "Налоговая усиливает контроль за переводами россиян, Минцифры предлагает ограничить трафик на зарубежные сайты, ФАС начнет штрафовать за рекламу в Telegram и Youtube, увеличиваются налоговые штрафы, а товары из-за рубежа начнут дорожать на маркетплейсах. Что ждать от предстоящего года, как подготовиться к новым правилам так, чтобы…",
+      "points": [],
+      "category": "tech",
+      "source": "Habr",
+      "sourceUrl": "https://habr.com",
+      "url": "https://habr.com/ru/articles/1127648",
+      "date": "2027-01-02T16:14:48.000Z",
+      "readTime": 3,
+      "tags": [
+        "Habr",
+        "технологии"
+      ],
+      "curated": false
+    },
+    {
+      "id": "auto-b22577bf6cd3",
+      "title": "Long before GTA 6 was cutting to the chase with slick montages, there was Thirty Flights of Loving",
+      "excerpt": "The bitesize spy stories of Blendo Games made brevity an artform.",
+      "lede": "The bitesize spy stories of Blendo Games made brevity an artform.",
+      "points": [],
+      "category": "gaming",
+      "source": "PC Gamer",
+      "sourceUrl": "https://www.pcgamer.com",
+      "url": "https://www.pcgamer.com/games/grand-theft-auto/long-before-gta-6-was-cutting-to-the-chase-with-slick-montages-there-was-thirty-flights-of-loving",
+      "date": "2027-01-02T16:00:00.000Z",
+      "readTime": 2,
+      "tags": [
+        "PC Gamer",
+        "игры"
+      ],
+      "curated": false
+    },
+    {
+      "id": "auto-f247011b80db",
+      "title": "France Wants More ID Checks. Its ID Agency Just Got Hacked. Again",
+      "excerpt": "Article URL: https://reclaimthenet.org/france-ants-id-agency-hacked-again-social-media-id-checks Comments URL: https://news.ycombinator.com/item?id=51161166 Points: 51 # Comments: 9",
+      "lede": "Article URL: https://reclaimthenet.org/france-ants-id-agency-hacked-again-social-media-id-checks Comments URL: https://news.ycombinator.com/item?id=51161166 Points: 51 # Comments: 9",
+      "points": [],
+      "category": "tech",
+      "source": "Hacker News",
+      "sourceUrl": "https://news.ycombinator.com",
+      "url": "https://reclaimthenet.org/france-ants-id-agency-hacked-again-social-media-id-checks",
+      "date": "2027-01-02T15:42:35.000Z",
+      "readTime": 2,
+      "tags": [
+        "HN",
+        "технологии"
+      ],
+      "curated": false
+    },
+    {
+      "id": "auto-18fd5790a590",
+      "title": "Old Dell Optiplex running 27B model at 15 tps",
+      "excerpt": "Article URL: https://blog.georgovassilis.com/2026/12/31/dell-optiplex-9010-as-an-ai-server/ Comments URL: https://news.ycombinator.com/item?id=51160922 Points: 32 # Comments: 19",
+      "lede": "Article URL: https://blog.georgovassilis.com/2026/12/31/dell-optiplex-9010-as-an-ai-server/ Comments URL: https://news.ycombinator.com/item?id=51160922 Points: 32 # Comments: 19",
+      "points": [],
+      "category": "tech",
+      "source": "Hacker News",
+      "sourceUrl": "https://news.ycombinator.com",
+      "url": "https://blog.georgovassilis.com/2026/12/31/dell-optiplex-9010-as-an-ai-server",
+      "date": "2027-01-02T15:19:13.000Z",
+      "readTime": 2,
+      "tags": [
+        "HN",
+        "технологии"
+      ],
+      "curated": false
+    },
+    {
+      "id": "auto-8e82b1e5067f",
+      "title": "Anthropic Apologizes for Sharing Claude Chat and Location Data",
+      "excerpt": "Article URL: https://www.bloomberg.com/news/articles/2027-01-01/anthropic-apologizes-for-sharing-claude-chat-and-location-data Comments URL: https://news.ycombinator.com/item?id=51160796 Points: 14 # Comments: 1",
+      "lede": "Article URL: https://www.bloomberg.com/news/articles/2027-01-01/anthropic-apologizes-for-sharing-claude-chat-and-location-data Comments URL: https://news.ycombinator.com/item?id=51160796 Points: 14 # Comments: 1",
+      "points": [],
+      "category": "tech",
+      "source": "Hacker News",
+      "sourceUrl": "https://news.ycombinator.com",
+      "url": "https://www.bloomberg.com/news/articles/2027-01-01/anthropic-apologizes-for-sharing-claude-chat-and-location-data",
+      "date": "2027-01-02T15:07:19.000Z",
+      "readTime": 2,
+      "tags": [
+        "HN",
+        "технологии"
+      ],
+      "curated": false
+    },
+    {
+      "id": "auto-4e5c4e27c360",
+      "title": "Не GTA VI единой: любимые игры 2026 года у авторов DTF, которые пишут лонгриды",
+      "excerpt": "Comrakoff, Adskeatake, Усы Сакагути, KaNormu, ilikok и многие другие юзеры, чьи посты вы могли видеть в своих лентах. <img src=\"https://leonardo.osnova.io/5f548578-7dcf-557a-a6fa-c20d02076eec/-/resize/1300/\"…",
+      "lede": "Comrakoff, Adskeatake, Усы Сакагути, KaNormu, ilikok и многие другие юзеры, чьи посты вы могли видеть в своих лентах. <img src=\"https://leonardo.osnova.io/5f548578-7dcf-557a-a6fa-c20d02076eec/-/resize/1300/\" width=\"1280\" height=\"720\" alt />",
+      "points": [],
+      "category": "gaming",
+      "source": "DTF",
+      "sourceUrl": "https://dtf.ru",
+      "url": "https://dtf.ru/games/5506308-luchshie-igry-2026-goda-ot-avtorov-dtf?from=rss",
+      "date": "2027-01-02T15:01:04.000Z",
+      "readTime": 3,
+      "tags": [
+        "DTF",
+        "игры"
+      ],
+      "curated": false
+    },
+    {
+      "id": "auto-95f63ffe9050",
+      "title": "Кэширование запросов к LLM",
+      "excerpt": "Каждый запрос LLM-провайдер обрабатывает с нуля, даже если миллион раз видел точно такой же. Условный типовой агент с системным промптом на 6 000 токенов и десятком инструментов на этак 20 ходу диалога отправляет,…",
+      "lede": "Каждый запрос LLM-провайдер обрабатывает с нуля, даже если миллион раз видел точно такой же. Условный типовой агент с системным промптом на 6 000 токенов и десятком инструментов на этак 20 ходу диалога отправляет, например 9 800 входных токенов, из которых 9 600 модель уже считала в предыдущих девятнадцати запросах. Свежее там, к…",
       "points": [],
       "category": "music",
       "source": "Habr",
       "sourceUrl": "https://habr.com",
-      "url": "https://habr.com/ru/articles/1127526",
-      "date": "2027-01-02T06:43:30.000Z",
+      "url": "https://habr.com/ru/companies/bothub/articles/1127632",
+      "date": "2027-01-02T15:00:15.000Z",
       "readTime": 3,
       "tags": [
         "Habr",
@@ -40,16 +166,70 @@
       "curated": false
     },
     {
-      "id": "auto-680d10708e77",
-      "title": "Представлен открытый проект Neo98 для запуска программ и ретро-игр для Windows 98 на Mac и Linux",
-      "excerpt": "Разработчик под ником horvath456 представил открытый проект под названием Neo98 . Это решения для запуска старых программ и ретро-игр для Windows 98 на Mac (macOS 15 или старше) и Linux. Исходный код проекта написан на…",
-      "lede": "Разработчик под ником horvath456 представил открытый проект под названием Neo98 . Это решения для запуска старых программ и ретро-игр для Windows 98 на Mac (macOS 15 или старше) и Linux. Исходный код проекта написан на С++ и Python. Читать далее",
+      "id": "auto-79b96cc3f70b",
+      "title": "Что такое software factory",
+      "excerpt": "Фабрика ПО (software factory) – это относительно свежая концепция использования ИИ в программировании, суть которой сводится к тому, что ИИ-агенты используются не только для узкой задачи написания кода, но для полного…",
+      "lede": "Фабрика ПО (software factory) – это относительно свежая концепция использования ИИ в программировании, суть которой сводится к тому, что ИИ-агенты используются не только для узкой задачи написания кода, но для полного цикла разработки ПО с минимизированным участием человека. То есть: пишут документы требований на функционал, пишут сам…",
+      "points": [],
+      "category": "cinema",
+      "source": "Habr",
+      "sourceUrl": "https://habr.com",
+      "url": "https://habr.com/ru/articles/1127630",
+      "date": "2027-01-02T14:54:22.000Z",
+      "readTime": 3,
+      "tags": [
+        "Habr",
+        "кино"
+      ],
+      "curated": false
+    },
+    {
+      "id": "auto-01b2ff2ffda7",
+      "title": "Как меня достал зоопарк приложений: синхронизация весов, тонометра и Health Connect с Garmin",
+      "excerpt": "У меня дома три прибора: умные весы, тонометр Omron M7 Intelli IT и часы Garmin. И три приложения, которые друг с другом не разговаривают. Весы выгружают данные в Health Connect, но Garmin Connect их оттуда не забирает:…",
+      "lede": "У меня дома три прибора: умные весы, тонометр Omron M7 Intelli IT и часы Garmin. И три приложения, которые друг с другом не разговаривают. Весы выгружают данные в Health Connect, но Garmin Connect их оттуда не забирает: либо вбивай вес руками, либо импортируй CSV. Тонометр вообще живёт в своём Omron Connect со своим облаком. В обратную…",
+      "points": [],
+      "category": "hardware",
+      "source": "Habr",
+      "sourceUrl": "https://habr.com",
+      "url": "https://habr.com/ru/articles/1127618",
+      "date": "2027-01-02T14:44:52.000Z",
+      "readTime": 3,
+      "tags": [
+        "Habr",
+        "железо"
+      ],
+      "curated": false
+    },
+    {
+      "id": "auto-bdce63168794",
+      "title": "Во вселенной хватит тайн, чтобы занять и людей и нейросети",
+      "excerpt": "Много спорят о том, что алгоритмы заберут работу, а человечеству останется только скучать. Эти страхи работают если смотреть на мир как набор уже придуманных задач: написать код, сверстать текст или переложить данные из…",
+      "lede": "Много спорят о том, что алгоритмы заберут работу, а человечеству останется только скучать. Эти страхи работают если смотреть на мир как набор уже придуманных задач: написать код, сверстать текст или переложить данные из одной таблицы в другую. Если поднять голову - к устройству сознания, темной материи, и загадкам вселенной, появляется…",
+      "points": [],
+      "category": "tech",
+      "source": "Habr",
+      "sourceUrl": "https://habr.com",
+      "url": "https://habr.com/ru/articles/1127626",
+      "date": "2027-01-02T14:37:32.000Z",
+      "readTime": 3,
+      "tags": [
+        "Habr",
+        "технологии"
+      ],
+      "curated": false
+    },
+    {
+      "id": "auto-c06901a0ed8f",
+      "title": "BOLO: вечная классика танчиков на Агате и Apple 2",
+      "excerpt": "Чёрный экран, белые стены, маленький танк посередине. Где-то в лабиринте спрятаны шесть баз, и все они уже собирают тех, кто едет за вами. Если вы учились в школе, где стояли «Агаты», то, возможно, уже вспомнили, о чём…",
+      "lede": "Чёрный экран, белые стены, маленький танк посередине. Где-то в лабиринте спрятаны шесть баз, и все они уже собирают тех, кто едет за вами. Если вы учились в школе, где стояли «Агаты», то, возможно, уже вспомнили, о чём речь. Рассказываю, как игра 1982 года для Apple II попала в Ленинград на «Агат-7», что у неё внутри и как враги находят…",
       "points": [],
       "category": "gaming",
       "source": "Habr",
       "sourceUrl": "https://habr.com",
-      "url": "https://habr.com/ru/articles/1127394",
-      "date": "2027-01-02T06:23:45.000Z",
+      "url": "https://habr.com/ru/articles/1127624",
+      "date": "2027-01-02T14:36:04.000Z",
       "readTime": 3,
       "tags": [
         "Habr",
@@ -58,34 +238,16 @@
       "curated": false
     },
     {
-      "id": "auto-c04ba9b688a7",
-      "title": "Процессор ЭВМ ЕС-1022. Арифметико-логический блок",
-      "excerpt": "Арифметико-логический блок (БА) процессора ЭВМ ЕС-1022 по сравнению с предшествующей моделью стал вдвое более широким, но сохранил те же принципы работы, оказавшиеся вполне удачными для машины малой производительности.…",
-      "lede": "Арифметико-логический блок (БА) процессора ЭВМ ЕС-1022 по сравнению с предшествующей моделью стал вдвое более широким, но сохранил те же принципы работы, оказавшиеся вполне удачными для машины малой производительности. Читать далее",
-      "points": [],
-      "category": "tech",
-      "source": "Habr",
-      "sourceUrl": "https://habr.com",
-      "url": "https://habr.com/ru/articles/1127522",
-      "date": "2027-01-02T06:13:58.000Z",
-      "readTime": 3,
-      "tags": [
-        "Habr",
-        "технологии"
-      ],
-      "curated": false
-    },
-    {
-      "id": "auto-020ae5a193fc",
-      "title": "Blood language: More sweat and tears than proper benchmarking",
-      "excerpt": "Article URL: https://gist.github.com/fschutt/f5004ca49686f72116dcb2ee999c2fb1 Comments URL: https://news.ycombinator.com/item?id=51156787 Points: 3 # Comments: 2",
-      "lede": "Article URL: https://gist.github.com/fschutt/f5004ca49686f72116dcb2ee999c2fb1 Comments URL: https://news.ycombinator.com/item?id=51156787 Points: 3 # Comments: 2",
+      "id": "auto-9670015ee49f",
+      "title": "I don't get the 'Weight-Space Programming' hype",
+      "excerpt": "Article URL: https://char.lt/blog/2027/01/on-weight-space-programming/ Comments URL: https://news.ycombinator.com/item?id=51160450 Points: 47 # Comments: 24",
+      "lede": "Article URL: https://char.lt/blog/2027/01/on-weight-space-programming/ Comments URL: https://news.ycombinator.com/item?id=51160450 Points: 47 # Comments: 24",
       "points": [],
       "category": "tech",
       "source": "Hacker News",
       "sourceUrl": "https://news.ycombinator.com",
-      "url": "https://gist.github.com/fschutt/f5004ca49686f72116dcb2ee999c2fb1",
-      "date": "2027-01-02T05:49:21.000Z",
+      "url": "https://char.lt/blog/2027/01/on-weight-space-programming",
+      "date": "2027-01-02T14:31:53.000Z",
       "readTime": 2,
       "tags": [
         "HN",
@@ -94,128 +256,254 @@
       "curated": false
     },
     {
-      "id": "auto-155edc5fd653",
-      "title": "Красные буквы в чужом окне: как устроена проверка орфографии для любых программ Windows на C#",
-      "excerpt": "Проверка орфографии в Windows есть не везде. Браузер и офис подчёркивают ошибки сами, а в соседнем окне можно спокойно отправить «пожалуста». Я хотел, чтобы проверка работала поверх любой программы и показывала не…",
-      "lede": "Проверка орфографии в Windows есть не везде. Браузер и офис подчёркивают ошибки сами, а в соседнем окне можно спокойно отправить «пожалуста». Я хотел, чтобы проверка работала поверх любой программы и показывала не просто слово с волнистой чертой, а конкретные неверные буквы, как это делает поиск Яндекса. Получилась «Красная буква»: C#…",
+      "id": "auto-b75e44009174",
+      "title": "The Death of the Screen, for the Better",
+      "excerpt": "Article URL: https://vedtam.go.ro/blog/the-death-of-the-screen/ Comments URL: https://news.ycombinator.com/item?id=51160209 Points: 22 # Comments: 20",
+      "lede": "Article URL: https://vedtam.go.ro/blog/the-death-of-the-screen/ Comments URL: https://news.ycombinator.com/item?id=51160209 Points: 22 # Comments: 20",
       "points": [],
       "category": "tech",
-      "source": "Habr",
-      "sourceUrl": "https://habr.com",
-      "url": "https://habr.com/ru/articles/1127520",
-      "date": "2027-01-02T05:39:06.000Z",
-      "readTime": 3,
+      "source": "Hacker News",
+      "sourceUrl": "https://news.ycombinator.com",
+      "url": "https://vedtam.go.ro/blog/the-death-of-the-screen",
+      "date": "2027-01-02T14:11:25.000Z",
+      "readTime": 2,
       "tags": [
-        "Habr",
+        "HN",
         "технологии"
       ],
       "curated": false
     },
     {
-      "id": "auto-6b170e836fb3",
-      "title": "Синтез русской речи на ESP32-S3 без интернета. Что внутри прошивки «Авроры»",
-      "excerpt": "После статьи про Kanti Tiny меня спросили, как озвучить метеостанцию по-русски. Нашел «Аврору» на ESP32-S3, скачал прошивку и посчитал, сколько места в ней занимают голос и словари. Два файла для работы с ударениями…",
-      "lede": "После статьи про Kanti Tiny меня спросили, как озвучить метеостанцию по-русски. Нашел «Аврору» на ESP32-S3, скачал прошивку и посчитал, сколько места в ней занимают голос и словари. Два файла для работы с ударениями оказались больше самого приложения. Покажу, как повторить подсчет без платы и как дать «Авроре» свой текст. Читать далее",
+      "id": "auto-e5c7192ed1c8",
+      "title": "CP/M 2.2 on Physical Hardware",
+      "excerpt": "Article URL: https://tinycomputers.io/posts/cpm-on-physical-retroshield-z80.html Comments URL: https://news.ycombinator.com/item?id=51160202 Points: 13 # Comments: 2",
+      "lede": "Article URL: https://tinycomputers.io/posts/cpm-on-physical-retroshield-z80.html Comments URL: https://news.ycombinator.com/item?id=51160202 Points: 13 # Comments: 2",
       "points": [],
-      "category": "tech",
-      "source": "Habr",
-      "sourceUrl": "https://habr.com",
-      "url": "https://habr.com/ru/articles/1127516",
-      "date": "2027-01-02T05:34:15.000Z",
-      "readTime": 3,
+      "category": "hardware",
+      "source": "Hacker News",
+      "sourceUrl": "https://news.ycombinator.com",
+      "url": "https://tinycomputers.io/posts/cpm-on-physical-retroshield-z80.html",
+      "date": "2027-01-02T14:10:34.000Z",
+      "readTime": 2,
       "tags": [
-        "Habr",
-        "технологии"
+        "HN",
+        "железо"
       ],
       "curated": false
     },
     {
-      "id": "auto-aac6f989452b",
-      "title": "Вышла версия Glow 27.1 — инструмента для системного анализа аппаратных и программных возможностей ПК на Windows 10/11",
-      "excerpt": "В конце декабря 2026 года состоялся выпуск обновления проекта Glow 27.1. Это открытый инструмент для системного анализа и тестирования аппаратных и программных возможностей ПК на Windows 10/11. Исходный код решения…",
-      "lede": "В конце декабря 2026 года состоялся выпуск обновления проекта Glow 27.1. Это открытый инструмент для системного анализа и тестирования аппаратных и программных возможностей ПК на Windows 10/11. Исходный код решения написан на C# и опубликован на GitHub под лицензией MIT. Читать далее",
+      "id": "auto-3793d569ae90",
+      "title": "KDE Plasma 6.9 Screen Locker Consuming Less RAM, Other Nice Improvements",
+      "excerpt": "After taking a break during the holidays, This Week in Plasma is back in the swing of things to document some of the interesting Plasma 6.9 changes made by developers at the end of 2026...",
+      "lede": "After taking a break during the holidays, This Week in Plasma is back in the swing of things to document some of the interesting Plasma 6.9 changes made by developers at the end of 2026...",
       "points": [],
-      "category": "tech",
-      "source": "Habr",
-      "sourceUrl": "https://habr.com",
-      "url": "https://habr.com/ru/articles/1127278",
-      "date": "2027-01-02T05:13:11.000Z",
+      "category": "desktop",
+      "source": "Phoronix",
+      "sourceUrl": "https://www.phoronix.com",
+      "url": "https://www.phoronix.com/news/Plasma-6.9-Locker-Less-RAM",
+      "date": "2027-01-02T14:02:53.000Z",
       "readTime": 3,
       "tags": [
-        "Habr",
-        "технологии"
+        "Phoronix",
+        "рабочий стол"
       ],
       "curated": false
     },
     {
-      "id": "auto-91c4c80043ba",
-      "title": "Fatal Runaway Reaction and Explosion at Givaudan Sense Colour [pdf]",
-      "excerpt": "Article URL: https://www.csb.gov/assets/1/20/givaudan_investigation_report_publication.pdf Comments URL: https://news.ycombinator.com/item?id=51156396 Points: 21 # Comments: 10",
-      "lede": "Article URL: https://www.csb.gov/assets/1/20/givaudan_investigation_report_publication.pdf Comments URL: https://news.ycombinator.com/item?id=51156396 Points: 21 # Comments: 10",
+      "id": "auto-1ffb1168e800",
+      "title": "Mold 3.2 Released With Experimental MinGW-w64 Support, Windows ARM64 Program Linking",
+      "excerpt": "Debuting back in October was Mold 3.0 as the Rust rewrite to this high performance linker. On Christmas Eve was then Mold 3.1 with expanding the linker's support to macOS and Windows following the big rewrite. Out today…",
+      "lede": "Debuting back in October was Mold 3.0 as the Rust rewrite to this high performance linker. On Christmas Eve was then Mold 3.1 with expanding the linker's support to macOS and Windows following the big rewrite. Out today is already Mold 3.2 with more features...",
+      "points": [],
+      "category": "distro",
+      "source": "Phoronix",
+      "sourceUrl": "https://www.phoronix.com",
+      "url": "https://www.phoronix.com/news/Mold-3.2",
+      "date": "2027-01-02T13:44:40.000Z",
+      "readTime": 3,
+      "tags": [
+        "Phoronix",
+        "дистрибутивы"
+      ],
+      "curated": false
+    },
+    {
+      "id": "auto-0b4d01e2632e",
+      "title": "CoMaps release 2026.12.27 – Indoor maps",
+      "excerpt": "Article URL: https://www.comaps.app/news/2026-12-27/Release-2026.12.27-release-notes/ Comments URL: https://news.ycombinator.com/item?id=51159838 Points: 165 # Comments: 42",
+      "lede": "Article URL: https://www.comaps.app/news/2026-12-27/Release-2026.12.27-release-notes/ Comments URL: https://news.ycombinator.com/item?id=51159838 Points: 165 # Comments: 42",
+      "points": [],
+      "category": "distro",
+      "source": "Hacker News",
+      "sourceUrl": "https://news.ycombinator.com",
+      "url": "https://www.comaps.app/news/2026-12-27/Release-2026.12.27-release-notes",
+      "date": "2027-01-02T13:29:44.000Z",
+      "readTime": 2,
+      "tags": [
+        "HN",
+        "дистрибутивы"
+      ],
+      "curated": false
+    },
+    {
+      "id": "auto-a4e06982933c",
+      "title": "«Новогодняя битва» в российском прокате: «Чебурашка 3» собрал миллиард рублей",
+      "excerpt": "Остальные релизы 1 января остались далеко позади. <img src=\"https://leonardo.osnova.io/2ee40fac-d529-54ef-a6ff-4d4b50264d3b/-/resize/1300/\" width=\"1200\" height=\"601\" alt />",
+      "lede": "Остальные релизы 1 января остались далеко позади. <img src=\"https://leonardo.osnova.io/2ee40fac-d529-54ef-a6ff-4d4b50264d3b/-/resize/1300/\" width=\"1200\" height=\"601\" alt />",
+      "points": [],
+      "category": "cinema",
+      "source": "DTF",
+      "sourceUrl": "https://dtf.ru",
+      "url": "https://dtf.ru/cinema/5512678-cheburashka-3-v-rossiyskom-prokate?from=rss",
+      "date": "2027-01-02T13:24:24.000Z",
+      "readTime": 2,
+      "tags": [
+        "DTF",
+        "кино"
+      ],
+      "curated": false
+    },
+    {
+      "id": "auto-fba941225710",
+      "title": "Авторы мода SPT для Escape from Tarkov вновь объявили о его закрытии из-за претензий Battlestate Games",
+      "excerpt": "#новости #escapefromtarkov <img src=\"https://leonardo.osnova.io/d286d910-c421-555d-8dc0-7ff606c39b26/-/resize/1300/\" width=\"1280\" height=\"900\" alt />",
+      "lede": "#новости #escapefromtarkov <img src=\"https://leonardo.osnova.io/d286d910-c421-555d-8dc0-7ff606c39b26/-/resize/1300/\" width=\"1280\" height=\"900\" alt />",
       "points": [],
       "category": "gaming",
-      "source": "Hacker News",
-      "sourceUrl": "https://news.ycombinator.com",
-      "url": "https://www.csb.gov/assets/1/20/givaudan_investigation_report_publication.pdf",
-      "date": "2027-01-02T04:43:15.000Z",
+      "source": "DTF",
+      "sourceUrl": "https://dtf.ru",
+      "url": "https://dtf.ru/games/5512557-zakrytie-moda-spt-dlya-escape-from-tarkov?from=rss",
+      "date": "2027-01-02T10:18:29.000Z",
       "readTime": 2,
       "tags": [
-        "HN",
+        "DTF",
         "игры"
       ],
       "curated": false
     },
     {
-      "id": "auto-a798991e9cd5",
-      "title": "Пять ловушек RLS в Postgres, которые пропустит зелёный набор тестов",
-      "excerpt": "Возьмём таблицу счетов, где лежат строки разных клиентов сервиса — арендаторов. Чужие строки закрывает построчная защита Postgres (row-level security, RLS): политика на таблице оставляет в каждом запросе только строки…",
-      "lede": "Возьмём таблицу счетов, где лежат строки разных клиентов сервиса — арендаторов. Чужие строки закрывает построчная защита Postgres (row-level security, RLS): политика на таблице оставляет в каждом запросе только строки текущего арендатора, а кто он, приложение сообщает настройкой app.tenant_id . Набор тестов изоляции — три проверки:…",
-      "points": [],
-      "category": "security",
-      "source": "Habr",
-      "sourceUrl": "https://habr.com",
-      "url": "https://habr.com/ru/articles/1123688",
-      "date": "2027-01-02T04:15:38.000Z",
-      "readTime": 3,
-      "tags": [
-        "Habr",
-        "безопасность"
-      ],
-      "curated": false
-    },
-    {
-      "id": "auto-62f44b8fb6c2",
-      "title": "StarCraft Ghost Full Game Restored (Mostly)",
-      "excerpt": "Article URL: https://ghost.hack.build Comments URL: https://news.ycombinator.com/item?id=51156201 Points: 82 # Comments: 24",
-      "lede": "Article URL: https://ghost.hack.build Comments URL: https://news.ycombinator.com/item?id=51156201 Points: 82 # Comments: 24",
+      "id": "auto-f7a9acbba07f",
+      "title": "Steam Survey for December 2026 is out, Linux ends on 4.4%",
+      "excerpt": "Valve just published the results of the Steam Hardware and Software Survey for December 2026, showing the Linux user share ending the year on a nice high.<p><img…",
+      "lede": "Valve just published the results of the Steam Hardware and Software Survey for December 2026, showing the Linux user share ending the year on a nice high.<p><img src=\"https://www.gamingonlinux.com/uploads/articles/tagline_images/195305404id30502gol.webp\" alt /></p><p>Read the full article on <a…",
       "points": [],
       "category": "gaming",
-      "source": "Hacker News",
-      "sourceUrl": "https://news.ycombinator.com",
-      "url": "https://ghost.hack.build",
-      "date": "2027-01-02T04:13:42.000Z",
-      "readTime": 2,
+      "source": "GamingOnLinux",
+      "sourceUrl": "https://www.gamingonlinux.com",
+      "url": "https://www.gamingonlinux.com/2027/01/steam-survey-for-december-2026-is-out-linux-ends-on-4-4-percent",
+      "date": "2027-01-02T09:42:49.000Z",
+      "readTime": 3,
       "tags": [
-        "HN",
+        "GamingOnLinux",
         "игры"
       ],
       "curated": false
     },
     {
-      "id": "auto-abbfb570ef66",
-      "title": "Stewart Brand has died",
-      "excerpt": "https://unwall.app/www.nytimes.com/2027/01/01/us/stewart-bra... , https://archive.ph/U14RQ Comments URL: https://news.ycombinator.com/item?id=51155532 Points: 344 # Comments: 55",
-      "lede": "https://unwall.app/www.nytimes.com/2027/01/01/us/stewart-bra... , https://archive.ph/U14RQ Comments URL: https://news.ycombinator.com/item?id=51155532 Points: 344 # Comments: 55",
+      "id": "auto-bfdd3201479d",
+      "title": "Авторы мода «Хроники Миртаны: Архолос» для Gothic II попрощались с фанатами — с 1 января 2027 года команда распущена",
+      "excerpt": "Однако самые серьёзные баги продолжат исправлять. <img src=\"https://leonardo.osnova.io/626ae962-a3bf-5830-9d54-dd5e96f09bca/-/resize/1300/\" width=\"1280\" height=\"900\" alt />",
+      "lede": "Однако самые серьёзные баги продолжат исправлять. <img src=\"https://leonardo.osnova.io/626ae962-a3bf-5830-9d54-dd5e96f09bca/-/resize/1300/\" width=\"1280\" height=\"900\" alt />",
       "points": [],
-      "category": "tech",
-      "source": "Hacker News",
-      "sourceUrl": "https://news.ycombinator.com",
-      "url": "https://www.nytimes.com/2027/01/01/us/stewart-brand-dead.html",
-      "date": "2027-01-02T02:42:33.000Z",
+      "category": "gaming",
+      "source": "DTF",
+      "sourceUrl": "https://dtf.ru",
+      "url": "https://dtf.ru/games/5512148-komanda-moda-khroniki-mirtany-arholos-zavershila-rabotu?from=rss",
+      "date": "2027-01-02T08:51:30.000Z",
       "readTime": 2,
       "tags": [
-        "HN",
-        "технологии"
+        "DTF",
+        "игры"
+      ],
+      "curated": false
+    },
+    {
+      "id": "auto-814b763ca01a",
+      "title": "PeaZip 11.6 Open-Source Archive Manager Introduces an Optional Details Pane",
+      "excerpt": "PeaZip 11.6 open-source archive manager is now available for download with an optional Details pane, updated 7z and Pea backends, and various improvements. The post PeaZip 11.6 Open-Source Archive Manager Introduces an…",
+      "lede": "PeaZip 11.6 open-source archive manager is now available for download with an optional Details pane, updated 7z and Pea backends, and various improvements. The post PeaZip 11.6 Open-Source Archive Manager Introduces an Optional Details Pane appeared first on 9to5Linux - do not reproduce this article without permission. This RSS feed is…",
+      "points": [],
+      "category": "distro",
+      "source": "9to5Linux",
+      "sourceUrl": "https://9to5linux.com",
+      "url": "https://9to5linux.com/peazip-11-6-open-source-archive-manager-introduces-an-optional-details-pane",
+      "date": "2027-01-02T08:51:07.000Z",
+      "readTime": 3,
+      "tags": [
+        "9to5Linux",
+        "дистрибутивы"
+      ],
+      "curated": false
+    },
+    {
+      "id": "auto-ecfd736f0341",
+      "title": "Следующая книга Джейсона Шрайера выйдет в конце 2028 года",
+      "excerpt": "Её тему журналист по-прежнему не раскрывает. <img src=\"https://leonardo.osnova.io/4fa8cd12-a87e-5b3f-9859-58890240bb83/-/resize/1300/\" width=\"1280\" height=\"900\" alt />",
+      "lede": "Её тему журналист по-прежнему не раскрывает. <img src=\"https://leonardo.osnova.io/4fa8cd12-a87e-5b3f-9859-58890240bb83/-/resize/1300/\" width=\"1280\" height=\"900\" alt />",
+      "points": [],
+      "category": "general",
+      "source": "DTF",
+      "sourceUrl": "https://dtf.ru",
+      "url": "https://dtf.ru/read/5512103-novaya-kniga-dzheysona-shrayera-o-bungie-i-industrii-igr?from=rss",
+      "date": "2027-01-02T08:18:27.000Z",
+      "readTime": 2,
+      "tags": [
+        "DTF",
+        "в мире"
+      ],
+      "curated": false
+    },
+    {
+      "id": "auto-00a41ab6e688",
+      "title": "‘Spider-Man,’ ‘The Odyssey’ and ‘Avengers: Doomsday’ Drive 2026 U.K., Ireland Box Office to $1.78 Billion, Fourth-Best Year on Record",
+      "excerpt": "“Spider-Man: Brand New Day,” “The Odyssey” and “Avengers: Doomsday” carried the U.K. and Ireland box office to £1.33 billion ($1.78 billion) in 2026, up 24% on the previous year and the fourth-highest annual total the…",
+      "lede": "“Spider-Man: Brand New Day,” “The Odyssey” and “Avengers: Doomsday” carried the U.K. and Ireland box office to £1.33 billion ($1.78 billion) in 2026, up 24% on the previous year and the fourth-highest annual total the territory has recorded in sterling terms, according to Rentrak. The result is the market’s best since 2019. It landed 3%…",
+      "points": [],
+      "category": "cinema",
+      "source": "Variety",
+      "sourceUrl": "https://variety.com",
+      "url": "https://variety.com/2027/film/box-office/spiderman-odyssey-avengers-2026-uk-ireland-box-office-1236987599",
+      "date": "2027-01-02T08:08:08.000Z",
+      "readTime": 3,
+      "tags": [
+        "Variety",
+        "кино"
+      ],
+      "curated": false
+    },
+    {
+      "id": "auto-2ee6fc4a2da1",
+      "title": "What are we all playing this weekend?",
+      "excerpt": "Well, well, well, who is this fresh-faced fellow beaming out from my calendar. 2027, how the devil are you? I hope you're going to treat us well. Your sibling, 2026, I think it's fair to say, had some good days and some…",
+      "lede": "Well, well, well, who is this fresh-faced fellow beaming out from my calendar. 2027, how the devil are you? I hope you're going to treat us well. Your sibling, 2026, I think it's fair to say, had some good days and some bad. We all do, of course. Well, while I have you 2027, I should tell you what the RPS team are up to on their…",
+      "points": [],
+      "category": "gaming",
+      "source": "Rock Paper Shotgun",
+      "sourceUrl": "https://www.rockpapershotgun.com",
+      "url": "https://www.rockpapershotgun.com/what-are-we-all-playing-this-weekend-415",
+      "date": "2027-01-02T08:00:00.000Z",
+      "readTime": 3,
+      "tags": [
+        "RPS",
+        "игры"
+      ],
+      "curated": false
+    },
+    {
+      "id": "auto-046739be9607",
+      "title": "Gentoo-Based MocaccinoOS 27.01 Released with Improved Language Support",
+      "excerpt": "MocaccinoOS 27.01 distribution is now available for download with Linux kernel 6.18.71 LTS, improved language support, Cinnamon 6.8.7, Mesa 26.3.2, and more. The post Gentoo-Based MocaccinoOS 27.01 Released with…",
+      "lede": "MocaccinoOS 27.01 distribution is now available for download with Linux kernel 6.18.71 LTS, improved language support, Cinnamon 6.8.7, Mesa 26.3.2, and more. The post Gentoo-Based MocaccinoOS 27.01 Released with Improved Language Support appeared first on 9to5Linux - do not reproduce this article without permission. This RSS feed is…",
+      "points": [],
+      "category": "kernel",
+      "source": "9to5Linux",
+      "sourceUrl": "https://9to5linux.com",
+      "url": "https://9to5linux.com/gentoo-based-mocaccinoos-27-01-released-with-improved-language-support",
+      "date": "2027-01-02T07:43:13.000Z",
+      "readTime": 3,
+      "tags": [
+        "9to5Linux",
+        "ядро"
       ],
       "curated": false
     },
@@ -234,60 +522,6 @@
       "tags": [
         "Pitchfork",
         "музыка"
-      ],
-      "curated": false
-    },
-    {
-      "id": "auto-064c146d85dc",
-      "title": "174 new Polymarket accounts bet 18.6x normal before the Iran strike",
-      "excerpt": "Article URL: https://www.petervijeh.com/projects/iran-strike Comments URL: https://news.ycombinator.com/item?id=51155182 Points: 227 # Comments: 130",
-      "lede": "Article URL: https://www.petervijeh.com/projects/iran-strike Comments URL: https://news.ycombinator.com/item?id=51155182 Points: 227 # Comments: 130",
-      "points": [],
-      "category": "tech",
-      "source": "Hacker News",
-      "sourceUrl": "https://news.ycombinator.com",
-      "url": "https://www.petervijeh.com/projects/iran-strike",
-      "date": "2027-01-02T01:59:26.000Z",
-      "readTime": 2,
-      "tags": [
-        "HN",
-        "технологии"
-      ],
-      "curated": false
-    },
-    {
-      "id": "auto-ca07ed9e350d",
-      "title": "2026 in LLMs: The year of tools in a loop",
-      "excerpt": "Article URL: https://simonwillison.net/2027/Jan/1/2026-in-llms/ Comments URL: https://news.ycombinator.com/item?id=51154827 Points: 166 # Comments: 78",
-      "lede": "Article URL: https://simonwillison.net/2027/Jan/1/2026-in-llms/ Comments URL: https://news.ycombinator.com/item?id=51154827 Points: 166 # Comments: 78",
-      "points": [],
-      "category": "distro",
-      "source": "Hacker News",
-      "sourceUrl": "https://news.ycombinator.com",
-      "url": "https://simonwillison.net/2027/Jan/1/2026-in-llms",
-      "date": "2027-01-02T01:14:47.000Z",
-      "readTime": 2,
-      "tags": [
-        "HN",
-        "дистрибутивы"
-      ],
-      "curated": false
-    },
-    {
-      "id": "auto-de9dfa89373a",
-      "title": "OpenAudible has been discontinued",
-      "excerpt": "Article URL: https://openaudible.org/ Comments URL: https://news.ycombinator.com/item?id=51154626 Points: 65 # Comments: 34",
-      "lede": "Article URL: https://openaudible.org/ Comments URL: https://news.ycombinator.com/item?id=51154626 Points: 65 # Comments: 34",
-      "points": [],
-      "category": "tech",
-      "source": "Hacker News",
-      "sourceUrl": "https://news.ycombinator.com",
-      "url": "https://openaudible.org",
-      "date": "2027-01-02T00:52:42.000Z",
-      "readTime": 2,
-      "tags": [
-        "HN",
-        "технологии"
       ],
       "curated": false
     },
@@ -580,24 +814,6 @@
       "curated": false
     },
     {
-      "id": "auto-12830d697ba6",
-      "title": "Anne Hathaway on ‘The Odyssey’ Awards Buzz, What She Knows About ‘Devil Wears Prada 3’ and Adding Taylor Swift to Her Wish List of Directors",
-      "excerpt": "In case you missed it, Anne Hathaway had a massive 2026 at the movies. The Oscar winner’s individual box office gross surged to nearly $3 billion thanks to five movies: “The Odyssey,” “The Devil Wears Prada 2,” “Mother…",
-      "lede": "In case you missed it, Anne Hathaway had a massive 2026 at the movies. The Oscar winner’s individual box office gross surged to nearly $3 billion thanks to five movies: “The Odyssey,” “The Devil Wears Prada 2,” “Mother Mary,” “The End of Oak Street” and “Verity.” Plus, three of those five releases (“The Odyssey,” “Prada” […]",
-      "points": [],
-      "category": "cinema",
-      "source": "Variety",
-      "sourceUrl": "https://variety.com",
-      "url": "https://variety.com/2027/film/features/anne-hathaway-the-odyssey-devil-wears-prada-3-taylor-swift-1236987303",
-      "date": "2027-01-01T17:00:00.000Z",
-      "readTime": 3,
-      "tags": [
-        "Variety",
-        "кино"
-      ],
-      "curated": false
-    },
-    {
       "id": "auto-953292800cf8",
       "title": "Anthropic says it ‘unintentionally’ sent chat and location data to a third party",
       "excerpt": "Anthropic said it \"unintentionally\" sent Claude chat titles and location data to the third-party fraud prevention platform, Sift, for more than two years. In an update on Friday, Anthropic wrote that \"Sift doesn't need…",
@@ -778,24 +994,6 @@
       "curated": false
     },
     {
-      "id": "auto-fcdf0c056f72",
-      "title": "Does gaming finally have its own D.B. Cooper? After 4 months and numerous brazen leaks, Cyberleek remains anonymous and at large",
-      "excerpt": "I didn't think Cyberleek would elude capture this long, and now I'm wondering if they're actually going to get away with it.",
-      "lede": "I didn't think Cyberleek would elude capture this long, and now I'm wondering if they're actually going to get away with it.",
-      "points": [],
-      "category": "gaming",
-      "source": "PC Gamer",
-      "sourceUrl": "https://www.pcgamer.com",
-      "url": "https://www.pcgamer.com/games/grand-theft-auto/does-gaming-finally-have-its-own-d-b-cooper-after-4-months-and-numerous-brazen-leaks-cyberleek-remains-anonymous-and-at-large",
-      "date": "2027-01-01T14:00:00.000Z",
-      "readTime": 2,
-      "tags": [
-        "PC Gamer",
-        "игры"
-      ],
-      "curated": false
-    },
-    {
       "id": "auto-300ed550e5c6",
       "title": "EverQuest Legends and WoW: Forever won over this MMO hater by recalling the best parts of MUDs",
       "excerpt": "Josh is going off on one about MUDs again, lads.",
@@ -828,24 +1026,6 @@
       "tags": [
         "The Verge",
         "кино"
-      ],
-      "curated": false
-    },
-    {
-      "id": "auto-ea5e2b9db136",
-      "title": "Авторы экшен-RPG «Гардарики» показали ещё один геймплейный ролик",
-      "excerpt": "На этот раз — четыре минуты игрового процесса. <img src=\"https://leonardo.osnova.io/1ee7adce-94a6-5035-90bf-28e5fb19c27a/-/resize/1300/\" width=\"1276\" height=\"536\" alt />",
-      "lede": "На этот раз — четыре минуты игрового процесса. <img src=\"https://leonardo.osnova.io/1ee7adce-94a6-5035-90bf-28e5fb19c27a/-/resize/1300/\" width=\"1276\" height=\"536\" alt />",
-      "points": [],
-      "category": "gaming",
-      "source": "DTF",
-      "sourceUrl": "https://dtf.ru",
-      "url": "https://dtf.ru/games/5510676-gejmplejnyj-rolik-gardariki?from=rss",
-      "date": "2027-01-01T13:11:59.000Z",
-      "readTime": 2,
-      "tags": [
-        "DTF",
-        "игры"
       ],
       "curated": false
     },
@@ -900,60 +1080,6 @@
       "tags": [
         "Phoronix",
         "безопасность"
-      ],
-      "curated": false
-    },
-    {
-      "id": "auto-bf44cd4651b2",
-      "title": "Felix86 Emulator For x86_64 Games/Apps On RISC-V Up To 83% The Native Performance",
-      "excerpt": "Felix86 as the open-source user-space emulator for enabling x86/x86_64 applications and games to run on RISC-V hardware is out with a new release. This JIT-based translation of x86 instructions to RISC-V is now…",
-      "lede": "Felix86 as the open-source user-space emulator for enabling x86/x86_64 applications and games to run on RISC-V hardware is out with a new release. This JIT-based translation of x86 instructions to RISC-V is now benchmarking up to 83% of the native performance...",
-      "points": [],
-      "category": "gaming",
-      "source": "Phoronix",
-      "sourceUrl": "https://www.phoronix.com",
-      "url": "https://www.phoronix.com/news/Felix86-83p-Native-Performance",
-      "date": "2027-01-01T11:48:33.000Z",
-      "readTime": 3,
-      "tags": [
-        "Phoronix",
-        "игры"
-      ],
-      "curated": false
-    },
-    {
-      "id": "auto-543faf163731",
-      "title": "exFAT Driver Sees Several Fixes For Linux 7.5",
-      "excerpt": "In addition to working on the modern NTFS driver for Linux as maintainer, Namjae Jeon also continues maintaining the exFAT file-system driver for the Linux kernel. For this week's Linux 7.5 merge, exFAT saw mostly an…",
-      "lede": "In addition to working on the modern NTFS driver for Linux as maintainer, Namjae Jeon also continues maintaining the exFAT file-system driver for the Linux kernel. For this week's Linux 7.5 merge, exFAT saw mostly an assortment of bug fixes...",
-      "points": [],
-      "category": "kernel",
-      "source": "Phoronix",
-      "sourceUrl": "https://www.phoronix.com",
-      "url": "https://www.phoronix.com/news/Linux-7.5-exFAT",
-      "date": "2027-01-01T11:36:32.000Z",
-      "readTime": 3,
-      "tags": [
-        "Phoronix",
-        "ядро"
-      ],
-      "curated": false
-    },
-    {
-      "id": "auto-796c717cad75",
-      "title": "От Forza Horizon 6 до Phantom Blade Zero — игры вне топ-10, которые запомнились редакции DTF в 2026 году",
-      "excerpt": "Ещё немного впечатлений. <img src=\"https://leonardo.osnova.io/159e80b9-1348-5d38-9761-9af4a997d452/-/resize/1300/\" width=\"1280\" height=\"900\" alt />",
-      "lede": "Ещё немного впечатлений. <img src=\"https://leonardo.osnova.io/159e80b9-1348-5d38-9761-9af4a997d452/-/resize/1300/\" width=\"1280\" height=\"900\" alt />",
-      "points": [],
-      "category": "gaming",
-      "source": "DTF",
-      "sourceUrl": "https://dtf.ru",
-      "url": "https://dtf.ru/games/5510426-igry-vne-top-10-ot-dtf?from=rss",
-      "date": "2027-01-01T11:09:38.000Z",
-      "readTime": 2,
-      "tags": [
-        "DTF",
-        "игры"
       ],
       "curated": false
     },
@@ -1026,132 +1152,6 @@
       "tags": [
         "9to5Linux",
         "ядро"
-      ],
-      "curated": false
-    },
-    {
-      "id": "auto-32b343c9baa2",
-      "title": "Watch SZA Bug Out in Aerobics Class in New “Scorsese Baby Daddy” Video",
-      "excerpt": "The R&B star keeps rolling out visuals for SOS Deluxe: Lana tracks before this year ends",
-      "lede": "The R&B star keeps rolling out visuals for SOS Deluxe: Lana tracks before this year ends",
-      "points": [],
-      "category": "music",
-      "source": "Pitchfork",
-      "sourceUrl": "https://pitchfork.com",
-      "url": "https://pitchfork.com/story/watch-sza-bug-out-in-aerobics-class-in-new-scorsese-baby-daddy-video",
-      "date": "2026-12-31T19:37:03.000Z",
-      "readTime": 2,
-      "tags": [
-        "Pitchfork",
-        "музыка"
-      ],
-      "curated": false
-    },
-    {
-      "id": "auto-0cb1bc3a7bb9",
-      "title": "What made California storms bad enough to postpone the Rose Parade",
-      "excerpt": "California is reeling from unrelenting rain with a series of storms battering the state through New Years' Day. With the National Weather Service (NWS) forecasting \"extreme rainfall amounts potentially bring[ing]…",
-      "lede": "California is reeling from unrelenting rain with a series of storms battering the state through New Years' Day. With the National Weather Service (NWS) forecasting \"extreme rainfall amounts potentially bring[ing] life-threathening flash flooding for coastal southern California,\" officials have postponed the annual Rose Parade, which has…",
-      "points": [],
-      "category": "tech",
-      "source": "The Verge",
-      "sourceUrl": "https://www.theverge.com",
-      "url": "https://www.theverge.com/news/1063877/california-storms-el-nino-rose-parade-new-year",
-      "date": "2026-12-31T19:24:54.000Z",
-      "readTime": 3,
-      "tags": [
-        "The Verge",
-        "технологии"
-      ],
-      "curated": false
-    },
-    {
-      "id": "auto-b8d04184d643",
-      "title": "Watch Underscores Dance in a Hotel Lobby in New “Innuendo (I Get U)” Video",
-      "excerpt": "New year, more U",
-      "lede": "New year, more U",
-      "points": [],
-      "category": "music",
-      "source": "Pitchfork",
-      "sourceUrl": "https://pitchfork.com",
-      "url": "https://pitchfork.com/story/watch-underscores-dance-in-a-hotel-lobby-in-new-innuendo-i-get-u-video",
-      "date": "2026-12-31T18:50:35.000Z",
-      "readTime": 2,
-      "tags": [
-        "Pitchfork",
-        "музыка"
-      ],
-      "curated": false
-    },
-    {
-      "id": "auto-5655d78d013a",
-      "title": "2026 was meant to be the year of Linux, but I reckon 2027 will be the year Windows gets its mojo back",
-      "excerpt": "We haven't seen the mass migration to Linux that many expected.",
-      "lede": "We haven't seen the mass migration to Linux that many expected.",
-      "points": [],
-      "category": "tech",
-      "source": "PC Gamer",
-      "sourceUrl": "https://www.pcgamer.com",
-      "url": "https://www.pcgamer.com/software/operating-systems/2026-was-meant-to-be-the-year-of-linux-but-i-reckon-2027-will-be-the-year-windows-gets-its-mojo-back",
-      "date": "2026-12-31T17:00:00.000Z",
-      "readTime": 2,
-      "tags": [
-        "PC Gamer",
-        "технологии"
-      ],
-      "curated": false
-    },
-    {
-      "id": "auto-e7fdec104e3c",
-      "title": "Niri 26.12 released",
-      "excerpt": "<p><a href=\"https://github.com/niri-wm/niri/releases/tag/v26.12\">Version 26.12</a> of the <a href=\"https://github.com/niri-wm/niri#readme\">niri</a> scrollable-tiling Wayland compositor has been released. Some of the…",
-      "lede": "<p><a href=\"https://github.com/niri-wm/niri/releases/tag/v26.12\">Version 26.12</a> of the <a href=\"https://github.com/niri-wm/niri#readme\">niri</a> scrollable-tiling Wayland compositor has been released. Some of the notable changes in this release include new keybinding features for creating shortcuts, addition of remote access features,…",
-      "points": [],
-      "category": "desktop",
-      "source": "LWN.net",
-      "sourceUrl": "https://lwn.net",
-      "url": "https://lwn.net/Articles/1117144",
-      "date": "2026-12-31T14:17:58.000Z",
-      "readTime": 3,
-      "tags": [
-        "LWN",
-        "рабочий стол"
-      ],
-      "curated": false
-    },
-    {
-      "id": "auto-61af9fc29cd0",
-      "title": "Security updates for Thursday",
-      "excerpt": "Security updates have been issued by <b>Debian</b> (activemq, ark, collectd, imagemagick, kernel, and wpa), <b>Fedora</b> (fltk, lemonldap-ng, libgit2, libmodsecurity, limnoria, mariadb-connector-c, micropython,…",
-      "lede": "Security updates have been issued by <b>Debian</b> (activemq, ark, collectd, imagemagick, kernel, and wpa), <b>Fedora</b> (fltk, lemonldap-ng, libgit2, libmodsecurity, limnoria, mariadb-connector-c, micropython, mod_security, nginx-mod-modsecurity, perl-Email-MIME-ContentType, perl-Email-Simple, podman-tui, and vyper), <b>Gentoo</b>…",
-      "points": [],
-      "category": "security",
-      "source": "LWN.net",
-      "sourceUrl": "https://lwn.net",
-      "url": "https://lwn.net/Articles/1117143",
-      "date": "2026-12-31T14:03:58.000Z",
-      "readTime": 3,
-      "tags": [
-        "LWN",
-        "безопасность"
-      ],
-      "curated": false
-    },
-    {
-      "id": "auto-a9175c09c771",
-      "title": "Enlightenment 0.28.1 Released with Networking, Audio, and Bluetooth Fixes",
-      "excerpt": "Enlightenment 0.28.1 desktop environment is now available for download with various fixes and improvements to networking, audio, Bluetooth, display configuration, power management, and desktop stability. The post…",
-      "lede": "Enlightenment 0.28.1 desktop environment is now available for download with various fixes and improvements to networking, audio, Bluetooth, display configuration, power management, and desktop stability. The post Enlightenment 0.28.1 Released with Networking, Audio, and Bluetooth Fixes appeared first on 9to5Linux - do not reproduce this…",
-      "points": [],
-      "category": "desktop",
-      "source": "9to5Linux",
-      "sourceUrl": "https://9to5linux.com",
-      "url": "https://9to5linux.com/enlightenment-0-28-1-released-with-networking-audio-and-bluetooth-fixes",
-      "date": "2026-12-31T13:46:27.000Z",
-      "readTime": 3,
-      "tags": [
-        "9to5Linux",
-        "рабочий стол"
       ],
       "curated": false
     },
